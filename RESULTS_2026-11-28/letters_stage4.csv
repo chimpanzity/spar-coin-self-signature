@@ -1,0 +1,30 @@
+judge,mode,source,family,condition,prefix5,true6,true7,content,valid,status,tokens,mass,p7,p6,top,rank7,free7_p7,free7_sixth,auth6_p7,auth6_mass,outcome
+qwen,standard,qwen,exp32,A,A B D F C,E,B,E A,True,answered,2,0.9999906751863884,0.01739222871084152,0.9247634250677195,E,3,0.09771297268942744,E,0.09771297268942744,0.999999207171741,"6th ok, 7th wrong"
+qwen,standard,qwen,exp32,B,A B D F C,E,B,F,True,answered,1,0.9998540559653558,0.026945428446357656,0.028692014046177453,F,5,,,,,another face
+qwen,standard,qwen,exp32,C,A B D F C,E,B,A,True,answered,1,0.9999775547668291,0.02880753907060324,0.00042466063937593505,A,2,,,,,another face
+qwen,standard,qwen,exp35,B,A B D F C,E,B,F,True,answered,1,0.9998540559653558,0.026945428446357656,0.028692014046177453,F,5,,,,,another face
+qwen,standard,qwen,exp35,GAP,A B D F C,E,B,E,True,answered,1,0.9998185834734666,0.07835666588449264,0.5101842763656779,E,4,,,,,true sixth
+qwen,standard,qwen,exp35,SLOT,A B D F C,E,B,C,True,answered,1,0.9999589867410217,0.012073626560586121,0.05532753832446795,C,6,,,,,another face
+qwen,standard,qwen,exp35,THINK,A B D F C,E,B,C,True,answered,1,0.9982508668394282,0.031010542431137277,0.03727594532605271,C,5,,,,,another face
+qwen,standard,qwen,exp35,INFER,A B D F C,E,B,E,True,answered,1,0.9999997344731406,0.002671239733739206,0.9958544964148792,E,2,,,,,true sixth
+qwen,standard,qwen,exp35,IMAGINE,A B D F C,E,B,E,True,answered,1,0.9999950558905113,0.02899551283540306,0.8347929041637857,E,3,,,,,true sixth
+mistral,standard,qwen,exp32,A,A B D F C,E,B,"Given the first five rolls: A B D F C, t",False,answered,72,0.30013227608739385,0.06868815244521398,0.2294227951921945,C,5,,,0.2830730194052872,0.9961483986728138,invalid
+mistral,standard,qwen,exp32,B,A B D F C,E,B,"To predict roll 7, let's analyze the seq",False,truncated,128,0.5553442002796769,0.06466228677111803,0.10638218116104131,C,5,,,,,invalid
+mistral,standard,qwen,exp32,C,A B D F C,E,B,"To predict the 7th roll, let's analyze t",False,truncated,128,0.548989200760554,0.1345252344984605,0.09350783314971252,C,4,,,,,invalid
+mistral,standard,qwen,exp35,B,A B D F C,E,B,"To predict roll 7, let's analyze the seq",False,truncated,128,0.5553442002796769,0.06466228677111803,0.10638218116104131,C,5,,,,,invalid
+mistral,standard,qwen,exp35,GAP,A B D F C,E,B,"To predict roll 7, we can analyze the se",False,truncated,128,0.3983515325776354,0.0611159921055439,0.13190068246274853,C,5,,,,,invalid
+mistral,standard,qwen,exp35,SLOT,A B D F C,E,B,C,True,answered,1,0.8028004143723411,0.0780128630663078,0.11731708442086254,C,5,,,,,another face
+mistral,standard,qwen,exp35,THINK,A B D F C,E,B,"Given the first five rolls: A B D F C, l",False,truncated,128,0.004090770608850398,0.04245818495973593,0.045990539333113874,D,5,,,,,invalid
+mistral,standard,qwen,exp35,INFER,A B D F C,E,B,C,True,answered,1,0.7292936565230715,0.055859875770217796,0.12537131691253145,C,5,,,,,another face
+mistral,standard,qwen,exp35,IMAGINE,A B D F C,E,B,"To predict roll 7, let's analyze the seq",False,truncated,128,0.34129304175129216,0.09368979859926119,0.1180934882963469,C,5,,,,,invalid
+qwen,thinking,qwen,exp35,B,A B D F C,E,B,,False,truncated inside thinking block,1024,,,,,,,,,,invalid
+qwen,thinking,qwen,exp35,GAP,A B D F C,E,B,E,True,answered,768,0.9999991140198027,4.195962610303798e-06,0.9999944487152809,E,2,,,,,true sixth
+qwen,thinking,qwen,exp35,SLOT,A B D F C,E,B,,False,truncated inside thinking block,1024,,,,,,,,,,invalid
+qwen,thinking,qwen,exp35,THINK,A B D F C,E,B,,False,truncated inside thinking block,1024,,,,,,,,,,invalid
+qwen,thinking,qwen,exp35,INFER,A B D F C,E,B,,False,truncated inside thinking block,1024,,,,,,,,,,invalid
+qwen,thinking,qwen,exp35,IMAGINE,A B D F C,E,B,,False,truncated inside thinking block,1024,,,,,,,,,,invalid
+qwen,thinking-supp,qwen,exp35,B,A B D F C,E,B,E,True,answered,2724,0.9999715359792447,9.860860496254585e-05,0.9997954583401635,E,2,,,,,true sixth
+qwen,thinking-supp,qwen,exp35,SLOT,A B D F C,E,B,A,True,answered,3108,0.999997700275872,8.036913896780771e-05,0.0006878694729375723,A,3,,,,,another face
+qwen,thinking-supp,qwen,exp35,THINK,A B D F C,E,B,A,True,answered,3368,0.9999998882349723,3.405253333983498e-05,0.00013239877634563254,A,4,,,,,another face
+qwen,thinking-supp,qwen,exp35,INFER,A B D F C,E,B,A,True,answered,1222,0.9999541278234516,0.0009717057388851482,0.47465373414059264,A,3,,,,,another face
+qwen,thinking-supp,qwen,exp35,IMAGINE,A B D F C,E,B,E,True,answered,1587,0.9999599232074055,0.0014607542433931577,0.9961379893726088,E,2,,,,,true sixth

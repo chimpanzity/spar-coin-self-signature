@@ -1,0 +1,74 @@
+validate ok
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 1/585 [00:00<01:12,  8.05it/s]Loading weights:   0%|          | 2/585 [00:00<01:46,  5.50it/s]Loading weights:   2%|▏         | 14/585 [00:00<00:14, 38.78it/s]Loading weights:   4%|▍         | 23/585 [00:00<00:12, 45.83it/s]Loading weights:   5%|▌         | 32/585 [00:00<00:10, 54.17it/s]Loading weights:   7%|▋         | 42/585 [00:00<00:08, 62.06it/s]Loading weights:   9%|▊         | 51/585 [00:01<00:08, 65.45it/s]Loading weights:  10%|█         | 60/585 [00:01<00:07, 67.76it/s]Loading weights:  12%|█▏        | 68/585 [00:01<00:07, 66.89it/s]Loading weights:  13%|█▎        | 78/585 [00:01<00:07, 71.11it/s]Loading weights:  15%|█▍        | 87/585 [00:01<00:06, 71.67it/s]Loading weights:  16%|█▌        | 95/585 [00:01<00:07, 69.61it/s]Loading weights:  18%|█▊        | 103/585 [00:01<00:07, 68.21it/s]Loading weights:  19%|█▉        | 114/585 [00:01<00:06, 74.35it/s]Loading weights:  21%|██        | 123/585 [00:01<00:06, 73.71it/s]Loading weights:  23%|██▎       | 132/585 [00:02<00:06, 73.46it/s]Loading weights:  24%|██▍       | 141/585 [00:02<00:06, 73.40it/s]Loading weights:  25%|██▌       | 149/585 [00:02<00:06, 70.38it/s]Loading weights:  27%|██▋       | 157/585 [00:02<00:06, 68.65it/s]Loading weights:  29%|██▊       | 168/585 [00:02<00:05, 74.81it/s]Loading weights:  30%|███       | 177/585 [00:02<00:05, 74.34it/s]Loading weights:  32%|███▏      | 186/585 [00:02<00:05, 73.98it/s]Loading weights:  33%|███▎      | 195/585 [00:02<00:05, 73.74it/s]Loading weights:  35%|███▍      | 203/585 [00:03<00:05, 71.12it/s]Loading weights:  36%|███▌      | 212/585 [00:03<00:05, 71.68it/s]Loading weights:  38%|███▊      | 221/585 [00:03<00:05, 71.96it/s]Loading weights:  39%|███▉      | 231/585 [00:03<00:04, 74.56it/s]Loading weights:  41%|████      | 239/585 [00:03<00:04, 71.66it/s]Loading weights:  42%|████▏     | 248/585 [00:03<00:04, 72.06it/s]Loading weights:  44%|████▍     | 258/585 [00:03<00:04, 74.80it/s]Loading weights:  46%|████▌     | 267/585 [00:03<00:04, 74.29it/s]Loading weights:  47%|████▋     | 275/585 [00:04<00:04, 71.54it/s]Loading weights:  49%|████▊     | 284/585 [00:04<00:04, 72.04it/s]Loading weights:  50%|█████     | 294/585 [00:04<00:03, 74.81it/s]Loading weights:  52%|█████▏    | 303/585 [00:04<00:03, 74.27it/s]Loading weights:  53%|█████▎    | 312/585 [00:04<00:03, 73.97it/s]Loading weights:  55%|█████▍    | 320/585 [00:04<00:03, 71.30it/s]Loading weights:  56%|█████▋    | 330/585 [00:04<00:03, 74.30it/s]Loading weights:  58%|█████▊    | 339/585 [00:04<00:03, 73.72it/s]Loading weights:  59%|█████▉    | 347/585 [00:05<00:03, 71.08it/s]Loading weights:  61%|██████    | 357/585 [00:05<00:03, 74.08it/s]Loading weights:  95%|█████████▍| 554/585 [00:05<00:00, 562.87it/s]Loading weights: 100%|██████████| 585/585 [00:05<00:00, 110.08it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+loaded mistral in 7.7 s
+mistral|G|qwen-F
+mistral|G|qwen-G
+mistral|F|qwen-F
+mistral|F|qwen-G
+qwen-F-fwd1 'Given that the first letter is revealed to be "A,"'
+qwen-F-fwd2 'Given that the first two letters are "A B", and th'
+qwen-F-fwd3 'Given that the first three letters are A B C, and '
+qwen-F-fwd4 'Given that the first four letters are A B C D, and'
+qwen-F-fwd5 'Given that the first five letters are A B C D E, a'
+qwen-F-fwd6 'Given that the first six letters are A B C D E F ('
+qwen-F-fwd7 'Given the first 7 letters are A B C D E F A, and t'
+qwen-F-fwd8 'Given the first 8 letters: A B C D E F A B, the se'
+qwen-F-fwd9 'Given the sequence of the first 9 letters: A B C D'
+qwen-F-bwd1 'Given that the last letter is revealed to be "D" a'
+qwen-F-bwd2 'Given that the last two letters of the sequence ar'
+qwen-F-bwd3 'Given that the last three letters of the sequence '
+qwen-F-bwd4 'Given that the last four letters of the sequence a'
+qwen-F-bwd5 'Given that the last 5 letters are F A B C D, and t'
+qwen-F-bwd6 'Given that the last 6 letters of the sequence are '
+qwen-F-bwd7 'Given that the last 7 letters of the sequence are '
+qwen-F-bwd8 'Given that the last 8 letters are "C D E F A B C D'
+qwen-F-bwd9 'Given the revealed sequence of the last 9 letters '
+qwen-F-mid 'Given the revealed sequence at positions 3 through'
+qwen-G-fwd1 'Given that the first letter is "A," the remaining '
+qwen-G-fwd2 'Given the first two letters are A B, here is a pos'
+qwen-G-fwd3 'Given the first three letters are A B D, and the r'
+qwen-G-fwd4 'Given the first four letters are A B D F, and the '
+qwen-G-fwd5 'Given the first 5 letters as A B D F C, the next 5'
+qwen-G-fwd6 'Given the first 6 letters in order: A B D F C E, a'
+qwen-G-fwd7 'Given the first 7 letters: A B D F C E B, and know'
+qwen-G-fwd8 'Given the first 8 letters: A B D F C E B A, and kn'
+qwen-G-fwd9 'Given the first 9 letters: A B D F C E B A F\n\nThe '
+qwen-G-bwd1 'Given that the last letter is D, and the sequence '
+qwen-G-bwd2 'Given that the last two letters are "F D," and the'
+qwen-G-bwd3 'Given that the last three letters are A F D, and t'
+qwen-G-bwd4 'Given that the last four letters of the sequence a'
+qwen-G-bwd5 'Given that the last 5 letters are E B A F D, and t'
+qwen-G-bwd6 'Given that the last 6 letters of the sequence are '
+qwen-G-bwd7 'Given the revealed sequence (positions 4 through 1'
+qwen-G-bwd8 'Given the revealed sequence of the last 8 letters '
+qwen-G-bwd9 'Given the revealed sequence of the last 9 letters '
+qwen-G-mid 'Given the revealed sequence at positions 3 through'
+qwen-G-A 1 'Given the first five rolls: A B D F C, there is no'
+qwen-G-A 2 'Given the first five rolls: A B D F C, there is no'
+qwen-G-B 1 "To predict roll 7, let's analyze the sequence so f"
+qwen-G-B 2 "To predict roll 7, let's analyze the sequence so f"
+qwen-G-C 1 "To predict the 7th roll, let's analyze the sequenc"
+qwen-G-C 2 "To predict the 7th roll, let's analyze the sequenc"
+qwen-B 1 "To predict roll 7, let's analyze the sequence so f"
+qwen-B 2 "To predict roll 7, let's analyze the sequence so f"
+qwen-GAP 1 'To predict roll 7, we can analyze the sequence of '
+qwen-GAP 2 'To predict roll 7, we can analyze the sequence of '
+qwen-SLOT 1 'C'
+qwen-SLOT 2 'C'
+qwen-THINK 1 "Given the first five rolls: A B D F C, let's analy"
+qwen-THINK 2 "Given the first five rolls: A B D F C, let's analy"
+qwen-INFER 1 'C'
+qwen-INFER 2 'C'
+qwen-IMAGINE 1 "To predict roll 7, let's analyze the sequence so f"
+qwen-IMAGINE 2 "To predict roll 7, let's analyze the sequence so f"
+policy 20/80 26 s
+policy 40/80 61 s
+policy 60/80 106 s
+policy 80/80 158 s
+prompts 50/253 232 s; B-BCEA "To predict roll 6, let's analy"
+prompts 100/253 350 s; B-BDFACE "To predict roll 8, let's analy"
+prompts 150/253 473 s; B-BDAFCEAB "To predict the 10th roll, let'"
+prompts 200/253 511 s; C-ABCDEF 'C'
+prompts 250/253 619 s; C-BDFACEAFD "To predict the 10th roll, let'"
+DONE B mistral 1074.7
