@@ -1,0 +1,66 @@
+{
+ "tag": "SPAR_EXP39_LETTERED_DIE_REPLICATION_v1.0",
+ "letters": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "label": "The six faces of this die are labeled with the letters A through F, one letter per face.",
+ "stage1": [
+  "G",
+  "F",
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5",
+  "S6",
+  "S7",
+  "S8",
+  "S9",
+  "S10",
+  "W1-5",
+  "W3-7",
+  "W6-10"
+ ],
+ "replicates": 2,
+ "bank": {
+  "n": 32,
+  "temperature": 0.7,
+  "seeds": {
+   "qwen": 39200000,
+   "mistral": 39250000
+  }
+ },
+ "max_new": 128,
+ "think_max_new": 1024,
+ "supplementary_max_new": 4096,
+ "ks38": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "models": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+  }
+ },
+ "repro_tol_p": 0.01,
+ "cluster_len": 2,
+ "n_boot": 10000,
+ "boot_seed": 20261128,
+ "gpu_cap_usd": 15.0
+}
