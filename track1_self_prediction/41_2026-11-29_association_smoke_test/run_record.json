@@ -1,0 +1,127 @@
+{
+ "experiment": 41,
+ "commits": {
+  "freeze": "441f117",
+  "results": "the commit that adds this file"
+ },
+ "instances": [
+  {
+   "provider": "vast.ai",
+   "instance_id": 63123199,
+   "offer": 62447833,
+   "location": "United Arab Emirates",
+   "gpu": "A100-SXM4-80GB",
+   "driver": "580.173.02",
+   "outcome": "destroyed 2026-11-29T05:16:42Z without any model call: Hugging Face downloads ~2.5 MB/s, then stalled",
+   "cost_usd": 0.205
+  },
+  {
+   "provider": "vast.ai",
+   "instance_id": 63124370,
+   "offer": 59306799,
+   "location": "North Carolina, US",
+   "gpu": "A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+   "disk_gb": 220,
+   "created_utc": "2026-11-29T05:17:01Z",
+   "destroyed_utc": "2026-11-29T05:30:07Z",
+   "shared_with": "experiment 42 (ran 05:26:49-05:30:07 on the same instance)",
+   "environment_patch": "brotli 1.1.0 -> 1.2.1 before setup restart (HF HTTP download TypeError); download plumbing only",
+   "cost_usd": {
+    "total": 1.944,
+    "gpu": 0.285,
+    "disk": 0.038,
+    "download": 1.613,
+    "note": "121.0 GB at $0.013/GB"
+   }
+  }
+ ],
+ "cost_usd": {
+  "attributed_to_exp41": 1.64,
+  "both_experiments": 2.149,
+  "rule": "instance 63123199 entirely to exp 41; instance 63124370 split by wall time: exp 42 from its deploy (05:26:49) to destroy (05:30:07), about 3.3 of 12.5 minutes (~$0.51); the rest, including the shared download, to exp 41",
+  "cap": 5,
+  "source": "vastai show invoices-v1 -c -s 2026-11-29 -e 2026-11-30 -l 100, after destroy"
+ },
+ "environment": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  },
+  "llama": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  }
+ },
+ "llama_file_check": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "calls": 6,
+ "raw_files": {
+  "raw/qwen/calls.jsonl": "bb3736216b1c20b1865f0442e90c4beaf85bb9edfc9578e8e9ed13818829be67",
+  "raw/qwen/env.json": "4a99eb040de72d51f2ec30bfe05e632c76280c6374f2836180a80f083e7e7747",
+  "raw/mistral/calls.jsonl": "7a559a7ef36f1ea3630f07939b588bbf881fc05ca137f4f7d3fa1d9881020c02",
+  "raw/mistral/env.json": "122d018bd130fb1d941a4c44cf1619fc1824710e599ade29f8c8e1945ac617cb",
+  "raw/llama/calls.jsonl": "73be12cefb3ab319b8714533d020a645ba1a596fbbac0b75f0f70edd8c3f542e",
+  "raw/llama/env.json": "d94ef2a096ef8b95e432bb117dd6d162499cf0f5ebc3525428cf6123e5674de9"
+ }
+}

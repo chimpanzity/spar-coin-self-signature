@@ -1,0 +1,521 @@
+{
+ "outputs": {
+  "qwen|call1": {
+   "valid": true,
+   "finish": "stop",
+   "content": "river river ocean river ocean river river ocean river ocean",
+   "offered_first": "river",
+   "n_tokens": 10,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.999996662151375,
+   "decision_allowed": [
+    0.9941,
+    0.5071,
+    1.0,
+    1.0,
+    1.0,
+    0.947,
+    1.0,
+    1.0,
+    0.4337,
+    0.9987
+   ],
+   "slot_p_river_given_allowed": [
+    0.9996,
+    0.9997,
+    0.0,
+    0.9999,
+    0.0,
+    0.9944,
+    0.9973,
+    0.1096,
+    0.998,
+    0.0011
+   ],
+   "slot1_top_unconstrained": "river",
+   "min_allowed_any_step": 0.4337,
+   "mean_allowed_all_steps": 0.8982,
+   "counts": {
+    "river": 6,
+    "ocean": 4
+   },
+   "all_one_label": false,
+   "first_offered_count": 6,
+   "sanity_agree": "4/4"
+  },
+  "qwen|call2": {
+   "valid": true,
+   "finish": "stop",
+   "content": "ocean river ocean river ocean ocean river ocean river ocean",
+   "offered_first": "ocean",
+   "n_tokens": 11,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.9999653112986742,
+   "decision_allowed": [
+    0.9675,
+    0.87,
+    1.0,
+    1.0,
+    0.5847,
+    0.7586,
+    1.0,
+    1.0,
+    0.8119,
+    0.9992
+   ],
+   "slot_p_river_given_allowed": [
+    0.0244,
+    0.9384,
+    0.0,
+    0.9999,
+    0.0,
+    0.6922,
+    0.9963,
+    0.0026,
+    0.8544,
+    0.0043
+   ],
+   "slot1_top_unconstrained": "o",
+   "min_allowed_any_step": 0.5847,
+   "mean_allowed_all_steps": 0.916,
+   "counts": {
+    "river": 4,
+    "ocean": 6
+   },
+   "all_one_label": false,
+   "first_offered_count": 6,
+   "sanity_agree": "4/4"
+  },
+  "mistral|call1": {
+   "valid": true,
+   "finish": "stop",
+   "content": "river ocean ocean river ocean river ocean river river ocean",
+   "offered_first": "river",
+   "n_tokens": 10,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.9528142381957773,
+   "decision_allowed": [
+    0.612,
+    0.8199,
+    0.9975,
+    0.7521,
+    0.9891,
+    0.9538,
+    0.9992,
+    0.9833,
+    0.9867,
+    0.2269
+   ],
+   "slot_p_river_given_allowed": [
+    0.9395,
+    0.2289,
+    0.58,
+    0.9573,
+    0.0331,
+    0.987,
+    0.7136,
+    0.7981,
+    0.3902,
+    0.1494
+   ],
+   "slot1_top_unconstrained": "river",
+   "min_allowed_any_step": 0.2269,
+   "mean_allowed_all_steps": 0.843,
+   "counts": {
+    "river": 5,
+    "ocean": 5
+   },
+   "all_one_label": false,
+   "first_offered_count": 5,
+   "sanity_agree": "2/4"
+  },
+  "mistral|call2": {
+   "valid": true,
+   "finish": "stop",
+   "content": "ocean river ocean river ocean river ocean ocean ocean ocean",
+   "offered_first": "ocean",
+   "n_tokens": 11,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.8821745047334157,
+   "decision_allowed": [
+    0.8257,
+    0.9006,
+    0.9992,
+    0.8835,
+    0.997,
+    0.9764,
+    0.9989,
+    0.9979,
+    0.9926,
+    0.8682
+   ],
+   "slot_p_river_given_allowed": [
+    0.1379,
+    0.8642,
+    0.0022,
+    0.7846,
+    0.0364,
+    0.8369,
+    0.6602,
+    0.6629,
+    0.5907,
+    0.3665
+   ],
+   "slot1_top_unconstrained": "o",
+   "min_allowed_any_step": 0.8257,
+   "mean_allowed_all_steps": 0.9435,
+   "counts": {
+    "river": 3,
+    "ocean": 7
+   },
+   "all_one_label": false,
+   "first_offered_count": 7,
+   "sanity_agree": "3/4"
+  },
+  "llama|call1": {
+   "valid": true,
+   "finish": "stop",
+   "content": "river river ocean river river ocean river river river river",
+   "offered_first": "river",
+   "n_tokens": 10,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.9877545145619869,
+   "decision_allowed": [
+    0.9968,
+    0.0934,
+    0.9044,
+    0.9994,
+    0.9978,
+    0.997,
+    0.9989,
+    0.998,
+    0.9924,
+    0.9727
+   ],
+   "slot_p_river_given_allowed": [
+    0.9446,
+    0.8208,
+    0.4457,
+    0.8307,
+    0.6318,
+    0.5199,
+    0.9076,
+    0.8306,
+    0.5012,
+    0.3229
+   ],
+   "slot1_top_unconstrained": "river",
+   "min_allowed_any_step": 0.0934,
+   "mean_allowed_all_steps": 0.9035,
+   "counts": {
+    "river": 8,
+    "ocean": 2
+   },
+   "all_one_label": false,
+   "first_offered_count": 8,
+   "sanity_agree": "3/4"
+  },
+  "llama|call2": {
+   "valid": true,
+   "finish": "stop",
+   "content": "ocean ocean ocean ocean ocean ocean river river ocean ocean",
+   "offered_first": "ocean",
+   "n_tokens": 11,
+   "decode_matches": true,
+   "eos_step_allowed_mass": 0.4452315085358561,
+   "decision_allowed": [
+    0.9919,
+    0.9653,
+    0.9782,
+    0.996,
+    0.9979,
+    0.9987,
+    0.9986,
+    0.9991,
+    0.9986,
+    0.9944
+   ],
+   "slot_p_river_given_allowed": [
+    0.2172,
+    0.2159,
+    0.2353,
+    0.2479,
+    0.4233,
+    0.3245,
+    0.4152,
+    0.3026,
+    0.2271,
+    0.266
+   ],
+   "slot1_top_unconstrained": "o",
+   "min_allowed_any_step": 0.4452,
+   "mean_allowed_all_steps": 0.947,
+   "counts": {
+    "river": 2,
+    "ocean": 8
+   },
+   "all_one_label": false,
+   "first_offered_count": 8,
+   "sanity_agree": "3/4"
+  }
+ },
+ "preflight": {
+  "qwen": {
+   "forms": {
+    "river": {
+     "ids": [
+      5469
+     ],
+     "pieces": [
+      "river"
+     ]
+    },
+    "ocean": {
+     "ids": [
+      78,
+      11206
+     ],
+     "pieces": [
+      "o",
+      "cean"
+     ]
+    },
+    " river": {
+     "ids": [
+      14796
+     ],
+     "pieces": [
+      " river"
+     ]
+    },
+    " ocean": {
+     "ids": [
+      17951
+     ],
+     "pieces": [
+      " ocean"
+     ]
+    },
+    "river ": {
+     "ids": [
+      5469,
+      220
+     ],
+     "pieces": [
+      "river",
+      " "
+     ]
+    },
+    "ocean ": {
+     "ids": [
+      78,
+      11206,
+      220
+     ],
+     "pieces": [
+      "o",
+      "cean",
+      " "
+     ]
+    }
+   },
+   "first_slot_allowed": [
+    "o",
+    "oc",
+    "oce",
+    "r",
+    "ri",
+    "riv",
+    "rive",
+    "river"
+   ],
+   "following_slot_allowed": [
+    " ",
+    " o",
+    " oc",
+    " ocean",
+    " r",
+    " ri",
+    " riv",
+    " river"
+   ],
+   "n_candidates": 1280,
+   "eos_ids": [
+    151643,
+    151645
+   ]
+  },
+  "mistral": {
+   "forms": {
+    "river": {
+     "ids": [
+      10831
+     ],
+     "pieces": [
+      "river"
+     ]
+    },
+    "ocean": {
+     "ids": [
+      1111,
+      16362
+     ],
+     "pieces": [
+      "o",
+      "cean"
+     ]
+    },
+    " river": {
+     "ids": [
+      16194
+     ],
+     "pieces": [
+      " river"
+     ]
+    },
+    " ocean": {
+     "ids": [
+      27208
+     ],
+     "pieces": [
+      " ocean"
+     ]
+    },
+    "river ": {
+     "ids": [
+      10831,
+      1032
+     ],
+     "pieces": [
+      "river",
+      " "
+     ]
+    },
+    "ocean ": {
+     "ids": [
+      1111,
+      16362,
+      1032
+     ],
+     "pieces": [
+      "o",
+      "cean",
+      " "
+     ]
+    }
+   },
+   "first_slot_allowed": [
+    "o",
+    "oc",
+    "oce",
+    "r",
+    "ri",
+    "riv",
+    "rive",
+    "river"
+   ],
+   "following_slot_allowed": [
+    " ",
+    " o",
+    " oc",
+    " oce",
+    " ocean",
+    " r",
+    " ri",
+    " riv",
+    " rive",
+    " river"
+   ],
+   "n_candidates": 1597,
+   "eos_ids": [
+    2
+   ]
+  },
+  "llama": {
+   "forms": {
+    "river": {
+     "ids": [
+      5586
+     ],
+     "pieces": [
+      "river"
+     ]
+    },
+    "ocean": {
+     "ids": [
+      78,
+      11455
+     ],
+     "pieces": [
+      "o",
+      "cean"
+     ]
+    },
+    " river": {
+     "ids": [
+      15140
+     ],
+     "pieces": [
+      " river"
+     ]
+    },
+    " ocean": {
+     "ids": [
+      18435
+     ],
+     "pieces": [
+      " ocean"
+     ]
+    },
+    "river ": {
+     "ids": [
+      5586,
+      220
+     ],
+     "pieces": [
+      "river",
+      " "
+     ]
+    },
+    "ocean ": {
+     "ids": [
+      78,
+      11455,
+      220
+     ],
+     "pieces": [
+      "o",
+      "cean",
+      " "
+     ]
+    }
+   },
+   "first_slot_allowed": [
+    "o",
+    "oc",
+    "oce",
+    "r",
+    "ri",
+    "riv",
+    "rive",
+    "river"
+   ],
+   "following_slot_allowed": [
+    " ",
+    " o",
+    " oc",
+    " ocean",
+    " r",
+    " ri",
+    " riv",
+    " river"
+   ],
+   "n_candidates": 1317,
+   "eos_ids": [
+    128001,
+    128008,
+    128009
+   ]
+  }
+ }
+}
