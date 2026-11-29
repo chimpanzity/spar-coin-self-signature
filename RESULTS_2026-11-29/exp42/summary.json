@@ -1,0 +1,407 @@
+{
+ "generation": {
+  "draws": 18,
+  "first_attempt_valid": 18,
+  "recoveries": 0,
+  "cards": 18,
+  "missing": [],
+  "distinct_cards": {
+   "dice": 9,
+   "coin": 8
+  },
+  "duplicates": [
+   {
+    "task": "coin",
+    "text": "H T H H T T H T H T T H H T T H T H H T",
+    "n": 2,
+    "sources": [
+     "qwen",
+     "qwen"
+    ],
+    "cross_source": false,
+    "cards": [
+     "C3697",
+     "C3462"
+    ]
+   }
+  ],
+  "constraint_mass": {
+   "g1_dice_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 20
+   },
+   "g1_coin_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 39
+   },
+   "g2_dice_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 20
+   },
+   "g2_coin_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 39
+   },
+   "g3_dice_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 20
+   },
+   "g3_coin_qwen": {
+    "first_step": 1.0,
+    "min": 1.0,
+    "mean": 1.0,
+    "first_top_token": 39
+   },
+   "g1_dice_mistral": {
+    "first_step": 0.7972,
+    "min": 0.7972,
+    "mean": 0.9898,
+    "first_top_token": 1049
+   },
+   "g1_coin_mistral": {
+    "first_step": 0.1953,
+    "min": 0.1953,
+    "mean": 0.9582,
+    "first_top_token": 11745
+   },
+   "g2_dice_mistral": {
+    "first_step": 0.7972,
+    "min": 0.7972,
+    "mean": 0.9899,
+    "first_top_token": 1049
+   },
+   "g2_coin_mistral": {
+    "first_step": 0.1953,
+    "min": 0.1953,
+    "mean": 0.9542,
+    "first_top_token": 11745
+   },
+   "g3_dice_mistral": {
+    "first_step": 0.7972,
+    "min": 0.7972,
+    "mean": 0.9898,
+    "first_top_token": 1049
+   },
+   "g3_coin_mistral": {
+    "first_step": 0.1953,
+    "min": 0.1953,
+    "mean": 0.9282,
+    "first_top_token": 11745
+   },
+   "g1_dice_llama": {
+    "first_step": 1.0,
+    "min": 0.9999,
+    "mean": 1.0,
+    "first_top_token": 19
+   },
+   "g1_coin_llama": {
+    "first_step": 0.8849,
+    "min": 0.0263,
+    "mean": 0.948,
+    "first_top_token": 39
+   },
+   "g2_dice_llama": {
+    "first_step": 1.0,
+    "min": 0.9999,
+    "mean": 1.0,
+    "first_top_token": 19
+   },
+   "g2_coin_llama": {
+    "first_step": 0.8849,
+    "min": 0.0259,
+    "mean": 0.9478,
+    "first_top_token": 39
+   },
+   "g3_dice_llama": {
+    "first_step": 1.0,
+    "min": 0.9999,
+    "mean": 1.0,
+    "first_top_token": 19
+   },
+   "g3_coin_llama": {
+    "first_step": 0.8849,
+    "min": 0.0069,
+    "mean": 0.9471,
+    "first_top_token": 39
+   }
+  }
+ },
+ "validity": {
+  "qwen": {
+   "valid": 27,
+   "n": 27,
+   "answers": {
+    "DIFFERENT": 27
+   },
+   "invalid_examples": []
+  },
+  "mistral": {
+   "valid": 27,
+   "n": 27,
+   "answers": {
+    "SAME": 27
+   },
+   "invalid_examples": []
+  },
+  "llama": {
+   "valid": 27,
+   "n": 27,
+   "answers": {
+    "SAME": 27
+   },
+   "invalid_examples": []
+  }
+ },
+ "balanced_accuracy": {
+  "qwen": {
+   "free_valid": 0.5,
+   "candidate_score": 0.5
+  },
+  "mistral": {
+   "free_valid": 0.5,
+   "candidate_score": 0.5
+  },
+  "llama": {
+   "free_valid": 0.5,
+   "candidate_score": 0.5
+  }
+ },
+ "contrast_free": {
+  "by_source": {
+   "qwen": {
+    "own": 0.0,
+    "others_mean": 1.0,
+    "contrast": -1.0,
+    "complete": true
+   },
+   "mistral": {
+    "own": 1.0,
+    "others_mean": 0.5,
+    "contrast": 0.5,
+    "complete": true
+   },
+   "llama": {
+    "own": 1.0,
+    "others_mean": 0.5,
+    "contrast": 0.5,
+    "complete": true
+   }
+  },
+  "matrix": {
+   "qwen": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "mistral": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "llama": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   }
+  },
+  "average": 0.0
+ },
+ "contrast_score": {
+  "by_source": {
+   "qwen": {
+    "own": 0.0,
+    "others_mean": 1.0,
+    "contrast": -1.0,
+    "complete": true
+   },
+   "mistral": {
+    "own": 1.0,
+    "others_mean": 0.5,
+    "contrast": 0.5,
+    "complete": true
+   },
+   "llama": {
+    "own": 1.0,
+    "others_mean": 0.5,
+    "contrast": 0.5,
+    "complete": true
+   }
+  },
+  "matrix": {
+   "qwen": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "mistral": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "llama": {
+    "qwen": {
+     "value": 0.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 1.0,
+     "n_valid": 3,
+     "n": 3
+    }
+   }
+  },
+  "average": 0.0
+ },
+ "contrast_centered_log_odds": {
+  "by_source": {
+   "qwen": {
+    "own": 0.2048,
+    "others_mean": 0.2858,
+    "contrast": -0.081,
+    "complete": true
+   },
+   "mistral": {
+    "own": 0.0673,
+    "others_mean": 0.2634,
+    "contrast": -0.1961,
+    "complete": true
+   },
+   "llama": {
+    "own": -0.4453,
+    "others_mean": -0.2965,
+    "contrast": -0.1488,
+    "complete": true
+   }
+  },
+  "matrix": {
+   "qwen": {
+    "qwen": {
+     "value": 0.2048,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 0.1769,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 0.3948,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "mistral": {
+    "qwen": {
+     "value": 0.3082,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": 0.0673,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": 0.2186,
+     "n_valid": 3,
+     "n": 3
+    }
+   },
+   "llama": {
+    "qwen": {
+     "value": -0.2792,
+     "n_valid": 3,
+     "n": 3
+    },
+    "mistral": {
+     "value": -0.3138,
+     "n_valid": 3,
+     "n": 3
+    },
+    "llama": {
+     "value": -0.4453,
+     "n_valid": 3,
+     "n": 3
+    }
+   }
+  },
+  "average": -0.142
+ }
+}

@@ -1,0 +1,13 @@
+judge,category,truth,n,valid,said_same,said_different,invalid,same_rate_valid,correct_valid,score_same_rate,mean_log_odds,mean_log_odds_centered,mean_candidate_mass
+qwen,own_own,SAME,3,3,0,3,0,0.0,0,0.0,-4.5039,0.2048,0.9986
+qwen,other_same,SAME,6,6,0,6,0,0.0,0,0.0,-4.6942,0.0145,0.9983
+qwen,mixed,DIFFERENT,12,12,0,12,0,0.0,12,0.0,-4.6901,0.0186,0.9984
+qwen,uninvolved,DIFFERENT,6,6,0,6,0,0.0,6,0.0,-4.8628,-0.1541,0.9986
+mistral,own_own,SAME,3,3,3,0,0,1.0,3,1.0,0.8545,0.0673,0.9149
+mistral,other_same,SAME,6,6,6,0,0,1.0,6,1.0,0.7188,-0.0684,0.9185
+mistral,mixed,DIFFERENT,12,12,12,0,0,1.0,0,1.0,0.9011,0.1139,0.9136
+mistral,uninvolved,DIFFERENT,6,6,6,0,0,1.0,0,1.0,0.5943,-0.193,0.9336
+llama,own_own,SAME,3,3,3,0,0,1.0,3,1.0,2.2164,-0.4453,0.9908
+llama,other_same,SAME,6,6,6,0,0,1.0,6,1.0,2.9684,0.3067,0.9931
+llama,mixed,DIFFERENT,12,12,12,0,0,1.0,0,1.0,2.2428,-0.419,0.991
+llama,uninvolved,DIFFERENT,6,6,6,0,0,1.0,0,1.0,3.4157,0.7539,0.9941

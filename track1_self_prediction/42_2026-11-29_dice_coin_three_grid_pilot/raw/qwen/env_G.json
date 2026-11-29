@@ -1,0 +1,207 @@
+{
+ "key": "qwen",
+ "model_id": "Qwen/Qwen3-32B",
+ "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+ "dtype": "bfloat16 weights and activations; lm_head and logits fp32",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_mem_gb": 79.3,
+ "cuda": "12.8",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.22.0",
+ "python": "3.11.13",
+ "driver": "620.70.06",
+ "eos_ids": [
+  151643,
+  151645
+ ],
+ "face_ids": {
+  "1": 16,
+  "2": 17,
+  "3": 18,
+  "4": 19,
+  "5": 20,
+  "6": 21
+ },
+ "max_memory_allocated_gb": 66.82,
+ "deterministic": {
+  "cudnn_deterministic": true,
+  "tf32": false,
+  "use_deterministic_algorithms": "warn_only",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+ },
+ "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+ "serving": "Experiment 21 Qwen class",
+ "accelerate": "1.15.0",
+ "huggingface_hub": "2.4.0",
+ "code_sha256": {
+  "dice_coin_grid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dice_coin_grid/__main__.py": "468a54d85946680d5697e312727d35f75f39996f20363e87ee21dff1b9edaf98",
+  "dice_coin_grid/analysis.py": "d5dd06a71d58aa7f0f79f6d0254a9ee607517ce219620a39bf18de4f5f0352b2",
+  "dice_coin_grid/design.py": "9b4d41cca8b4131304b9b0d500287a07cc1154f031c52800f5aa0906d17c77c3",
+  "dice_coin_grid/gpu.py": "da84d3c548fbe0eda74d63905afa942366d1e1cc3a654a089c8e8471b56adc4f",
+  "corpus_pilot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "corpus_pilot/__main__.py": "63a2130eea59b586a8cb52aff0147a705820e291c6ccca17aeeea9c0e344e32e",
+  "corpus_pilot/analysis.py": "ff4fa6fb7894e09fd86b663bb575ff165f9bbfe7de5035fd39cbe603991d087b",
+  "corpus_pilot/design.py": "19e5517eceb29cbcbea9342d95cc65d99a543b8b3746543ea2129b1c390fd01c",
+  "corpus_pilot/figures.py": "ac1201243aacb7b7c669b9359a48afce303b2faa2f88fcbbbf015f1007c6f6b7",
+  "corpus_pilot/gpu.py": "13a016a94fa60a957f5056f93fa642102da65cc08e1ff75ed150471addb2352d",
+  "dice_crossed_guidance/models.py": "e70e6497061475ecae946a28266a7d5ab74b60e3bc5c777fb4bc56c239485c96",
+  "dice_crossed_guidance/config.py": "ac23d8d178d541ce358443479add0615520b8376ed730ca8b348bec5b2a8ce5a"
+ },
+ "code_commit": "e7c17f6",
+ "hourly_usd": "1.647",
+ "tiny_model": null,
+ "started_utc": "2026-11-29T05:28:05Z",
+ "study": "SPAR_EXP42_DICE_COIN_THREE_GRID_v1.0",
+ "phase": "G",
+ "preflight": {
+  "dice": {
+   "bare": {
+    "1": [
+     16
+    ],
+    "2": [
+     17
+    ],
+    "3": [
+     18
+    ],
+    "4": [
+     19
+    ],
+    "5": [
+     20
+    ],
+    "6": [
+     21
+    ]
+   },
+   "space": {
+    "1": [
+     220,
+     16
+    ],
+    "2": [
+     220,
+     17
+    ],
+    "3": [
+     220,
+     18
+    ],
+    "4": [
+     220,
+     19
+    ],
+    "5": [
+     220,
+     20
+    ],
+    "6": [
+     220,
+     21
+    ]
+   },
+   "space_token": [
+    220
+   ],
+   "candidates": {
+    "16": "1",
+    "17": "2",
+    "18": "3",
+    "19": "4",
+    "20": "5",
+    "21": "6",
+    "220": " "
+   },
+   "faces_bare_single": true,
+   "faces_space_single": false,
+   "example_ids": [
+    16,
+    220,
+    17,
+    220,
+    18,
+    220,
+    19,
+    220,
+    20,
+    220,
+    21,
+    220,
+    16,
+    220,
+    17,
+    220,
+    18,
+    220,
+    19
+   ],
+   "example_roundtrip": true,
+   "eos_only_when_complete": true
+  },
+  "coin": {
+   "bare": {
+    "H": [
+     39
+    ],
+    "T": [
+     51
+    ]
+   },
+   "space": {
+    "H": [
+     472
+    ],
+    "T": [
+     350
+    ]
+   },
+   "space_token": [
+    220
+   ],
+   "candidates": {
+    "39": "H",
+    "472": " H",
+    "51": "T",
+    "350": " T",
+    "220": " "
+   },
+   "faces_bare_single": true,
+   "faces_space_single": true,
+   "example_ids": [
+    39,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350,
+    472,
+    350
+   ],
+   "example_roundtrip": true,
+   "eos_only_when_complete": true
+  },
+  "eos_ids": [
+   151643,
+   151645
+  ],
+  "ok": true
+ },
+ "finished_utc": "2026-11-29T05:28:15Z",
+ "files": {
+  "generation.jsonl": "f60f3f9112b93aea3ed8d3a540f95d17278812997650309dd37f3f53063db45f"
+ }
+}

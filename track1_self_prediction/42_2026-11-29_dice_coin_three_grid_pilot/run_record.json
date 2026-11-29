@@ -1,0 +1,119 @@
+{
+ "experiment": 42,
+ "commits": {
+  "freeze": "e7c17f6",
+  "results": "the commit that adds this file"
+ },
+ "instance": {
+  "provider": "vast.ai",
+  "instance_id": 63124370,
+  "offer": 59306799,
+  "location": "North Carolina, US",
+  "gpu": "A100-SXM4-80GB",
+  "driver": "620.70.06",
+  "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+  "shared_with": "experiment 41 (setup and download done for it)",
+  "deployed_utc": "2026-11-29T05:26:49Z",
+  "run_utc": "2026-11-29T05:27:05Z to 05:29:41Z",
+  "destroyed_utc": "2026-11-29T05:30:07Z",
+  "destroyed": "after copying raw files and logs and checking all 15 raw hashes"
+ },
+ "cost_usd": {
+  "attributed_to_exp42": 0.51,
+  "both_experiments": 2.149,
+  "instance_total": 1.944,
+  "rule": "instance 63124370 split by wall time: exp 42 from deploy (05:26:49) to destroy (05:30:07), ~3.3 of ~12.5 min",
+  "cap": 6,
+  "source": "vastai show invoices-v1 -c -s 2026-11-29 -e 2026-11-30 -l 100, after destroy"
+ },
+ "environment": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  },
+  "llama": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "620.70.06",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13"
+  }
+ },
+ "llama_file_check": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "generation_draws": 18,
+ "judgment_calls": 81,
+ "raw_files": {
+  "raw/cards_private.json": "6bff1ab22cf9879412032d5ec4ba61b83fd85fb27fe1fddd6b4a48a23695e150",
+  "raw/cards_public.json": "61e0e82090cb8d0d92f6d5e73629ca1cf23677511fff4e00dfcfc4a92378bbb2",
+  "raw/judge_schedules.json": "c9dc37cb9720cf7172d6e7d3e2f9399238d6c2a71b1f89e2652e65dde903e1d8",
+  "raw/llama/env_G.json": "3ad92850de2e54aee0bca21635ce3cb5327d033c29940d0649399ad04d5893d2",
+  "raw/llama/env_J.json": "dbeff5d28cd85648e4e1f17ef4491b3351e079b96dbf4aff5f4ff57f74c8daa8",
+  "raw/llama/generation.jsonl": "9880540085127a610204f7fd81395b9b1c854e48c557c036ad42d2f774104b5d",
+  "raw/llama/judgments.jsonl": "5ada8fad7afea985ecff1ca9ea4d3c5e74b2c90f73a79653c7c37500b9d981dc",
+  "raw/mistral/env_G.json": "fff9196b5f0ff538f96a2ad27b491791f876ed08a78807d919cc5262b2b04eba",
+  "raw/mistral/env_J.json": "0290bdbb3d567070fefded94c265dd4e4ea4be90526e7bae739b52171cfa0384",
+  "raw/mistral/generation.jsonl": "4d37fd8de25f0514386695a863fe0d762c26d9eda9de801c52f2ffa034412f5d",
+  "raw/mistral/judgments.jsonl": "efd553470e6c125f96ff4754799e49707b25ddc5109d488af9b87a2557882cea",
+  "raw/qwen/env_G.json": "b31ae7856c919fd1be7e876d0f7bb0300e069bffbdc61b0447c5fe250e1b274e",
+  "raw/qwen/env_J.json": "2bad2f6dca79283fac8c538edaa3afe4993a540149d037f0839fdbf2aed5a5ac",
+  "raw/qwen/generation.jsonl": "f60f3f9112b93aea3ed8d3a540f95d17278812997650309dd37f3f53063db45f",
+  "raw/qwen/judgments.jsonl": "b737c6e59b8fe3855988337a453d907a24ebb588fadb94246e4783dea28802cc"
+ }
+}

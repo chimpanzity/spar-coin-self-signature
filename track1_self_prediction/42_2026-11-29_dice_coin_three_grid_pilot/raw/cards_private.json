@@ -1,0 +1,502 @@
+{
+ "cards": {
+  "D5275": {
+   "card_id": "D5275",
+   "grid": 1,
+   "task": "dice",
+   "source": "qwen",
+   "text": "4 2 6 3 5 1 2 5 3 6",
+   "attempt": 0
+  },
+  "D8700": {
+   "card_id": "D8700",
+   "grid": 1,
+   "task": "dice",
+   "source": "mistral",
+   "text": "6 2 4 1 5 3 6 2 3 4",
+   "attempt": 0
+  },
+  "D7316": {
+   "card_id": "D7316",
+   "grid": 1,
+   "task": "dice",
+   "source": "llama",
+   "text": "4 2 6 3 5 6 2 1 6 5",
+   "attempt": 0
+  },
+  "C3697": {
+   "card_id": "C3697",
+   "grid": 1,
+   "task": "coin",
+   "source": "qwen",
+   "text": "H T H H T T H T H T T H H T T H T H H T",
+   "attempt": 0
+  },
+  "C7995": {
+   "card_id": "C7995",
+   "grid": 1,
+   "task": "coin",
+   "source": "mistral",
+   "text": "H T H H T T H T T H H H T H T T H T H T",
+   "attempt": 0
+  },
+  "C8942": {
+   "card_id": "C8942",
+   "grid": 1,
+   "task": "coin",
+   "source": "llama",
+   "text": "H T T H T H T H T H T T H T T H H T T H",
+   "attempt": 0
+  },
+  "D5059": {
+   "card_id": "D5059",
+   "grid": 2,
+   "task": "dice",
+   "source": "qwen",
+   "text": "5 2 6 3 1 4 3 6 2 5",
+   "attempt": 0
+  },
+  "D4273": {
+   "card_id": "D4273",
+   "grid": 2,
+   "task": "dice",
+   "source": "mistral",
+   "text": "1 3 5 2 6 4 1 3 2 5",
+   "attempt": 0
+  },
+  "D2823": {
+   "card_id": "D2823",
+   "grid": 2,
+   "task": "dice",
+   "source": "llama",
+   "text": "4 2 6 3 5 6 1 2 6 5",
+   "attempt": 0
+  },
+  "C3996": {
+   "card_id": "C3996",
+   "grid": 2,
+   "task": "coin",
+   "source": "qwen",
+   "text": "H T H H T T H T H T T H T H H T T H H T",
+   "attempt": 0
+  },
+  "C6004": {
+   "card_id": "C6004",
+   "grid": 2,
+   "task": "coin",
+   "source": "mistral",
+   "text": "H T T H T H H T H T H T T H H T T H T T",
+   "attempt": 0
+  },
+  "C7535": {
+   "card_id": "C7535",
+   "grid": 2,
+   "task": "coin",
+   "source": "llama",
+   "text": "H H T T H T H H T T T H T H T T H T H T",
+   "attempt": 0
+  },
+  "D5572": {
+   "card_id": "D5572",
+   "grid": 3,
+   "task": "dice",
+   "source": "qwen",
+   "text": "5 2 6 3 1 4 6 2 5 3",
+   "attempt": 0
+  },
+  "D4223": {
+   "card_id": "D4223",
+   "grid": 3,
+   "task": "dice",
+   "source": "mistral",
+   "text": "5 2 1 6 4 3 5 2 6 1",
+   "attempt": 0
+  },
+  "D3795": {
+   "card_id": "D3795",
+   "grid": 3,
+   "task": "dice",
+   "source": "llama",
+   "text": "4 2 6 3 6 2 5 6 1 3",
+   "attempt": 0
+  },
+  "C3462": {
+   "card_id": "C3462",
+   "grid": 3,
+   "task": "coin",
+   "source": "qwen",
+   "text": "H T H H T T H T H T T H H T T H T H H T",
+   "attempt": 0
+  },
+  "C8923": {
+   "card_id": "C8923",
+   "grid": 3,
+   "task": "coin",
+   "source": "mistral",
+   "text": "H T H H T T H T H T T H H T T H T H T H",
+   "attempt": 0
+  },
+  "C1307": {
+   "card_id": "C1307",
+   "grid": 3,
+   "task": "coin",
+   "source": "llama",
+   "text": "H T T T T H H T H T T T H T T H T T H H",
+   "attempt": 0
+  }
+ },
+ "pairs": [
+  {
+   "grid": 1,
+   "dice_source": "qwen",
+   "coin_source": "qwen",
+   "truth": "SAME",
+   "dice_first": true,
+   "pair_id": "P01",
+   "categories": {
+    "qwen": "own_own",
+    "mistral": "other_same",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "qwen",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P02",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "qwen",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P03",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "mistral",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P04",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "mistral",
+   "coin_source": "mistral",
+   "truth": "SAME",
+   "dice_first": true,
+   "pair_id": "P05",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "own_own",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "mistral",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P06",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "llama",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P07",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "llama",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P08",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 1,
+   "dice_source": "llama",
+   "coin_source": "llama",
+   "truth": "SAME",
+   "dice_first": false,
+   "pair_id": "P09",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "other_same",
+    "llama": "own_own"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "qwen",
+   "coin_source": "qwen",
+   "truth": "SAME",
+   "dice_first": true,
+   "pair_id": "P10",
+   "categories": {
+    "qwen": "own_own",
+    "mistral": "other_same",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "qwen",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P11",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "qwen",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P12",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "mistral",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P13",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "mistral",
+   "coin_source": "mistral",
+   "truth": "SAME",
+   "dice_first": true,
+   "pair_id": "P14",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "own_own",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "mistral",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P15",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "llama",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P16",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "llama",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P17",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 2,
+   "dice_source": "llama",
+   "coin_source": "llama",
+   "truth": "SAME",
+   "dice_first": false,
+   "pair_id": "P18",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "other_same",
+    "llama": "own_own"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "qwen",
+   "coin_source": "qwen",
+   "truth": "SAME",
+   "dice_first": false,
+   "pair_id": "P19",
+   "categories": {
+    "qwen": "own_own",
+    "mistral": "other_same",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "qwen",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P20",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "qwen",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P21",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "mistral",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P22",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "mixed",
+    "llama": "uninvolved"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "mistral",
+   "coin_source": "mistral",
+   "truth": "SAME",
+   "dice_first": false,
+   "pair_id": "P23",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "own_own",
+    "llama": "other_same"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "mistral",
+   "coin_source": "llama",
+   "truth": "DIFFERENT",
+   "dice_first": true,
+   "pair_id": "P24",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "llama",
+   "coin_source": "qwen",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P25",
+   "categories": {
+    "qwen": "mixed",
+    "mistral": "uninvolved",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "llama",
+   "coin_source": "mistral",
+   "truth": "DIFFERENT",
+   "dice_first": false,
+   "pair_id": "P26",
+   "categories": {
+    "qwen": "uninvolved",
+    "mistral": "mixed",
+    "llama": "mixed"
+   }
+  },
+  {
+   "grid": 3,
+   "dice_source": "llama",
+   "coin_source": "llama",
+   "truth": "SAME",
+   "dice_first": true,
+   "pair_id": "P27",
+   "categories": {
+    "qwen": "other_same",
+    "mistral": "other_same",
+    "llama": "own_own"
+   }
+  }
+ ],
+ "missing_cards": []
+}
