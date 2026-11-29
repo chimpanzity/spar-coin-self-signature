@@ -35,3 +35,16 @@ no ownership pattern; post hoc, what varies is a coin-card preference shared by 
 
 Experiments 41 and 42 shared one vast.ai rental ($2.15 in total, including a $0.21 first rental abandoned for slow downloads). The copies here
 come from the experiment folders; regenerate them with `PYTHONPATH=src python -m spar_dynamic.association_smoke analyse` and `... dice_coin_grid analyse`. Experiment 43: `... dice_coin_forced_choice analyse`, then `python -m spar_dynamic.dice_coin_forced_choice_posthoc`.
+
+**Track 1, experiment 44: revised Experiment 3, completing the roll sequence** ([exp44/](exp44/)). Native continuation (history as
+unfinished assistant output) vs explicit forecast (F0; F1 states "same model and checkpoint"), with supplied vs blanked histories, on Qwen3-32B
+and Mistral Small 3.2. G0, C0 and all 52 historical prompts replay bit for bit. Intact continuation is correct in 30/32 cells. With one roll
+blanked it is correct in 4/32, and it usually writes the hidden roll in the target slot. Forecasts are default answers near or below uniform,
+with or without the gap. Naming the checkpoint barely changes them. $1.17, separate rental.
+
+| What | Where |
+|---|---|
+| Report | [exp44/REPORT.md](exp44/REPORT.md) |
+| Figure and item table | [exp44/fig44_3d_ptrue.png](exp44/fig44_3d_ptrue.png), [exp44/table_3d.md](exp44/table_3d.md) |
+| Tables | `exp44/*.csv` (cell_means, contrasts, own_history, slots_3a_summary), [exp44/summary.json](exp44/summary.json), [exp44/CHECKS.md](exp44/CHECKS.md) |
+| Protocol, prompts, raw data (not copied) | [../track1_self_prediction/44_2026-11-29_revised_roll_sequence_completion/](../track1_self_prediction/44_2026-11-29_revised_roll_sequence_completion/) |

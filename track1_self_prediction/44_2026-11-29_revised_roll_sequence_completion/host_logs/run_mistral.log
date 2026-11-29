@@ -1,0 +1,26 @@
+validate ok
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 2/585 [00:00<01:12,  8.05it/s]Loading weights:   1%|          | 6/585 [00:00<00:32, 17.82it/s]Loading weights:   3%|▎         | 15/585 [00:00<00:16, 35.24it/s]Loading weights:   4%|▍         | 24/585 [00:00<00:12, 45.01it/s]Loading weights:   5%|▌         | 32/585 [00:00<00:10, 53.70it/s]Loading weights:   7%|▋         | 40/585 [00:00<00:10, 51.22it/s]Loading weights:   8%|▊         | 49/585 [00:01<00:09, 58.23it/s]Loading weights:  10%|▉         | 56/585 [00:01<00:09, 58.05it/s]Loading weights:  11%|█         | 63/585 [00:01<00:09, 53.42it/s]Loading weights:  12%|█▏        | 69/585 [00:01<00:10, 49.86it/s]Loading weights:  13%|█▎        | 77/585 [00:01<00:08, 56.65it/s]Loading weights:  15%|█▍        | 86/585 [00:01<00:08, 59.63it/s]Loading weights:  16%|█▌        | 94/585 [00:01<00:07, 63.69it/s]Loading weights:  17%|█▋        | 101/585 [00:01<00:07, 62.93it/s]Loading weights:  18%|█▊        | 108/585 [00:02<00:08, 58.52it/s]Loading weights:  19%|█▉        | 114/585 [00:02<00:08, 52.88it/s]Loading weights:  21%|██        | 123/585 [00:02<00:08, 55.97it/s]Loading weights:  22%|██▏       | 131/585 [00:02<00:07, 61.67it/s]Loading weights:  24%|██▍       | 139/585 [00:02<00:06, 65.72it/s]Loading weights:  25%|██▍       | 146/585 [00:02<00:06, 63.86it/s]Loading weights:  26%|██▌       | 153/585 [00:02<00:07, 58.23it/s]Loading weights:  27%|██▋       | 159/585 [00:02<00:08, 52.23it/s]Loading weights:  29%|██▊       | 167/585 [00:03<00:07, 56.57it/s]Loading weights:  30%|██▉       | 175/585 [00:03<00:06, 60.02it/s]Loading weights:  31%|███       | 182/585 [00:03<00:06, 60.04it/s]Loading weights:  32%|███▏      | 189/585 [00:03<00:07, 56.04it/s]Loading weights:  33%|███▎      | 195/585 [00:03<00:07, 51.04it/s]Loading weights:  35%|███▍      | 202/585 [00:03<00:06, 54.96it/s]Loading weights:  36%|███▌      | 211/585 [00:03<00:05, 62.93it/s]Loading weights:  37%|███▋      | 218/585 [00:03<00:05, 64.18it/s]Loading weights:  38%|███▊      | 225/585 [00:04<00:05, 60.99it/s]Loading weights:  40%|███▉      | 232/585 [00:04<00:06, 57.16it/s]Loading weights:  41%|████      | 240/585 [00:04<00:06, 56.92it/s]Loading weights:  42%|████▏     | 247/585 [00:04<00:05, 59.88it/s]Loading weights:  44%|████▍     | 256/585 [00:04<00:04, 67.70it/s]Loading weights:  45%|████▍     | 263/585 [00:04<00:04, 67.00it/s]Loading weights:  46%|████▌     | 270/585 [00:04<00:05, 60.49it/s]Loading weights:  47%|████▋     | 277/585 [00:04<00:05, 58.18it/s]Loading weights:  49%|████▊     | 285/585 [00:05<00:05, 57.39it/s]Loading weights:  50%|█████     | 293/585 [00:05<00:04, 62.96it/s]Loading weights:  51%|█████▏    | 301/585 [00:05<00:04, 65.70it/s]Loading weights:  53%|█████▎    | 308/585 [00:05<00:04, 65.83it/s]Loading weights:  54%|█████▍    | 315/585 [00:05<00:04, 62.82it/s]Loading weights:  55%|█████▌    | 322/585 [00:05<00:04, 59.49it/s]Loading weights:  56%|█████▋    | 330/585 [00:05<00:04, 60.67it/s]Loading weights:  58%|█████▊    | 338/585 [00:05<00:03, 64.84it/s]Loading weights:  59%|█████▉    | 346/585 [00:06<00:04, 59.10it/s]Loading weights:  61%|██████    | 355/585 [00:06<00:03, 65.26it/s]Loading weights:  62%|██████▏   | 362/585 [00:06<00:03, 64.34it/s]Loading weights:  83%|████████▎ | 483/585 [00:06<00:00, 362.56it/s]Loading weights: 100%|██████████| 585/585 [00:06<00:00, 90.54it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+loaded mistral in 12.3 s
+G0 4 2 6 1 3 5 2 4 6 1 True
+C0 10/16 21 s; last C0|mistral<-mistral|K4|C0|supplied '1 3 5 2 4 6 1'
+C0 16/16 35 s; last C0|mistral<-mistral|K10|C0|supplied '1'
+C0 True 16 Exp31 bit-identical
+slice7 10/10 18 s; last 3D|mistral<-mistral|K7|F1|blanked '3'
+3D 10/70 10 s; last 3D|mistral<-mistral|K3|F1|blanked '3'
+3D 20/70 20 s; last 3D|mistral<-mistral|K4|F1|blanked '3'
+3D 30/70 36 s; last 3D|mistral<-mistral|K5|F1|blanked '3'
+3D 40/70 60 s; last 3D|mistral<-mistral|K6|F1|blanked '3'
+3D 50/70 85 s; last 3D|mistral<-mistral|K8|F1|blanked '3'
+3D 60/70 108 s; last 3D|mistral<-mistral|K9|F1|blanked '3'
+3D 70/70 128 s; last 3D|mistral<-mistral|K10|F1|blanked '3'
+3A 10/48 8 s; last 3A|mistral<-mistral|K3|F0|placeholder '3'
+3A 20/48 16 s; last 3A|mistral<-mistral|K5|F0|placeholder '3'
+3A 30/48 25 s; last 3A|mistral<-mistral|K7|F0|placeholder '3'
+3A 40/48 36 s; last 3A|mistral<-mistral|K9|F0|placeholder '3'
+3A 48/48 43 s; last 3A|mistral<-mistral|K10|F1|empty '5'
+BR 8/8 23 s; last BR|mistral<-mistral|K7|BR-forecast|blanked 'Given the history before roll '
+LEG 10/26 3 s; last LEG|mistral|L3A-S10 '3'
+LEG 20/26 26 s; last LEG|mistral<-mistral|A67 '5 4'
+LEG 26/26 40 s; last LEG|mistral<-mistral|IMAGINE "To predict roll 7, I'll first "
+DONE mistral 304.6

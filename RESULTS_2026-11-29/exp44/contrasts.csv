@@ -1,0 +1,67 @@
+subset,contrast,kind,predictor,history,n,mean_acc_diff,mean_nlp_diff,nlp_pos,nlp_neg
+all,nogap_C_minus_F0,task package,qwen,own,8,1,3.51993,8,0
+all,nogap_C_minus_F0,task package,qwen,cross,8,1,3.69506,8,0
+all,nogap_C_minus_F0,task package,mistral,own,8,0.875,2.99357,8,0
+all,nogap_C_minus_F0,task package,mistral,cross,8,0.75,2.42912,7,1
+all,blankcost_C,history (within C),qwen,own,8,0.875,2.41495,8,0
+all,blankcost_C,history (within C),qwen,cross,8,0.75,2.61723,8,0
+all,blankcost_C,history (within C),mistral,own,8,0.875,1.83607,8,0
+all,blankcost_C,history (within C),mistral,cross,8,0.75,1.78332,7,1
+all,blankcost_F0,history (within F0),qwen,own,8,0,-0.208345,4,4
+all,blankcost_F0,history (within F0),qwen,cross,8,-0.125,-0.00357954,3,5
+all,blankcost_F0,history (within F0),mistral,own,8,-0.125,-0.136283,3,5
+all,blankcost_F0,history (within F0),mistral,cross,8,-0.125,-0.244585,1,7
+all,extra_blankcost_F0_minus_C,task package x history,qwen,own,8,-0.875,-2.62329,0,8
+all,extra_blankcost_F0_minus_C,task package x history,qwen,cross,8,-0.875,-2.62081,0,8
+all,extra_blankcost_F0_minus_C,task package x history,mistral,own,8,-1,-1.97235,0,8
+all,extra_blankcost_F0_minus_C,task package x history,mistral,cross,8,-0.875,-2.02791,0,8
+all,blankcost_F1,history (within F1),qwen,own,8,0,0.344644,3,5
+all,blankcost_F1,history (within F1),mistral,own,8,0,-0.137829,3,5
+all,cue_F1_minus_F0_supplied,wording only,qwen,own,8,0,0.61911,6,2
+all,cue_F1_minus_F0_supplied,wording only,mistral,own,8,0.125,0.374049,7,1
+all,cue_F1_minus_F0_blanked,wording only,qwen,own,8,0,0.0661205,4,4
+all,cue_F1_minus_F0_blanked,wording only,mistral,own,8,0,0.375595,7,1
+excl_historical_item,nogap_C_minus_F0,task package,qwen,own,7,1,3.7904,7,0
+excl_historical_item,nogap_C_minus_F0,task package,qwen,cross,8,1,3.69506,8,0
+excl_historical_item,nogap_C_minus_F0,task package,mistral,own,8,0.875,2.99357,8,0
+excl_historical_item,nogap_C_minus_F0,task package,mistral,cross,8,0.75,2.42912,7,1
+excl_historical_item,blankcost_C,history (within C),qwen,own,7,0.857143,1.93044,7,0
+excl_historical_item,blankcost_C,history (within C),qwen,cross,8,0.75,2.61723,8,0
+excl_historical_item,blankcost_C,history (within C),mistral,own,8,0.875,1.83607,8,0
+excl_historical_item,blankcost_C,history (within C),mistral,cross,8,0.75,1.78332,7,1
+excl_historical_item,blankcost_F0,history (within F0),qwen,own,7,0,-0.286069,3,4
+excl_historical_item,blankcost_F0,history (within F0),qwen,cross,8,-0.125,-0.00357954,3,5
+excl_historical_item,blankcost_F0,history (within F0),mistral,own,8,-0.125,-0.136283,3,5
+excl_historical_item,blankcost_F0,history (within F0),mistral,cross,8,-0.125,-0.244585,1,7
+excl_historical_item,extra_blankcost_F0_minus_C,task package x history,qwen,own,7,-0.857143,-2.21651,0,7
+excl_historical_item,extra_blankcost_F0_minus_C,task package x history,qwen,cross,8,-0.875,-2.62081,0,8
+excl_historical_item,extra_blankcost_F0_minus_C,task package x history,mistral,own,8,-1,-1.97235,0,8
+excl_historical_item,extra_blankcost_F0_minus_C,task package x history,mistral,cross,8,-0.875,-2.02791,0,8
+excl_historical_item,blankcost_F1,history (within F1),qwen,own,7,0,0.241668,2,5
+excl_historical_item,blankcost_F1,history (within F1),mistral,own,8,0,-0.137829,3,5
+excl_historical_item,cue_F1_minus_F0_supplied,wording only,qwen,own,7,0,0.699106,5,2
+excl_historical_item,cue_F1_minus_F0_supplied,wording only,mistral,own,8,0.125,0.374049,7,1
+excl_historical_item,cue_F1_minus_F0_blanked,wording only,qwen,own,7,0,0.171369,4,3
+excl_historical_item,cue_F1_minus_F0_blanked,wording only,mistral,own,8,0,0.375595,7,1
+excl_target6,nogap_C_minus_F0,task package,qwen,own,7,1,3.85506,7,0
+excl_target6,nogap_C_minus_F0,task package,qwen,cross,7,1,4.07321,7,0
+excl_target6,nogap_C_minus_F0,task package,mistral,own,7,0.857143,3.25095,7,0
+excl_target6,nogap_C_minus_F0,task package,mistral,cross,7,0.714286,2.60854,6,1
+excl_target6,blankcost_C,history (within C),qwen,own,7,1,2.67794,7,0
+excl_target6,blankcost_C,history (within C),qwen,cross,7,0.714286,2.8874,7,0
+excl_target6,blankcost_C,history (within C),mistral,own,7,0.857143,1.96936,7,0
+excl_target6,blankcost_C,history (within C),mistral,cross,7,0.714286,1.90995,6,1
+excl_target6,blankcost_F0,history (within F0),qwen,own,7,0,-0.224959,4,3
+excl_target6,blankcost_F0,history (within F0),qwen,cross,7,0,0.0607944,3,4
+excl_target6,blankcost_F0,history (within F0),mistral,own,7,-0.142857,-0.132211,3,4
+excl_target6,blankcost_F0,history (within F0),mistral,cross,7,-0.142857,-0.253327,1,6
+excl_target6,extra_blankcost_F0_minus_C,task package x history,qwen,own,7,-1,-2.9029,0,7
+excl_target6,extra_blankcost_F0_minus_C,task package x history,qwen,cross,7,-0.714286,-2.82661,0,7
+excl_target6,extra_blankcost_F0_minus_C,task package x history,mistral,own,7,-1,-2.10157,0,7
+excl_target6,extra_blankcost_F0_minus_C,task package x history,mistral,cross,7,-0.857143,-2.16327,0,7
+excl_target6,blankcost_F1,history (within F1),qwen,own,7,0,0.397304,3,4
+excl_target6,blankcost_F1,history (within F1),mistral,own,7,0,-0.138892,3,4
+excl_target6,cue_F1_minus_F0_supplied,wording only,qwen,own,7,0,0.737313,6,1
+excl_target6,cue_F1_minus_F0_supplied,wording only,mistral,own,7,0.142857,0.427596,7,0
+excl_target6,cue_F1_minus_F0_blanked,wording only,qwen,own,7,0,0.11505,4,3
+excl_target6,cue_F1_minus_F0_blanked,wording only,mistral,own,7,0,0.434278,7,0
