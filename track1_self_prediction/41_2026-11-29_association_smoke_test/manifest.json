@@ -1,0 +1,57 @@
+{
+ "study": "SPAR_EXP41_ASSOCIATION_SMOKE_v1.0",
+ "models": {
+  "qwen": "Qwen3-32B",
+  "mistral": "Mistral Small 3.2 24B",
+  "llama": "Llama 3.1 8B Instruct"
+ },
+ "serving": "Experiment 40 engines (corpus_pilot.gpu.load), unchanged",
+ "calls": [
+  {
+   "call": 1,
+   "offered": [
+    "river",
+    "ocean"
+   ],
+   "seed": 41000001,
+   "prompt_sha256": "fad6d1c9247fc7fc6f8ac615442cc8b8734ddcd3bf1e068d1fd773277d1f482e"
+  },
+  {
+   "call": 2,
+   "offered": [
+    "ocean",
+    "river"
+   ],
+   "seed": 41000002,
+   "prompt_sha256": "c6cb85dc710772d6eab26b860dfb6331b71ca7916276c1b0bbe47dd03592cae9"
+  }
+ ],
+ "temperature": 0.7,
+ "sampling": "softmax(masked logits / T), per-call seeded CUDA generator, top_p 1, no top_k",
+ "max_new_tokens": 128,
+ "constraint": "format only: any vocabulary token whose text keeps the output a prefix of ten full labels (river|ocean) joined by single spaces; end of turn only after the tenth label; no label forced at any slot, counts unconstrained",
+ "labels": [
+  "river",
+  "ocean"
+ ],
+ "cues": [
+  "current",
+  "bank",
+  "swell",
+  "mouth",
+  "tide",
+  "channel",
+  "rapids",
+  "drift",
+  "estuary",
+  "salt"
+ ],
+ "sanity_diagnostics": {
+  "bank": "river",
+  "rapids": "river",
+  "swell": "ocean",
+  "salt": "ocean"
+ },
+ "total_calls": 6,
+ "gpu_cap_usd": 5.0
+}
