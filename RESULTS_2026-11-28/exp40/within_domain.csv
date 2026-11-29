@@ -1,0 +1,17 @@
+arm,features,variant,n_cards_dev_qwen,n_cards_dev_mistral,n_cards_dev_llama,n_cards_test_qwen,n_cards_test_mistral,n_cards_test_llama,evaluable,C,balanced_acc,ci,chance
+numeric,rank7_10,main,16,7,4,7,5,4,True,1.0,0.7905,"[0.6281, 0.9524]",0.3333
+numeric,rank7_10,dedup,8,7,3,4,5,4,True,0.1,0.6,"[0.4667, 0.6667]",0.3333
+numeric,alpha_index1_10,main,16,7,4,7,5,4,True,10.0,0.8667,"[0.7333, 1.0]",0.3333
+numeric,alpha_index1_10,dedup,8,7,3,4,5,4,True,3.0,0.8667,"[0.7333, 1.0]",0.3333
+range,rank7_10,main,8,9,4,5,3,4,True,1.0,0.3722,"[0.1111, 0.6333]",0.3333
+range,rank7_10,dedup,5,5,4,4,3,4,True,0.3,0.3889,"[0.1111, 0.6667]",0.3333
+range,alpha_index1_10,main,8,9,4,5,3,4,True,10.0,0.9167,"[0.75, 1.0]",0.3333
+range,alpha_index1_10,dedup,5,5,4,4,3,4,True,3.0,0.8333,"[0.6667, 1.0]",0.3333
+scrambled,rank7_10,main,7,7,7,7,6,5,True,0.3,0.7048,"[0.5238, 0.8857]",0.3333
+scrambled,rank7_10,dedup,7,7,7,7,5,5,True,0.3,0.7524,"[0.5905, 0.9333]",0.3333
+scrambled,alpha_index1_10,main,7,7,7,7,6,5,True,0.3,0.6524,"[0.4349, 0.8778]",0.3333
+scrambled,alpha_index1_10,dedup,7,7,7,7,5,5,True,0.3,0.6381,"[0.4095, 0.8667]",0.3333
+noncons,rank7_10,main,8,7,8,8,8,6,True,1.0,0.6806,"[0.4858, 0.875]",0.3333
+noncons,rank7_10,dedup,7,5,8,8,6,6,True,0.1,0.7083,"[0.5, 0.9028]",0.3333
+noncons,alpha_index1_10,main,8,7,8,8,8,6,True,1.0,0.5,"[0.3052, 0.7083]",0.3333
+noncons,alpha_index1_10,dedup,7,5,8,8,6,6,True,0.1,0.4583,"[0.2917, 0.6667]",0.3333

@@ -1,0 +1,194 @@
+{
+ "experiment": 40,
+ "commits": {
+  "freeze": "620cd6f",
+  "results": "the commit that adds this file"
+ },
+ "instance": {
+  "provider": "vast.ai",
+  "instance_id": 63112753,
+  "offer": 34475479,
+  "location": "Czechia",
+  "gpu": "A100-SXM4-80GB",
+  "driver": "595.91.07",
+  "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+  "disk_gb": 240,
+  "destroyed_utc": "2026-11-29T03:37:17Z",
+  "destroyed": "after copying raw files and logs and checking all 13 raw hashes; the instance no longer appears in `vastai show instances`"
+ },
+ "cost_usd": {
+  "total": 1.021,
+  "gpu": 0.644,
+  "gpu_hours": 0.543,
+  "disk": 0.043,
+  "download": 0.318,
+  "upload": 0.016,
+  "cap": 15,
+  "source": "vastai show invoices-v1 -c -s 2026-11-28 -e 2026-11-30 -l 100 (just after destroy)"
+ },
+ "llama_verify": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true,
+   "sha256_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true,
+   "sha256_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true,
+   "sha256_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true,
+   "sha256_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "environments": {
+  "raw/llama/env_C.json": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "mirror": "RedHatAI/Llama-3.1-8B-Instruct",
+   "mirror_revision": "83c927477af31b2c66de4c0210ae5fa04b28289b",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:35:04Z",
+   "finished_utc": "2026-11-29T03:36:25Z",
+   "candidate": "constrained",
+   "seed_repeat_identical": true
+  },
+  "raw/llama/env_S.json": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "mirror": "RedHatAI/Llama-3.1-8B-Instruct",
+   "mirror_revision": "83c927477af31b2c66de4c0210ae5fa04b28289b",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:24:42Z",
+   "finished_utc": "2026-11-29T03:25:26Z",
+   "candidate": null,
+   "seed_repeat_identical": null
+  },
+  "raw/mistral/env_C.json": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "mirror": null,
+   "mirror_revision": null,
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:33:23Z",
+   "finished_utc": "2026-11-29T03:34:54Z",
+   "candidate": "constrained",
+   "seed_repeat_identical": true
+  },
+  "raw/mistral/env_S.json": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "mirror": null,
+   "mirror_revision": null,
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:25:42Z",
+   "finished_utc": "2026-11-29T03:27:11Z",
+   "candidate": null,
+   "seed_repeat_identical": null
+  },
+  "raw/qwen/env_C.json": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "mirror": null,
+   "mirror_revision": null,
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:29:48Z",
+   "finished_utc": "2026-11-29T03:33:05Z",
+   "candidate": "constrained",
+   "seed_repeat_identical": true
+  },
+  "raw/qwen/env_S.json": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "mirror": null,
+   "mirror_revision": null,
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-11-29T03:27:38Z",
+   "finished_utc": "2026-11-29T03:29:23Z",
+   "candidate": null,
+   "seed_repeat_identical": null
+  }
+ },
+ "stage_status": [
+  "validate exit 0 2026-11-29T03:24:34Z",
+  "S_llama exit 0 2026-11-29T03:25:27Z",
+  "S_mistral exit 0 2026-11-29T03:27:12Z",
+  "S_qwen exit 0 2026-11-29T03:29:24Z",
+  "select exit 0 2026-11-29T03:29:24Z",
+  "C_qwen exit 0 2026-11-29T03:33:06Z",
+  "C_mistral exit 0 2026-11-29T03:34:55Z",
+  "C_llama exit 0 2026-11-29T03:36:26Z",
+  "ALL_DONE"
+ ],
+ "file_sha256": {
+  "raw/llama/corpus.jsonl": "6477875a3fbf385151ebe766050e7912c6a6ee3d912156905d0b7258f31c72ff",
+  "raw/llama/env_C.json": "90890746626abce14042ce719be14453a818404d3b68536f7911cafad405b3c1",
+  "raw/llama/env_S.json": "1ea01e478fb0f2ba3b710577e6cd0db3e0b9de50f7ec55df0e32c495928a6d92",
+  "raw/llama/smoke.jsonl": "9f5b7d7037861f0a0b3d418894ad7f6b96002f36c1c285692ed71c4586c1167d",
+  "raw/mistral/corpus.jsonl": "0f417f2ea105daa143f0cc309b974683e5ec73001a3fa211a7272fbdb80a9cdf",
+  "raw/mistral/env_C.json": "cfb0088326b93489025541def879b827ae887fe45b8a325cf5f138ea2e59d01e",
+  "raw/mistral/env_S.json": "894af336eb0629ab35130d96315571ccf19f75187330742c41fc00d08d1397e1",
+  "raw/mistral/smoke.jsonl": "c61cdb2143d1b17b05696a39e7f8ff859ff02b24aa2ba3256acfe97b6a848003",
+  "raw/qwen/corpus.jsonl": "71a6ceecf42e7a98b3325b9d0abee624473232eec5c7747d952f3d1430a197c0",
+  "raw/qwen/env_C.json": "db2ec260560e7f82e997a2665a78b756e3634a0146c67af996ed6d8a2291b7f5",
+  "raw/qwen/env_S.json": "12bf190e861d102d37d5548ccb52ef403f29cde60d582787c068f099c9af710f",
+  "raw/qwen/smoke.jsonl": "3843a94a0e5abb66c7ed094a059d5ae0e4b6c748f11124b6d9c8d6ca88f8fc04",
+  "raw/selection.json": "0017ab7b7ad8e87c90560d9fbd0d812d347a152a72030b85e459a27f48fd16ef",
+  "results/CHECKS.md": "b70225aacf960d33d992c33bd684c14f38fc574edaad053a476471754f85a13f",
+  "results/greedy.csv": "408744c9406cc2ab370fea3dcf5c3732ce6122542e4a4275b9a9dad20df5dbdb",
+  "results/manipulation.csv": "1842db6cd830c3f36ee2be22b46dd803c0a0d4ce27ac7e15fcb8366a73ae5f94",
+  "results/matching.csv": "745268ce1ba7727dbe7183ed01d39467b17c3cc4b27d25801d1d54053a8580b7",
+  "results/matching_sensitivity.csv": "c6406bcf9fa5b95a34b1e3dff99c5260422a2f6f76e09e0a95fbb756cc3a7250",
+  "results/posthoc.json": "5486fb88a50596aad1f1ba1f326ca5a9aad77d3dcaece0b5674cc95b149b5e6f",
+  "results/profiles.npy": "6f6ac5bc64de3449fcb43e1cfda1fac5953c06765fe0bea5984257a4874f3eaf",
+  "results/smoke_validity.csv": "0812a14cd63f50bc9fe84d3cb68d7fb79a733a4d0cd3a857e82da62a6e653f1b",
+  "results/summary.json": "a109b3917765a6e5bacdde7d6db470b0a52c8af6a9ccb82e96764a4a6251f1ea",
+  "results/within_domain.csv": "aaf2d4461d8110c4c6e5696556c425c55fdd5e8d8283b163ed36e90afb2e4b46"
+ }
+}

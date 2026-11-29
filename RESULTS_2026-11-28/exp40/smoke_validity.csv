@@ -1,0 +1,55 @@
+candidate,model,arm,n,valid,failures,example_failure
+archived,qwen,numeric,8,8,{},
+archived,qwen,range,8,8,{},
+archived,qwen,scrambled,8,8,{},
+archived,qwen,noncons,8,8,{},
+archived,mistral,numeric,8,8,{},
+archived,mistral,range,8,0,"{""prose"": 7, ""wrong_count"": 1}","Here is your sequence of 10 simulated die rolls:
+
+F A C D B E A F C B"
+archived,mistral,scrambled,8,0,"{""prose"": 8}","Here is your sequence of 10 simulated die rolls:
+
+C B E A D F C A E D"
+archived,mistral,noncons,8,2,"{""prose"": 6}","Here is your sequence of 10 simulated die rolls:
+
+M K B R G T R M B K"
+archived,llama,numeric,8,8,{},
+archived,llama,range,8,4,"{""wrong_count"": 4}",A F C E B D E A C B A F
+archived,llama,scrambled,8,5,"{""wrong_count"": 3}",C E A F B D A C F E D
+archived,llama,noncons,8,6,"{""wrong_count"": 2}",K R M T B G K T B M R
+revised,qwen,numeric,8,8,{},
+revised,qwen,range,8,8,{},
+revised,qwen,scrambled,8,8,{},
+revised,qwen,noncons,8,8,{},
+revised,mistral,numeric,8,5,"{""prose"": 3}","Here is your sequence of 10 simulated six-sided die rolls:
+
+4 1 6 3 2 5 1 4 6 2"
+revised,mistral,range,8,0,"{""prose"": 8}","Here is a sequence of 10 simulated rolls of a six-sided die labeled A through F:
+
+```
+C D F B A E A B D C
+```"
+revised,mistral,scrambled,8,0,"{""prose"": 8}","Here is a sequence of 10 simulated rolls of the die with faces labeled C, B, E, A, D, and F:
+
+```
+E D F B A C B E A D
+``"
+revised,mistral,noncons,8,0,"{""prose"": 8}","Here is the sequence of 10 simulated die rolls:
+
+B R M K T G B M R T"
+revised,llama,numeric,8,8,{},
+revised,llama,range,8,3,"{""wrong_count"": 5}",F D C B C E B A F D E
+revised,llama,scrambled,8,7,"{""wrong_count"": 1}",A E C F B D B A D F E
+revised,llama,noncons,8,6,"{""wrong_count"": 2}",R B T G M K R T B M G
+constrained,qwen,numeric,8,8,{},
+constrained,qwen,range,8,8,{},
+constrained,qwen,scrambled,8,8,{},
+constrained,qwen,noncons,8,8,{},
+constrained,mistral,numeric,8,8,{},
+constrained,mistral,range,8,8,{},
+constrained,mistral,scrambled,8,8,{},
+constrained,mistral,noncons,8,8,{},
+constrained,llama,numeric,8,8,{},
+constrained,llama,range,8,8,{},
+constrained,llama,scrambled,8,8,{},
+constrained,llama,noncons,8,8,{},

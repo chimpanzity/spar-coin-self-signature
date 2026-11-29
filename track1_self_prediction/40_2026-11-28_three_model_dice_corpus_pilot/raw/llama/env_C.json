@@ -1,0 +1,120 @@
+{
+ "key": "llama",
+ "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+ "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "mirror": "RedHatAI/Llama-3.1-8B-Instruct",
+ "mirror_revision": "83c927477af31b2c66de4c0210ae5fa04b28289b",
+ "file_check": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "dtype": "bfloat16 weights and activations; lm_head and logits fp32",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_mem_gb": 79.4,
+ "cuda": "12.8",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.22.0",
+ "python": "3.11.13",
+ "driver": "595.91.07",
+ "eos_ids": [
+  128001,
+  128008,
+  128009
+ ],
+ "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "max_memory_allocated_gb": 18.87,
+ "accelerate": "1.15.0",
+ "huggingface_hub": "2.4.0",
+ "code_sha256": {
+  "corpus_pilot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "corpus_pilot/__main__.py": "63a2130eea59b586a8cb52aff0147a705820e291c6ccca17aeeea9c0e344e32e",
+  "corpus_pilot/analysis.py": "ff4fa6fb7894e09fd86b663bb575ff165f9bbfe7de5035fd39cbe603991d087b",
+  "corpus_pilot/design.py": "19e5517eceb29cbcbea9342d95cc65d99a543b8b3746543ea2129b1c390fd01c",
+  "corpus_pilot/figures.py": "ac1201243aacb7b7c669b9359a48afce303b2faa2f88fcbbbf015f1007c6f6b7",
+  "corpus_pilot/gpu.py": "13a016a94fa60a957f5056f93fa642102da65cc08e1ff75ed150471addb2352d",
+  "dice_crossed_guidance/models.py": "e70e6497061475ecae946a28266a7d5ab74b60e3bc5c777fb4bc56c239485c96",
+  "dice_crossed_guidance/config.py": "ac23d8d178d541ce358443479add0615520b8376ed730ca8b348bec5b2a8ce5a"
+ },
+ "code_commit": "620cd6f",
+ "hourly_usd": "1.267",
+ "tiny_model": null,
+ "started_utc": "2026-11-29T03:35:04Z",
+ "study": "SPAR_EXP40_DICE_CORPUS_PILOT_v1.0",
+ "phase": "C",
+ "candidate": "constrained",
+ "seed_repeat_identical": true,
+ "extension": {
+  "numeric": {
+   "counts_before": {
+    "dev": 4,
+    "test": 4
+   },
+   "extended": true,
+   "counts_after": {
+    "dev": 8,
+    "test": 8
+   }
+  },
+  "range": {
+   "counts_before": {
+    "dev": 9,
+    "test": 9
+   },
+   "extended": false
+  },
+  "scrambled": {
+   "counts_before": {
+    "dev": 14,
+    "test": 10
+   },
+   "extended": false
+  },
+  "noncons": {
+   "counts_before": {
+    "dev": 16,
+    "test": 12
+   },
+   "extended": false
+  }
+ },
+ "finished_utc": "2026-11-29T03:36:25Z",
+ "files": {
+  "corpus.jsonl": "6477875a3fbf385151ebe766050e7912c6a6ee3d912156905d0b7258f31c72ff"
+ },
+ "max_memory_allocated_gb_end": 18.87
+}

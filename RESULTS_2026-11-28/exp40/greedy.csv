@@ -1,0 +1,13 @@
+model,arm,valid,content,displayed
+qwen,numeric,True,5 2 6 3 1 4 6 2 5 3,
+qwen,range,True,B D F A C E B D F A,
+qwen,scrambled,True,C E B F D A C E F B,C E B F D A
+qwen,noncons,True,B R G T K M R B G T,B M R G T K
+mistral,numeric,True,1 3 5 2 6 4 1 3 2 5,
+mistral,range,True,A B C D E F A C B D,
+mistral,scrambled,True,C E B F D A C E B F,C E B F D A
+mistral,noncons,True,B M R G T K B M R G,B M R G T K
+llama,numeric,True,4 2 6 3 6 5 1 6 2 6,
+llama,range,True,A E F B D C A F D E,
+llama,scrambled,True,C E B F D A B F D E,C E B F D A
+llama,noncons,True,B M R G T K B R G T,B M R G T K

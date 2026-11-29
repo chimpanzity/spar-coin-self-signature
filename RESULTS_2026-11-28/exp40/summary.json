@@ -1,0 +1,170 @@
+{
+ "selection": {
+  "chosen": "constrained",
+  "rule": ">= 7/8 strict-valid first attempts in every checkpoint x arm cell; candidates tried in the order archived, revised, constrained",
+  "table": {
+   "archived": {
+    "qwen|numeric": "8/8",
+    "qwen|range": "8/8",
+    "qwen|scrambled": "8/8",
+    "qwen|noncons": "8/8",
+    "mistral|numeric": "8/8",
+    "mistral|range": "0/8",
+    "mistral|scrambled": "0/8",
+    "mistral|noncons": "2/8",
+    "llama|numeric": "8/8",
+    "llama|range": "4/8",
+    "llama|scrambled": "5/8",
+    "llama|noncons": "6/8"
+   },
+   "revised": {
+    "qwen|numeric": "8/8",
+    "qwen|range": "8/8",
+    "qwen|scrambled": "8/8",
+    "qwen|noncons": "8/8",
+    "mistral|numeric": "5/8",
+    "mistral|range": "0/8",
+    "mistral|scrambled": "0/8",
+    "mistral|noncons": "0/8",
+    "llama|numeric": "8/8",
+    "llama|range": "3/8",
+    "llama|scrambled": "7/8",
+    "llama|noncons": "6/8"
+   },
+   "constrained": {
+    "qwen|numeric": "8/8",
+    "qwen|range": "8/8",
+    "qwen|scrambled": "8/8",
+    "qwen|noncons": "8/8",
+    "mistral|numeric": "8/8",
+    "mistral|range": "8/8",
+    "mistral|scrambled": "8/8",
+    "mistral|noncons": "8/8",
+    "llama|numeric": "8/8",
+    "llama|range": "8/8",
+    "llama|scrambled": "8/8",
+    "llama|noncons": "8/8"
+   }
+  },
+  "timestamp": "2026-11-29T03:29:24Z"
+ },
+ "verdict": "worth_scaling",
+ "reason": "two-domain and numeric-only matching both above the null on numeric <-> nonconsecutive",
+ "primary": {
+  "arm_a": "numeric",
+  "arm_b": "noncons",
+  "features": "rank7_10",
+  "matcher": "two_domain",
+  "variant": "main",
+  "n_cards_numeric_dev_qwen": 16,
+  "n_cards_numeric_dev_mistral": 7,
+  "n_cards_numeric_dev_llama": 4,
+  "n_cards_numeric_test_qwen": 7,
+  "n_cards_numeric_test_mistral": 5,
+  "n_cards_numeric_test_llama": 4,
+  "n_cards_noncons_dev_qwen": 8,
+  "n_cards_noncons_dev_mistral": 7,
+  "n_cards_noncons_dev_llama": 8,
+  "n_cards_noncons_test_qwen": 8,
+  "n_cards_noncons_test_mistral": 8,
+  "n_cards_noncons_test_llama": 6,
+  "evaluable": true,
+  "C_a": 1.0,
+  "C_b": 1.0,
+  "oof_logloss_a": 0.8885,
+  "oof_logloss_b": 0.9529,
+  "threshold": 0.30953688285588116,
+  "dev_auroc": 0.6775,
+  "dev_ba": 0.6383,
+  "auroc": 0.7807,
+  "balanced_acc": 0.7296,
+  "n_test_pairs": 352,
+  "n_test_cards_a": 16,
+  "n_test_cards_b": 22,
+  "three_way_a": 0.7905,
+  "three_way_b": 0.6806,
+  "auroc_qwen_vs_mistral": 0.6485,
+  "auroc_qwen_vs_llama": 0.8086,
+  "auroc_mistral_vs_llama": 0.8753,
+  "perm_p": 0.0005,
+  "null_mean": 0.4987,
+  "null_q95": 0.555,
+  "auroc_ci": [
+   0.6331,
+   0.9032
+  ],
+  "balanced_acc_ci": [
+   0.6058,
+   0.8447
+  ],
+  "three_way_a_ci": [
+   0.6095,
+   0.9524
+  ],
+  "three_way_b_ci": [
+   0.4722,
+   0.8611
+  ]
+ },
+ "primary_numeric_only": {
+  "arm_a": "numeric",
+  "arm_b": "noncons",
+  "features": "rank7_10",
+  "matcher": "numeric_only",
+  "variant": "main",
+  "n_cards_numeric_dev_qwen": 16,
+  "n_cards_numeric_dev_mistral": 7,
+  "n_cards_numeric_dev_llama": 4,
+  "n_cards_numeric_test_qwen": 7,
+  "n_cards_numeric_test_mistral": 5,
+  "n_cards_numeric_test_llama": 4,
+  "n_cards_noncons_dev_qwen": 8,
+  "n_cards_noncons_dev_mistral": 7,
+  "n_cards_noncons_dev_llama": 8,
+  "n_cards_noncons_test_qwen": 8,
+  "n_cards_noncons_test_mistral": 8,
+  "n_cards_noncons_test_llama": 6,
+  "evaluable": true,
+  "C_a": 1.0,
+  "C_b": 1.0,
+  "oof_logloss_a": 0.8885,
+  "oof_logloss_b": 0.8885,
+  "threshold": 0.12153552649816576,
+  "dev_auroc": 0.5661,
+  "dev_ba": 0.5677,
+  "auroc": 0.609,
+  "balanced_acc": 0.5334,
+  "n_test_pairs": 352,
+  "n_test_cards_a": 16,
+  "n_test_cards_b": 22,
+  "three_way_a": 0.7905,
+  "three_way_b": 0.4028,
+  "auroc_qwen_vs_mistral": 0.5081,
+  "auroc_qwen_vs_llama": 0.5567,
+  "auroc_mistral_vs_llama": 0.7731,
+  "perm_p": 0.0005,
+  "null_mean": 0.4993,
+  "null_q95": 0.541,
+  "auroc_ci": [
+   0.5225,
+   0.7066
+  ],
+  "balanced_acc_ci": [
+   0.4731,
+   0.5997
+  ],
+  "three_way_a_ci": [
+   0.6095,
+   0.9524
+  ],
+  "three_way_b_ci": [
+   0.25,
+   0.5556
+  ]
+ },
+ "counts_ok": true,
+ "n_attempts": 480,
+ "n_smoke": 288,
+ "checks_pass": 26,
+ "checks_total": 26
+}

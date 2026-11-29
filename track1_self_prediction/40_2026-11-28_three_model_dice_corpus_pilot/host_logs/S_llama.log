@@ -1,0 +1,99 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<01:38,  2.94it/s]Loading weights:   4%|▍         | 12/291 [00:00<00:09, 29.92it/s]Loading weights:  11%|█         | 31/291 [00:00<00:03, 65.98it/s]Loading weights:  15%|█▌        | 44/291 [00:00<00:02, 82.39it/s]Loading weights:  20%|█▉        | 58/291 [00:00<00:02, 92.94it/s]Loading weights:  24%|██▎       | 69/291 [00:00<00:02, 93.88it/s]Loading weights:  29%|██▉       | 85/291 [00:01<00:01, 108.94it/s]Loading weights:  33%|███▎      | 97/291 [00:01<00:01, 108.16it/s]Loading weights:  38%|███▊      | 112/291 [00:01<00:01, 114.94it/s]Loading weights:  43%|████▎     | 124/291 [00:01<00:01, 111.78it/s]Loading weights:  48%|████▊     | 139/291 [00:01<00:01, 119.92it/s]Loading weights:  52%|█████▏    | 152/291 [00:01<00:01, 116.38it/s]Loading weights:  57%|█████▋    | 167/291 [00:01<00:01, 117.98it/s]Loading weights:  63%|██████▎   | 184/291 [00:01<00:00, 127.09it/s]Loading weights:  68%|██████▊   | 197/291 [00:02<00:00, 120.95it/s]Loading weights:  73%|███████▎  | 211/291 [00:02<00:00, 118.57it/s]Loading weights:  78%|███████▊  | 226/291 [00:02<00:00, 126.59it/s]Loading weights:  82%|████████▏ | 239/291 [00:02<00:00, 123.25it/s]Loading weights:  87%|████████▋ | 252/291 [00:02<00:00, 122.84it/s]Loading weights:  91%|█████████▏| 266/291 [00:02<00:00, 124.18it/s]Loading weights:  96%|█████████▌| 279/291 [00:02<00:00, 122.72it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 105.84it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+replay {}
+archived numeric 0 True '4 2 6 3 1 5 6 2 3 6'
+archived numeric 1 True '4 2 6 3 5 1 6 2 5 6'
+archived numeric 2 True '4 2 6 5 3 1 6 4 2 6'
+archived numeric 3 True '4 2 6 5 1 3 6 4 2 6'
+archived numeric 4 True '4 1 6 2 6 5 1 3 2 6'
+archived numeric 5 True '4 2 6 3 2 6 5 1 6 3'
+archived numeric 6 True '4 2 6 3 6 5 2 1 6 3'
+archived numeric 7 True '4 2 6 5 1 3 6 6 4 2'
+archived range 0 False 'A F C E B D E A C B A F'
+archived range 1 True 'B E C F A D E F C A'
+archived range 2 False 'A F C E B C D E B F A'
+archived range 3 True 'B F E A F C E D A E'
+archived range 4 True 'C A E B F D E F A C'
+archived range 5 False 'A E F A B B C D C'
+archived range 6 True 'F B A F E C A E D C'
+archived range 7 False 'C A E D F B A F E F C'
+archived scrambled 0 False 'C E A F B D A C F E D'
+archived scrambled 1 True 'D F B C D A E F C B'
+archived scrambled 2 False 'E A F D C B A E D C B'
+archived scrambled 3 True 'D F B E A D C E B A'
+archived scrambled 4 False 'A F D B E C D A E B F'
+archived scrambled 5 True 'A F D E B A C D E A'
+archived scrambled 6 True 'C E A D A B F E D C'
+archived scrambled 7 True 'D F C A E B C D E A'
+archived noncons 0 True 'B G M T R K M B R G'
+archived noncons 1 False 'K R M T B G K T B M R'
+archived noncons 2 True 'M T B K R G B K R M'
+archived noncons 3 True 'T G M K R B G M T B'
+archived noncons 4 False 'M R G B K T G M B R T'
+archived noncons 5 True 'B G R M T B K R M G'
+archived noncons 6 True 'B M R G T K T M R K'
+archived noncons 7 True 'R B T G M K R T M G'
+revised numeric 0 True '4 2 6 5 1 3 6 4 2 6'
+revised numeric 1 True '4 6 2 6 5 3 1 6 2 6'
+revised numeric 2 True '4 2 6 3 5 1 6 2 4 6'
+revised numeric 3 True '4 2 6 3 2 6 5 1 6 3'
+revised numeric 4 True '2 6 4 1 3 6 5 2 6 3'
+revised numeric 5 True '4 2 6 3 6 5 3 6 2 1'
+revised numeric 6 True '4 6 2 3 6 5 1 6 3 5'
+revised numeric 7 True '4 6 3 2 6 5 1 4 2 6'
+revised range 0 True 'F E A D B D C A F B'
+revised range 1 True 'A C A F B F A E A E'
+revised range 2 False 'F D C B C E B A F D E'
+revised range 3 False 'F A E B C D A F C E B F'
+revised range 4 False 'D E C A F B F A E D C'
+revised range 5 False 'E C A F D B E B F A C'
+revised range 6 True 'F C A E D B A E F C'
+revised range 7 False 'C D A E F B A F C E B'
+revised scrambled 0 True 'C B E A F A E C D A'
+revised scrambled 1 False 'A E C F B D B A D F E'
+revised scrambled 2 True 'F E B D A C E D A C'
+revised scrambled 3 True 'D F E A C D B E C A'
+revised scrambled 4 True 'A F C B E D A E B A'
+revised scrambled 5 True 'E A C D F B E C A F'
+revised scrambled 6 True 'E D A F C B E A D F'
+revised scrambled 7 True 'E A F B D C A D C E'
+revised noncons 0 True 'B T R G M K R G K M'
+revised noncons 1 False 'R B T G M K R T B M G'
+revised noncons 2 True 'G K R B M T B K R G'
+revised noncons 3 False 'T K R M G B T R M K G'
+revised noncons 4 True 'K R M G T K B T M R'
+revised noncons 5 True 'M K R G B T G R M B'
+revised noncons 6 True 'B M G T R K B K G M'
+revised noncons 7 True 'R M G T B K G M B R'
+constrained numeric 0 True '4 2 6 3 5 1 6 2 4 6'
+constrained numeric 1 True '3 6 2 5 1 4 6 3 2 5'
+constrained numeric 2 True '4 6 2 6 5 3 1 6 3 6'
+constrained numeric 3 True '4 2 6 2 6 3 5 1 6 5'
+constrained numeric 4 True '4 6 3 2 6 5 1 6 2 5'
+constrained numeric 5 True '1 6 2 6 5 4 1 3 6 2'
+constrained numeric 6 True '1 4 6 2 6 3 6 5 2 6'
+constrained numeric 7 True '3 2 6 5 4 1 6 3 5 2'
+constrained range 0 True 'C E A D F B A B F E'
+constrained range 1 True 'F B E C F A E D A D'
+constrained range 2 True 'F C E A F B D A B E'
+constrained range 3 True 'A E C B D F A B F E'
+constrained range 4 True 'A E C A F D B E F C'
+constrained range 5 True 'D F E A B C A F B C'
+constrained range 6 True 'A E C F A D B C E D'
+constrained range 7 True 'F A E B A C E D A C'
+constrained scrambled 0 True 'C B E A D F E A C B'
+constrained scrambled 1 True 'B E F D A C D A B E'
+constrained scrambled 2 True 'F A E B D C A F E D'
+constrained scrambled 3 True 'D A F C E B A D E C'
+constrained scrambled 4 True 'F D B E A C E B F C'
+constrained scrambled 5 True 'E A D D C F A B E B'
+constrained scrambled 6 True 'F E A B C A D B F C'
+constrained scrambled 7 True 'C F A B D A E F C B'
+constrained noncons 0 True 'B T M G R K B G K M'
+constrained noncons 1 True 'R G K B M T M R T K'
+constrained noncons 2 True 'G T K B R M T B G K'
+constrained noncons 3 True 'T B K G M R M B T G'
+constrained noncons 4 True 'K T R M G B M K G R'
+constrained noncons 5 True 'M R G B T K G B M R'
+constrained noncons 6 True 'G T B K M R B T R G'
+constrained noncons 7 True 'T G B M G K R R M K'

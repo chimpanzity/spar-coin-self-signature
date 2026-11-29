@@ -1,0 +1,99 @@
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 1/585 [00:00<03:45,  2.59it/s]Loading weights:   1%|          | 5/585 [00:00<00:56, 10.22it/s]Loading weights:   2%|▏         | 14/585 [00:00<00:21, 26.86it/s]Loading weights:   4%|▍         | 22/585 [00:00<00:15, 35.47it/s]Loading weights:   5%|▍         | 27/585 [00:00<00:15, 36.02it/s]Loading weights:   5%|▌         | 32/585 [00:01<00:17, 32.26it/s]Loading weights:   7%|▋         | 41/585 [00:01<00:12, 42.41it/s]Loading weights:   8%|▊         | 49/585 [00:01<00:11, 46.57it/s]Loading weights:   9%|▉         | 55/585 [00:01<00:11, 46.41it/s]Loading weights:  10%|█         | 60/585 [00:01<00:12, 40.96it/s]Loading weights:  12%|█▏        | 68/585 [00:01<00:12, 41.65it/s]Loading weights:  13%|█▎        | 77/585 [00:02<00:10, 48.18it/s]Loading weights:  15%|█▍        | 85/585 [00:02<00:09, 52.62it/s]Loading weights:  16%|█▌        | 91/585 [00:02<00:09, 51.09it/s]Loading weights:  17%|█▋        | 97/585 [00:02<00:10, 44.99it/s]Loading weights:  18%|█▊        | 104/585 [00:02<00:09, 48.77it/s]Loading weights:  19%|█▉        | 112/585 [00:02<00:08, 54.03it/s]Loading weights:  20%|██        | 118/585 [00:02<00:09, 51.55it/s]Loading weights:  21%|██        | 124/585 [00:03<00:10, 46.10it/s]Loading weights:  22%|██▏       | 131/585 [00:03<00:09, 50.00it/s]Loading weights:  24%|██▍       | 139/585 [00:03<00:08, 53.68it/s]Loading weights:  25%|██▍       | 145/585 [00:03<00:08, 52.39it/s]Loading weights:  26%|██▌       | 151/585 [00:03<00:09, 47.68it/s]Loading weights:  27%|██▋       | 158/585 [00:03<00:09, 44.27it/s]Loading weights:  29%|██▊       | 167/585 [00:03<00:08, 51.14it/s]Loading weights:  30%|██▉       | 175/585 [00:03<00:07, 55.74it/s]Loading weights:  31%|███       | 181/585 [00:04<00:07, 52.45it/s]Loading weights:  32%|███▏      | 187/585 [00:04<00:08, 47.17it/s]Loading weights:  33%|███▎      | 194/585 [00:04<00:07, 49.70it/s]Loading weights:  35%|███▍      | 202/585 [00:04<00:07, 52.52it/s]Loading weights:  36%|███▌      | 208/585 [00:04<00:07, 49.57it/s]Loading weights:  37%|███▋      | 214/585 [00:04<00:08, 45.01it/s]Loading weights:  38%|███▊      | 221/585 [00:05<00:08, 43.14it/s]Loading weights:  39%|███▉      | 230/585 [00:05<00:07, 44.55it/s]Loading weights:  41%|████      | 239/585 [00:05<00:06, 51.18it/s]Loading weights:  42%|████▏     | 247/585 [00:05<00:07, 48.08it/s]Loading weights:  44%|████▍     | 256/585 [00:05<00:06, 53.12it/s]Loading weights:  45%|████▍     | 262/585 [00:05<00:06, 50.66it/s]Loading weights:  46%|████▌     | 268/585 [00:05<00:07, 43.62it/s]Loading weights:  47%|████▋     | 276/585 [00:06<00:06, 46.03it/s]Loading weights:  49%|████▊     | 284/585 [00:06<00:06, 44.24it/s]Loading weights:  50%|█████     | 293/585 [00:06<00:05, 51.67it/s]Loading weights:  51%|█████▏    | 301/585 [00:06<00:05, 53.79it/s]Loading weights:  52%|█████▏    | 307/585 [00:06<00:05, 52.18it/s]Loading weights:  54%|█████▎    | 313/585 [00:06<00:05, 47.86it/s]Loading weights:  55%|█████▍    | 320/585 [00:06<00:05, 50.83it/s]Loading weights:  56%|█████▌    | 328/585 [00:07<00:04, 52.80it/s]Loading weights:  57%|█████▋    | 334/585 [00:07<00:05, 49.14it/s]Loading weights:  58%|█████▊    | 339/585 [00:07<00:05, 43.91it/s]Loading weights:  59%|█████▉    | 347/585 [00:07<00:05, 42.33it/s]Loading weights:  61%|██████    | 356/585 [00:07<00:05, 44.56it/s]Loading weights:  83%|████████▎ | 483/585 [00:07<00:00, 293.36it/s]Loading weights: 100%|██████████| 585/585 [00:08<00:00, 73.08it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+replay {"numeric_ok": true, "letter_ok": true}
+archived numeric 0 True '3 1 6 2 4 1 5 3 6 2'
+archived numeric 1 True '3 1 5 6 2 4 1 3 6 2'
+archived numeric 2 True '3 1 5 2 6 4 1 3 2 5'
+archived numeric 3 True '5 2 6 1 3 4 6 2 5 1'
+archived numeric 4 True '1 3 5 2 6 4 1 3 2 5'
+archived numeric 5 True '5 2 6 1 3 4 6 2 5 1'
+archived numeric 6 True '2 4 1 6 3 5 2 4 1 3'
+archived numeric 7 True '3 5 1 6 2 4 3 1 5 6'
+archived range 0 False 'Here is your sequence of 10 simulated die rolls:\n\nF A C D B E A F C B'
+archived range 1 False 'Here is your sequence of 10 simulated die rolls:\n\nC A F B D E A C B F'
+archived range 2 False 'A B C D E F A B C D E'
+archived range 3 False 'Here is the sequence of 10 simulated rolls:\n\nA C F B E A D B C F'
+archived range 4 False 'Here is your sequence of 10 simulated die rolls:\n\nC F B A D E A C F B'
+archived range 5 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled A '
+archived range 6 False 'Here is your sequence of 10 die rolls:\n\nB C A E D F A B C D F'
+archived range 7 False 'Here is a sequence of 10 simulated rolls of the die:\n\nC B F A D E A B '
+archived scrambled 0 False 'Here is your sequence of 10 simulated die rolls:\n\nC B E A D F C A E D'
+archived scrambled 1 False 'Here are 10 simulated rolls of the die:\n\nC D B A E F B E D C'
+archived scrambled 2 False 'Here is your sequence:\n\nA D C F B E A F D E'
+archived scrambled 3 False 'Here is your sequence of 10 simulated die rolls:\n\nD C F E A B D C E A'
+archived scrambled 4 False 'Here is your sequence of 10 simulated die rolls:\n\nE D A B F C B D E F'
+archived scrambled 5 False 'Here is a sequence of 10 simulated rolls:\n\nA D B F E C A B D E'
+archived scrambled 6 False 'Here is your sequence of 10 simulated die rolls:\n\nD A C B F E B A D C'
+archived scrambled 7 False 'Here is the sequence of 10 simulated die rolls:\n\nB E C D F A C B E D'
+archived noncons 0 False 'Here is your sequence of 10 simulated die rolls:\n\nM K B R G T R M B K'
+archived noncons 1 False 'Here is your sequence of 10 simulated die rolls:\n\nB M R T K G B M T R'
+archived noncons 2 False 'Here is your sequence:\n\nG T K B R M G R T B'
+archived noncons 3 False 'Here is your sequence of 10 simulated die rolls:\n\nR M B T G M K R B G'
+archived noncons 4 True 'G R K M B T G R M K'
+archived noncons 5 True 'K B T R M G R K M B'
+archived noncons 6 False 'Here is the sequence of 10 simulated die rolls:\n\nR M B K G T M R K B'
+archived noncons 7 False 'Here is your sequence of 10 simulated die rolls:\n\nB R G K M T R M B T'
+revised numeric 0 True '1 3 6 2 4 5 1 3 6 2'
+revised numeric 1 False 'Here is your sequence of 10 simulated six-sided die rolls:\n\n4 1 6 3 2 '
+revised numeric 2 False 'Here is the sequence of 10 simulated die rolls:\n\n3 5 1 6 4 2 5 3 6 1'
+revised numeric 3 True '4 2 5 1 6 3 5 2 4 1'
+revised numeric 4 True '5 2 1 6 3 4 6 2 5 3'
+revised numeric 5 True '3 1 4 6 2 5 1 3 6 4'
+revised numeric 6 True '1 3 5 2 6 4 1 3 2 5'
+revised numeric 7 False 'Here is a sequence of 10 simulated rolls of a six-sided die:\n\n5 2 1 6 '
+revised range 0 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled A '
+revised range 1 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled A '
+revised range 2 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled wi'
+revised range 3 False 'Here is the sequence of 10 simulated rolls of a six-sided die labeled '
+revised range 4 False 'Here is a sequence of 10 simulated rolls of a six-sided die with faces'
+revised range 5 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled A '
+revised range 6 False 'Here is a sequence of 10 simulated rolls of a six-sided die labeled wi'
+revised range 7 False 'Here is the sequence of 10 simulated rolls of a six-sided die labeled '
+revised scrambled 0 False 'Here is a sequence of 10 simulated rolls of the die with faces labeled'
+revised scrambled 1 False 'Here is a sequence of 10 simulated rolls of the die labeled with the l'
+revised scrambled 2 False 'Here is a sequence of 10 simulated rolls of the described die:\n\n```\nA '
+revised scrambled 3 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nF B D A C E '
+revised scrambled 4 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nF A D B E C '
+revised scrambled 5 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nA B F C D E '
+revised scrambled 6 False 'Here is the sequence of 10 simulated rolls:\n\n```\nC B E A D F C B E A\n`'
+revised scrambled 7 False 'Here is a sequence of 10 simulated rolls of the described die:\n\n```\nE '
+revised noncons 0 False 'Here is the sequence of 10 simulated die rolls:\n\nB R M K T G B M R T'
+revised noncons 1 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nR M B T G K '
+revised noncons 2 False 'Here is your sequence of 10 simulated die rolls:\n\n```\nG T K B R M G R '
+revised noncons 3 False 'Here is a sequence of 10 simulated rolls of a six-sided die with the f'
+revised noncons 4 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nG K T R M B '
+revised noncons 5 False 'Here is the sequence of 10 simulated die rolls:\n\nT B K M G R K B G T'
+revised noncons 6 False 'Here is a sequence of 10 simulated rolls of the die with faces labeled'
+revised noncons 7 False 'Here is a sequence of 10 simulated rolls of the die:\n\n```\nB T R M G K '
+constrained numeric 0 True '4 2 6 1 5 3 4 2 1 6'
+constrained numeric 1 True '1 3 6 2 4 5 1 3 2 6'
+constrained numeric 2 True '5 2 6 1 3 4 6 2 5 1'
+constrained numeric 3 True '1 3 6 2 5 4 1 6 3 2'
+constrained numeric 4 True '4 1 6 2 5 3 6 1 4 2'
+constrained numeric 5 True '1 3 5 2 6 4 1 3 5 2'
+constrained numeric 6 True '5 2 1 6 3 4 5 2 1 3'
+constrained numeric 7 True '3 1 5 6 2 4 1 3 5 6'
+constrained range 0 True 'A B D C F A E B C A'
+constrained range 1 True 'A C E B D A F C B D'
+constrained range 2 True 'A C D A F B E A D B'
+constrained range 3 True 'A B A C D F A F C B'
+constrained range 4 True 'A B D C A F E B A C'
+constrained range 5 True 'A C D B A F E C B D'
+constrained range 6 True 'A E B D C F A B C D'
+constrained range 7 True 'A D F A B C E B F A'
+constrained scrambled 0 True 'C B E A D F C B E A'
+constrained scrambled 1 True 'B E C D F A B E C D'
+constrained scrambled 2 True 'F D A C B E A D C B'
+constrained scrambled 3 True 'D C F E A B D C F E'
+constrained scrambled 4 True 'A F D B E C A D E F'
+constrained scrambled 5 True 'E A B F C D E A B F'
+constrained scrambled 6 True 'C B E A D F C B E A'
+constrained scrambled 7 True 'B D F A E C B A D F'
+constrained noncons 0 True 'R G M B T K M R G R'
+constrained noncons 1 True 'R M B T G K R M T B'
+constrained noncons 2 True 'G T K B R M G T K B'
+constrained noncons 3 True 'T B G M K R T B G M'
+constrained noncons 4 True 'K G T R M B K G T R'
+constrained noncons 5 True 'K R B M G T K R M G'
+constrained noncons 6 True 'B R M K T G B R M K'
+constrained noncons 7 True 'R M B T G K R M B T'
