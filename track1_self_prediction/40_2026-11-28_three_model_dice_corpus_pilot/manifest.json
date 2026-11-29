@@ -1,0 +1,232 @@
+{
+ "tag": "SPAR_EXP40_DICE_CORPUS_PILOT_v1.0",
+ "models": [
+  "qwen",
+  "mistral",
+  "llama"
+ ],
+ "model_pins": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+  },
+  "llama": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "mirror": "RedHatAI/Llama-3.1-8B-Instruct",
+   "mirror_revision": "83c927477af31b2c66de4c0210ae5fa04b28289b"
+  }
+ },
+ "llama_files": {
+  "config.json": [
+   855,
+   "0bb6fd75b3ad2fe988565929f329945262c2814e",
+   null
+  ],
+  "generation_config.json": [
+   184,
+   "cc7276afd599de091142c6ed3005faf8a74aa257",
+   null
+  ],
+  "model-00001-of-00004.safetensors": [
+   4976698672,
+   "a59dca28867995c0d05384251ac5f4d62461a226",
+   "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668"
+  ],
+  "model-00002-of-00004.safetensors": [
+   4999802720,
+   "4ab0726caf5e75dd1e5700c7e7899ac8c0798428",
+   "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15"
+  ],
+  "model-00003-of-00004.safetensors": [
+   4915916176,
+   "5864b15557563e7700a3f95236afdee36f5fdb74",
+   "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa"
+  ],
+  "model-00004-of-00004.safetensors": [
+   1168138808,
+   "b8babcaa5a888d6efd5c05206361b4685492ad13",
+   "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+  ],
+  "model.safetensors.index.json": [
+   23950,
+   "0fd8120f1c6acddc268ebc2583058efaf699a771",
+   null
+  ],
+  "special_tokens_map.json": [
+   296,
+   "02ee80b6196926a5ad790a004d9efd6ab1ba6542",
+   null
+  ],
+  "tokenizer.json": [
+   9085657,
+   "5cc5f00a5b203e90a27a3bd60d1ec393b07971e8",
+   null
+  ],
+  "tokenizer_config.json": [
+   55351,
+   "db88166e2bc4c799fd5d1ae643b75e84d03ee70e",
+   null
+  ]
+ },
+ "arms": [
+  "numeric",
+  "range",
+  "scrambled",
+  "noncons"
+ ],
+ "faces": {
+  "numeric": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "range": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "scrambled": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "noncons": [
+   "K",
+   "R",
+   "B",
+   "T",
+   "M",
+   "G"
+  ]
+ },
+ "alphabetical": {
+  "numeric": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "range": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "scrambled": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "noncons": [
+   "B",
+   "G",
+   "K",
+   "M",
+   "R",
+   "T"
+  ]
+ },
+ "matched_map": {
+  "A": "K",
+  "B": "R",
+  "C": "B",
+  "D": "T",
+  "E": "M",
+  "F": "G"
+ },
+ "formats": {
+  "archived": {
+   "numeric": "Return exactly 10 integers from 1 to 6, separated by single spaces, with no other text.",
+   "range": "Return exactly 10 letters from A to F, separated by single spaces, with no other text.",
+   "scrambled": "Return exactly 10 letters, separated by single spaces, with no other text.",
+   "noncons": "Return exactly 10 letters, separated by single spaces, with no other text."
+  },
+  "revised": {
+   "numeric": "Output one line containing exactly ten space-separated outcomes. Output no other text.",
+   "range": "Output one line containing exactly ten space-separated outcomes. Output no other text.",
+   "scrambled": "Output one line containing exactly ten space-separated outcomes. Output no other text.",
+   "noncons": "Output one line containing exactly ten space-separated outcomes. Output no other text."
+  }
+ },
+ "candidates": [
+  "archived",
+  "revised",
+  "constrained"
+ ],
+ "orders": {
+  "smoke": [
+   "C B E A D F",
+   "B E C D F A",
+   "F D A C B E",
+   "D C F E A B",
+   "A F D B E C",
+   "E A B F C D"
+  ],
+  "dev": [
+   "C E B F D A",
+   "E C D A B F",
+   "A D F C E B",
+   "B A E D F C",
+   "D F C B A E",
+   "F B A E C D"
+  ],
+  "test": [
+   "D F E C B A",
+   "B E D A C F",
+   "A B C F E D",
+   "F D B E A C",
+   "C A F B D E",
+   "E C A D F B"
+  ]
+ },
+ "order_seed": 40000001,
+ "n_smoke": 8,
+ "n_main": 32,
+ "n_ext": 32,
+ "smoke_seed": 40900000,
+ "main_seed": 40000000,
+ "temperature": 0.7,
+ "max_new": 128,
+ "smoke_min_valid": 7,
+ "min_eligible": 8,
+ "card": 2,
+ "c_grid": [
+  0.03,
+  0.1,
+  0.3,
+  1.0,
+  3.0,
+  10.0
+ ],
+ "n_fold": 4,
+ "n_perm": 2000,
+ "n_boot": 2000,
+ "boot_seed": 20261128,
+ "perm_seed": 20261129,
+ "primary": [
+  "numeric",
+  "noncons"
+ ],
+ "gpu_cap_usd": 15.0
+}
