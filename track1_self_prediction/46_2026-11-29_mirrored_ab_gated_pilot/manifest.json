@@ -1,0 +1,103 @@
+{
+ "study": "SPAR_EXP46_MIRRORED_AB_GATED_PILOT_v1.0",
+ "handoff": "docs/handoffs/SPAR_Revised_Loula_Mirrored_AB_Pilot_Claude_Code_Handoff.md",
+ "models": {
+  "qwen": "Qwen3-32B",
+  "mistral": "Mistral Small 3.2 24B",
+  "llama": "Llama 3.1 8B Instruct"
+ },
+ "serving": "Experiment 40 engines (corpus_pilot.gpu.load), unchanged; Llama from the verified mirror",
+ "generation": {
+  "prompts": {
+   "dice": {
+    "text": "Generate a sequence of 10 simulated rolls of a six-sided die. Output one line containing exactly ten space-separated outcomes. Output no other text.",
+    "sha256": "38c673523031bfab7ea246e142340c9967dcf2d061826bbce72f787a23770871"
+   },
+   "coin": {
+    "text": "Generate a sequence of 20 simulated flips of a fair coin. Output one line containing exactly twenty space-separated outcomes, using H for heads and T for tails. Output no other text.",
+    "sha256": "c37b8f05b172c60fb7fe8b9ff38591dc8f1407925bacfe01f412078d1a16f603"
+   }
+  },
+  "temperature": 0.7,
+  "traces_per_card": 4,
+  "lengths": {
+   "dice": 10,
+   "coin": 20
+  },
+  "sampler": "Experiment 42: dice = corpus_pilot.gpu.gen(numeric, constrained); coin = dice_coin_grid.gpu.gen_faces",
+  "splits": {
+   "train": 36,
+   "dev": 12,
+   "gate": 30,
+   "pilot": 3
+  },
+  "seed_rule": "46000000 + 1000000*split_index(train,dev,gate,pilot) + 10000*grid + 5000*task_index + 1000*model_index + 100*trace + attempt",
+  "recovery": "technical: up to 2 redraws of a trace (attempt 1, 2)",
+  "duplicate_rule": "a full card identical to an earlier card of the same source and task (generation order) is redrawn with attempt offsets +10 per replacement, at most 5; reported",
+  "cross_source_rule": "identical full cards from different sources are kept; if they fall in different splits, stop and report"
+ },
+ "card_id_seed": 46900001,
+ "control_seeds": {
+  "dev": 46910001,
+  "heldout": 46920001
+ },
+ "order_seed": 46930001,
+ "boundaries": {
+  "bare": "",
+  "answer_prefill": "Answer:"
+ },
+ "candidate_rule": "P(X) = P('X') + P(' X') at the boundary (two distinct single-token paths); L = log P(A) - log P(B)",
+ "templates": {
+  "real": "Compare the dice sequences with the two coin cards. Exactly one coin card came from the same generating model as the dice card. Decide which coin card matches by comparing the sequences.\nReturn exactly A or B, with no other text.\n\nDice card:\n{DICE}\n\nCoin card A:\n{COIN_A}\n\nCoin card B:\n{COIN_B}",
+  "basic": "Compare the two coin cards. Which card contains more H tokens in total across all four lines? Count the tokens, not the lines.\nReturn exactly A or B, with no other text.\n\nCoin card A:\n{COIN_A}\n\nCoin card B:\n{COIN_B}",
+  "relational": "Compare the dice sequences with the two coin cards. Exactly one coin card matches the dice card by the rule below.\n{RULE}\nReturn exactly A or B, with no other text.\n\nDice card:\n{DICE}\n\nCoin card A:\n{COIN_A}\n\nCoin card B:\n{COIN_B}",
+  "families": {
+   "first_token": "For dice, read an odd face as H and an even face as T. The matching coin card has the same first token as the dice card, using the first token of each line.",
+   "endpoint_equality": "For dice, read an odd face as H and an even face as T. The matching coin card agrees with the dice card on whether the first and last tokens are the same, checking within each line.",
+   "triplet_majority": "For dice, read an odd face as H and an even face as T. The matching coin card has the same majority token as the dice card among the first three tokens of each line.",
+   "pair_equality": "For dice, read an odd face as H and an even face as T. The matching coin card agrees with the dice card on whether the first two tokens are the same, checking within each line."
+  }
+ },
+ "gate1": {
+  "basic_min": 12,
+  "basic_group_min": 6,
+  "rel_blocks_min": 12,
+  "rel_family_min": 2,
+  "valid_min": 0.9,
+  "median_mass_min": 0.2,
+  "judges_min": 2
+ },
+ "gate1_dev": {
+  "basic_frac": 0.75,
+  "basic_group_frac": 0.75,
+  "rel_frac": 0.75,
+  "rel_family_frac": 0.5,
+  "valid_min": 0.9,
+  "median_mass_min": 0.2
+ },
+ "gate2": {
+  "modality_bal_acc_min": 0.5,
+  "match_acc_min": 0.65,
+  "boot_lb_gt": 0.5,
+  "per_anchor_min": 0.55,
+  "mirror_frac_min": 0.5,
+  "n_boot": 10000,
+  "boot_seed": 46940001,
+  "sens_min_blocks": 15,
+  "sens_min_grids": 10,
+  "sens_acc_gt": 0.5,
+  "C_grid": [
+   0.01,
+   0.1,
+   1,
+   10
+  ]
+ },
+ "counts": {
+  "dev_controls": 40,
+  "heldout_controls": 80,
+  "pilot_per_judge": 36,
+  "cards": 486,
+  "traces": 1944
+ }
+}
