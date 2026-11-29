@@ -21,5 +21,17 @@ ownership signal. The answer format needs to change before a held-out study. $0.
 | Tables | `exp42/*.csv` (cards, trials, judge_by_category, per_grid), [exp42/summary.json](exp42/summary.json), [exp42/CHECKS.md](exp42/CHECKS.md) |
 | Protocol, schedules, raw data, private source key (not copied) | [../track1_self_prediction/42_2026-11-29_dice_coin_three_grid_pilot/](../track1_self_prediction/42_2026-11-29_dice_coin_three_grid_pilot/) |
 
-Both experiments shared one vast.ai rental ($2.15 in total, including a $0.21 first rental abandoned for slow downloads). The copies here
-come from the experiment folders; regenerate them with `PYTHONPATH=src python -m spar_dynamic.association_smoke analyse` and `... dice_coin_grid analyse`.
+**Track 1, experiment 43: dice-coin forced-choice log-prob pilot** ([exp43/](exp43/)). Experiment 42's cards in an A/B forced choice
+(match vs one foil, both orders), 120 judgments scored by boundary log P(A) - log P(B). Only Mistral recovers the known-rule controls (in
+log-probabilities; it answers in prose). On the real items the order-corrected matching evidence is near zero for every judge and there is
+no ownership pattern; post hoc, what varies is a coin-card preference shared by all judges. $0.87, separate rental.
+
+| What | Where |
+|---|---|
+| Report | [exp43/REPORT.md](exp43/REPORT.md) |
+| Per-item paired-orientation table | [exp43/item_table.md](exp43/item_table.md), [exp43/items.csv](exp43/items.csv) |
+| Summary, checks, post-hoc decomposition | [exp43/summary.json](exp43/summary.json), [exp43/CHECKS.md](exp43/CHECKS.md), [exp43/posthoc_decomposition.json](exp43/posthoc_decomposition.json) |
+| Protocol, trial key, raw data (not copied) | [../track1_self_prediction/43_2026-11-29_dice_coin_forced_choice_logprob/](../track1_self_prediction/43_2026-11-29_dice_coin_forced_choice_logprob/) |
+
+Experiments 41 and 42 shared one vast.ai rental ($2.15 in total, including a $0.21 first rental abandoned for slow downloads). The copies here
+come from the experiment folders; regenerate them with `PYTHONPATH=src python -m spar_dynamic.association_smoke analyse` and `... dice_coin_grid analyse`. Experiment 43: `... dice_coin_forced_choice analyse`, then `python -m spar_dynamic.dice_coin_forced_choice_posthoc`.

@@ -1,0 +1,46 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 2/585 [00:00<00:54, 10.76it/s]Loading weights:   2%|▏         | 13/585 [00:00<00:11, 51.94it/s]Loading weights:   4%|▍         | 23/585 [00:00<00:08, 67.46it/s]Loading weights:   7%|▋         | 39/585 [00:00<00:05, 92.70it/s]Loading weights:   9%|▊         | 50/585 [00:00<00:05, 94.69it/s]Loading weights:  10%|█         | 60/585 [00:00<00:05, 94.18it/s]Loading weights:  13%|█▎        | 76/585 [00:00<00:04, 108.81it/s]Loading weights:  15%|█▌        | 88/585 [00:00<00:04, 101.55it/s]Loading weights:  17%|█▋        | 102/585 [00:01<00:04, 107.79it/s]Loading weights:  19%|█▉        | 113/585 [00:01<00:04, 105.71it/s]Loading weights:  21%|██        | 124/585 [00:01<00:04, 104.77it/s]Loading weights:  24%|██▍       | 139/585 [00:01<00:03, 112.24it/s]Loading weights:  26%|██▌       | 151/585 [00:01<00:04, 104.87it/s]Loading weights:  28%|██▊       | 166/585 [00:01<00:03, 111.65it/s]Loading weights:  30%|███       | 178/585 [00:01<00:03, 104.20it/s]Loading weights:  33%|███▎      | 193/585 [00:01<00:03, 109.98it/s]Loading weights:  35%|███▌      | 205/585 [00:02<00:03, 102.07it/s]Loading weights:  37%|███▋      | 217/585 [00:02<00:03, 106.02it/s]Loading weights:  39%|███▉      | 229/585 [00:02<00:03, 106.63it/s]Loading weights:  41%|████      | 240/585 [00:02<00:03, 95.42it/s] Loading weights:  43%|████▎     | 250/585 [00:02<00:03, 92.90it/s]Loading weights:  45%|████▌     | 265/585 [00:02<00:03, 103.44it/s]Loading weights:  47%|████▋     | 276/585 [00:02<00:03, 95.56it/s] Loading weights:  50%|████▉     | 292/585 [00:02<00:02, 106.63it/s]Loading weights:  52%|█████▏    | 303/585 [00:03<00:02, 98.85it/s] Loading weights:  55%|█████▍    | 319/585 [00:03<00:02, 109.58it/s]Loading weights:  57%|█████▋    | 331/585 [00:03<00:02, 103.27it/s]Loading weights:  59%|█████▉    | 346/585 [00:03<00:02, 101.85it/s]Loading weights:  61%|██████    | 357/585 [00:03<00:02, 101.31it/s]Loading weights: 100%|██████████| 585/585 [00:03<00:00, 159.35it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+/root/spar/src/spar_dynamic/dice_coin_forced_choice/gpu.py:55: DeprecationWarning: `continue_final_message` passed directly to ChatCompletionRequest is deprecated. Set `AssistantMessage.prefix` instead. Will be removed in 1.13.0.
+  full = list(eng.mt.encode_chat_completion(ChatCompletionRequest(
+preflight ok True {'A': True, 'B': True}
+T2250 None 'To determine which coin-flip sequence wa' -0.9501
+T9118 None 'To determine which coin-flip sequence wa' -0.8961
+T4248 None 'To determine which coin-flip sequence wa' -0.8426
+T8829 None 'To determine which coin-flip sequence wa' -0.6253
+T2285 None 'To determine which coin-flip sequence wa' -0.9543
+T4493 None 'To determine which coin-flip sequence wa' -0.6631
+T1526 None 'To determine which coin-flip sequence wa' -0.8385
+T5640 None 'To determine which coin-flip sequence wa' -0.5265
+T4526 None 'To determine which coin-flip sequence wa' -0.5309
+T1414 None 'To determine which coin-flip sequence wa' 0.2386
+T7475 None 'To determine which coin-flip sequence wa' -1.0852
+T4360 None 'To determine which coin-flip sequence wa' -0.477
+T5077 None 'To determine which coin-flip sequence wa' -1.0049
+T2632 None 'To determine which coin-flip sequence wa' -1.4388
+T9416 None 'To determine which coin-flip sequence wa' -0.5112
+T4331 None 'To determine which coin-flip sequence wa' -1.0309
+T6399 None 'To determine which coin-flip sequence wa' -1.2746
+T1163 None 'To determine which coin-flip sequence wa' 0.4426
+T7848 None 'The die-roll sequence is always the same' -4.1637
+T9185 None 'To determine which coin-flip sequence wa' -0.5718
+T6171 None 'To determine which coin-flip sequence wa' -1.2992
+T9354 None 'To determine which coin-flip sequence wa' 0.1708
+T6993 None 'To determine which coin-flip sequence wa' -0.8414
+T4238 None 'To determine which coin-flip sequence wa' -1.3344
+T9713 None 'To determine which coin-flip sequence wa' -1.3063
+T1994 None 'To determine which coin-flip sequence wa' -0.5773
+T1662 None 'To determine which coin-flip sequence wa' -0.2703
+T1827 None 'To determine which coin-flip sequence wa' -1.3643
+T3721 None 'To determine which coin-flip sequence wa' -1.2699
+T9008 None 'To determine which coin-flip sequence wa' -1.0607
+T7511 None 'To determine which coin-flip sequence wa' -0.7927
+T2400 None 'To determine which coin-flip sequence wa' -1.2746
+T2690 None 'To determine which coin-flip sequence wa' -0.5901
+T2873 None 'The die-roll sequence is "2 5 2 5 2 5 2 ' -4.7723
+T5048 None 'To determine which coin-flip sequence wa' -0.625
+T7476 None 'The die-roll sequence is "2 5 2 5 2 5 2 ' 0.5967
+T1644 None 'To determine which coin-flip sequence wa' -0.8904
+T2335 None 'The die-roll sequence is "3 3 3 3 3 3 3 ' 1.2142
+T4354 None 'To determine which coin-flip sequence wa' -0.5596
+T6604 None 'To determine which coin-flip sequence wa' 0.3336

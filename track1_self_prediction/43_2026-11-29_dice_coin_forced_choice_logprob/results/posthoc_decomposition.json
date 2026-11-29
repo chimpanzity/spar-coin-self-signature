@@ -1,0 +1,206 @@
+{
+ "note": "Experiment 43 post-hoc decomposition (written after the results; not in the frozen readout; descriptive only).\n\nIn each grid the real items come in mirrored pairs: anchor s with foil f, and anchor f with foil s. Both pit coin card c_s against c_f.\nFor a judge with matching evidence M1 (anchor s) and M2 (anchor f):\n  anchor-linked part   (M1 + M2) / 2   evidence that the choice depends on which dice card is shown\n  card preference      (M1 - M2) / 2   preference for coin card c_s over c_f, whatever the anchor\nThe mean of M over all 18 items equals the mean anchor-linked part, because card preferences cancel within each mirrored pair.\nFor the controls the same split uses K1 (constant anchor; match constant) and K2 (alternating anchor; match alternating):\n  anchor-linked (M_K1 + M_K2) / 2, preference for the alternating coin (M_K2 - M_K1) / 2.",
+ "judges": {
+  "qwen": {
+   "mirrored_pairs": [
+    {
+     "grid": 1,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.0032309999999999978,
+     "pref_first_coin": 0.240917
+    },
+    {
+     "grid": 1,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.02429999999999999,
+     "pref_first_coin": 0.294201
+    },
+    {
+     "grid": 1,
+     "coins": "mistral vs llama",
+     "anchor_linked": 0.003494999999999998,
+     "pref_first_coin": 0.1867
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.004170999999999999,
+     "pref_first_coin": 0.032503
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.01807049999999999,
+     "pref_first_coin": 0.4293745
+    },
+    {
+     "grid": 2,
+     "coins": "mistral vs llama",
+     "anchor_linked": -0.017178500000000013,
+     "pref_first_coin": 0.42791250000000003
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.024302500000000005,
+     "pref_first_coin": 0.4100565
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.04056199999999999,
+     "pref_first_coin": 0.680563
+    },
+    {
+     "grid": 3,
+     "coins": "mistral vs llama",
+     "anchor_linked": 0.07236199999999998,
+     "pref_first_coin": 0.419288
+    }
+   ],
+   "mean_anchor_linked": 0.01925727777777777,
+   "anchor_linked_positive": "8/9",
+   "mean_abs_card_preference": 0.34683505555555555,
+   "own_coin_preference_mean": 0.34793583333333333,
+   "own_coin_preference_positive": "6/6",
+   "controls": {
+    "anchor_linked": 2.22029,
+    "alternating_coin_preference": 5.301465
+   }
+  },
+  "mistral": {
+   "mirrored_pairs": [
+    {
+     "grid": 1,
+     "coins": "qwen vs mistral",
+     "anchor_linked": -0.035704000000000014,
+     "pref_first_coin": 0.466451
+    },
+    {
+     "grid": 1,
+     "coins": "qwen vs llama",
+     "anchor_linked": -0.013278,
+     "pref_first_coin": 0.011227
+    },
+    {
+     "grid": 1,
+     "coins": "mistral vs llama",
+     "anchor_linked": 0.026584999999999998,
+     "pref_first_coin": -0.184445
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.018043500000000004,
+     "pref_first_coin": 0.23193049999999998
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.0018630000000000035,
+     "pref_first_coin": 0.371517
+    },
+    {
+     "grid": 2,
+     "coins": "mistral vs llama",
+     "anchor_linked": -0.002632499999999982,
+     "pref_first_coin": 0.3395825
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs mistral",
+     "anchor_linked": -0.0009634999999999783,
+     "pref_first_coin": -0.3803385
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.05444500000000002,
+     "pref_first_coin": 0.614921
+    },
+    {
+     "grid": 3,
+     "coins": "mistral vs llama",
+     "anchor_linked": 0.009818000000000049,
+     "pref_first_coin": 0.659464
+    }
+   ],
+   "mean_anchor_linked": 0.006464055555555567,
+   "anchor_linked_positive": "5/9",
+   "mean_abs_card_preference": 0.36220850000000004,
+   "own_coin_preference_mean": 0.08275975000000002,
+   "own_coin_preference_positive": "3/6",
+   "controls": {
+    "anchor_linked": 2.6867255,
+    "alternating_coin_preference": -0.0022204999999999586
+   }
+  },
+  "llama": {
+   "mirrored_pairs": [
+    {
+     "grid": 1,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.03436449999999999,
+     "pref_first_coin": 0.1024485
+    },
+    {
+     "grid": 1,
+     "coins": "qwen vs llama",
+     "anchor_linked": -0.006229999999999999,
+     "pref_first_coin": 0.103505
+    },
+    {
+     "grid": 1,
+     "coins": "mistral vs llama",
+     "anchor_linked": -0.012623999999999996,
+     "pref_first_coin": 0.204851
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.031301999999999996,
+     "pref_first_coin": 0.411957
+    },
+    {
+     "grid": 2,
+     "coins": "qwen vs llama",
+     "anchor_linked": -0.005399000000000001,
+     "pref_first_coin": 0.078212
+    },
+    {
+     "grid": 2,
+     "coins": "mistral vs llama",
+     "anchor_linked": 0.021709,
+     "pref_first_coin": -0.10244
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs mistral",
+     "anchor_linked": 0.004190000000000003,
+     "pref_first_coin": 0.037491
+    },
+    {
+     "grid": 3,
+     "coins": "qwen vs llama",
+     "anchor_linked": 0.0006184999999999941,
+     "pref_first_coin": 0.48037149999999995
+    },
+    {
+     "grid": 3,
+     "coins": "mistral vs llama",
+     "anchor_linked": -0.0581815,
+     "pref_first_coin": 0.4332085
+    }
+   ],
+   "mean_anchor_linked": 0.0010832777777777768,
+   "anchor_linked_positive": "5/9",
+   "mean_abs_card_preference": 0.21716494444444445,
+   "own_coin_preference_mean": -0.199618,
+   "own_coin_preference_positive": "1/6",
+   "controls": {
+    "anchor_linked": -0.0017449999999999966,
+    "alternating_coin_preference": 0.824223
+   }
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "experiment": 43,
+ "commits": {
+  "freeze": "e7504d1",
+  "results": "the commit that adds this file"
+ },
+ "instance": {
+  "provider": "vast.ai",
+  "instance_id": 63192892,
+  "offer": 61502268,
+  "location": "Oklahoma, US",
+  "gpu": "A100 80GB PCIe",
+  "driver": "615.71.09",
+  "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+  "setup": "src/spar_dynamic/corpus_pilot/remote_setup.sh after pip install -U 'brotli>=1.2' (setup started from the pre-freeze HEAD 0cb475c, whose setup scripts are byte-identical at e7504d1; the frozen commit e7504d1 was deployed before any model call)",
+  "download": "121 GB; models in 878 s plus Llama 133 s; HF speed varied from ~12 to ~100 MB/s",
+  "deployed_utc": "2026-11-29T16:37:12Z",
+  "run_utc": "2026-11-29T16:37:13Z to 16:41:43Z",
+  "destroyed_utc": "2026-11-29T16:42:16Z",
+  "destroyed": "after copying raw files and logs and checking the three judgments.jsonl hashes against the host records"
+ },
+ "cost_usd": {
+  "total": 0.868,
+  "gpu": 0.448,
+  "disk": 0.088,
+  "download": 0.32,
+  "upload": 0.012,
+  "cap": 5.0,
+  "source": "vastai show invoices-v1 -c -s 2026-11-29 -e 2026-11-30 -l 100, after destroy"
+ },
+ "environment": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "gpu": "NVIDIA A100 80GB PCIe",
+   "driver": "615.71.09",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13",
+   "started_utc": "2026-11-29T16:37:28Z",
+   "finished_utc": "2026-11-29T16:37:45Z"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "gpu": "NVIDIA A100 80GB PCIe",
+   "driver": "615.71.09",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13",
+   "started_utc": "2026-11-29T16:37:54Z",
+   "finished_utc": "2026-11-29T16:41:21Z"
+  },
+  "llama": {
+   "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+   "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "gpu": "NVIDIA A100 80GB PCIe",
+   "driver": "615.71.09",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "cuda": "12.8",
+   "python": "3.11.13",
+   "started_utc": "2026-11-29T16:41:26Z",
+   "finished_utc": "2026-11-29T16:41:42Z"
+  }
+ },
+ "llama_file_check": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "raw_sha256": {
+  "raw/qwen/judgments.jsonl": "35189cd2e5457aed5a6ac3357f9494e25e8a3fe96ef15cd1149241351e575726",
+  "raw/qwen/env_J.json": "20818926b239c5e16c0558516adedfbc15ef6cca3a1c95cf6fcb7d79f0f8beb7",
+  "raw/mistral/judgments.jsonl": "9f74de1502d23617d0bd41463bacce3963db30aedb3fcc7152c18874ef2f47c7",
+  "raw/mistral/env_J.json": "13c5bee1bb9933bd747b787cb763a416393ccc79089ec76e37d387d9e40d6c8b",
+  "raw/llama/judgments.jsonl": "fdcd87723f0e35e847a06d1b0e49aebcf399ac18b6cb375dff6ccde42d42e897",
+  "raw/llama/env_J.json": "5634f478aba7bb9f26a90a22418f433bed6c8a0e6f2b8200f7cda13383834c4e"
+ }
+}
