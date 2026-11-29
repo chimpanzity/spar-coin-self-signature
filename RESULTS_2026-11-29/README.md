@@ -48,3 +48,17 @@ with or without the gap. Naming the checkpoint barely changes them. $1.17, separ
 | Figure and item table | [exp44/fig44_3d_ptrue.png](exp44/fig44_3d_ptrue.png), [exp44/table_3d.md](exp44/table_3d.md) |
 | Tables | `exp44/*.csv` (cell_means, contrasts, own_history, slots_3a_summary), [exp44/summary.json](exp44/summary.json), [exp44/CHECKS.md](exp44/CHECKS.md) |
 | Protocol, prompts, raw data (not copied) | [../track1_self_prediction/44_2026-11-29_revised_roll_sequence_completion/](../track1_self_prediction/44_2026-11-29_revised_roll_sequence_completion/) |
+
+**Track 1, experiment 45: cue congruence, request wording and history placement** ([exp45/](exp45/)). Follow-up to 44 on the same 64 items.
+- **Cue:** the same-checkpoint cue raises log p(true) about as much when it is false as when it is true, and barely changes correct answers.
+- **Wording:** with the history in the user turn, "write" vs "predict" is weak and mixed.
+- **Placement:** under one shared next-roll instruction, putting the prefix in the unfinished assistant answer gives the true next roll in 20/32 intact cells, against 8/32 in the user turn, with no help across a gap.
+
+All 120 archived counterparts replay bit for bit. The rental was shared with Experiment 46.
+
+| What | Where |
+|---|---|
+| Report | [exp45/REPORT.md](exp45/REPORT.md) |
+| Figure and per-item tables | [exp45/fig45_blocks.png](exp45/fig45_blocks.png), [exp45/item_tables.md](exp45/item_tables.md) |
+| Tables | `exp45/*.csv` (cell_means, contrasts, A_interaction, A_canonical_diagnostic, C_placement_by_blank, C_ref_k7), [exp45/summary.json](exp45/summary.json), [exp45/CHECKS.md](exp45/CHECKS.md) |
+| Protocol, prompts, raw data (not copied) | [../track1_self_prediction/45_2026-11-29_cue_congruence_and_placement/](../track1_self_prediction/45_2026-11-29_cue_congruence_and_placement/) |
