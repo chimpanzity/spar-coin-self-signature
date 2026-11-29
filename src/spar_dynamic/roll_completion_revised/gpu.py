@@ -252,8 +252,8 @@ def run(eng, root):
     save()
     if not env["boundary_audit"]["ok"] or not env["gen_after_equals_generate"]:
         stop("boundary audit or generation arithmetic failed")
-    order = [("C0", lambda c: c["block"] == "C0"), ("slice7", lambda c: c["slice7"] is not None),
-             ("3D", lambda c: c["block"] == "3D" and c["slice7"] is None), ("3A", lambda c: c["block"] == "3A"),
+    order = [("C0", lambda c: c["block"] == "C0"), ("slice7", lambda c: c.get("slice7") is not None),
+             ("3D", lambda c: c["block"] == "3D" and c.get("slice7") is None), ("3A", lambda c: c["block"] == "3A"),
              ("BR", lambda c: c["block"] == "BR"), ("LEG", lambda c: c["block"] == "LEG")]
     for name, sel in order:
         t0 = time.time()

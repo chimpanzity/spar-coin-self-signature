@@ -182,3 +182,20 @@ def tiny_run(root: Path):
 
 def test_tiny_end_to_end(tmp_path):
     tiny_run(tmp_path)
+
+
+def test_driver_runs_every_phase_when_gates_pass(tmp_path, monkeypatch):
+    """The whole driver on the tiny engine with the archive-dependent gates forced to pass (added after the v1.0 host crash)."""
+    e = Tiny44("mistral")
+    monkeypatch.setattr(G, "env_record", lambda eng, extra: dict(vocab_scan=dict(variant_face_tokens=[])))
+    monkeypatch.setattr(G, "archival", lambda eng: [dict(condition="G", content=D.seq(D.EXPECTED_G0[eng.key]), generated_ids=[],
+                                                         steps=[dict(token_id=eng.face_ids[f], face_logprobs={}) for f in D.EXPECTED_G0[eng.key]])])
+    monkeypatch.setattr(R, "g0_check", lambda eng, arch: dict(ok=True, g0=D.seq(D.EXPECTED_G0[eng.key])))
+    monkeypatch.setattr(R, "c0_check", lambda eng, recs, g0: dict(ok=True, rows=[], n_exp31_bit_identical=0, n_g0_bit_identical=0))
+    monkeypatch.setattr(R, "legacy_compare", lambda eng, recs: dict(all_equal=True, rows=[]))
+    R.run(e, tmp_path)
+    raw = tmp_path / "raw" / "mistral"
+    n = {p.name: len(p.read_text().splitlines()) for p in raw.glob("cells_*.jsonl")}
+    assert n == {"cells_C0.jsonl": 16, "cells_slice7.jsonl": 10, "cells_3D.jsonl": 70, "cells_3A.jsonl": 48, "cells_BR.jsonl": 8, "cells_LEG.jsonl": 26}
+    env = json.loads((raw / "env.json").read_text())
+    assert "finished_utc" in env and env["slice7_check"]["n"] == 10
