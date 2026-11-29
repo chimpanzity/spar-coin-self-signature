@@ -1,0 +1,63 @@
+{
+ "note": "Experiment 46 post-hoc diagnostic (written after the results; not part of the frozen gate; descriptive only).\n\nGate 2 was inconclusive because no gate source-pair block had all four cards free of component traces seen in train/dev. This asks a\nnarrower, per-modality question: on the gate cards that individually share no trace with train/dev, how often does the frozen matcher's\nsource classifier pick the right source? Also: how many gate traces appear verbatim in the same source's train/dev cards, and in another\nsource's.",
+ "modalities": {
+  "dice": {
+   "gate_cards": 90,
+   "accuracy_all": 1.0,
+   "clean_cards": 10,
+   "clean_by_source": {
+    "qwen": 0,
+    "mistral": 0,
+    "llama": 10
+   },
+   "clean_correct": 10,
+   "clean_accuracy": 1.0,
+   "gate_traces": 360,
+   "traces_seen_same_source": 188,
+   "traces_seen_other_source_only": 2,
+   "by_source": {
+    "qwen": {
+     "traces": 120,
+     "seen_same_source": 90
+    },
+    "mistral": {
+     "traces": 120,
+     "seen_same_source": 71
+    },
+    "llama": {
+     "traces": 120,
+     "seen_same_source": 27
+    }
+   }
+  },
+  "coin": {
+   "gate_cards": 90,
+   "accuracy_all": 0.9666666666666667,
+   "clean_cards": 28,
+   "clean_by_source": {
+    "qwen": 0,
+    "mistral": 2,
+    "llama": 26
+   },
+   "clean_correct": 27,
+   "clean_accuracy": 0.9642857142857143,
+   "gate_traces": 360,
+   "traces_seen_same_source": 168,
+   "traces_seen_other_source_only": 4,
+   "by_source": {
+    "qwen": {
+     "traces": 120,
+     "seen_same_source": 113
+    },
+    "mistral": {
+     "traces": 120,
+     "seen_same_source": 53
+    },
+    "llama": {
+     "traces": 120,
+     "seen_same_source": 2
+    }
+   }
+  }
+ }
+}

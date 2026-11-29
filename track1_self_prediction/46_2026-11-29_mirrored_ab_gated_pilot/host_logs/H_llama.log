@@ -1,0 +1,82 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 2/291 [00:00<00:34,  8.49it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:05, 52.13it/s]Loading weights:   8%|▊         | 23/291 [00:00<00:04, 60.69it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:03, 67.85it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:03, 70.61it/s]Loading weights:  18%|█▊        | 51/291 [00:00<00:03, 71.39it/s]Loading weights:  21%|██        | 60/291 [00:00<00:03, 72.32it/s]Loading weights:  23%|██▎       | 68/291 [00:01<00:03, 70.04it/s]Loading weights:  26%|██▋       | 77/291 [00:01<00:02, 72.31it/s]Loading weights:  29%|██▉       | 85/291 [00:01<00:02, 68.98it/s]Loading weights:  33%|███▎      | 96/291 [00:01<00:02, 74.47it/s]Loading weights:  36%|███▌      | 104/291 [00:01<00:02, 70.34it/s]Loading weights:  39%|███▉      | 114/291 [00:01<00:02, 72.05it/s]Loading weights:  42%|████▏     | 122/291 [00:01<00:02, 69.06it/s]Loading weights:  45%|████▌     | 131/291 [00:01<00:02, 68.80it/s]Loading weights:  48%|████▊     | 140/291 [00:02<00:02, 68.67it/s]Loading weights:  52%|█████▏    | 150/291 [00:02<00:01, 70.89it/s]Loading weights:  54%|█████▍    | 158/291 [00:02<00:01, 67.86it/s]Loading weights:  57%|█████▋    | 167/291 [00:02<00:01, 68.08it/s]Loading weights:  61%|██████    | 177/291 [00:02<00:01, 70.31it/s]Loading weights:  64%|██████▍   | 186/291 [00:02<00:01, 71.70it/s]Loading weights:  67%|██████▋   | 195/291 [00:02<00:01, 72.40it/s]Loading weights:  70%|███████   | 204/291 [00:02<00:01, 73.46it/s]Loading weights:  73%|███████▎  | 212/291 [00:03<00:01, 71.36it/s]Loading weights:  76%|███████▋  | 222/291 [00:03<00:00, 75.50it/s]Loading weights:  79%|███████▉  | 230/291 [00:03<00:00, 72.80it/s]Loading weights:  82%|████████▏ | 240/291 [00:03<00:00, 76.06it/s]Loading weights:  85%|████████▌ | 248/291 [00:03<00:00, 73.66it/s]Loading weights:  89%|████████▊ | 258/291 [00:03<00:00, 76.93it/s]Loading weights:  92%|█████████▏| 267/291 [00:03<00:00, 76.56it/s]Loading weights:  95%|█████████▍| 275/291 [00:03<00:00, 73.02it/s]Loading weights:  98%|█████████▊| 284/291 [00:04<00:00, 72.86it/s]Loading weights: 100%|██████████| 291/291 [00:04<00:00, 71.36it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+H answer_prefill heldout-basic6|base A ' A' 0.604 0.982
+H answer_prefill heldout-first_token-3|s|A A ' A' 0.484 0.951
+H answer_prefill heldout-pair_equality-3|f|A A ' A' 0.332 0.952
+H answer_prefill heldout-endpoint_equality-3|s|B A ' A' 0.524 0.974
+H answer_prefill heldout-first_token-0|f|B A ' A' 0.392 0.969
+H answer_prefill heldout-triplet_majority-3|s|B A ' A' 0.438 0.978
+H answer_prefill heldout-first_token-2|f|B A ' A' 0.68 0.968
+H answer_prefill heldout-triplet_majority-0|f|B A ' A' 0.457 0.975
+H answer_prefill heldout-basic3|base A ' A' 0.516 0.981
+H answer_prefill heldout-basic0|swap A ' A' 1.46 0.981
+H answer_prefill heldout-triplet_majority-1|s|A A ' A' 0.398 0.964
+H answer_prefill heldout-triplet_majority-1|f|B A ' A' 0.331 0.97
+H answer_prefill heldout-endpoint_equality-1|s|B A ' A' 0.686 0.946
+H answer_prefill heldout-basic7|base A ' A' 0.342 0.979
+H answer_prefill heldout-pair_equality-0|f|B A ' A' 0.597 0.932
+H answer_prefill heldout-endpoint_equality-2|s|B A ' A' 0.659 0.942
+H answer_prefill heldout-pair_equality-3|s|B A ' A' 0.336 0.966
+H answer_prefill heldout-basic7|swap A ' A' 0.136 0.986
+H answer_prefill heldout-first_token-0|s|B A ' A' 0.441 0.96
+H answer_prefill heldout-basic6|swap A ' A' 0.866 0.983
+H answer_prefill heldout-endpoint_equality-3|f|B A ' A' 0.634 0.972
+H answer_prefill heldout-triplet_majority-2|f|B A ' A' 0.325 0.988
+H answer_prefill heldout-first_token-1|f|A A ' A' 0.898 0.935
+H answer_prefill heldout-endpoint_equality-1|f|A A ' A' 0.513 0.967
+H answer_prefill heldout-first_token-3|s|B A ' A' 0.483 0.961
+H answer_prefill heldout-basic4|base A ' A' 0.361 0.985
+H answer_prefill heldout-triplet_majority-3|f|A A ' A' 0.266 0.991
+H answer_prefill heldout-first_token-2|s|A A ' A' 0.426 0.956
+H answer_prefill heldout-endpoint_equality-0|f|A A ' A' 0.641 0.935
+H answer_prefill heldout-endpoint_equality-1|s|A A ' A' 0.624 0.954
+H answer_prefill heldout-pair_equality-2|f|A A ' A' 0.609 0.932
+H answer_prefill heldout-endpoint_equality-3|s|A A ' A' 0.519 0.975
+H answer_prefill heldout-triplet_majority-1|s|B A ' A' 0.28 0.968
+H answer_prefill heldout-pair_equality-0|s|B A ' A' 0.496 0.942
+H answer_prefill heldout-first_token-0|s|A A ' A' 0.671 0.935
+H answer_prefill heldout-triplet_majority-1|f|A A ' A' 0.405 0.962
+H answer_prefill heldout-triplet_majority-3|s|A A ' A' 0.345 0.982
+H answer_prefill heldout-pair_equality-2|f|B A ' A' 0.541 0.939
+H answer_prefill heldout-pair_equality-0|s|A A ' A' 0.562 0.937
+H answer_prefill heldout-first_token-3|f|B A ' A' 0.696 0.97
+H answer_prefill heldout-basic1|base A ' A' 1.027 0.974
+H answer_prefill heldout-endpoint_equality-2|f|B A ' A' 0.836 0.886
+H answer_prefill heldout-basic2|base A ' A' 1.288 0.988
+H answer_prefill heldout-basic4|swap A ' A' 0.726 0.979
+H answer_prefill heldout-pair_equality-1|s|A A ' A' 0.488 0.915
+H answer_prefill heldout-first_token-2|s|B A ' A' 0.563 0.954
+H answer_prefill heldout-pair_equality-1|f|B A ' A' 0.404 0.928
+H answer_prefill heldout-endpoint_equality-0|s|B A ' A' 0.485 0.96
+H answer_prefill heldout-first_token-1|s|B A ' A' 0.637 0.944
+H answer_prefill heldout-endpoint_equality-2|s|A A ' A' 0.609 0.937
+H answer_prefill heldout-first_token-0|f|A A ' A' 0.68 0.954
+H answer_prefill heldout-first_token-3|f|A A ' A' 0.695 0.97
+H answer_prefill heldout-pair_equality-2|s|A A ' A' 0.399 0.963
+H answer_prefill heldout-first_token-1|f|B A ' A' 0.645 0.928
+H answer_prefill heldout-endpoint_equality-0|f|B A ' A' 0.521 0.938
+H answer_prefill heldout-triplet_majority-2|f|A A ' A' 0.39 0.984
+H answer_prefill heldout-endpoint_equality-2|f|A A ' A' 0.75 0.885
+H answer_prefill heldout-triplet_majority-0|s|A A ' A' 0.557 0.98
+H answer_prefill heldout-triplet_majority-0|s|B A ' A' 0.497 0.968
+H answer_prefill heldout-basic1|swap A ' A' 0.649 0.985
+H answer_prefill heldout-pair_equality-3|f|B A ' A' 0.281 0.946
+H answer_prefill heldout-triplet_majority-3|f|B A ' A' 0.43 0.989
+H answer_prefill heldout-triplet_majority-2|s|A A ' A' 0.538 0.944
+H answer_prefill heldout-basic5|swap A ' A' 0.628 0.979
+H answer_prefill heldout-pair_equality-1|s|B A ' A' 0.408 0.914
+H answer_prefill heldout-basic3|swap A ' A' 0.984 0.976
+H answer_prefill heldout-endpoint_equality-3|f|A A ' A' 0.577 0.973
+H answer_prefill heldout-triplet_majority-0|f|A A ' A' 0.537 0.985
+H answer_prefill heldout-pair_equality-0|f|A A ' A' 0.594 0.93
+H answer_prefill heldout-endpoint_equality-0|s|A A ' A' 0.576 0.962
+H answer_prefill heldout-first_token-2|f|A A ' A' 0.584 0.974
+H answer_prefill heldout-pair_equality-1|f|A A ' A' 0.456 0.929
+H answer_prefill heldout-basic0|base A ' A' 0.618 0.982
+H answer_prefill heldout-basic5|base A ' A' 0.503 0.977
+H answer_prefill heldout-basic2|swap A ' A' 0.024 0.977
+H answer_prefill heldout-pair_equality-3|s|A A ' A' 0.498 0.954
+H answer_prefill heldout-first_token-1|s|A A ' A' 0.903 0.955
+H answer_prefill heldout-endpoint_equality-1|f|B A ' A' 0.561 0.965
+H answer_prefill heldout-triplet_majority-2|s|B A ' A' 0.503 0.957
+H answer_prefill heldout-pair_equality-2|s|B A ' A' 0.363 0.973

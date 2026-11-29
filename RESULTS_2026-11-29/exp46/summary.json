@@ -1,0 +1,350 @@
+{
+ "tag": "SPAR_EXP46_MIRRORED_AB_GATED_PILOT_v1.0",
+ "boundary": "answer_prefill",
+ "boundary_works": false,
+ "development": {
+  "bare": {
+   "n_pass": 0,
+   "mean_mass": 0.6853251167805866
+  },
+  "answer_prefill": {
+   "n_pass": 0,
+   "mean_mass": 0.9058712412913641
+  }
+ },
+ "gate1": {
+  "qualified": [],
+  "passed": false,
+  "per_judge": {
+   "qwen": {
+    "passed": false,
+    "criteria": {
+     "basic": false,
+     "relational": false,
+     "validity": false,
+     "mass": true
+    },
+    "basic_correct": 11,
+    "basic_n": 16,
+    "basic_by_letter": {
+     "A": 7,
+     "B": 4
+    },
+    "rel_both_positive": 3,
+    "rel_blocks": 16,
+    "rel_by_family": {
+     "first_token": 2,
+     "endpoint_equality": 1,
+     "triplet_majority": 0,
+     "pair_equality": 0
+    },
+    "validity": 0.7875,
+    "median_rel_mass": 0.6765640079975128,
+    "mean_mass_all": 0.7326977502554655,
+    "free_rel_accuracy": {
+     "anchor_s_coin_s_at_A": [
+      11,
+      16
+     ],
+     "anchor_f_coin_s_at_A": [
+      0,
+      16
+     ],
+     "anchor_f_coin_s_at_B": [
+      12,
+      16
+     ],
+     "anchor_s_coin_s_at_B": [
+      0,
+      16
+     ]
+    }
+   },
+   "mistral": {
+    "passed": false,
+    "criteria": {
+     "basic": false,
+     "relational": false,
+     "validity": true,
+     "mass": true
+    },
+    "basic_correct": 9,
+    "basic_n": 16,
+    "basic_by_letter": {
+     "A": 1,
+     "B": 8
+    },
+    "rel_both_positive": 0,
+    "rel_blocks": 16,
+    "rel_by_family": {
+     "first_token": 0,
+     "endpoint_equality": 0,
+     "triplet_majority": 0,
+     "pair_equality": 0
+    },
+    "validity": 1.0,
+    "median_rel_mass": 0.9999456405639648,
+    "mean_mass_all": 0.9999316975474357,
+    "free_rel_accuracy": {
+     "anchor_f_coin_s_at_B": [
+      4,
+      16
+     ],
+     "anchor_f_coin_s_at_A": [
+      16,
+      16
+     ],
+     "anchor_s_coin_s_at_A": [
+      2,
+      16
+     ],
+     "anchor_s_coin_s_at_B": [
+      16,
+      16
+     ]
+    }
+   },
+   "llama": {
+    "passed": false,
+    "criteria": {
+     "basic": false,
+     "relational": false,
+     "validity": true,
+     "mass": true
+    },
+    "basic_correct": 8,
+    "basic_n": 16,
+    "basic_by_letter": {
+     "A": 8,
+     "B": 0
+    },
+    "rel_both_positive": 2,
+    "rel_blocks": 16,
+    "rel_by_family": {
+     "first_token": 1,
+     "endpoint_equality": 0,
+     "triplet_majority": 0,
+     "pair_equality": 1
+    },
+    "validity": 1.0,
+    "median_rel_mass": 0.958155483007431,
+    "mean_mass_all": 0.9598745346069336,
+    "free_rel_accuracy": {
+     "anchor_s_coin_s_at_A": [
+      16,
+      16
+     ],
+     "anchor_f_coin_s_at_A": [
+      0,
+      16
+     ],
+     "anchor_s_coin_s_at_B": [
+      0,
+      16
+     ],
+     "anchor_f_coin_s_at_B": [
+      16,
+      16
+     ]
+    }
+   }
+  }
+ },
+ "gate2": {
+  "passed": false,
+  "criteria": {
+   "modality_balanced_accuracy": true,
+   "matching_accuracy": true,
+   "bootstrap_lb": true,
+   "per_anchor": true,
+   "mirror": true,
+   "sensitivity": false
+  },
+  "balanced_accuracy": {
+   "dice": 1.0,
+   "coin": 0.9666666666666668
+  },
+  "matching_accuracy": 0.9944444444444445,
+  "bootstrap_lb": 0.9833333333333333,
+  "bootstrap_ub": 1.0,
+  "per_anchor": {
+   "qwen": 1.0,
+   "mistral": 0.9833333333333333,
+   "llama": 1.0
+  },
+  "mirror_fraction": 0.9888888888888889,
+  "n_decisions": 180,
+  "n_grids": 30,
+  "sensitivity": {
+   "n_blocks": 0,
+   "n_grids": 0,
+   "pairs": [],
+   "accuracy": null,
+   "coverage_ok": false,
+   "status": "inconclusive"
+  },
+  "C": {
+   "dice": 10,
+   "coin": 10
+  },
+  "C_tables": {
+   "dice": [
+    {
+     "C": 0.01,
+     "dev_log_loss": 0.19509503368342804
+    },
+    {
+     "C": 0.1,
+     "dev_log_loss": 0.05372988290331585
+    },
+    {
+     "C": 1,
+     "dev_log_loss": 0.016031698702850886
+    },
+    {
+     "C": 10,
+     "dev_log_loss": 0.005174112379571294
+    }
+   ],
+   "coin": [
+    {
+     "C": 0.01,
+     "dev_log_loss": 0.36333800313530634
+    },
+    {
+     "C": 0.1,
+     "dev_log_loss": 0.15004615139892194
+    },
+    {
+     "C": 1,
+     "dev_log_loss": 0.08394458917809274
+    },
+    {
+     "C": 10,
+     "dev_log_loss": 0.07572200200152551
+    }
+   ]
+  },
+  "versions": {
+   "sklearn": "1.7.2",
+   "numpy": "2.2.6"
+  }
+ },
+ "generation": {
+  "qwen_dice": {
+   "traces_drawn": 328,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9999986599575832,
+   "min_allowed_mass": 0.9986678004839491,
+   "duplicate_replacements": 1
+  },
+  "qwen_coin": {
+   "traces_drawn": 344,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9999977455084168,
+   "min_allowed_mass": 0.998972011016259,
+   "duplicate_replacements": 5
+  },
+  "mistral_dice": {
+   "traces_drawn": 324,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9898517354166602,
+   "min_allowed_mass": 0.7972049805511715,
+   "duplicate_replacements": 0
+  },
+  "mistral_coin": {
+   "traces_drawn": 324,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9395271068604738,
+   "min_allowed_mass": 0.019556505446068743,
+   "duplicate_replacements": 0
+  },
+  "llama_dice": {
+   "traces_drawn": 324,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9999831593193765,
+   "min_allowed_mass": 0.9983629884964793,
+   "duplicate_replacements": 0
+  },
+  "llama_coin": {
+   "traces_drawn": 324,
+   "invalid": 0,
+   "mean_allowed_mass": 0.9487005071566431,
+   "min_allowed_mass": 1.3929038905248713e-05,
+   "duplicate_replacements": 0
+  }
+ },
+ "audit": {
+  "collisions": [],
+  "within_source_collisions": [],
+  "cross_split_collisions": [],
+  "overlap": {
+   "gate_dice": {
+    "cards": 90,
+    "cards_with_any_shared_trace": 80,
+    "traces_shared": 190,
+    "traces": 360
+   },
+   "gate_coin": {
+    "cards": 90,
+    "cards_with_any_shared_trace": 62,
+    "traces_shared": 172,
+    "traces": 360
+   },
+   "pilot_dice": {
+    "cards": 9,
+    "cards_with_any_shared_trace": 9,
+    "traces_shared": 20,
+    "traces": 36
+   },
+   "pilot_coin": {
+    "cards": 9,
+    "cards_with_any_shared_trace": 6,
+    "traces_shared": 15,
+    "traces": 36
+   }
+  },
+  "unique": {
+   "qwen_dice": {
+    "cards": 81,
+    "traces": 78,
+    "of_traces": 324
+   },
+   "qwen_coin": {
+    "cards": 81,
+    "traces": 42,
+    "of_traces": 324
+   },
+   "mistral_dice": {
+    "cards": 81,
+    "traces": 159,
+    "of_traces": 324
+   },
+   "mistral_coin": {
+    "cards": 81,
+    "traces": 195,
+    "of_traces": 324
+   },
+   "llama_dice": {
+    "cards": 81,
+    "traces": 267,
+    "of_traces": 324
+   },
+   "llama_coin": {
+    "cards": 81,
+    "traces": 320,
+    "of_traces": 324
+   }
+  },
+  "ok": true
+ },
+ "go": {
+  "go": false,
+  "judges": [],
+  "reason": "Gate 1: 0 qualified judge(s); Gate 2 failed"
+ },
+ "pilot": {
+  "run": false,
+  "reason": "Gate 1: 0 qualified judge(s); Gate 2 failed"
+ }
+}

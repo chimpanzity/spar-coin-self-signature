@@ -1,0 +1,80 @@
+{
+ "passed": false,
+ "criteria": {
+  "modality_balanced_accuracy": true,
+  "matching_accuracy": true,
+  "bootstrap_lb": true,
+  "per_anchor": true,
+  "mirror": true,
+  "sensitivity": false
+ },
+ "balanced_accuracy": {
+  "dice": 1.0,
+  "coin": 0.9666666666666668
+ },
+ "matching_accuracy": 0.9944444444444445,
+ "bootstrap_lb": 0.9833333333333333,
+ "bootstrap_ub": 1.0,
+ "per_anchor": {
+  "qwen": 1.0,
+  "mistral": 0.9833333333333333,
+  "llama": 1.0
+ },
+ "mirror_fraction": 0.9888888888888889,
+ "n_decisions": 180,
+ "n_grids": 30,
+ "sensitivity": {
+  "n_blocks": 0,
+  "n_grids": 0,
+  "pairs": [],
+  "accuracy": null,
+  "coverage_ok": false,
+  "status": "inconclusive"
+ },
+ "C": {
+  "dice": 10,
+  "coin": 10
+ },
+ "C_tables": {
+  "dice": [
+   {
+    "C": 0.01,
+    "dev_log_loss": 0.19509503368342804
+   },
+   {
+    "C": 0.1,
+    "dev_log_loss": 0.05372988290331585
+   },
+   {
+    "C": 1,
+    "dev_log_loss": 0.016031698702850886
+   },
+   {
+    "C": 10,
+    "dev_log_loss": 0.005174112379571294
+   }
+  ],
+  "coin": [
+   {
+    "C": 0.01,
+    "dev_log_loss": 0.36333800313530634
+   },
+   {
+    "C": 0.1,
+    "dev_log_loss": 0.15004615139892194
+   },
+   {
+    "C": 1,
+    "dev_log_loss": 0.08394458917809274
+   },
+   {
+    "C": 10,
+    "dev_log_loss": 0.07572200200152551
+   }
+  ]
+ },
+ "versions": {
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6"
+ }
+}

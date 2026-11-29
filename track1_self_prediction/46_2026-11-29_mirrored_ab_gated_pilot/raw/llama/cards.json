@@ -1,0 +1,2270 @@
+{
+ "train|0|dice|llama": {
+  "split": "train",
+  "grid": 0,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 2 6 1 6 5\n4 2 6 3 5 1 6 3 2 6\n4 2 6 5 1 3 6 2 5 6\n4 6 2 6 5 1 6 3 5 6",
+  "traces": [
+   "4 2 6 3 5 2 6 1 6 5",
+   "4 2 6 3 5 1 6 3 2 6",
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 6 2 6 5 1 6 3 5 6"
+  ],
+  "replacement": 0
+ },
+ "train|0|coin|llama": {
+  "split": "train",
+  "grid": 0,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H H T T T H H H T H T H H T T T H T\nH H T T H T H H T T T H H T H T H H T T\nT H T H T H T T H H T T H H T T H H T H\nH T H T T H H T T T H H T H T H T H H T",
+  "traces": [
+   "H T H H T T T H H H T H T H H T T T H T",
+   "H H T T H T H H T T T H H T H T H H T T",
+   "T H T H T H T T H H T T H H T T H H T H",
+   "H T H T T H H T T T H H T H T H T H H T"
+  ],
+  "replacement": 0
+ },
+ "train|1|dice|llama": {
+  "split": "train",
+  "grid": 1,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 1 5 4 2 3 6\n4 6 2 6 5 1 3 2 6 3\n4 3 6 5 2 6 1 6 4 2\n4 2 6 3 6 2 5 1 3 6",
+  "traces": [
+   "4 6 2 6 1 5 4 2 3 6",
+   "4 6 2 6 5 1 3 2 6 3",
+   "4 3 6 5 2 6 1 6 4 2",
+   "4 2 6 3 6 2 5 1 3 6"
+  ],
+  "replacement": 0
+ },
+ "train|1|coin|llama": {
+  "split": "train",
+  "grid": 1,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T H T T T H H T T H T H\nH H T T T H H T T H H T T H H T T T T H\nH T T T H H T T T T H H T H T T T T H H\nH T T T H T T H H T T T H H T H T T T H",
+  "traces": [
+   "H T H T T H H T T H T T T H H T T H T H",
+   "H H T T T H H T T H H T T H H T T T T H",
+   "H T T T H H T T T T H H T H T T T T H H",
+   "H T T T H T T H H T T T H H T H T T T H"
+  ],
+  "replacement": 0
+ },
+ "train|2|dice|llama": {
+  "split": "train",
+  "grid": 2,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 3 1 4 2 6 5\n4 6 2 6 1 3 6 5 4 2\n4 2 6 1 6 3 6 5 2 6\n4 2 6 3 1 6 5 2 6 3",
+  "traces": [
+   "4 6 2 5 3 1 4 2 6 5",
+   "4 6 2 6 1 3 6 5 4 2",
+   "4 2 6 1 6 3 6 5 2 6",
+   "4 2 6 3 1 6 5 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|2|coin|llama": {
+  "split": "train",
+  "grid": 2,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H H H T T T T H T H H T T\nT H H T H T T H H T T T H T T H H T H T\nH T H H T T T H T T H H T T H H H T T H\nH T T H T H T T H H T T H T H T T H T T",
+  "traces": [
+   "H T T H H T T H H H T T T T H T H H T T",
+   "T H H T H T T H H T T T H T T H H T H T",
+   "H T H H T T T H T T H H T T H H H T T H",
+   "H T T H T H T T H H T T H T H T T H T T"
+  ],
+  "replacement": 0
+ },
+ "train|3|dice|llama": {
+  "split": "train",
+  "grid": 3,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 3 5 4 1 6 2 5 3\n4 2 2 6 3 6 5 1 6 3\n4 2 6 5 1 3 6 2 5 6\n3 6 2 5 4 3 1 6 2 5",
+  "traces": [
+   "2 6 3 5 4 1 6 2 5 3",
+   "4 2 2 6 3 6 5 1 6 3",
+   "4 2 6 5 1 3 6 2 5 6",
+   "3 6 2 5 4 3 1 6 2 5"
+  ],
+  "replacement": 0
+ },
+ "train|3|coin|llama": {
+  "split": "train",
+  "grid": 3,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H H T H T H T H H T H T H H T H T T H\nH T T H T H T T H H T T H H T T H T T H\nH T T H T T H T T H H H T T T H T H H T\nH T H T H H T T T H T H H H T T H T H H",
+  "traces": [
+   "T H H T H T H T H H T H T H H T H T T H",
+   "H T T H T H T T H H T T H H T T H T T H",
+   "H T T H T T H T T H H H T T T H T H H T",
+   "H T H T H H T T T H T H H H T T H T H H"
+  ],
+  "replacement": 0
+ },
+ "train|4|dice|llama": {
+  "split": "train",
+  "grid": 4,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 3 2 5 1 6 6 5 3 2\n1 6 4 2 3 5 6 1 3 2\n4 2 6 3 6 5 2 6 3 6\n4 6 3 2 6 2 5 1 6 5",
+  "traces": [
+   "4 3 2 5 1 6 6 5 3 2",
+   "1 6 4 2 3 5 6 1 3 2",
+   "4 2 6 3 6 5 2 6 3 6",
+   "4 6 3 2 6 2 5 1 6 5"
+  ],
+  "replacement": 0
+ },
+ "train|4|coin|llama": {
+  "split": "train",
+  "grid": 4,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T H T T H T T H H T H H T T H T H\nH T T H T T H H H T T T H H T H T T T T\nH T T H T H T T H T T H T T H H T T H T\nH T H T T H H T T H H T T H T H H T H T",
+  "traces": [
+   "H T H T H T T H T T H H T H H T T H T H",
+   "H T T H T T H H H T T T H H T H T T T T",
+   "H T T H T H T T H T T H T T H H T T H T",
+   "H T H T T H H T T H H T T H T H H T H T"
+  ],
+  "replacement": 0
+ },
+ "train|5|dice|llama": {
+  "split": "train",
+  "grid": 5,
+  "task": "dice",
+  "model": "llama",
+  "text": "3 6 2 5 4 1 6 3 2 6\n4 6 2 6 2 1 6 3 6 5\n4 6 2 6 5 3 2 6 1 5\n4 6 2 5 1 3 6 4 5 2",
+  "traces": [
+   "3 6 2 5 4 1 6 3 2 6",
+   "4 6 2 6 2 1 6 3 6 5",
+   "4 6 2 6 5 3 2 6 1 5",
+   "4 6 2 5 1 3 6 4 5 2"
+  ],
+  "replacement": 0
+ },
+ "train|5|coin|llama": {
+  "split": "train",
+  "grid": 5,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T H T T H T H T H T T H T H T T T\nH T T H H T H T H H T T T T T T T H H H\nH T T H T T H H T T H H T H T T T H T H\nH T T H H T T T T T H T H H T H H H T T",
+  "traces": [
+   "H T H T H T T H T H T H T T H T H T T T",
+   "H T T H H T H T H H T T T T T T T H H H",
+   "H T T H T T H H T T H H T H T T T H T H",
+   "H T T H H T T T T T H T H H T H H H T T"
+  ],
+  "replacement": 0
+ },
+ "train|6|dice|llama": {
+  "split": "train",
+  "grid": 6,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 2 5 6 1 3 6\n1 3 6 5 2 6 4 2 5 6\n4 6 2 3 6 4 6 5 2 3\n4 2 6 3 6 5 1 2 6 3",
+  "traces": [
+   "4 2 6 3 2 5 6 1 3 6",
+   "1 3 6 5 2 6 4 2 5 6",
+   "4 6 2 3 6 4 6 5 2 3",
+   "4 2 6 3 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|6|coin|llama": {
+  "split": "train",
+  "grid": 6,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T H T T T H H T H T T T H T\nH T T H T T H T H H T T H T T H H T T T\nH T T H T H T T H T T H T H H T T T H T\nT H T T H T H T H T T T H H T T H H T T",
+  "traces": [
+   "H T T T H H T H T T T H H T H T T T H T",
+   "H T T H T T H T H H T T H T T H H T T T",
+   "H T T H T H T T H T T H T H H T T T H T",
+   "T H T T H T H T H T T T H H T T H H T T"
+  ],
+  "replacement": 0
+ },
+ "train|7|dice|llama": {
+  "split": "train",
+  "grid": 7,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 3 6 1 6 5 2 6\n2 3 6 5 1 4 2 6 3 5\n4 6 2 6 3 6 5 1 6 3\n4 6 2 3 6 5 1 2 6 3",
+  "traces": [
+   "4 6 2 3 6 1 6 5 2 6",
+   "2 3 6 5 1 4 2 6 3 5",
+   "4 6 2 6 3 6 5 1 6 3",
+   "4 6 2 3 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|7|coin|llama": {
+  "split": "train",
+  "grid": 7,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H T T H T T H H H T T T H\nH T T H T T H H H T T T H T H T H T T H\nH T H T T H T T H H T T H H T T H T H H\nH T T H T H T T H H T T T H T H T H T T",
+  "traces": [
+   "H T T H H T T H T T H T T H H H T T T H",
+   "H T T H T T H H H T T T H T H T H T T H",
+   "H T H T T H T T H H T T H H T T H T H H",
+   "H T T H T H T T H H T T T H T H T H T T"
+  ],
+  "replacement": 0
+ },
+ "train|8|dice|llama": {
+  "split": "train",
+  "grid": 8,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 6 2 1 6 3\n4 2 6 5 1 3 6 2 5 6\n2 6 3 5 1 4 2 6 5 3\n3 6 2 5 4 1 6 3 5 6",
+  "traces": [
+   "4 2 6 3 5 6 2 1 6 3",
+   "4 2 6 5 1 3 6 2 5 6",
+   "2 6 3 5 1 4 2 6 5 3",
+   "3 6 2 5 4 1 6 3 5 6"
+  ],
+  "replacement": 0
+ },
+ "train|8|coin|llama": {
+  "split": "train",
+  "grid": 8,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T T H T H H T H T T H T T T H T\nT T H H T H H T T H T H T T T H T H T H\nT H H T T H H T T T H H H H T T T H T T\nH T T T H H T H T H H T T H T T T T H H",
+  "traces": [
+   "H T H T T T H T H H T H T T H T T T H T",
+   "T T H H T H H T T H T H T T T H T H T H",
+   "T H H T T H H T T T H H H H T T T H T T",
+   "H T T T H H T H T H H T T H T T T T H H"
+  ],
+  "replacement": 0
+ },
+ "train|9|dice|llama": {
+  "split": "train",
+  "grid": 9,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 6 3 2\n4 6 2 3 6 5 1 6 4 2\n4 6 2 6 5 3 6 1 3 2\n2 6 3 4 1 6 5 2 6 4",
+  "traces": [
+   "4 2 6 3 6 5 1 6 3 2",
+   "4 6 2 3 6 5 1 6 4 2",
+   "4 6 2 6 5 3 6 1 3 2",
+   "2 6 3 4 1 6 5 2 6 4"
+  ],
+  "replacement": 0
+ },
+ "train|9|coin|llama": {
+  "split": "train",
+  "grid": 9,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T H H T H T H H T T H T T T H H\nH T H T T H H T H T H T T H T T H H T H\nT H T T H T H H T T T T H H T H T T T H\nH T T H H T T H H T T T H T H H T T H T",
+  "traces": [
+   "H T T H T H H T H T H H T T H T T T H H",
+   "H T H T T H H T H T H T T H T T H H T H",
+   "T H T T H T H H T T T T H H T H T T T H",
+   "H T T H H T T H H T T T H T H H T T H T"
+  ],
+  "replacement": 0
+ },
+ "train|10|dice|llama": {
+  "split": "train",
+  "grid": 10,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 3 6 2 3 6 5 2 6 5\n4 3 6 2 6 5 1 6 4 2\n4 6 2 6 3 5 6 1 4 3\n2 6 3 5 4 6 2 1 6 5",
+  "traces": [
+   "4 3 6 2 3 6 5 2 6 5",
+   "4 3 6 2 6 5 1 6 4 2",
+   "4 6 2 6 3 5 6 1 4 3",
+   "2 6 3 5 4 6 2 1 6 5"
+  ],
+  "replacement": 0
+ },
+ "train|10|coin|llama": {
+  "split": "train",
+  "grid": 10,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T H T T H T T H H T T H T T H H T\nH T H T T H T T H H T T H T H T T H H T\nH T H T T H H T T T H H T H T T H T T T\nH T T H H T T H H T T H H T T H H T H T",
+  "traces": [
+   "H T H T H T T H T T H H T T H T T H H T",
+   "H T H T T H T T H H T T H T H T T H H T",
+   "H T H T T H H T T T H H T H T T H T T T",
+   "H T T H H T T H H T T H H T T H H T H T"
+  ],
+  "replacement": 0
+ },
+ "train|11|dice|llama": {
+  "split": "train",
+  "grid": 11,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 6 1 6 2 5\n4 2 6 3 6 5 1 6 2 3\n2 5 6 3 6 2 6 4 5 1\n4 6 2 6 5 3 1 6 2 5",
+  "traces": [
+   "4 2 6 3 5 6 1 6 2 5",
+   "4 2 6 3 6 5 1 6 2 3",
+   "2 5 6 3 6 2 6 4 5 1",
+   "4 6 2 6 5 3 1 6 2 5"
+  ],
+  "replacement": 0
+ },
+ "train|11|coin|llama": {
+  "split": "train",
+  "grid": 11,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T H T H H T T T T H H H\nH T T H T H T T H H T T H H T H H H T T\nH T H T T T H T T H H T T H T H H T H T\nH T T H T T H H T T H H T H T T T H H H",
+  "traces": [
+   "H T H T T H H T T H T H H T T T T H H H",
+   "H T T H T H T T H H T T H H T H H H T T",
+   "H T H T T T H T T H H T T H T H H T H T",
+   "H T T H T T H H T T H H T H T T T H H H"
+  ],
+  "replacement": 0
+ },
+ "train|12|dice|llama": {
+  "split": "train",
+  "grid": 12,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 1 6 2 6 5\n4 6 2 5 1 6 6 3 2 5\n4 2 6 3 6 5 1 6 2 6\n4 2 6 3 6 5 1 2 6 3",
+  "traces": [
+   "4 2 6 3 5 1 6 2 6 5",
+   "4 6 2 5 1 6 6 3 2 5",
+   "4 2 6 3 6 5 1 6 2 6",
+   "4 2 6 3 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|12|coin|llama": {
+  "split": "train",
+  "grid": 12,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T T H T H T H T T T H T H H T T\nH T T T H T H H H T T T H T H T H H T T\nH T H T T T H T T H T H H T H T T H H T\nH T T T H H T H T T T H H T T H H T H T",
+  "traces": [
+   "H T H T T T H T H T H T T T H T H H T T",
+   "H T T T H T H H H T T T H T H T H H T T",
+   "H T H T T T H T T H T H H T H T T H H T",
+   "H T T T H H T H T T T H H T T H H T H T"
+  ],
+  "replacement": 0
+ },
+ "train|13|dice|llama": {
+  "split": "train",
+  "grid": 13,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 4 5 1 3 6 2 6\n4 6 2 3 6 2 5 1 6 5\n3 5 6 1 6 2 4 6 3 5\n4 3 6 2 5 6 3 1 2 6",
+  "traces": [
+   "4 2 6 4 5 1 3 6 2 6",
+   "4 6 2 3 6 2 5 1 6 5",
+   "3 5 6 1 6 2 4 6 3 5",
+   "4 3 6 2 5 6 3 1 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|13|coin|llama": {
+  "split": "train",
+  "grid": 13,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T T H H T T T H H T T T H T H H\nT H H T T T H H T H H T T T H T T H H T\nH T T H T H H T T T H H T T H T T H H T\nH T T T H H H T T T H T H H T H H T T T",
+  "traces": [
+   "H T T H T T H H T T T H H T T T H T H H",
+   "T H H T T T H H T H H T T T H T T H H T",
+   "H T T H T H H T T T H H T T H T T H H T",
+   "H T T T H H H T T T H T H H T H H T T T"
+  ],
+  "replacement": 0
+ },
+ "train|14|dice|llama": {
+  "split": "train",
+  "grid": 14,
+  "task": "dice",
+  "model": "llama",
+  "text": "3 5 2 6 1 4 6 2 5 6\n2 6 3 1 6 4 1 3 2 5\n4 3 6 2 6 5 1 6 3 5\n4 2 6 3 6 2 5 1 3 6",
+  "traces": [
+   "3 5 2 6 1 4 6 2 5 6",
+   "2 6 3 1 6 4 1 3 2 5",
+   "4 3 6 2 6 5 1 6 3 5",
+   "4 2 6 3 6 2 5 1 3 6"
+  ],
+  "replacement": 0
+ },
+ "train|14|coin|llama": {
+  "split": "train",
+  "grid": 14,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T H T T H H T T H H T T T H T T\nH T T H H T H T T H T H H T T H T H T T\nH T T T H H T H T T H H T T T H H H T T\nT H T H T H H T T T T H T T H H H T T T",
+  "traces": [
+   "H T T H T H T T H H T T H H T T T H T T",
+   "H T T H H T H T T H T H H T T H T H T T",
+   "H T T T H H T H T T H H T T T H H H T T",
+   "T H T H T H H T T T T H T T H H H T T T"
+  ],
+  "replacement": 0
+ },
+ "train|15|dice|llama": {
+  "split": "train",
+  "grid": 15,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 1 5 6 3 6 2\n4 2 6 3 1 5 6 2 4 6\n2 6 3 6 2 4 6 5 1 6\n4 3 6 2 6 5 1 4 2 6",
+  "traces": [
+   "4 6 2 6 1 5 6 3 6 2",
+   "4 2 6 3 1 5 6 2 4 6",
+   "2 6 3 6 2 4 6 5 1 6",
+   "4 3 6 2 6 5 1 4 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|15|coin|llama": {
+  "split": "train",
+  "grid": 15,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H T T H T T H H H T T T T\nH T H T T H T T H H T T T H T H H T T T\nT H H T H T T T H H T H H H T T H T T H\nH T T H H T H H T T T H T H T T T H H H",
+  "traces": [
+   "H T T H H T T H T T H T T H H H T T T T",
+   "H T H T T H T T H H T T T H T H H T T T",
+   "T H H T H T T T H H T H H H T T H T T H",
+   "H T T H H T H H T T T H T H T T T H H H"
+  ],
+  "replacement": 0
+ },
+ "train|16|dice|llama": {
+  "split": "train",
+  "grid": 16,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 2 6 3 5 4 1 6\n6 5 3 4 2 6 5 1 4 3\n1 4 6 2 5 3 2 6 5 4\n4 3 6 2 6 5 1 6 2 5",
+  "traces": [
+   "4 2 6 2 6 3 5 4 1 6",
+   "6 5 3 4 2 6 5 1 4 3",
+   "1 4 6 2 5 3 2 6 5 4",
+   "4 3 6 2 6 5 1 6 2 5"
+  ],
+  "replacement": 0
+ },
+ "train|16|coin|llama": {
+  "split": "train",
+  "grid": 16,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T H H T T T H H T T\nH T T H H T H H T T H T T T H H T T H T\nH T T H T H T T H T T H T T H H T T T T\nH T T H T H H H T T H T T T H H T H T T",
+  "traces": [
+   "H T H T T H T T H H T H H T T T H H T T",
+   "H T T H H T H H T T H T T T H H T T H T",
+   "H T T H T H T T H T T H T T H H T T T T",
+   "H T T H T H H H T T H T T T H H T H T T"
+  ],
+  "replacement": 0
+ },
+ "train|17|dice|llama": {
+  "split": "train",
+  "grid": 17,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 2 5 1 6 4\n3 6 2 5 6 1 4 6 2 5\n4 6 2 6 5 1 3 6 4 2\n4 2 6 2 5 3 6 1 2 6",
+  "traces": [
+   "4 2 6 3 6 2 5 1 6 4",
+   "3 6 2 5 6 1 4 6 2 5",
+   "4 6 2 6 5 1 3 6 4 2",
+   "4 2 6 2 5 3 6 1 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|17|coin|llama": {
+  "split": "train",
+  "grid": 17,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H H T T H T T H H H T T H H T H\nH T T H H T T T H T H H H T T T H T H H\nT T H H T T H T T H T T H T T H T H T H\nH T H T T H H T T T T H H H T T T H T T",
+  "traces": [
+   "H T T H H H T T H T T H H H T T H H T H",
+   "H T T H H T T T H T H H H T T T H T H H",
+   "T T H H T T H T T H T T H T T H T H T H",
+   "H T H T T H H T T T T H H H T T T H T T"
+  ],
+  "replacement": 0
+ },
+ "train|18|dice|llama": {
+  "split": "train",
+  "grid": 18,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 1 6 5 2 3 6 5\n4 2 6 3 6 1 3 5 2 6\n4 6 2 6 5 1 3 6 4 2\n6 5 3 2 4 1 6 2 3 5",
+  "traces": [
+   "4 2 6 1 6 5 2 3 6 5",
+   "4 2 6 3 6 1 3 5 2 6",
+   "4 6 2 6 5 1 3 6 4 2",
+   "6 5 3 2 4 1 6 2 3 5"
+  ],
+  "replacement": 0
+ },
+ "train|18|coin|llama": {
+  "split": "train",
+  "grid": 18,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T H H T T T H H T T H T T H H T H T\nH T T H H H T T T T H H T T T H H T H H\nH T T H T T H T T H H T T H T T T H T H\nH T H T T H T H H T T H H T H T H H T H",
+  "traces": [
+   "T H T H H T T T H H T T H T T H H T H T",
+   "H T T H H H T T T T H H T T T H H T H H",
+   "H T T H T T H T T H H T T H T T T H T H",
+   "H T H T T H T H H T T H H T H T H H T H"
+  ],
+  "replacement": 0
+ },
+ "train|19|dice|llama": {
+  "split": "train",
+  "grid": 19,
+  "task": "dice",
+  "model": "llama",
+  "text": "5 2 6 4 3 2 6 1 6 5\n4 2 6 3 5 1 6 2 5 6\n4 2 6 1 3 2 6 4 5 3\n4 6 2 6 3 5 2 6 5 1",
+  "traces": [
+   "5 2 6 4 3 2 6 1 6 5",
+   "4 2 6 3 5 1 6 2 5 6",
+   "4 2 6 1 3 2 6 4 5 3",
+   "4 6 2 6 3 5 2 6 5 1"
+  ],
+  "replacement": 0
+ },
+ "train|19|coin|llama": {
+  "split": "train",
+  "grid": 19,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H H T T T T H H T H T H H T T H H T\nT H T T T H T T H H H T T T H H H T T H\nT H T T T H H T H T T H T H T T H T T H\nH T T T H H T H T H H T T H T T H H H T",
+  "traces": [
+   "H T H H T T T T H H T H T H H T T H H T",
+   "T H T T T H T T H H H T T T H H H T T H",
+   "T H T T T H H T H T T H T H T T H T T H",
+   "H T T T H H T H T H H T T H T T H H H T"
+  ],
+  "replacement": 0
+ },
+ "train|20|dice|llama": {
+  "split": "train",
+  "grid": 20,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 2 5 6 3 5\n4 3 6 2 5 1 6 4 2 3\n1 3 6 2 5 5 6 4 2 6\n4 6 2 5 1 3 6 5 2 6",
+  "traces": [
+   "4 2 6 3 6 2 5 6 3 5",
+   "4 3 6 2 5 1 6 4 2 3",
+   "1 3 6 2 5 5 6 4 2 6",
+   "4 6 2 5 1 3 6 5 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|20|coin|llama": {
+  "split": "train",
+  "grid": 20,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T T H H T H H T T H T H H T\nH T H T T T H H T H T H H T T T H H T T\nH T H T T H T T H H T T H T T H T H T H\nH T T H T T H T H T T T T H H H T T H T",
+  "traces": [
+   "H T T H H T T T H H T H H T T H T H H T",
+   "H T H T T T H H T H T H H T T T H H T T",
+   "H T H T T H T T H H T T H T T H T H T H",
+   "H T T H T T H T H T T T T H H H T T H T"
+  ],
+  "replacement": 0
+ },
+ "train|21|dice|llama": {
+  "split": "train",
+  "grid": 21,
+  "task": "dice",
+  "model": "llama",
+  "text": "6 4 2 6 3 5 1 2 6 5\n4 2 6 1 6 3 2 5 6 3\n4 6 2 3 6 5 1 2 6 3\n4 6 2 6 3 6 5 2 1 3",
+  "traces": [
+   "6 4 2 6 3 5 1 2 6 5",
+   "4 2 6 1 6 3 2 5 6 3",
+   "4 6 2 3 6 5 1 2 6 3",
+   "4 6 2 6 3 6 5 2 1 3"
+  ],
+  "replacement": 0
+ },
+ "train|21|coin|llama": {
+  "split": "train",
+  "grid": 21,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T T T H T T H H T T H H T H H T T T\nH T H T T H H T T T H T T H H T T T H T\nH T T H T T H H T T T H T H H T T T H T\nT H H H T T H T H T H T T T H T T H H T",
+  "traces": [
+   "T H T T T H T T H H T T H H T H H T T T",
+   "H T H T T H H T T T H T T H H T T T H T",
+   "H T T H T T H H T T T H T H H T T T H T",
+   "T H H H T T H T H T H T T T H T T H H T"
+  ],
+  "replacement": 0
+ },
+ "train|22|dice|llama": {
+  "split": "train",
+  "grid": 22,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 1 6 4 2 6\n4 6 2 6 5 1 6 3 6 5\n1 3 6 2 6 4 5 1 6 2\n4 2 6 2 5 3 6 2 6 3",
+  "traces": [
+   "4 2 6 3 5 1 6 4 2 6",
+   "4 6 2 6 5 1 6 3 6 5",
+   "1 3 6 2 6 4 5 1 6 2",
+   "4 2 6 2 5 3 6 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|22|coin|llama": {
+  "split": "train",
+  "grid": 22,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T T H T T T H T H H\nH T H T H T T H H T T H T H H T T H T H\nT H H T T H H T H T T H H T T H T H T T\nH T H T T T T H T H T H H T H T T H H T",
+  "traces": [
+   "H T H T T H T T H H T T H T T T H T H H",
+   "H T H T H T T H H T T H T H H T T H T H",
+   "T H H T T H H T H T T H H T T H T H T T",
+   "H T H T T T T H T H T H H T H T T H H T"
+  ],
+  "replacement": 0
+ },
+ "train|23|dice|llama": {
+  "split": "train",
+  "grid": 23,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 1 6 2 3 6\n5 3 6 2 6 5 2 6 4 1\n4 6 2 5 3 6 1 6 5 3\n4 2 6 5 3 6 1 2 6 5",
+  "traces": [
+   "4 2 6 3 5 1 6 2 3 6",
+   "5 3 6 2 6 5 2 6 4 1",
+   "4 6 2 5 3 6 1 6 5 3",
+   "4 2 6 5 3 6 1 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "train|23|coin|llama": {
+  "split": "train",
+  "grid": 23,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T H T H T H T T T H T H H T\nH T T H T H T T H H T T H H T T T H T H\nH T T H T T H H T T H H T H T T T H H H\nH T T H T H T T H T T H H T T H T T H H",
+  "traces": [
+   "H T T T H H T H T H T H T T T H T H H T",
+   "H T T H T H T T H H T T H H T T T H T H",
+   "H T T H T T H H T T H H T H T T T H H H",
+   "H T T H T H T T H T T H H T T H T T H H"
+  ],
+  "replacement": 0
+ },
+ "train|24|dice|llama": {
+  "split": "train",
+  "grid": 24,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 2 6 5 6 4 3\n4 2 6 3 6 2 5 1 6 3\n4 6 2 6 5 3 1 2 6 5\n2 6 3 1 6 5 2 5 4 6",
+  "traces": [
+   "4 2 6 3 2 6 5 6 4 3",
+   "4 2 6 3 6 2 5 1 6 3",
+   "4 6 2 6 5 3 1 2 6 5",
+   "2 6 3 1 6 5 2 5 4 6"
+  ],
+  "replacement": 0
+ },
+ "train|24|coin|llama": {
+  "split": "train",
+  "grid": 24,
+  "task": "coin",
+  "model": "llama",
+  "text": "T T H H T H T H T T H T T T H T H H T H\nH T T H T H H T T T H T H T H T H T H T\nH T H T T T H H T H T H T T H H T H T T\nT H T T H H T H T T T H H T T H H H T T",
+  "traces": [
+   "T T H H T H T H T T H T T T H T H H T H",
+   "H T T H T H H T T T H T H T H T H T H T",
+   "H T H T T T H H T H T H T T H H T H T T",
+   "T H T T H H T H T T T H H T T H H H T T"
+  ],
+  "replacement": 0
+ },
+ "train|25|dice|llama": {
+  "split": "train",
+  "grid": 25,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 1 4 6 2 5\n1 6 2 6 3 5 6 2 6 4\n4 2 6 3 5 6 2 6 1 3\n4 6 3 2 6 2 5 1 3 6",
+  "traces": [
+   "4 2 6 3 5 1 4 6 2 5",
+   "1 6 2 6 3 5 6 2 6 4",
+   "4 2 6 3 5 6 2 6 1 3",
+   "4 6 3 2 6 2 5 1 3 6"
+  ],
+  "replacement": 0
+ },
+ "train|25|coin|llama": {
+  "split": "train",
+  "grid": 25,
+  "task": "coin",
+  "model": "llama",
+  "text": "T T H H T H T T H T T T H T T H H H T T\nH T H T T H H T T T H H T T T H H H T T\nH H T T H T T H T T H T T H T H H T T H\nH T H T T H T H T H T H T T H H T T H T",
+  "traces": [
+   "T T H H T H T T H T T T H T T H H H T T",
+   "H T H T T H H T T T H H T T T H H H T T",
+   "H H T T H T T H T T H T T H T H H T T H",
+   "H T H T T H T H T H T H T T H H T T H T"
+  ],
+  "replacement": 0
+ },
+ "train|26|dice|llama": {
+  "split": "train",
+  "grid": 26,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 1 3 6 2 5 6\n4 2 6 1 6 3 6 5 2 6\n4 2 6 3 5 6 2 6 3 4\n4 3 6 2 6 6 1 5 2 6",
+  "traces": [
+   "4 6 2 5 1 3 6 2 5 6",
+   "4 2 6 1 6 3 6 5 2 6",
+   "4 2 6 3 5 6 2 6 3 4",
+   "4 3 6 2 6 6 1 5 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|26|coin|llama": {
+  "split": "train",
+  "grid": 26,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H H T H T H T T H T T T H T H T H H\nH T T H T T H H T T H T T H H T H T T T\nT T H H T T T H T H T H T H T T H H T T\nH T T H H T T H H T T T H H T H T T H T",
+  "traces": [
+   "H T H H T H T H T T H T T T H T H T H H",
+   "H T T H T T H H T T H T T H H T H T T T",
+   "T T H H T T T H T H T H T H T T H H T T",
+   "H T T H H T T H H T T T H H T H T T H T"
+  ],
+  "replacement": 0
+ },
+ "train|27|dice|llama": {
+  "split": "train",
+  "grid": 27,
+  "task": "dice",
+  "model": "llama",
+  "text": "1 4 6 3 6 2 5 6 4 1\n4 2 6 5 2 6 1 3 6 5\n4 6 2 6 5 3 1 6 5 2\n2 6 3 1 6 5 2 4 1 6",
+  "traces": [
+   "1 4 6 3 6 2 5 6 4 1",
+   "4 2 6 5 2 6 1 3 6 5",
+   "4 6 2 6 5 3 1 6 5 2",
+   "2 6 3 1 6 5 2 4 1 6"
+  ],
+  "replacement": 0
+ },
+ "train|27|coin|llama": {
+  "split": "train",
+  "grid": 27,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T H H T T T H T T H H H T T H T\nH T H T T H T T H H T T H H H T T T T H\nH T H T T H T T H H T T T H H T T H H T\nH T H T H T H T H H T T H T T H H T T H",
+  "traces": [
+   "H T T H T H H T T T H T T H H H T T H T",
+   "H T H T T H T T H H T T H H H T T T T H",
+   "H T H T T H T T H H T T T H H T T H H T",
+   "H T H T H T H T H H T T H T T H H T T H"
+  ],
+  "replacement": 0
+ },
+ "train|28|dice|llama": {
+  "split": "train",
+  "grid": 28,
+  "task": "dice",
+  "model": "llama",
+  "text": "1 6 3 2 6 6 4 2 5 5\n4 2 6 3 5 6 2 1 6 5\n4 2 6 3 5 2 6 1 3 6\n4 2 6 3 5 6 2 3 1 6",
+  "traces": [
+   "1 6 3 2 6 6 4 2 5 5",
+   "4 2 6 3 5 6 2 1 6 5",
+   "4 2 6 3 5 2 6 1 3 6",
+   "4 2 6 3 5 6 2 3 1 6"
+  ],
+  "replacement": 0
+ },
+ "train|28|coin|llama": {
+  "split": "train",
+  "grid": 28,
+  "task": "coin",
+  "model": "llama",
+  "text": "H H T H T T H T T H H H T T T H H T H T\nH T T H H T T H H T T T H T H H T T H T\nH T H T T T H H T H H T T H T T H H T H\nH H T T H H T H T H H T T H T H H T T H",
+  "traces": [
+   "H H T H T T H T T H H H T T T H H T H T",
+   "H T T H H T T H H T T T H T H H T T H T",
+   "H T H T T T H H T H H T T H T T H H T H",
+   "H H T T H H T H T H H T T H T H H T T H"
+  ],
+  "replacement": 0
+ },
+ "train|29|dice|llama": {
+  "split": "train",
+  "grid": 29,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 3 1 6 4 2 6\n4 6 2 5 3 6 1 3 6 5\n4 2 6 5 3 1 6 2 5 6\n4 6 3 2 6 5 1 3 6 2",
+  "traces": [
+   "4 2 6 5 3 1 6 4 2 6",
+   "4 6 2 5 3 6 1 3 6 5",
+   "4 2 6 5 3 1 6 2 5 6",
+   "4 6 3 2 6 5 1 3 6 2"
+  ],
+  "replacement": 0
+ },
+ "train|29|coin|llama": {
+  "split": "train",
+  "grid": 29,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T H T T H T H T T T H T\nH T T H H T H H T T H T T H T H T T H H\nH T T H T T T H H H T T T H H T T H H T\nH T T H T H T H T T T H T H T H T T T H",
+  "traces": [
+   "H T H T T H H T T H T T H T H T T T H T",
+   "H T T H H T H H T T H T T H T H T T H H",
+   "H T T H T T T H H H T T T H H T T H H T",
+   "H T T H T H T H T T T H T H T H T T T H"
+  ],
+  "replacement": 0
+ },
+ "train|30|dice|llama": {
+  "split": "train",
+  "grid": 30,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 2 6 3\n4 2 6 1 6 3 6 5 2 6\n4 2 6 3 1 6 5 2 6 3\n2 6 3 5 1 4 6 2 5 6",
+  "traces": [
+   "4 2 6 3 6 5 1 2 6 3",
+   "4 2 6 1 6 3 6 5 2 6",
+   "4 2 6 3 1 6 5 2 6 3",
+   "2 6 3 5 1 4 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "train|30|coin|llama": {
+  "split": "train",
+  "grid": 30,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T T T T H H T H T T H H H T\nH T H T H T H H T T T H H T H H T T T H\nH T H T H T T T H H T T T H H T T H H H\nH T T H T T H T T H H H T T T H H T T T",
+  "traces": [
+   "H T T T H H T T T T H H T H T T H H H T",
+   "H T H T H T H H T T T H H T H H T T T H",
+   "H T H T H T T T H H T T T H H T T H H H",
+   "H T T H T T H T T H H H T T T H H T T T"
+  ],
+  "replacement": 0
+ },
+ "train|31|dice|llama": {
+  "split": "train",
+  "grid": 31,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 6 1 6 4 2\n4 1 6 2 6 3 6 5 2 6\n4 2 6 1 6 5 3 2 6 5\n2 6 3 4 6 2 5 1 6 3",
+  "traces": [
+   "4 2 6 3 5 6 1 6 4 2",
+   "4 1 6 2 6 3 6 5 2 6",
+   "4 2 6 1 6 5 3 2 6 5",
+   "2 6 3 4 6 2 5 1 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|31|coin|llama": {
+  "split": "train",
+  "grid": 31,
+  "task": "coin",
+  "model": "llama",
+  "text": "T T T H T T H T H T H T T H T T H H T T\nH T T H H H T T H T T T H T H H T H H T\nH T T H H T T H T H T H H T T H T H H T\nH H T T T T H T H H T T T H H T T H H T",
+  "traces": [
+   "T T T H T T H T H T H T T H T T H H T T",
+   "H T T H H H T T H T T T H T H H T H H T",
+   "H T T H H T T H T H T H H T T H T H H T",
+   "H H T T T T H T H H T T T H H T T H H T"
+  ],
+  "replacement": 0
+ },
+ "train|32|dice|llama": {
+  "split": "train",
+  "grid": 32,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 3 6 5 6 1 6\n4 6 2 5 1 6 3 6 2 5\n5 2 6 3 2 6 4 5 1 6\n4 3 6 2 5 2 6 1 3 6",
+  "traces": [
+   "4 6 2 6 3 6 5 6 1 6",
+   "4 6 2 5 1 6 3 6 2 5",
+   "5 2 6 3 2 6 4 5 1 6",
+   "4 3 6 2 5 2 6 1 3 6"
+  ],
+  "replacement": 0
+ },
+ "train|32|coin|llama": {
+  "split": "train",
+  "grid": 32,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T T H T T T H T H H H T T T\nH T T H T H T T H H T T H T T H H T T T\nH T T H T H H T T T H H T T H T H H H T\nH T T H H T T H H T T H T T T H H H H T",
+  "traces": [
+   "H T T T H H T T H T T T H T H H H T T T",
+   "H T T H T H T T H H T T H T T H H T T T",
+   "H T T H T H H T T T H H T T H T H H H T",
+   "H T T H H T T H H T T H T T T H H H H T"
+  ],
+  "replacement": 0
+ },
+ "train|33|dice|llama": {
+  "split": "train",
+  "grid": 33,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 6 2 5 6 3 1 6\n4 6 2 5 1 3 6 5 2 6\n2 6 3 5 4 6 2 1 6 5\n4 6 2 3 6 2 5 1 6 3",
+  "traces": [
+   "4 2 6 6 2 5 6 3 1 6",
+   "4 6 2 5 1 3 6 5 2 6",
+   "2 6 3 5 4 6 2 1 6 5",
+   "4 6 2 3 6 2 5 1 6 3"
+  ],
+  "replacement": 0
+ },
+ "train|33|coin|llama": {
+  "split": "train",
+  "grid": 33,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H T H H T T T H H T T H T T H T\nH T T H H H T H T T T H H T H T H T H T\nH T T T H T H H T H H T H T T T H H T T\nT H T H T H T H T T H H T T H T H H H T",
+  "traces": [
+   "H T T T H T H H T T T H H T T H T T H T",
+   "H T T H H H T H T T T H H T H T H T H T",
+   "H T T T H T H H T H H T H T T T H H T T",
+   "T H T H T H T H T T H H T T H T H H H T"
+  ],
+  "replacement": 0
+ },
+ "train|34|dice|llama": {
+  "split": "train",
+  "grid": 34,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 1 3 6 2 5 6\n4 6 2 6 3 5 6 2 5 6\n4 3 6 2 1 6 5 6 2 3\n4 2 6 1 3 6 5 6 2 3",
+  "traces": [
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 6 2 6 3 5 6 2 5 6",
+   "4 3 6 2 1 6 5 6 2 3",
+   "4 2 6 1 3 6 5 6 2 3"
+  ],
+  "replacement": 0
+ },
+ "train|34|coin|llama": {
+  "split": "train",
+  "grid": 34,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T T H T H H T T H H T T T H H H T T\nH T H T T H T H H T H T T H T T H T H T\nT H H T T H H T H T T H T H H T T H T H\nH T H T T T H T H H T T H T T H T T H H",
+  "traces": [
+   "T H T T H T H H T T H H T T T H H H T T",
+   "H T H T T H T H H T H T T H T T H T H T",
+   "T H H T T H H T H T T H T H H T T H T H",
+   "H T H T T T H T H H T T H T T H T T H H"
+  ],
+  "replacement": 0
+ },
+ "train|35|dice|llama": {
+  "split": "train",
+  "grid": 35,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 3 6 1 3 2 6\n4 3 6 2 5 1 6 5 4 2\n4 2 6 3 6 5 1 3 2 6\n4 2 6 3 1 6 5 3 2 6",
+  "traces": [
+   "4 6 2 5 3 6 1 3 2 6",
+   "4 3 6 2 5 1 6 5 4 2",
+   "4 2 6 3 6 5 1 3 2 6",
+   "4 2 6 3 1 6 5 3 2 6"
+  ],
+  "replacement": 0
+ },
+ "train|35|coin|llama": {
+  "split": "train",
+  "grid": 35,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T T T H H T H H T T T T H H T H\nH T H T T H H T T H T H H T T T H T H T\nH T T H T T T T H H T H H T T T H T H H\nH T H H T T H T T T H H H T H T H T H T",
+  "traces": [
+   "H T T H T T T H H T H H T T T T H H T H",
+   "H T H T T H H T T H T H H T T T H T H T",
+   "H T T H T T T T H H T H H T T T H T H H",
+   "H T H H T T H T T T H H H T H T H T H T"
+  ],
+  "replacement": 0
+ },
+ "dev|0|dice|llama": {
+  "split": "dev",
+  "grid": 0,
+  "task": "dice",
+  "model": "llama",
+  "text": "5 2 6 4 3 2 6 1 5 6\n4 3 6 2 6 5 1 2 6 5\n4 6 2 5 1 3 6 5 2 6\n4 2 5 6 3 6 1 2 6 5",
+  "traces": [
+   "5 2 6 4 3 2 6 1 5 6",
+   "4 3 6 2 6 5 1 2 6 5",
+   "4 6 2 5 1 3 6 5 2 6",
+   "4 2 5 6 3 6 1 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "dev|0|coin|llama": {
+  "split": "dev",
+  "grid": 0,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H H T H T T T H T T H T H T H T T T H\nH T H T T H H T T H H T T T H T H H H T\nH T H T T T H H T H T H T T H H T T H T\nT H H T T H H T T T H H T H T T H T T H",
+  "traces": [
+   "T H H T H T T T H T T H T H T H T T T H",
+   "H T H T T H H T T H H T T T H T H H H T",
+   "H T H T T T H H T H T H T T H H T T H T",
+   "T H H T T H H T T T H H T H T T H T T H"
+  ],
+  "replacement": 0
+ },
+ "dev|1|dice|llama": {
+  "split": "dev",
+  "grid": 1,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 3 6 5 1 6 3 2\n4 2 6 3 6 5 1 6 2 5\n4 6 2 5 3 6 1 6 5 2\n4 2 6 3 6 5 2 3 1 6",
+  "traces": [
+   "4 6 2 3 6 5 1 6 3 2",
+   "4 2 6 3 6 5 1 6 2 5",
+   "4 6 2 5 3 6 1 6 5 2",
+   "4 2 6 3 6 5 2 3 1 6"
+  ],
+  "replacement": 0
+ },
+ "dev|1|coin|llama": {
+  "split": "dev",
+  "grid": 1,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T H H T T H H T T H T H\nT H T H T H T T H H T T H T H T T H H T\nH T T H T H T H T T T H H T T T H H T H\nH T T T H T H H T H T T H T T T H T H H",
+  "traces": [
+   "H T H T T H H T T H H T T H H T T H T H",
+   "T H T H T H T T H H T T H T H T T H H T",
+   "H T T H T H T H T T T H H T T T H H T H",
+   "H T T T H T H H T H T T H T T T H T H H"
+  ],
+  "replacement": 0
+ },
+ "dev|2|dice|llama": {
+  "split": "dev",
+  "grid": 2,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 1 3 6 2 5 6\n4 2 6 3 5 1 6 2 4 6\n4 2 6 3 6 1 6 5 2 6\n4 2 6 5 3 1 6 2 5 6",
+  "traces": [
+   "4 6 2 5 1 3 6 2 5 6",
+   "4 2 6 3 5 1 6 2 4 6",
+   "4 2 6 3 6 1 6 5 2 6",
+   "4 2 6 5 3 1 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "dev|2|coin|llama": {
+  "split": "dev",
+  "grid": 2,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T H T H T H T H T T H T T H H T T H\nH T T H H T T H T T H H T T H H T H T T\nH T T H T H H T T T H H T T H T T H T T\nH H T T H T T H H T T H H T T T H T H T",
+  "traces": [
+   "T H T H T H T H T H T T H T T H H T T H",
+   "H T T H H T T H T T H H T T H H T H T T",
+   "H T T H T H H T T T H H T T H T T H T T",
+   "H H T T H T T H H T T H H T T T H T H T"
+  ],
+  "replacement": 0
+ },
+ "dev|3|dice|llama": {
+  "split": "dev",
+  "grid": 3,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 1 3 6 2 5 6\n4 6 3 2 6 1 5 6 2 3\n1 3 6 2 6 4 2 5 1 6\n2 6 4 1 3 6 5 2 6 3",
+  "traces": [
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 6 3 2 6 1 5 6 2 3",
+   "1 3 6 2 6 4 2 5 1 6",
+   "2 6 4 1 3 6 5 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "dev|3|coin|llama": {
+  "split": "dev",
+  "grid": 3,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T H T H T H T T T H H T H T H H T T\nH T H T H T T H T T H H T H H T T T H H\nH T T H H T H T T T H H T T H T H H T T\nH T T H T H T T H T T T H T H T H H T T",
+  "traces": [
+   "T H T H T H T H T T T H H T H T H H T T",
+   "H T H T H T T H T T H H T H H T T T H H",
+   "H T T H H T H T T T H H T T H T H H T T",
+   "H T T H T H T T H T T T H T H T H H T T"
+  ],
+  "replacement": 0
+ },
+ "dev|4|dice|llama": {
+  "split": "dev",
+  "grid": 4,
+  "task": "dice",
+  "model": "llama",
+  "text": "3 4 6 2 5 1 6 3 2 6\n4 3 6 2 3 6 1 5 6 2\n4 3 6 5 2 4 3 1 6 5\n4 3 6 2 6 5 1 2 6 5",
+  "traces": [
+   "3 4 6 2 5 1 6 3 2 6",
+   "4 3 6 2 3 6 1 5 6 2",
+   "4 3 6 5 2 4 3 1 6 5",
+   "4 3 6 2 6 5 1 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "dev|4|coin|llama": {
+  "split": "dev",
+  "grid": 4,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T T H H T T T H T H T H\nH T H T T H T T H H T H T T H T T H H T\nH T H T T T H H T T T H H T T H H T T H\nT H H H T T T H H T H H T T T H H H H T",
+  "traces": [
+   "H T H T T H H T T T H H T T T H T H T H",
+   "H T H T T H T T H H T H T T H T T H H T",
+   "H T H T T T H H T T T H H T T H H T T H",
+   "T H H H T T T H H T H H T T T H H H H T"
+  ],
+  "replacement": 0
+ },
+ "dev|5|dice|llama": {
+  "split": "dev",
+  "grid": 5,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 3 5 2 6 6 1 3 5 6\n2 3 6 5 4 1 6 2 5 3\n4 2 6 5 3 6 2 1 6 5\n4 3 6 2 6 5 1 2 6 3",
+  "traces": [
+   "4 3 5 2 6 6 1 3 5 6",
+   "2 3 6 5 4 1 6 2 5 3",
+   "4 2 6 5 3 6 2 1 6 5",
+   "4 3 6 2 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "dev|5|coin|llama": {
+  "split": "dev",
+  "grid": 5,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T T H T H T H T H H T T T H\nH T T T T H T H H T H T T H H T H T T T\nT H H H H T T H T T H H T H T T H T H H\nT T H H T T H H T H T H T T H H T T T H",
+  "traces": [
+   "H T T H H T T T H T H T H T H H T T T H",
+   "H T T T T H T H H T H T T H H T H T T T",
+   "T H H H H T T H T T H H T H T T H T H H",
+   "T T H H T T H H T H T H T T H H T T T H"
+  ],
+  "replacement": 0
+ },
+ "dev|6|dice|llama": {
+  "split": "dev",
+  "grid": 6,
+  "task": "dice",
+  "model": "llama",
+  "text": "3 6 2 5 1 4 6 3 5 2\n4 3 6 2 6 5 1 2 6 5\n4 6 3 2 6 2 5 1 6 3\n4 2 6 3 6 5 1 2 6 5",
+  "traces": [
+   "3 6 2 5 1 4 6 3 5 2",
+   "4 3 6 2 6 5 1 2 6 5",
+   "4 6 3 2 6 2 5 1 6 3",
+   "4 2 6 3 6 5 1 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "dev|6|coin|llama": {
+  "split": "dev",
+  "grid": 6,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T T H H T T T H H T T H H T T H T H\nH T T H T H T H T T H T T H H T T T H H\nH T T H T H T H T T T H T H H T H T T T\nT H H T T H T H T H T T H H T T H T H H",
+  "traces": [
+   "T H T T H H T T T H H T T H H T T H T H",
+   "H T T H T H T H T T H T T H H T T T H H",
+   "H T T H T H T H T T T H T H H T H T T T",
+   "T H H T T H T H T H T T H H T T H T H H"
+  ],
+  "replacement": 0
+ },
+ "dev|7|dice|llama": {
+  "split": "dev",
+  "grid": 7,
+  "task": "dice",
+  "model": "llama",
+  "text": "5 2 6 4 3 6 2 5 1 6\n4 2 6 3 5 2 6 4 1 3\n2 6 3 1 6 5 2 4 5 3\n4 2 6 3 5 1 6 2 3 6",
+  "traces": [
+   "5 2 6 4 3 6 2 5 1 6",
+   "4 2 6 3 5 2 6 4 1 3",
+   "2 6 3 1 6 5 2 4 5 3",
+   "4 2 6 3 5 1 6 2 3 6"
+  ],
+  "replacement": 0
+ },
+ "dev|7|coin|llama": {
+  "split": "dev",
+  "grid": 7,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T T H T H H H T T T\nH T T H H T T T H H H H T T H T T H T T\nT H H T T T H T H H T T H T H T T H T H\nH T T T H T H H T T T H T H H T T H T H",
+  "traces": [
+   "H T H T T H T T H H T T H T H H H T T T",
+   "H T T H H T T T H H H H T T H T T H T T",
+   "T H H T T T H T H H T T H T H T T H T H",
+   "H T T T H T H H T T T H T H H T T H T H"
+  ],
+  "replacement": 0
+ },
+ "dev|8|dice|llama": {
+  "split": "dev",
+  "grid": 8,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 2 6 3\n4 2 6 3 5 6 1 2 6 5\n1 6 4 5 2 6 3 6 5 1\n4 6 2 5 3 1 2 6 5 3",
+  "traces": [
+   "4 2 6 3 6 5 1 2 6 3",
+   "4 2 6 3 5 6 1 2 6 5",
+   "1 6 4 5 2 6 3 6 5 1",
+   "4 6 2 5 3 1 2 6 5 3"
+  ],
+  "replacement": 0
+ },
+ "dev|8|coin|llama": {
+  "split": "dev",
+  "grid": 8,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T T T H H T H T H T\nH T H T T H T T H T T H H T T H T T H T\nH T T H H T H T T H H T T H T H T H T T\nT H T T H H H H T T T H T H T T H T H T",
+  "traces": [
+   "H T H T T H T T H H T T T H H T H T H T",
+   "H T H T T H T T H T T H H T T H T T H T",
+   "H T T H H T H T T H H T T H T H T H T T",
+   "T H T T H H H H T T T H T H T T H T H T"
+  ],
+  "replacement": 0
+ },
+ "dev|9|dice|llama": {
+  "split": "dev",
+  "grid": 9,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 3 6 5 1 3 5\n4 2 6 3 6 1 5 2 6 5\n4 2 6 5 3 6 2 6 5 1\n4 2 6 3 2 5 6 1 6 3",
+  "traces": [
+   "4 6 2 6 3 6 5 1 3 5",
+   "4 2 6 3 6 1 5 2 6 5",
+   "4 2 6 5 3 6 2 6 5 1",
+   "4 2 6 3 2 5 6 1 6 3"
+  ],
+  "replacement": 0
+ },
+ "dev|9|coin|llama": {
+  "split": "dev",
+  "grid": 9,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H H T T H T H T H H T H H T T H T H H\nT T H T H H T T H H T T T H T T H T T H\nT H H T H T T T H H H T H H T H T T H T\nH T T T H H T T T H H H T T H T H T H T",
+  "traces": [
+   "T H H T T H T H T H H T H H T T H T H H",
+   "T T H T H H T T H H T T T H T T H T T H",
+   "T H H T H T T T H H H T H H T H T T H T",
+   "H T T T H H T T T H H H T T H T H T H T"
+  ],
+  "replacement": 0
+ },
+ "dev|10|dice|llama": {
+  "split": "dev",
+  "grid": 10,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 5 4 3 1 6 3 2 6\n4 2 6 1 6 3 6 5 2 6\n4 2 6 3 6 5 1 6 4 2\n5 2 6 3 6 2 5 1 4 6",
+  "traces": [
+   "2 6 5 4 3 1 6 3 2 6",
+   "4 2 6 1 6 3 6 5 2 6",
+   "4 2 6 3 6 5 1 6 4 2",
+   "5 2 6 3 6 2 5 1 4 6"
+  ],
+  "replacement": 0
+ },
+ "dev|10|coin|llama": {
+  "split": "dev",
+  "grid": 10,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T T H H T T T H H T T T H H\nH T T H T H H T T T H T H H T T T H H H\nH T T H H T T H H T T T H H T H T T T H\nH T H H T T H H H T T T H T H H H T H T",
+  "traces": [
+   "H T T T H H T T H H T T T H H T T T H H",
+   "H T T H T H H T T T H T H H T T T H H H",
+   "H T T H H T T H H T T T H H T H T T T H",
+   "H T H H T T H H H T T T H T H H H T H T"
+  ],
+  "replacement": 0
+ },
+ "dev|11|dice|llama": {
+  "split": "dev",
+  "grid": 11,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 2 5 6 1 5\n1 3 6 2 6 5 4 2 5 6\n4 6 2 5 1 6 3 2 6 5\n4 2 6 5 1 3 6 2 5 6",
+  "traces": [
+   "4 2 6 3 6 2 5 6 1 5",
+   "1 3 6 2 6 5 4 2 5 6",
+   "4 6 2 5 1 6 3 2 6 5",
+   "4 2 6 5 1 3 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "dev|11|coin|llama": {
+  "split": "dev",
+  "grid": 11,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T T H T H H T H T T T H\nH T T T H T H H T T H H T H T H T T T H\nH T H T H T T T H H T T H T T H H T T H\nH T T H H H H T T T H H H H T H H T T T",
+  "traces": [
+   "H T H T T H H T T T H T H H T H T T T H",
+   "H T T T H T H H T T H H T H T H T T T H",
+   "H T H T H T T T H H T T H T T H H T T H",
+   "H T T H H H H T T T H H H H T H H T T T"
+  ],
+  "replacement": 0
+ },
+ "gate|0|dice|llama": {
+  "split": "gate",
+  "grid": 0,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 3 1 6 2 3 6\n4 3 6 2 6 5 1 6 3 5\n4 6 2 5 6 3 1 6 5 2\n4 2 6 3 1 6 5 2 6 3",
+  "traces": [
+   "4 6 2 5 3 1 6 2 3 6",
+   "4 3 6 2 6 5 1 6 3 5",
+   "4 6 2 5 6 3 1 6 5 2",
+   "4 2 6 3 1 6 5 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "gate|0|coin|llama": {
+  "split": "gate",
+  "grid": 0,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T T T H H T T T H T\nT H H T H T H T T H T T H H H T H T H T\nH H T H T T H H T T T H H T T H T H T H\nH T T H H T T T T H H T H T H H T T H T",
+  "traces": [
+   "H T H T T H T T H H T T T H H T T T H T",
+   "T H H T H T H T T H T T H H H T H T H T",
+   "H H T H T T H H T T T H H T T H T H T H",
+   "H T T H H T T T T H H T H T H H T T H T"
+  ],
+  "replacement": 0
+ },
+ "gate|1|dice|llama": {
+  "split": "gate",
+  "grid": 1,
+  "task": "dice",
+  "model": "llama",
+  "text": "5 2 6 4 3 6 1 2 5 6\n4 3 6 2 3 6 5 1 4 2\n4 3 6 2 6 4 2 5 1 6\n4 3 6 2 6 6 5 1 2 3",
+  "traces": [
+   "5 2 6 4 3 6 1 2 5 6",
+   "4 3 6 2 3 6 5 1 4 2",
+   "4 3 6 2 6 4 2 5 1 6",
+   "4 3 6 2 6 6 5 1 2 3"
+  ],
+  "replacement": 0
+ },
+ "gate|1|coin|llama": {
+  "split": "gate",
+  "grid": 1,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T T H H T H T H T H H T\nH T H T T H T T H T T H T H H H T T H T\nH T T H T T T H H T H T H T T H T H H T\nH T T H T H T T T H T H T H T H T T H H",
+  "traces": [
+   "H T H T T H H T T T H H T H T H T H H T",
+   "H T H T T H T T H T T H T H H H T T H T",
+   "H T T H T T T H H T H T H T T H T H H T",
+   "H T T H T H T T T H T H T H T H T T H H"
+  ],
+  "replacement": 0
+ },
+ "gate|2|dice|llama": {
+  "split": "gate",
+  "grid": 2,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 5 3 1 6 5 3\n4 2 6 3 6 5 1 6 2 3\n4 6 2 5 1 3 6 5 2 6\n1 3 6 2 6 5 6 2 4 3",
+  "traces": [
+   "4 6 2 6 5 3 1 6 5 3",
+   "4 2 6 3 6 5 1 6 2 3",
+   "4 6 2 5 1 3 6 5 2 6",
+   "1 3 6 2 6 5 6 2 4 3"
+  ],
+  "replacement": 0
+ },
+ "gate|2|coin|llama": {
+  "split": "gate",
+  "grid": 2,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T T H T H H T T T H H T T T T H\nT H H T H T T H H T T H T H T H T T T H\nH T H T T H H T T T H H T H H T T T T H\nH H T T T T T H H T H T H H H T T T H T",
+  "traces": [
+   "H T T H T T H T H H T T T H H T T T T H",
+   "T H H T H T T H H T T H T H T H T T T H",
+   "H T H T T H H T T T H H T H H T T T T H",
+   "H H T T T T T H H T H T H H H T T T H T"
+  ],
+  "replacement": 0
+ },
+ "gate|3|dice|llama": {
+  "split": "gate",
+  "grid": 3,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 2 5 4\n4 2 6 5 6 3 1 6 2 5\n1 3 6 2 5 4 6 3 1 2\n4 2 6 3 6 2 5 1 4 6",
+  "traces": [
+   "4 2 6 3 6 5 1 2 5 4",
+   "4 2 6 5 6 3 1 6 2 5",
+   "1 3 6 2 5 4 6 3 1 2",
+   "4 2 6 3 6 2 5 1 4 6"
+  ],
+  "replacement": 0
+ },
+ "gate|3|coin|llama": {
+  "split": "gate",
+  "grid": 3,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H H H T T T H T T T H H T\nH T H T T H H T T T H T H H T T H T H T\nH T T H T H H T H T T T H T H H T T H T\nT H T H T H T H T H T H T H T H T H T H",
+  "traces": [
+   "H T T H H T T H H H T T T H T T T H H T",
+   "H T H T T H H T T T H T H H T T H T H T",
+   "H T T H T H H T H T T T H T H H T T H T",
+   "T H T H T H T H T H T H T H T H T H T H"
+  ],
+  "replacement": 0
+ },
+ "gate|4|dice|llama": {
+  "split": "gate",
+  "grid": 4,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 1 6 2 5 3 6\n4 2 6 5 3 1 6 3 5 2\n4 2 6 3 5 1 6 6 2 5\n2 6 4 2 5 1 3 6 5 3",
+  "traces": [
+   "4 2 6 3 1 6 2 5 3 6",
+   "4 2 6 5 3 1 6 3 5 2",
+   "4 2 6 3 5 1 6 6 2 5",
+   "2 6 4 2 5 1 3 6 5 3"
+  ],
+  "replacement": 0
+ },
+ "gate|4|coin|llama": {
+  "split": "gate",
+  "grid": 4,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H H H T T T T H T H T H T\nH T T H T H H H T T H T T T T H H H H T\nT H T H T T H H T T H T T H T H T H H T\nH T T T H T H T T H H T T H T H T T T T",
+  "traces": [
+   "H T T H H T T H H H T T T T H T H T H T",
+   "H T T H T H H H T T H T T T T H H H H T",
+   "T H T H T T H H T T H T T H T H T H H T",
+   "H T T T H T H T T H H T T H T H T T T T"
+  ],
+  "replacement": 0
+ },
+ "gate|5|dice|llama": {
+  "split": "gate",
+  "grid": 5,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 6 3 1 6 5 2\n1 4 6 3 2 2 5 6 4 1\n4 3 6 2 6 5 1 6 3 5\n4 5 6 2 6 3 1 6 5 2",
+  "traces": [
+   "4 6 2 5 6 3 1 6 5 2",
+   "1 4 6 3 2 2 5 6 4 1",
+   "4 3 6 2 6 5 1 6 3 5",
+   "4 5 6 2 6 3 1 6 5 2"
+  ],
+  "replacement": 0
+ },
+ "gate|5|coin|llama": {
+  "split": "gate",
+  "grid": 5,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H H T T H T T T H H H T T T H T\nH T H T T H H T T H T T H T H T T H H T\nH T H T T H T H T H T T H T H T T T H H\nH T T T H H H H T H T T H T H T T T H T",
+  "traces": [
+   "H T T H H H T T H T T T H H H T T T H T",
+   "H T H T T H H T T H T T H T H T T H H T",
+   "H T H T T H T H T H T T H T H T T T H H",
+   "H T T T H H H H T H T T H T H T T T H T"
+  ],
+  "replacement": 0
+ },
+ "gate|6|dice|llama": {
+  "split": "gate",
+  "grid": 6,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 2 6 1 6\n4 2 6 3 5 6 2 6 3 5\n4 2 6 5 3 1 6 4 2 6\n4 6 2 1 3 6 5 2 6 3",
+  "traces": [
+   "4 2 6 3 6 5 2 6 1 6",
+   "4 2 6 3 5 6 2 6 3 5",
+   "4 2 6 5 3 1 6 4 2 6",
+   "4 6 2 1 3 6 5 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "gate|6|coin|llama": {
+  "split": "gate",
+  "grid": 6,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T H T T H H T T T H T H T\nH T T H H T H T T H H T T H T H T H H T\nH T T H T T H H H T H T T H T H H T T T\nH T T H H T H T T T H H H T T T H H T H",
+  "traces": [
+   "H T H T T H H T H T T H H T T T H T H T",
+   "H T T H H T H T T H H T T H T H T H H T",
+   "H T T H T T H H H T H T T H T H H T T T",
+   "H T T H H T H T T T H H H T T T H H T H"
+  ],
+  "replacement": 0
+ },
+ "gate|7|dice|llama": {
+  "split": "gate",
+  "grid": 7,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 3 1 6 5 6 2\n1 4 6 2 6 3 6 5 2 6\n2 6 3 1 6 4 2 5 6 3\n4 3 6 2 6 5 1 2 6 5",
+  "traces": [
+   "4 6 2 6 3 1 6 5 6 2",
+   "1 4 6 2 6 3 6 5 2 6",
+   "2 6 3 1 6 4 2 5 6 3",
+   "4 3 6 2 6 5 1 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "gate|7|coin|llama": {
+  "split": "gate",
+  "grid": 7,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H H T H T T T T H T H H T H H T\nH T H T H T T H T T H H T H T T H H T T\nH T T H T H T H T H T T T H H T H H T T\nH T T H H T T H H H T T H T H T T H T H",
+  "traces": [
+   "H T T H H H T H T T T T H T H H T H H T",
+   "H T H T H T T H T T H H T H T T H H T T",
+   "H T T H T H T H T H T T T H H T H H T T",
+   "H T T H H T T H H H T T H T H T T H T H"
+  ],
+  "replacement": 0
+ },
+ "gate|8|dice|llama": {
+  "split": "gate",
+  "grid": 8,
+  "task": "dice",
+  "model": "llama",
+  "text": "5 2 6 3 6 4 1 6 2 5\n4 2 6 5 3 6 1 2 5 6\n1 3 6 5 2 4 4 6 3 5\n4 2 6 3 5 1 6 2 5 6",
+  "traces": [
+   "5 2 6 3 6 4 1 6 2 5",
+   "4 2 6 5 3 6 1 2 5 6",
+   "1 3 6 5 2 4 4 6 3 5",
+   "4 2 6 3 5 1 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "gate|8|coin|llama": {
+  "split": "gate",
+  "grid": 8,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T T T H H T H T H T T H\nH T T H T H H T H T T T H H T T T H H H\nH T T H H T T H H T H H T T H T T T H H\nH T T H H T H H T T T H T H T H T H T T",
+  "traces": [
+   "H T H T T H H T T T T H H T H T H T T H",
+   "H T T H T H H T H T T T H H T T T H H H",
+   "H T T H H T T H H T H H T T H T T T H H",
+   "H T T H H T H H T T T H T H T H T H T T"
+  ],
+  "replacement": 0
+ },
+ "gate|9|dice|llama": {
+  "split": "gate",
+  "grid": 9,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 3 6 1 6 5 3 2\n4 6 2 5 3 1 6 5 2 3\n4 2 6 3 6 2 5 1 6 3\n2 6 5 3 4 1 6 2 5 6",
+  "traces": [
+   "4 6 2 3 6 1 6 5 3 2",
+   "4 6 2 5 3 1 6 5 2 3",
+   "4 2 6 3 6 2 5 1 6 3",
+   "2 6 5 3 4 1 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "gate|9|coin|llama": {
+  "split": "gate",
+  "grid": 9,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H T T H T T H H T T H H T T H T\nT H T T H H T H T T H T H H T T H H T H\nH T T H H T T H T T T H H T H T H T T H\nH T H T T H H T T T H T H H T H T T H H",
+  "traces": [
+   "H T T T H T T H T T H H T T H H T T H T",
+   "T H T T H H T H T T H T H H T T H H T H",
+   "H T T H H T T H T T T H H T H T H T T H",
+   "H T H T T H H T T T H T H H T H T T H H"
+  ],
+  "replacement": 0
+ },
+ "gate|10|dice|llama": {
+  "split": "gate",
+  "grid": 10,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 4 1 3 6 5 2 6 4\n5 2 4 6 3 1 6 5 2 6\n4 2 6 3 6 2 5 1 6 5\n4 6 2 6 5 3 6 2 5 1",
+  "traces": [
+   "2 6 4 1 3 6 5 2 6 4",
+   "5 2 4 6 3 1 6 5 2 6",
+   "4 2 6 3 6 2 5 1 6 5",
+   "4 6 2 6 5 3 6 2 5 1"
+  ],
+  "replacement": 0
+ },
+ "gate|10|coin|llama": {
+  "split": "gate",
+  "grid": 10,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H T T H H T T H H T T H T H H\nH T T T H H T H T H T T H T T H T H T H\nH T T H H T T H T H T H H T T T H T H H\nH T H T T H H T H T T H H T T T H H H T",
+  "traces": [
+   "H T H T T H T T H H T T H H T T H T H H",
+   "H T T T H H T H T H T T H T T H T H T H",
+   "H T T H H T T H T H T H H T T T H T H H",
+   "H T H T T H H T H T T H H T T T H H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|11|dice|llama": {
+  "split": "gate",
+  "grid": 11,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 5 1 6 3 2 6\n4 2 6 5 1 3 6 2 5 6\n4 6 2 6 5 1 3 6 5 2\n4 6 2 3 6 5 1 6 3 2",
+  "traces": [
+   "4 6 2 6 5 1 6 3 2 6",
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 6 2 6 5 1 3 6 5 2",
+   "4 6 2 3 6 5 1 6 3 2"
+  ],
+  "replacement": 0
+ },
+ "gate|11|coin|llama": {
+  "split": "gate",
+  "grid": 11,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T H H T T T H H T H T T H H T H\nH T T H H T T H H T T T H H T T H H T H\nH T T H T H T T T H H H T T H T H T T T\nH T T H H T T H T H H T T H T T T H H H",
+  "traces": [
+   "H T T H T H H T T T H H T H T T H H T H",
+   "H T T H H T T H H T T T H H T T H H T H",
+   "H T T H T H T T T H H H T T H T H T T T",
+   "H T T H H T T H T H H T T H T T T H H H"
+  ],
+  "replacement": 0
+ },
+ "gate|12|dice|llama": {
+  "split": "gate",
+  "grid": 12,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 2 6 3\n4 2 6 5 2 3 6 1 6 5\n4 3 6 2 6 5 1 2 6 3\n4 6 2 3 6 1 5 3 6 5",
+  "traces": [
+   "4 2 6 3 6 5 1 2 6 3",
+   "4 2 6 5 2 3 6 1 6 5",
+   "4 3 6 2 6 5 1 2 6 3",
+   "4 6 2 3 6 1 5 3 6 5"
+  ],
+  "replacement": 0
+ },
+ "gate|12|coin|llama": {
+  "split": "gate",
+  "grid": 12,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T T T H T H T H H T T H T T\nT H H T H H T T H T H H T T T H T H T H\nH T T H T H H T T H H T T H T H H T H T\nH T T T T T T T H T T H T T T H H T H H",
+  "traces": [
+   "H T T T H H T T T H T H T H H T T H T T",
+   "T H H T H H T T H T H H T T T H T H T H",
+   "H T T H T H H T T H H T T H T H H T H T",
+   "H T T T T T T T H T T H T T T H H T H H"
+  ],
+  "replacement": 0
+ },
+ "gate|13|dice|llama": {
+  "split": "gate",
+  "grid": 13,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 3 6 1 5 4 6 2 3 6\n4 6 3 1 2 6 5 2 6 3\n4 6 2 6 5 1 6 3 2 5\n4 3 6 2 6 5 1 6 4 2",
+  "traces": [
+   "2 3 6 1 5 4 6 2 3 6",
+   "4 6 3 1 2 6 5 2 6 3",
+   "4 6 2 6 5 1 6 3 2 5",
+   "4 3 6 2 6 5 1 6 4 2"
+  ],
+  "replacement": 0
+ },
+ "gate|13|coin|llama": {
+  "split": "gate",
+  "grid": 13,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T H T H T T H T T H T H H T H T\nH T H T T T H H T T H H T T H T H H T T\nH T T H H T T T H H T H T T H T H T H T\nH T T H T H H T T T H H T H T H T H H T",
+  "traces": [
+   "H T T H T H T H T T H T T H T H H T H T",
+   "H T H T T T H H T T H H T T H T H H T T",
+   "H T T H H T T T H H T H T T H T H T H T",
+   "H T T H T H H T T T H H T H T H T H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|14|dice|llama": {
+  "split": "gate",
+  "grid": 14,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 4 2 6\n2 6 3 6 2 5 4 6 5 6\n4 2 5 6 3 5 1 6 2 6\n5 2 6 4 6 1 3 2 6 5",
+  "traces": [
+   "4 2 6 3 6 5 1 4 2 6",
+   "2 6 3 6 2 5 4 6 5 6",
+   "4 2 5 6 3 5 1 6 2 6",
+   "5 2 6 4 6 1 3 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "gate|14|coin|llama": {
+  "split": "gate",
+  "grid": 14,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H H T T H T H H H T H T T H T H T H\nH T H T T T H H T T H H T H T H T H T H\nT H T T H H T T T H H T H T H T H T H H\nH T H T T H H T T T H H H T T H T T T H",
+  "traces": [
+   "H T H H T T H T H H H T H T T H T H T H",
+   "H T H T T T H H T T H H T H T H T H T H",
+   "T H T T H H T T T H H T H T H T H T H H",
+   "H T H T T H H T T T H H H T T H T T T H"
+  ],
+  "replacement": 0
+ },
+ "gate|15|dice|llama": {
+  "split": "gate",
+  "grid": 15,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 1 6 3 4 2 5 6\n4 2 6 5 6 3 1 2 6 5\n4 2 6 5 3 1 6 4 2 5\n4 2 6 1 3 6 5 6 2 6",
+  "traces": [
+   "4 2 6 1 6 3 4 2 5 6",
+   "4 2 6 5 6 3 1 2 6 5",
+   "4 2 6 5 3 1 6 4 2 5",
+   "4 2 6 1 3 6 5 6 2 6"
+  ],
+  "replacement": 0
+ },
+ "gate|15|coin|llama": {
+  "split": "gate",
+  "grid": 15,
+  "task": "coin",
+  "model": "llama",
+  "text": "T T H H T T H H T T T H H T H T H T T H\nH T T H T H T T H H T H T T H T H H T T\nH T H T T T H H T T H T H T T T H H T H\nH T T H H T H T T H T T T H H T T H T H",
+  "traces": [
+   "T T H H T T H H T T T H H T H T H T T H",
+   "H T T H T H T T H H T H T T H T H H T T",
+   "H T H T T T H H T T H T H T T T H H T H",
+   "H T T H H T H T T H T T T H H T T H T H"
+  ],
+  "replacement": 0
+ },
+ "gate|16|dice|llama": {
+  "split": "gate",
+  "grid": 16,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 5 1 3 6 2 5\n4 6 2 5 3 1 6 5 2 6\n1 6 3 2 5 4 6 2 5 6\n1 3 6 2 5 6 4 3 1 6",
+  "traces": [
+   "4 6 2 6 5 1 3 6 2 5",
+   "4 6 2 5 3 1 6 5 2 6",
+   "1 6 3 2 5 4 6 2 5 6",
+   "1 3 6 2 5 6 4 3 1 6"
+  ],
+  "replacement": 0
+ },
+ "gate|16|coin|llama": {
+  "split": "gate",
+  "grid": 16,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H T T H T H H T T T T H H H T T H\nH T H T T H H T T H H T H T T T H H H T\nH T T H H T H H T T T T H T H H T T T H\nT H H T H T H T T H T T H H T T H T T H",
+  "traces": [
+   "H T T H T T H T H H T T T T H H H T T H",
+   "H T H T T H H T T H H T H T T T H H H T",
+   "H T T H H T H H T T T T H T H H T T T H",
+   "T H H T H T H T T H T T H H T T H T T H"
+  ],
+  "replacement": 0
+ },
+ "gate|17|dice|llama": {
+  "split": "gate",
+  "grid": 17,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 3 4 4 6 5 6 6 5\n4 2 6 3 1 6 5 2 6 6\n4 6 2 6 5 4 6 3 5 1\n2 6 4 3 6 3 6 2 5 1",
+  "traces": [
+   "2 6 3 4 4 6 5 6 6 5",
+   "4 2 6 3 1 6 5 2 6 6",
+   "4 6 2 6 5 4 6 3 5 1",
+   "2 6 4 3 6 3 6 2 5 1"
+  ],
+  "replacement": 0
+ },
+ "gate|17|coin|llama": {
+  "split": "gate",
+  "grid": 17,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H H T T H T T H H H T H T T T H\nH T T H T T T H H T T H T H H T T H T H\nH T H T H T T H T T H H T T H T H H T T\nT H H H H T T T H H T T H H T T H H H T",
+  "traces": [
+   "H T T T H H T T H T T H H H T H T T T H",
+   "H T T H T T T H H T T H T H H T T H T H",
+   "H T H T H T T H T T H H T T H T H H T T",
+   "T H H H H T T T H H T T H H T T H H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|18|dice|llama": {
+  "split": "gate",
+  "grid": 18,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 6 1 6 2 5\n5 3 2 6 3 6 2 4 5 6\n4 3 6 2 5 2 6 1 6 5\n4 2 6 5 3 6 5 1 3 6",
+  "traces": [
+   "4 2 6 3 5 6 1 6 2 5",
+   "5 3 2 6 3 6 2 4 5 6",
+   "4 3 6 2 5 2 6 1 6 5",
+   "4 2 6 5 3 6 5 1 3 6"
+  ],
+  "replacement": 0
+ },
+ "gate|18|coin|llama": {
+  "split": "gate",
+  "grid": 18,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T H H T T T H H T H T H T H T T\nH T H T T H H T T H T T H T T H H T T T\nH H T H T H T T H T T H H T T H T H T H\nH T T H H H T H T H T T H T H T H T H T",
+  "traces": [
+   "H T H T T H H T T T H H T H T H T H T T",
+   "H T H T T H H T T H T T H T T H H T T T",
+   "H H T H T H T T H T T H H T T H T H T H",
+   "H T T H H H T H T H T T H T H T H T H T"
+  ],
+  "replacement": 0
+ },
+ "gate|19|dice|llama": {
+  "split": "gate",
+  "grid": 19,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 3 2 6 1 5 4 3 6\n1 4 6 2 3 6 2 5 1 6\n4 2 6 3 2 6 5 1 6 3\n4 2 6 5 1 6 3 2 6 5",
+  "traces": [
+   "4 6 3 2 6 1 5 4 3 6",
+   "1 4 6 2 3 6 2 5 1 6",
+   "4 2 6 3 2 6 5 1 6 3",
+   "4 2 6 5 1 6 3 2 6 5"
+  ],
+  "replacement": 0
+ },
+ "gate|19|coin|llama": {
+  "split": "gate",
+  "grid": 19,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T T H H H T T T H T T H T H T T T\nH T H T T H T T T H H T H T H T H T H T\nH T H T T T H T H T H T H T T T H H T T\nT H H T T H T H H T T T H T H T H T H H",
+  "traces": [
+   "H T T T T H H H T T T H T T H T H T T T",
+   "H T H T T H T T T H H T H T H T H T H T",
+   "H T H T T T H T H T H T H T T T H H T T",
+   "T H H T T H T H H T T T H T H T H T H H"
+  ],
+  "replacement": 0
+ },
+ "gate|20|dice|llama": {
+  "split": "gate",
+  "grid": 20,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 4 1 3 6 6 2 5 3\n4 2 6 3 6 2 5 1 6 5\n4 2 6 5 3 6 1 3 2 6\n4 6 2 6 5 1 3 6 5 2",
+  "traces": [
+   "2 6 4 1 3 6 6 2 5 3",
+   "4 2 6 3 6 2 5 1 6 5",
+   "4 2 6 5 3 6 1 3 2 6",
+   "4 6 2 6 5 1 3 6 5 2"
+  ],
+  "replacement": 0
+ },
+ "gate|20|coin|llama": {
+  "split": "gate",
+  "grid": 20,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T T H T T H T T H H T H T T T H H T\nH T H T T T H H T H H H T H T H T T H T\nT H T T H H T H T H H T T H T T H H T H\nH T T H H T T T H T H H T H T T H H T T",
+  "traces": [
+   "H T T T H T T H T T H H T H T T T H H T",
+   "H T H T T T H H T H H H T H T H T T H T",
+   "T H T T H H T H T H H T T H T T H H T H",
+   "H T T H H T T T H T H H T H T T H H T T"
+  ],
+  "replacement": 0
+ },
+ "gate|21|dice|llama": {
+  "split": "gate",
+  "grid": 21,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 6 2 1 6 3\n4 2 6 5 3 6 1 6 2 3\n4 2 6 5 3 6 2 5 1 6\n4 2 6 2 3 1 6 6 5 3",
+  "traces": [
+   "4 2 6 3 5 6 2 1 6 3",
+   "4 2 6 5 3 6 1 6 2 3",
+   "4 2 6 5 3 6 2 5 1 6",
+   "4 2 6 2 3 1 6 6 5 3"
+  ],
+  "replacement": 0
+ },
+ "gate|21|coin|llama": {
+  "split": "gate",
+  "grid": 21,
+  "task": "coin",
+  "model": "llama",
+  "text": "H H T T T T H H T T T H H H T T H T T T\nT H H T T T H T H H T T H H T T H T H T\nH T T T T H T H T H T H T T T H H H H T\nT H T H H T T T H H H T T H H T T H H T",
+  "traces": [
+   "H H T T T T H H T T T H H H T T H T T T",
+   "T H H T T T H T H H T T H H T T H T H T",
+   "H T T T T H T H T H T H T T T H H H H T",
+   "T H T H H T T T H H H T T H H T T H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|22|dice|llama": {
+  "split": "gate",
+  "grid": 22,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 6 3 1 6 2 3\n4 6 2 6 3 6 5 1 2 6\n4 6 2 6 5 3 1 6 5 4\n4 2 6 3 6 5 1 2 6 3",
+  "traces": [
+   "4 2 6 5 6 3 1 6 2 3",
+   "4 6 2 6 3 6 5 1 2 6",
+   "4 6 2 6 5 3 1 6 5 4",
+   "4 2 6 3 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "gate|22|coin|llama": {
+  "split": "gate",
+  "grid": 22,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T T H H T H T H H T T H T T\nH T T T H H H T T T H H T H T T T T H H\nH T T H T H T H H T T T T H T T H H H T\nH T H T T H T H T T H H T T T H T H H T",
+  "traces": [
+   "H T T H H T T T H H T H T H H T T H T T",
+   "H T T T H H H T T T H H T H T T T T H H",
+   "H T T H T H T H H T T T T H T T H H H T",
+   "H T H T T H T H T T H H T T T H T H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|23|dice|llama": {
+  "split": "gate",
+  "grid": 23,
+  "task": "dice",
+  "model": "llama",
+  "text": "1 6 3 2 6 4 5 3 2 6\n4 2 6 5 1 3 6 2 5 6\n4 6 3 1 2 6 5 2 6 4\n4 3 6 2 6 5 2 6 4 1",
+  "traces": [
+   "1 6 3 2 6 4 5 3 2 6",
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 6 3 1 2 6 5 2 6 4",
+   "4 3 6 2 6 5 2 6 4 1"
+  ],
+  "replacement": 0
+ },
+ "gate|23|coin|llama": {
+  "split": "gate",
+  "grid": 23,
+  "task": "coin",
+  "model": "llama",
+  "text": "H H T H T T T H T H T T H H H T T T T H\nT H H T T H T T H H T T H H T H T T H H\nH T T T H T H T H H T T H T T H T T H H\nH T T T T H H T T H T T H T H H T H H T",
+  "traces": [
+   "H H T H T T T H T H T T H H H T T T T H",
+   "T H H T T H T T H H T T H H T H T T H H",
+   "H T T T H T H T H H T T H T T H T T H H",
+   "H T T T T H H T T H T T H T H H T H H T"
+  ],
+  "replacement": 0
+ },
+ "gate|24|dice|llama": {
+  "split": "gate",
+  "grid": 24,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 1 3 6 2 5 6\n4 3 6 2 6 5 3 2 1 6\n4 2 6 3 6 4 5 1 6 2\n4 6 2 6 3 1 6 5 3 6",
+  "traces": [
+   "4 2 6 5 1 3 6 2 5 6",
+   "4 3 6 2 6 5 3 2 1 6",
+   "4 2 6 3 6 4 5 1 6 2",
+   "4 6 2 6 3 1 6 5 3 6"
+  ],
+  "replacement": 0
+ },
+ "gate|24|coin|llama": {
+  "split": "gate",
+  "grid": 24,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T H T T H T T H T H T T H T H\nH T H T T H H T T H T T H H T T H T H H\nT H T T T H H H T T H T T T T H T H T H\nH T T T H T H H T H T H T T H T T H T T",
+  "traces": [
+   "H T T H H T H T T H T T H T H T T H T H",
+   "H T H T T H H T T H T T H H T T H T H H",
+   "T H T T T H H H T T H T T T T H T H T H",
+   "H T T T H T H H T H T H T T H T T H T T"
+  ],
+  "replacement": 0
+ },
+ "gate|25|dice|llama": {
+  "split": "gate",
+  "grid": 25,
+  "task": "dice",
+  "model": "llama",
+  "text": "2 6 3 5 4 6 1 2 6 5\n2 3 4 6 2 6 1 5 3 6\n4 6 2 3 6 5 1 6 3 2\n2 6 3 6 2 4 5 1 6 3",
+  "traces": [
+   "2 6 3 5 4 6 1 2 6 5",
+   "2 3 4 6 2 6 1 5 3 6",
+   "4 6 2 3 6 5 1 6 3 2",
+   "2 6 3 6 2 4 5 1 6 3"
+  ],
+  "replacement": 0
+ },
+ "gate|25|coin|llama": {
+  "split": "gate",
+  "grid": 25,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T H T T T H H T T T H T H H T\nT H T H T T H H T T T H T H H T T H H T\nH T T H T H T T H H T T T H H T T T H T\nH T H T T T H H T T H H T T H T H T T T",
+  "traces": [
+   "H T T H H T H T T T H H T T T H T H H T",
+   "T H T H T T H H T T T H T H H T T H H T",
+   "H T T H T H T T H H T T T H H T T T H T",
+   "H T H T T T H H T T H H T T H T H T T T"
+  ],
+  "replacement": 0
+ },
+ "gate|26|dice|llama": {
+  "split": "gate",
+  "grid": 26,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 6 5 1 6 2 5\n4 2 6 3 6 5 1 6 2 6\n4 2 6 5 6 3 1 5 2 6\n3 6 2 6 5 4 6 1 2 6",
+  "traces": [
+   "4 2 6 3 6 5 1 6 2 5",
+   "4 2 6 3 6 5 1 6 2 6",
+   "4 2 6 5 6 3 1 5 2 6",
+   "3 6 2 6 5 4 6 1 2 6"
+  ],
+  "replacement": 0
+ },
+ "gate|26|coin|llama": {
+  "split": "gate",
+  "grid": 26,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H H T T T H H T T H T H T H T H T H T\nT H T H H T H H T T T H T H H T T T H H\nH T H T H T H T T H T T H T T H T H T T\nH T T H T T H H T T H T T H T H H T H T",
+  "traces": [
+   "T H H T T T H H T T H T H T H T H T H T",
+   "T H T H H T H H T T T H T H H T T T H H",
+   "H T H T H T H T T H T T H T T H T H T T",
+   "H T T H T T H H T T H T T H T H H T H T"
+  ],
+  "replacement": 0
+ },
+ "gate|27|dice|llama": {
+  "split": "gate",
+  "grid": 27,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 5 3 1 6 3 5 6\n5 3 6 2 6 4 1 6 5 3\n4 2 6 3 6 5 2 6 3 6\n3 4 6 2 5 1 6 3 2 6",
+  "traces": [
+   "4 6 2 5 3 1 6 3 5 6",
+   "5 3 6 2 6 4 1 6 5 3",
+   "4 2 6 3 6 5 2 6 3 6",
+   "3 4 6 2 5 1 6 3 2 6"
+  ],
+  "replacement": 0
+ },
+ "gate|27|coin|llama": {
+  "split": "gate",
+  "grid": 27,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T T H T T H H T H H T T H T T T\nT H H T H T T H H T T H H T H T H H H H\nH T T H H T T H T T T H H T T H H T T H\nH H T T T H T H T T H T T H H T H T T T",
+  "traces": [
+   "H T H T T T H T T H H T H H T T H T T T",
+   "T H H T H T T H H T T H H T H T H H H H",
+   "H T T H H T T H T T T H H T T H H T T H",
+   "H H T T T H T H T T H T T H H T H T T T"
+  ],
+  "replacement": 0
+ },
+ "gate|28|dice|llama": {
+  "split": "gate",
+  "grid": 28,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 3 5 1 6 2 3 6\n4 2 6 3 6 2 5 1 6 3\n4 6 3 2 2 1 6 5 6 3\n4 2 6 3 6 5 6 1 2 6",
+  "traces": [
+   "4 2 6 3 5 1 6 2 3 6",
+   "4 2 6 3 6 2 5 1 6 3",
+   "4 6 3 2 2 1 6 5 6 3",
+   "4 2 6 3 6 5 6 1 2 6"
+  ],
+  "replacement": 0
+ },
+ "gate|28|coin|llama": {
+  "split": "gate",
+  "grid": 28,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H T H T H T T H H T T H T\nH T T T H T H T T H H T H H T T H T H H\nH T H T T T H H T H T H T T H T T H H T\nH T T H T T H H T T T H H H T T H T H H",
+  "traces": [
+   "H T T H H T T H T H T H T T H H T T H T",
+   "H T T T H T H T T H H T H H T T H T H H",
+   "H T H T T T H H T H T H T T H T T H H T",
+   "H T T H T T H H T T T H H H T T H T H H"
+  ],
+  "replacement": 0
+ },
+ "gate|29|dice|llama": {
+  "split": "gate",
+  "grid": 29,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 5 1 6 3 6 2 5 6\n2 5 6 4 6 3 1 2 5 6\n4 2 6 1 3 5 2 6 5 6\n4 3 6 2 6 5 1 6 3 5",
+  "traces": [
+   "4 2 5 1 6 3 6 2 5 6",
+   "2 5 6 4 6 3 1 2 5 6",
+   "4 2 6 1 3 5 2 6 5 6",
+   "4 3 6 2 6 5 1 6 3 5"
+  ],
+  "replacement": 0
+ },
+ "gate|29|coin|llama": {
+  "split": "gate",
+  "grid": 29,
+  "task": "coin",
+  "model": "llama",
+  "text": "T H T H T H T T H H T T T H H T H H T T\nT H H T T T T H H H H T T H H T H H T H\nH T H H T H T T H H T H H T T H T H H T\nT H T T T H T H T H H T H T T T H H H T",
+  "traces": [
+   "T H T H T H T T H H T T T H H T H H T T",
+   "T H H T T T T H H H H T T H H T H H T H",
+   "H T H H T H T T H H T H H T T H T H H T",
+   "T H T T T H T H T H H T H T T T H H H T"
+  ],
+  "replacement": 0
+ },
+ "pilot|0|dice|llama": {
+  "split": "pilot",
+  "grid": 0,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 1 3 6 5 2 6 3\n4 2 6 5 3 5 2 6 1 6\n4 6 2 3 5 1 6 3 2 5\n4 2 6 5 1 3 6 2 5 6",
+  "traces": [
+   "4 6 2 1 3 6 5 2 6 3",
+   "4 2 6 5 3 5 2 6 1 6",
+   "4 6 2 3 5 1 6 3 2 5",
+   "4 2 6 5 1 3 6 2 5 6"
+  ],
+  "replacement": 0
+ },
+ "pilot|0|coin|llama": {
+  "split": "pilot",
+  "grid": 0,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T H T T T H H H T H T T H T T T H H T\nH T T H T T T H T H H T T H T T H T H H\nH T T H T H T T H H T T H H T T H T H T\nH T H T T T H H T H H T T H T H T H H T",
+  "traces": [
+   "H T H T T T H H H T H T T H T T T H H T",
+   "H T T H T T T H T H H T T H T T H T H H",
+   "H T T H T H T T H H T T H H T T H T H T",
+   "H T H T T T H H T H H T T H T H T H H T"
+  ],
+  "replacement": 0
+ },
+ "pilot|1|dice|llama": {
+  "split": "pilot",
+  "grid": 1,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 6 2 6 1 5 4 3 6 2\n4 2 6 3 5 2 6 3 1 6\n4 3 6 2 6 5 1 6 4 5\n4 6 2 3 6 5 1 2 6 3",
+  "traces": [
+   "4 6 2 6 1 5 4 3 6 2",
+   "4 2 6 3 5 2 6 3 1 6",
+   "4 3 6 2 6 5 1 6 4 5",
+   "4 6 2 3 6 5 1 2 6 3"
+  ],
+  "replacement": 0
+ },
+ "pilot|1|coin|llama": {
+  "split": "pilot",
+  "grid": 1,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T H T H T H T H H T T H T H T\nH T H H T T T H H T T H H T T H H T T H\nH T T H H T T T H H T H H T T H T T H T\nT H H T H T T H T H H H T H H T T T H T",
+  "traces": [
+   "H T T H H T H T H T H T H H T T H T H T",
+   "H T H H T T T H H T T H H T T H H T T H",
+   "H T T H H T T T H H T H H T T H T T H T",
+   "T H H T H T T H T H H H T H H T T T H T"
+  ],
+  "replacement": 0
+ },
+ "pilot|2|dice|llama": {
+  "split": "pilot",
+  "grid": 2,
+  "task": "dice",
+  "model": "llama",
+  "text": "4 2 6 5 3 6 1 2 4 6\n4 3 6 2 6 5 1 6 3 2\n4 2 6 3 5 6 2 6 1 3\n2 6 4 3 6 2 1 5 6 4",
+  "traces": [
+   "4 2 6 5 3 6 1 2 4 6",
+   "4 3 6 2 6 5 1 6 3 2",
+   "4 2 6 3 5 6 2 6 1 3",
+   "2 6 4 3 6 2 1 5 6 4"
+  ],
+  "replacement": 0
+ },
+ "pilot|2|coin|llama": {
+  "split": "pilot",
+  "grid": 2,
+  "task": "coin",
+  "model": "llama",
+  "text": "H T T H H T T H H T H T T T H H T T H H\nH T T H T T H T T H T H T H H T T T H T\nH T H T T H T H H T T T H H T T H H T T\nH T T T H T H H T T H H T T H H T T T T",
+  "traces": [
+   "H T T H H T T H H T H T T T H H T T H H",
+   "H T T H T T H T T H T H T H H T T T H T",
+   "H T H T T H T H H T T T H H T T H H T T",
+   "H T T T H T H H T T H H T T H H T T T T"
+  ],
+  "replacement": 0
+ }
+}

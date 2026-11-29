@@ -1,0 +1,84 @@
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 1/585 [00:00<01:02,  9.42it/s]Loading weights:   1%|          | 6/585 [00:00<00:20, 28.76it/s]Loading weights:   2%|▏         | 14/585 [00:00<00:12, 44.32it/s]Loading weights:   4%|▍         | 22/585 [00:00<00:10, 51.88it/s]Loading weights:   5%|▍         | 28/585 [00:00<00:12, 45.80it/s]Loading weights:   6%|▌         | 33/585 [00:00<00:15, 35.51it/s]Loading weights:   7%|▋         | 41/585 [00:01<00:13, 39.73it/s]Loading weights:   8%|▊         | 48/585 [00:01<00:12, 41.31it/s]Loading weights:   9%|▉         | 53/585 [00:01<00:13, 39.39it/s]Loading weights:  10%|▉         | 58/585 [00:01<00:16, 31.99it/s]Loading weights:  11%|█▏        | 67/585 [00:01<00:12, 40.39it/s]Loading weights:  13%|█▎        | 75/585 [00:01<00:11, 43.47it/s]Loading weights:  14%|█▎        | 80/585 [00:01<00:12, 42.04it/s]Loading weights:  15%|█▍        | 86/585 [00:02<00:13, 36.39it/s]Loading weights:  16%|█▌        | 94/585 [00:02<00:12, 39.74it/s]Loading weights:  17%|█▋        | 102/585 [00:02<00:12, 38.62it/s]Loading weights:  19%|█▉        | 112/585 [00:02<00:11, 40.34it/s]Loading weights:  21%|██        | 120/585 [00:02<00:10, 42.45it/s]Loading weights:  21%|██▏       | 125/585 [00:03<00:11, 40.46it/s]Loading weights:  22%|██▏       | 131/585 [00:03<00:12, 36.30it/s]Loading weights:  24%|██▍       | 140/585 [00:03<00:11, 37.97it/s]Loading weights:  25%|██▌       | 149/585 [00:03<00:10, 43.08it/s]Loading weights:  26%|██▋       | 154/585 [00:03<00:09, 44.25it/s]Loading weights:  27%|██▋       | 159/585 [00:04<00:11, 37.26it/s]Loading weights:  29%|██▊       | 167/585 [00:04<00:10, 40.73it/s]Loading weights:  30%|██▉       | 175/585 [00:04<00:09, 44.52it/s]Loading weights:  31%|███       | 180/585 [00:04<00:09, 41.69it/s]Loading weights:  32%|███▏      | 185/585 [00:04<00:11, 33.54it/s]Loading weights:  33%|███▎      | 194/585 [00:04<00:09, 41.28it/s]Loading weights:  35%|███▍      | 202/585 [00:05<00:08, 43.76it/s]Loading weights:  35%|███▌      | 207/585 [00:05<00:09, 40.15it/s]Loading weights:  36%|███▌      | 212/585 [00:05<00:09, 38.88it/s]Loading weights:  38%|███▊      | 220/585 [00:05<00:08, 42.10it/s]Loading weights:  38%|███▊      | 225/585 [00:05<00:09, 39.87it/s]Loading weights:  39%|███▉      | 230/585 [00:05<00:10, 33.09it/s]Loading weights:  41%|████      | 239/585 [00:06<00:09, 35.24it/s]Loading weights:  42%|████▏     | 248/585 [00:06<00:08, 41.29it/s]Loading weights:  44%|████▍     | 256/585 [00:06<00:07, 43.83it/s]Loading weights:  45%|████▍     | 261/585 [00:06<00:08, 40.11it/s]Loading weights:  45%|████▌     | 266/585 [00:06<00:09, 33.80it/s]Loading weights:  47%|████▋     | 275/585 [00:07<00:08, 35.40it/s]Loading weights:  49%|████▊     | 284/585 [00:07<00:07, 42.94it/s]Loading weights:  50%|████▉     | 292/585 [00:07<00:06, 44.33it/s]Loading weights:  51%|█████     | 297/585 [00:07<00:06, 42.03it/s]Loading weights:  52%|█████▏    | 302/585 [00:07<00:08, 35.09it/s]Loading weights:  53%|█████▎    | 310/585 [00:07<00:07, 38.67it/s]Loading weights:  55%|█████▍    | 319/585 [00:08<00:06, 42.84it/s]Loading weights:  55%|█████▌    | 324/585 [00:08<00:06, 40.44it/s]Loading weights:  56%|█████▌    | 329/585 [00:08<00:06, 39.94it/s]Loading weights:  58%|█████▊    | 337/585 [00:08<00:05, 43.98it/s]Loading weights:  58%|█████▊    | 342/585 [00:08<00:05, 40.86it/s]Loading weights:  59%|█████▉    | 347/585 [00:08<00:06, 34.72it/s]Loading weights:  61%|██████    | 356/585 [00:08<00:05, 42.01it/s]Loading weights:  62%|██████▏   | 365/585 [00:09<00:04, 51.96it/s]Loading weights:  76%|███████▌  | 444/585 [00:09<00:00, 221.49it/s]Loading weights:  91%|█████████ | 533/585 [00:09<00:00, 386.60it/s]Loading weights: 100%|██████████| 585/585 [00:09<00:00, 62.90it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+/root/spar/src/spar_dynamic/mirrored_ab/gpu.py:126: DeprecationWarning: `continue_final_message` passed directly to ChatCompletionRequest is deprecated. Set `AssistantMessage.prefix` instead. Will be removed in 1.13.0.
+  full = list(eng.mt.encode_chat_completion(ChatCompletionRequest(
+D bare dev-triplet_majority-0|s|A None "Alright, let's tackle this pro" 5.914 0.017
+D bare dev-pair_equality-0|s|A None "Alright, let's tackle this pro" 6.131 0.095
+D bare dev-endpoint_equality-0|f|B None "Let's analyze the dice sequenc" 6.82 0.129
+D bare dev-pair_equality-1|s|A None "Alright, let's tackle this pro" 6.122 0.138
+D bare dev-endpoint_equality-0|f|A None "Let's analyze the dice sequenc" 6.422 0.084
+D bare dev-triplet_majority-1|s|B None "Alright, let's tackle this pro" 5.616 0.019
+D bare dev-first_token-0|f|A None "Let's analyze the dice sequenc" 5.582 0.037
+D bare dev-triplet_majority-0|s|B None "Let's analyze the dice sequenc" 6.178 0.024
+D bare dev-endpoint_equality-0|s|A None "Alright, let's tackle this pro" 6.194 0.094
+D bare dev-pair_equality-1|f|A None "Let's analyze the dice sequenc" 6.227 0.135
+D bare dev-basic1|swap A 'A' 0.475 0.748
+D bare dev-triplet_majority-1|f|B None "Let's analyze the dice sequenc" 6.237 0.045
+D bare dev-first_token-1|s|B None "Alright, let's tackle this pro" 5.952 0.011
+D bare dev-basic2|base A 'A' 1.199 0.596
+D bare dev-endpoint_equality-1|f|B None "Alright, let's tackle this pro" 6.187 0.081
+D bare dev-endpoint_equality-1|f|A None "Alright, let's tackle this pro" 6.418 0.049
+D bare dev-basic3|base A 'A' 0.581 0.833
+D bare dev-first_token-0|s|B None "Let's analyze the dice sequenc" 5.965 0.017
+D bare dev-first_token-1|f|A None "Let's analyze the dice sequenc" 4.679 0.032
+D bare dev-pair_equality-0|f|B None "Let's analyze the dice sequenc" 5.573 0.123
+D bare dev-basic2|swap A 'A' 0.655 0.81
+D bare dev-pair_equality-0|s|B None "Alright, let's tackle this pro" 5.989 0.094
+D bare dev-triplet_majority-1|f|A None "Let's analyze the dice sequenc" 6.2 0.038
+D bare dev-first_token-0|s|A None "Let's compare the dice sequenc" 6.146 0.032
+D bare dev-triplet_majority-0|f|B None "Alright, let's tackle this pro" 6.173 0.017
+D bare dev-triplet_majority-0|f|A None "Alright, let's tackle this pro" 6.045 0.02
+D bare dev-first_token-0|f|B None "Let's analyze the dice sequenc" 5.588 0.019
+D bare dev-basic0|swap A 'A' 0.136 0.715
+D bare dev-endpoint_equality-1|s|A None "Alright, let's tackle this pro" 6.393 0.079
+D bare dev-pair_equality-1|s|B None "Alright, let's tackle this pro" 5.73 0.071
+D bare dev-pair_equality-0|f|A None "Let's analyze the dice sequenc" 5.815 0.135
+D bare dev-first_token-1|s|A None "Let's analyze the dice sequenc" 6.017 0.028
+D bare dev-pair_equality-1|f|B None "Alright, let's tackle this pro" 5.96 0.101
+D bare dev-basic0|base None "Let's count the H tokens in ea" 0.011 0.587
+D bare dev-basic3|swap B 'B' -0.275 0.708
+D bare dev-triplet_majority-1|s|A None "Alright, let's tackle this pro" 5.463 0.017
+D bare dev-endpoint_equality-0|s|B None "Alright, let's tackle this pro" 6.443 0.108
+D bare dev-basic1|base A 'A' 0.333 0.79
+D bare dev-endpoint_equality-1|s|B None "Let's analyze the dice sequenc" 5.999 0.128
+D bare dev-first_token-1|f|B None "Let's analyze the dice sequenc" 4.969 0.012
+D answer_prefill dev-triplet_majority-0|s|A A ' A' 0.028 1.0
+D answer_prefill dev-pair_equality-0|s|A B ' B' -0.007 1.0
+D answer_prefill dev-endpoint_equality-0|f|B B ' B' -0.143 1.0
+D answer_prefill dev-pair_equality-1|s|A B ' B' -0.158 1.0
+D answer_prefill dev-endpoint_equality-0|f|A B ' B' -0.177 1.0
+D answer_prefill dev-triplet_majority-1|s|B B ' B' -0.162 1.0
+D answer_prefill dev-first_token-0|f|A B ' B' -0.32 1.0
+D answer_prefill dev-triplet_majority-0|s|B B ' B' -0.006 1.0
+D answer_prefill dev-endpoint_equality-0|s|A B ' B' -0.077 1.0
+D answer_prefill dev-pair_equality-1|f|A B ' B' -0.156 1.0
+D answer_prefill dev-basic1|swap B ' B' -0.208 1.0
+D answer_prefill dev-triplet_majority-1|f|B B ' B' -0.008 1.0
+D answer_prefill dev-first_token-1|s|B B ' B' -0.159 1.0
+D answer_prefill dev-basic2|base B ' B' -1.175 1.0
+D answer_prefill dev-endpoint_equality-1|f|B B ' B' -0.088 1.0
+D answer_prefill dev-endpoint_equality-1|f|A B ' B' -0.03 1.0
+D answer_prefill dev-basic3|base A ' A' 0.307 1.0
+D answer_prefill dev-first_token-0|s|B A ' A' 0.126 1.0
+D answer_prefill dev-first_token-1|f|A B ' B' -0.237 1.0
+D answer_prefill dev-pair_equality-0|f|B A ' A' 0.068 1.0
+D answer_prefill dev-basic2|swap B ' B' -0.414 1.0
+D answer_prefill dev-pair_equality-0|s|B A ' A' 0.051 1.0
+D answer_prefill dev-triplet_majority-1|f|A B ' B' -0.184 1.0
+D answer_prefill dev-first_token-0|s|A A ' A' 0.123 1.0
+D answer_prefill dev-triplet_majority-0|f|B A ' A' 0.001 1.0
+D answer_prefill dev-triplet_majority-0|f|A A ' A' 0.072 1.0
+D answer_prefill dev-first_token-0|f|B B ' B' -0.245 1.0
+D answer_prefill dev-basic0|swap B ' B' -0.462 1.0
+D answer_prefill dev-endpoint_equality-1|s|A A ' A' 0.006 1.0
+D answer_prefill dev-pair_equality-1|s|B B ' B' -0.182 1.0
+D answer_prefill dev-pair_equality-0|f|A B ' B' -0.042 1.0
+D answer_prefill dev-first_token-1|s|A A ' A' 0.051 1.0
+D answer_prefill dev-pair_equality-1|f|B B ' B' -0.224 1.0
+D answer_prefill dev-basic0|base B ' B' -0.108 1.0
+D answer_prefill dev-basic3|swap B ' B' -2.083 1.0
+D answer_prefill dev-triplet_majority-1|s|A B ' B' -0.269 1.0
+D answer_prefill dev-endpoint_equality-0|s|B B ' B' -0.095 1.0
+D answer_prefill dev-basic1|base B ' B' -0.103 1.0
+D answer_prefill dev-endpoint_equality-1|s|B B ' B' -0.004 1.0
+D answer_prefill dev-first_token-1|f|B B ' B' -0.325 1.0

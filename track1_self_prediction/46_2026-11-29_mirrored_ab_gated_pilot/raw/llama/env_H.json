@@ -1,0 +1,137 @@
+{
+ "key": "llama",
+ "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+ "model_commit": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "mirror": "RedHatAI/Llama-3.1-8B-Instruct",
+ "mirror_revision": "83c927477af31b2c66de4c0210ae5fa04b28289b",
+ "file_check": {
+  "config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "generation_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "model-00001-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00002-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00003-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model-00004-of-00004.safetensors": {
+   "size_ok": true
+  },
+  "model.safetensors.index.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "special_tokens_map.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "tokenizer_config.json": {
+   "size_ok": true,
+   "blob_ok": true
+  },
+  "ok": true
+ },
+ "dtype": "bfloat16 weights and activations; lm_head and logits fp32",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "gpu_mem_gb": 79.3,
+ "cuda": "12.8",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.22.0",
+ "python": "3.11.13",
+ "driver": "595.91.07",
+ "eos_ids": [
+  128001,
+  128008,
+  128009
+ ],
+ "chat_template_sha256": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+ "max_memory_allocated_gb": 18.87,
+ "accelerate": "1.15.0",
+ "huggingface_hub": "2.4.0",
+ "code_sha256": {
+  "mirrored_ab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "mirrored_ab/__main__.py": "64d2d34b02afe14cb25e3f30e62cba60badac667c848ef4ec1de889cd29ffa00",
+  "mirrored_ab/analysis.py": "dbb9db90965a02081c7326f2934f729527ca2dff1fb1be45b415b1cd00f56e84",
+  "mirrored_ab/design.py": "b7dcd0691a394c55ad661cc0462410a8acc58ce0e044083dd8c205eff01ecc6d",
+  "mirrored_ab/gates.py": "cad751b606f0553a52b33a36462540aaf9c54796875c9332c5ced426eb3dcd6b",
+  "mirrored_ab/gpu.py": "d958aefecb96a072ca2fa8b57c3d78b2c8118a2877f9ff621ad0f9ba5698174f",
+  "mirrored_ab/matcher.py": "15e8bb670093862465d4bfcb944ad7fbc73a099efba6da7c40b63b6d733894ee",
+  "dice_coin_grid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "dice_coin_grid/__main__.py": "468a54d85946680d5697e312727d35f75f39996f20363e87ee21dff1b9edaf98",
+  "dice_coin_grid/analysis.py": "d5dd06a71d58aa7f0f79f6d0254a9ee607517ce219620a39bf18de4f5f0352b2",
+  "dice_coin_grid/design.py": "9b4d41cca8b4131304b9b0d500287a07cc1154f031c52800f5aa0906d17c77c3",
+  "dice_coin_grid/gpu.py": "da84d3c548fbe0eda74d63905afa942366d1e1cc3a654a089c8e8471b56adc4f",
+  "corpus_pilot/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "corpus_pilot/__main__.py": "63a2130eea59b586a8cb52aff0147a705820e291c6ccca17aeeea9c0e344e32e",
+  "corpus_pilot/analysis.py": "ff4fa6fb7894e09fd86b663bb575ff165f9bbfe7de5035fd39cbe603991d087b",
+  "corpus_pilot/design.py": "19e5517eceb29cbcbea9342d95cc65d99a543b8b3746543ea2129b1c390fd01c",
+  "corpus_pilot/figures.py": "ac1201243aacb7b7c669b9359a48afce303b2faa2f88fcbbbf015f1007c6f6b7",
+  "corpus_pilot/gpu.py": "13a016a94fa60a957f5056f93fa642102da65cc08e1ff75ed150471addb2352d",
+  "dice_crossed_guidance/models.py": "e70e6497061475ecae946a28266a7d5ab74b60e3bc5c777fb4bc56c239485c96",
+  "dice_crossed_guidance/config.py": "ac23d8d178d541ce358443479add0615520b8376ed730ca8b348bec5b2a8ce5a"
+ },
+ "code_commit": "fea8a28",
+ "hourly_usd": "1.37",
+ "tiny_model": null,
+ "started_utc": "2026-11-29T22:46:28Z",
+ "study": "SPAR_EXP46_MIRRORED_AB_GATED_PILOT_v1.0",
+ "phase": "H",
+ "preflight": {
+  "candidates": {
+   "A": [
+    32,
+    362
+   ],
+   "B": [
+    33,
+    426
+   ]
+  },
+  "bare_single": true,
+  "eos_ids": [
+   128001,
+   128008,
+   128009
+  ],
+  "prefill_ids": [
+   16533,
+   25
+  ],
+  "prefill_pieces": [
+   "Answer",
+   ":"
+  ],
+  "rendered_tail": "H H<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n",
+  "distinct": true,
+  "natural_bare": {
+   "'A'": true,
+   "' A'": true,
+   "'B'": true,
+   "' B'": true
+  },
+  "natural_answer_prefill": {
+   "'A'": false,
+   "' A'": true,
+   "'B'": false,
+   "' B'": true
+  },
+  "ok": true
+ },
+ "finished_utc": "2026-11-29T22:46:41Z",
+ "n_calls": 80,
+ "files": {
+  "judgments_H.jsonl": "4be6a838664c5afe84aa16f400572089647e4f206d69df2cbaa3e44e349bccf9"
+ }
+}

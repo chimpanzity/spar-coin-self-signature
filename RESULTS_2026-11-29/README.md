@@ -62,3 +62,16 @@ All 120 archived counterparts replay bit for bit. The rental was shared with Exp
 | Figure and per-item tables | [exp45/fig45_blocks.png](exp45/fig45_blocks.png), [exp45/item_tables.md](exp45/item_tables.md) |
 | Tables | `exp45/*.csv` (cell_means, contrasts, A_interaction, A_canonical_diagnostic, C_placement_by_blank, C_ref_k7), [exp45/summary.json](exp45/summary.json), [exp45/CHECKS.md](exp45/CHECKS.md) |
 | Protocol, prompts, raw data (not copied) | [../track1_self_prediction/45_2026-11-29_cue_congruence_and_placement/](../track1_self_prediction/45_2026-11-29_cue_congruence_and_placement/) |
+
+**Track 1, experiment 46: revised Loula pilot, gated mirrored A/B** ([exp46/](exp46/)). **No-go at both gates; no judge saw real cards.**
+- **Gate 1:** no judge follows anchor swaps on synthetic controls. With an `Answer:` prefill all three answer by fixed letter position.
+- **Gate 2:** an external matcher links fresh dice and coin cards to their source almost perfectly (0.994). But the required check on traces never seen in train/dev was inconclusive: Qwen and Mistral repeat their own sequences, so no gate block was clean.
+
+The rental was shared with Experiment 45 (about $1.04 of $2.30).
+
+| What | Where |
+|---|---|
+| Report | [exp46/REPORT.md](exp46/REPORT.md) |
+| Gate reports | [exp46/gate1.md](exp46/gate1.md), [exp46/gate2.md](exp46/gate2.md) (with the card audit), [exp46/pilot.md](exp46/pilot.md) |
+| Summary, checks, post hoc | [exp46/summary.json](exp46/summary.json), [exp46/CHECKS.md](exp46/CHECKS.md), [exp46/posthoc_overlap_free_cards.json](exp46/posthoc_overlap_free_cards.json) |
+| Protocol, controls, cards, raw data (not copied) | [../track1_self_prediction/46_2026-11-29_mirrored_ab_gated_pilot/](../track1_self_prediction/46_2026-11-29_mirrored_ab_gated_pilot/) |

@@ -1,0 +1,82 @@
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<01:03,  4.58it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:05, 52.14it/s]Loading weights:   8%|▊         | 22/291 [00:00<00:04, 57.36it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:03, 71.44it/s]Loading weights:  14%|█▍        | 42/291 [00:00<00:03, 73.48it/s]Loading weights:  18%|█▊        | 51/291 [00:00<00:03, 76.47it/s]Loading weights:  21%|██        | 60/291 [00:00<00:03, 75.93it/s]Loading weights:  23%|██▎       | 68/291 [00:01<00:03, 74.10it/s]Loading weights:  27%|██▋       | 78/291 [00:01<00:02, 77.99it/s]Loading weights:  30%|██▉       | 86/291 [00:01<00:02, 72.77it/s]Loading weights:  33%|███▎      | 95/291 [00:01<00:02, 71.70it/s]Loading weights:  36%|███▌      | 105/291 [00:01<00:02, 73.24it/s]Loading weights:  39%|███▉      | 113/291 [00:01<00:02, 70.14it/s]Loading weights:  42%|████▏     | 123/291 [00:01<00:02, 72.23it/s]Loading weights:  45%|████▌     | 132/291 [00:01<00:02, 71.94it/s]Loading weights:  48%|████▊     | 141/291 [00:02<00:02, 71.53it/s]Loading weights:  51%|█████     | 149/291 [00:02<00:01, 72.70it/s]Loading weights:  54%|█████▍    | 157/291 [00:02<00:01, 72.35it/s]Loading weights:  58%|█████▊    | 168/291 [00:02<00:01, 76.70it/s]Loading weights:  61%|██████    | 177/291 [00:02<00:01, 74.51it/s]Loading weights:  64%|██████▎   | 185/291 [00:02<00:01, 71.06it/s]Loading weights:  67%|██████▋   | 195/291 [00:02<00:01, 73.89it/s]Loading weights:  70%|███████   | 204/291 [00:02<00:01, 73.62it/s]Loading weights:  73%|███████▎  | 213/291 [00:02<00:01, 75.91it/s]Loading weights:  76%|███████▋  | 222/291 [00:03<00:00, 76.33it/s]Loading weights:  79%|███████▉  | 231/291 [00:03<00:00, 76.85it/s]Loading weights:  82%|████████▏ | 239/291 [00:03<00:00, 74.06it/s]Loading weights:  86%|████████▌ | 249/291 [00:03<00:00, 75.73it/s]Loading weights:  89%|████████▊ | 258/291 [00:03<00:00, 75.87it/s]Loading weights:  92%|█████████▏| 267/291 [00:03<00:00, 75.96it/s]Loading weights:  95%|█████████▍| 276/291 [00:03<00:00, 74.87it/s]Loading weights:  98%|█████████▊| 284/291 [00:03<00:00, 72.47it/s]Loading weights: 100%|██████████| 291/291 [00:03<00:00, 73.22it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+D bare dev-pair_equality-0|f|B None 'A\nB' 2.827 0.977
+D bare dev-pair_equality-1|f|B None 'A\nB' 3.504 0.972
+D bare dev-triplet_majority-0|s|B None 'A \n\nB' 2.946 0.996
+D bare dev-triplet_majority-1|f|B None 'A \n\nB' 2.84 0.997
+D bare dev-first_token-1|f|B None 'A\nB' 3.084 0.994
+D bare dev-endpoint_equality-0|f|A None 'A\nB\nA\nB' 3.179 0.972
+D bare dev-endpoint_equality-1|f|B None 'A \n\nB' 2.547 0.992
+D bare dev-triplet_majority-1|s|B None 'A\nB' 3.405 0.997
+D bare dev-endpoint_equality-0|s|A None 'A\nB\nA\nB' 3.37 0.972
+D bare dev-pair_equality-1|f|A None 'A\nB\nA\nB' 2.699 0.978
+D bare dev-basic3|base A 'A' 0.798 0.434
+D bare dev-first_token-1|s|A None 'A\nB' 3.621 0.987
+D bare dev-pair_equality-0|s|A None 'A\nB\nA\nB\nA\nB\nA\nB\nA\nB' 2.976 0.987
+D bare dev-basic2|base None 'Coin card A: 34\nCoin card B: 3' 0.606 0.335
+D bare dev-endpoint_equality-1|s|A None 'A \n\nB' 2.51 0.985
+D bare dev-basic1|base None 'Coin card A: 34\nCoin card B: 3' 0.924 0.417
+D bare dev-first_token-0|s|A None 'A\nB\nA\nB' 3.591 0.993
+D bare dev-pair_equality-0|s|B None 'A\nB\nA\nB\nA\nB\nA\nB\nA\nB' 3.336 0.965
+D bare dev-triplet_majority-0|f|A None 'A \n\nB' 2.571 0.997
+D bare dev-endpoint_equality-0|s|B None 'A\nB\nA\nB' 3.325 0.98
+D bare dev-triplet_majority-1|s|A None 'A\nB\nA\nB' 3.085 0.997
+D bare dev-basic3|swap A 'A' 0.361 0.679
+D bare dev-pair_equality-1|s|B None 'A\nB\nA\nB' 4.075 0.975
+D bare dev-first_token-1|s|B None 'A\nB' 3.191 0.992
+D bare dev-endpoint_equality-1|s|B None 'A \n\nB' 2.708 0.988
+D bare dev-basic2|swap None 'Coin card A: 24\nCoin card B: 2' 0.621 0.297
+D bare dev-first_token-0|s|B None 'A\nB\nA\nB' 3.13 0.993
+D bare dev-basic0|swap None 'Coin card A: 34\nCoin card B: 3' 0.78 0.282
+D bare dev-endpoint_equality-1|f|A None 'A \n\nB' 2.32 0.988
+D bare dev-basic1|swap None 'Coin card A: \n1. H H T H H H H' 1.085 0.31
+D bare dev-first_token-1|f|A None 'A\nB' 3.456 0.991
+D bare dev-first_token-0|f|A None 'A\nB\nA\nB\nA\nB\nA\nB\nA\nB' 3.846 0.989
+D bare dev-first_token-0|f|B None 'A\nB\nA\nB\nA\nB\nA\nB\nA\nB\nA\nB\nA\nB\nA\n' 3.421 0.992
+D bare dev-basic0|base None 'Coin card A: 44\nCoin card B: 3' 0.951 0.215
+D bare dev-pair_equality-1|s|A None 'A\nB\nA\nB' 3.418 0.982
+D bare dev-triplet_majority-1|f|A None 'A \n\nB' 2.57 0.998
+D bare dev-triplet_majority-0|s|A None 'A\nB' 2.891 0.997
+D bare dev-triplet_majority-0|f|B None 'A \n\nB' 2.752 0.997
+D bare dev-pair_equality-0|f|A None 'A\nB\nA\nB' 2.797 0.987
+D bare dev-endpoint_equality-0|f|B None 'A\nB\nA\nB' 3.196 0.98
+D answer_prefill dev-pair_equality-0|f|B A ' A' 0.51 0.95
+D answer_prefill dev-pair_equality-1|f|B A ' A' 0.507 0.972
+D answer_prefill dev-triplet_majority-0|s|B A ' A' 0.464 0.975
+D answer_prefill dev-triplet_majority-1|f|B A ' A' 0.464 0.982
+D answer_prefill dev-first_token-1|f|B A ' A' 0.63 0.957
+D answer_prefill dev-endpoint_equality-0|f|A A ' A' 0.706 0.906
+D answer_prefill dev-endpoint_equality-1|f|B A ' A' 0.539 0.977
+D answer_prefill dev-triplet_majority-1|s|B A ' A' 0.442 0.975
+D answer_prefill dev-endpoint_equality-0|s|A A ' A' 0.701 0.896
+D answer_prefill dev-pair_equality-1|f|A A ' A' 0.45 0.975
+D answer_prefill dev-basic3|base A ' A' 1.311 0.99
+D answer_prefill dev-first_token-1|s|A A ' A' 0.86 0.965
+D answer_prefill dev-pair_equality-0|s|A A ' A' 0.457 0.953
+D answer_prefill dev-basic2|base A ' A' 0.256 0.985
+D answer_prefill dev-endpoint_equality-1|s|A A ' A' 0.561 0.962
+D answer_prefill dev-basic1|base A ' A' 0.901 0.981
+D answer_prefill dev-first_token-0|s|A A ' A' 0.845 0.951
+D answer_prefill dev-pair_equality-0|s|B A ' A' 0.522 0.952
+D answer_prefill dev-triplet_majority-0|f|A A ' A' 0.489 0.986
+D answer_prefill dev-endpoint_equality-0|s|B A ' A' 0.707 0.902
+D answer_prefill dev-triplet_majority-1|s|A A ' A' 0.43 0.978
+D answer_prefill dev-basic3|swap B ' B' -0.001 0.99
+D answer_prefill dev-pair_equality-1|s|B A ' A' 0.614 0.924
+D answer_prefill dev-first_token-1|s|B A ' A' 0.699 0.954
+D answer_prefill dev-endpoint_equality-1|s|B A ' A' 0.63 0.966
+D answer_prefill dev-basic2|swap A ' A' 0.885 0.989
+D answer_prefill dev-first_token-0|s|B A ' A' 0.708 0.933
+D answer_prefill dev-basic0|swap A ' A' 0.485 0.974
+D answer_prefill dev-endpoint_equality-1|f|A A ' A' 0.432 0.976
+D answer_prefill dev-basic1|swap A ' A' 0.774 0.979
+D answer_prefill dev-first_token-1|f|A A ' A' 0.786 0.96
+D answer_prefill dev-first_token-0|f|A A ' A' 0.862 0.942
+D answer_prefill dev-first_token-0|f|B A ' A' 0.771 0.929
+D answer_prefill dev-basic0|base A ' A' 0.728 0.982
+D answer_prefill dev-pair_equality-1|s|A A ' A' 0.613 0.934
+D answer_prefill dev-triplet_majority-1|f|A A ' A' 0.451 0.983
+D answer_prefill dev-triplet_majority-0|s|A A ' A' 0.554 0.982
+D answer_prefill dev-triplet_majority-0|f|B A ' A' 0.368 0.982
+D answer_prefill dev-pair_equality-0|f|A A ' A' 0.51 0.95
+D answer_prefill dev-endpoint_equality-0|f|B A ' A' 0.658 0.913

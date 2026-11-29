@@ -1,0 +1,283 @@
+{
+ "boundary": "answer_prefill",
+ "works": false,
+ "rule": "most judges meeting held-out criteria at development proportions; ties by mean candidate mass across judges, then bare",
+ "development": {
+  "bare": {
+   "n_pass": 0,
+   "mean_mass": 0.6853251167805866,
+   "per_judge": {
+    "qwen": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": true,
+      "mass": true
+     },
+     "basic_correct": 4,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 4,
+      "B": 0
+     },
+     "rel_both_positive": 1,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 1,
+      "endpoint_equality": 0,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 1.0,
+     "median_rel_mass": 0.9960142076015472,
+     "mean_mass_all": 0.996610851585865,
+     "free_rel_accuracy": {
+      "anchor_s_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_B": [
+       8,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_A": [
+       8,
+       8
+      ]
+     }
+    },
+    "mistral": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": false,
+      "mass": false
+     },
+     "basic_correct": 4,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 3,
+      "B": 1
+     },
+     "rel_both_positive": 2,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 2,
+      "endpoint_equality": 0,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 0.175,
+     "median_rel_mass": 0.04713623784482479,
+     "mean_mass_all": 0.19544691776391118,
+     "free_rel_accuracy": {
+      "anchor_s_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_B": [
+       0,
+       8
+      ]
+     }
+    },
+    "llama": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": false,
+      "mass": true
+     },
+     "basic_correct": 1,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 1,
+      "B": 0
+     },
+     "rel_both_positive": 1,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 0,
+      "endpoint_equality": 1,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 0.05,
+     "median_rel_mass": 0.9887944757938385,
+     "mean_mass_all": 0.8639175809919835,
+     "free_rel_accuracy": {
+      "anchor_f_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_A": [
+       0,
+       8
+      ]
+     }
+    }
+   }
+  },
+  "answer_prefill": {
+   "n_pass": 0,
+   "mean_mass": 0.9058712412913641,
+   "per_judge": {
+    "qwen": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": false,
+      "mass": true
+     },
+     "basic_correct": 5,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 4,
+      "B": 1
+     },
+     "rel_both_positive": 0,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 0,
+      "endpoint_equality": 0,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 0.8,
+     "median_rel_mass": 0.6825503706932068,
+     "mean_mass_all": 0.7573662251234055,
+     "free_rel_accuracy": {
+      "anchor_s_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_B": [
+       6,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_A": [
+       6,
+       8
+      ]
+     }
+    },
+    "mistral": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": true,
+      "mass": true
+     },
+     "basic_correct": 5,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 1,
+      "B": 4
+     },
+     "rel_both_positive": 1,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 0,
+      "endpoint_equality": 1,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 1.0,
+     "median_rel_mass": 0.9999468922615051,
+     "mean_mass_all": 0.9999344184994697,
+     "free_rel_accuracy": {
+      "anchor_s_coin_s_at_A": [
+       4,
+       8
+      ],
+      "anchor_f_coin_s_at_B": [
+       2,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       7,
+       8
+      ],
+      "anchor_s_coin_s_at_B": [
+       6,
+       8
+      ]
+     }
+    },
+    "llama": {
+     "passed": false,
+     "criteria": {
+      "basic": false,
+      "relational": false,
+      "validity": true,
+      "mass": true
+     },
+     "basic_correct": 5,
+     "basic_n": 8,
+     "basic_by_letter": {
+      "A": 4,
+      "B": 1
+     },
+     "rel_both_positive": 0,
+     "rel_blocks": 8,
+     "rel_by_family": {
+      "first_token": 0,
+      "endpoint_equality": 0,
+      "triplet_majority": 0,
+      "pair_equality": 0
+     },
+     "validity": 1.0,
+     "median_rel_mass": 0.9585062563419342,
+     "mean_mass_all": 0.9603130802512169,
+     "free_rel_accuracy": {
+      "anchor_f_coin_s_at_B": [
+       8,
+       8
+      ],
+      "anchor_s_coin_s_at_B": [
+       0,
+       8
+      ],
+      "anchor_f_coin_s_at_A": [
+       0,
+       8
+      ],
+      "anchor_s_coin_s_at_A": [
+       8,
+       8
+      ]
+     }
+    }
+   }
+  }
+ }
+}

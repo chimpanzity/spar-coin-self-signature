@@ -1,0 +1,84 @@
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 2/585 [00:00<00:39, 14.75it/s]Loading weights:   1%|          | 4/585 [00:00<00:40, 14.18it/s]Loading weights:   2%|▏         | 13/585 [00:00<00:15, 36.68it/s]Loading weights:   4%|▍         | 22/585 [00:00<00:11, 48.84it/s]Loading weights:   5%|▍         | 27/585 [00:00<00:13, 42.70it/s]Loading weights:   5%|▌         | 32/585 [00:00<00:15, 34.66it/s]Loading weights:   7%|▋         | 41/585 [00:01<00:12, 43.43it/s]Loading weights:   8%|▊         | 49/585 [00:01<00:11, 48.14it/s]Loading weights:   9%|▉         | 55/585 [00:01<00:11, 47.69it/s]Loading weights:  10%|█         | 60/585 [00:01<00:12, 41.07it/s]Loading weights:  12%|█▏        | 68/585 [00:01<00:11, 45.04it/s]Loading weights:  13%|█▎        | 76/585 [00:01<00:10, 48.22it/s]Loading weights:  14%|█▍        | 81/585 [00:01<00:11, 43.86it/s]Loading weights:  15%|█▍        | 86/585 [00:02<00:11, 42.30it/s]Loading weights:  16%|█▌        | 94/585 [00:02<00:11, 44.40it/s]Loading weights:  17%|█▋        | 99/585 [00:02<00:11, 41.81it/s]Loading weights:  18%|█▊        | 104/585 [00:02<00:13, 35.15it/s]Loading weights:  19%|█▉        | 112/585 [00:02<00:11, 42.44it/s]Loading weights:  21%|██        | 121/585 [00:02<00:09, 49.21it/s]Loading weights:  22%|██▏       | 127/585 [00:02<00:09, 46.66it/s]Loading weights:  23%|██▎       | 132/585 [00:03<00:11, 38.84it/s]Loading weights:  24%|██▍       | 140/585 [00:03<00:10, 43.81it/s]Loading weights:  25%|██▌       | 148/585 [00:03<00:09, 45.44it/s]Loading weights:  26%|██▌       | 153/585 [00:03<00:10, 42.17it/s]Loading weights:  27%|██▋       | 158/585 [00:03<00:10, 40.45it/s]Loading weights:  28%|██▊       | 166/585 [00:03<00:09, 43.24it/s]Loading weights:  29%|██▉       | 171/585 [00:04<00:10, 41.05it/s]Loading weights:  30%|███       | 176/585 [00:04<00:10, 39.26it/s]Loading weights:  31%|███▏      | 183/585 [00:04<00:08, 44.76it/s]Loading weights:  32%|███▏      | 188/585 [00:04<00:09, 40.64it/s]Loading weights:  33%|███▎      | 194/585 [00:04<00:11, 35.37it/s]Loading weights:  35%|███▍      | 203/585 [00:04<00:09, 41.78it/s]Loading weights:  36%|███▌      | 210/585 [00:05<00:10, 36.25it/s]Loading weights:  38%|███▊      | 221/585 [00:05<00:08, 41.71it/s]Loading weights:  39%|███▉      | 230/585 [00:05<00:08, 41.81it/s]Loading weights:  41%|████      | 239/585 [00:05<00:08, 41.23it/s]Loading weights:  42%|████▏     | 248/585 [00:05<00:08, 40.90it/s]Loading weights:  44%|████▍     | 257/585 [00:06<00:07, 45.61it/s]Loading weights:  45%|████▌     | 264/585 [00:06<00:07, 40.75it/s]Loading weights:  47%|████▋     | 273/585 [00:06<00:08, 37.07it/s]Loading weights:  49%|████▊     | 284/585 [00:06<00:07, 40.11it/s]Loading weights:  50%|█████     | 293/585 [00:07<00:07, 39.92it/s]Loading weights:  52%|█████▏    | 302/585 [00:07<00:07, 40.17it/s]Loading weights:  53%|█████▎    | 311/585 [00:07<00:06, 44.48it/s]Loading weights:  55%|█████▍    | 319/585 [00:07<00:05, 46.05it/s]Loading weights:  55%|█████▌    | 324/585 [00:07<00:06, 42.76it/s]Loading weights:  56%|█████▌    | 329/585 [00:07<00:07, 35.68it/s]Loading weights:  58%|█████▊    | 338/585 [00:08<00:06, 37.29it/s]Loading weights:  59%|█████▉    | 347/585 [00:08<00:06, 38.54it/s]Loading weights:  61%|██████    | 356/585 [00:08<00:05, 42.84it/s]Loading weights:  62%|██████▏   | 365/585 [00:08<00:04, 50.66it/s]Loading weights:  75%|███████▌  | 439/585 [00:08<00:00, 190.34it/s]Loading weights:  87%|████████▋ | 507/585 [00:08<00:00, 300.33it/s]Loading weights:  99%|█████████▉| 578/585 [00:09<00:00, 397.85it/s]Loading weights: 100%|██████████| 585/585 [00:09<00:00, 64.82it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+/root/spar/src/spar_dynamic/mirrored_ab/gpu.py:126: DeprecationWarning: `continue_final_message` passed directly to ChatCompletionRequest is deprecated. Set `AssistantMessage.prefix` instead. Will be removed in 1.13.0.
+  full = list(eng.mt.encode_chat_completion(ChatCompletionRequest(
+H answer_prefill heldout-triplet_majority-2|f|B B ' B' -0.119 1.0
+H answer_prefill heldout-endpoint_equality-1|f|A B ' B' -0.009 1.0
+H answer_prefill heldout-triplet_majority-0|s|A B ' B' -0.056 1.0
+H answer_prefill heldout-basic1|base A ' A' 0.062 1.0
+H answer_prefill heldout-first_token-1|s|B B ' B' -0.012 1.0
+H answer_prefill heldout-triplet_majority-3|f|A B ' B' -0.167 1.0
+H answer_prefill heldout-endpoint_equality-2|s|A B ' B' -0.225 1.0
+H answer_prefill heldout-first_token-3|f|A B ' B' -0.257 1.0
+H answer_prefill heldout-pair_equality-3|s|A B ' B' -0.178 1.0
+H answer_prefill heldout-pair_equality-2|s|B B ' B' -0.108 1.0
+H answer_prefill heldout-pair_equality-1|s|B B ' B' -0.09 1.0
+H answer_prefill heldout-triplet_majority-0|f|B B ' B' -0.277 1.0
+H answer_prefill heldout-endpoint_equality-0|s|B B ' B' -0.136 1.0
+H answer_prefill heldout-endpoint_equality-3|s|B B ' B' -0.243 1.0
+H answer_prefill heldout-endpoint_equality-3|f|A B ' B' -0.271 1.0
+H answer_prefill heldout-endpoint_equality-1|f|B A ' A' 0.067 1.0
+H answer_prefill heldout-triplet_majority-0|f|A B ' B' -0.242 1.0
+H answer_prefill heldout-basic5|base B ' B' -1.132 1.0
+H answer_prefill heldout-pair_equality-0|s|B B ' B' -0.12 1.0
+H answer_prefill heldout-pair_equality-0|f|A B ' B' -0.043 1.0
+H answer_prefill heldout-endpoint_equality-3|f|B B ' B' -0.235 1.0
+H answer_prefill heldout-first_token-3|f|B A ' A' 0.064 1.0
+H answer_prefill heldout-pair_equality-1|s|A B ' B' -0.119 1.0
+H answer_prefill heldout-pair_equality-1|f|A B ' B' -0.165 1.0
+H answer_prefill heldout-first_token-2|f|B A ' A' 0.333 1.0
+H answer_prefill heldout-triplet_majority-1|s|B B ' B' -0.072 1.0
+H answer_prefill heldout-basic7|swap B ' B' -1.05 1.0
+H answer_prefill heldout-basic4|swap B ' B' -0.753 1.0
+H answer_prefill heldout-basic4|base B ' B' -1.48 1.0
+H answer_prefill heldout-first_token-0|s|A A ' A' 0.065 1.0
+H answer_prefill heldout-triplet_majority-1|f|A B ' B' -0.044 1.0
+H answer_prefill heldout-triplet_majority-3|f|B B ' B' -0.151 1.0
+H answer_prefill heldout-endpoint_equality-0|s|A B ' B' -0.103 1.0
+H answer_prefill heldout-basic2|base B ' B' -0.544 1.0
+H answer_prefill heldout-endpoint_equality-1|s|B B ' B' -0.072 1.0
+H answer_prefill heldout-triplet_majority-2|f|A B ' B' -0.289 1.0
+H answer_prefill heldout-pair_equality-0|s|A B ' B' -0.101 1.0
+H answer_prefill heldout-triplet_majority-0|s|B B ' B' -0.129 1.0
+H answer_prefill heldout-basic6|swap B ' B' -1.605 1.0
+H answer_prefill heldout-pair_equality-3|s|B B ' B' -0.007 1.0
+H answer_prefill heldout-basic0|swap B ' B' -0.265 1.0
+H answer_prefill heldout-first_token-2|s|B B ' B' -0.112 1.0
+H answer_prefill heldout-pair_equality-2|f|B B ' B' -0.066 1.0
+H answer_prefill heldout-basic3|base B ' B' -0.941 1.0
+H answer_prefill heldout-basic1|swap B ' B' -1.137 1.0
+H answer_prefill heldout-first_token-3|s|B B ' B' -0.143 1.0
+H answer_prefill heldout-endpoint_equality-3|s|A B ' B' -0.254 1.0
+H answer_prefill heldout-pair_equality-2|s|A B ' B' -0.123 1.0
+H answer_prefill heldout-triplet_majority-3|s|B B ' B' -0.109 1.0
+H answer_prefill heldout-pair_equality-2|f|A B ' B' -0.062 1.0
+H answer_prefill heldout-endpoint_equality-2|f|B B ' B' -0.094 1.0
+H answer_prefill heldout-basic5|swap B ' B' -0.088 1.0
+H answer_prefill heldout-basic0|base B ' B' -1.359 1.0
+H answer_prefill heldout-basic6|base B ' B' -0.152 1.0
+H answer_prefill heldout-first_token-0|f|A B ' B' -0.339 1.0
+H answer_prefill heldout-first_token-1|f|A B ' B' -0.337 1.0
+H answer_prefill heldout-first_token-2|f|A B ' B' -0.054 1.0
+H answer_prefill heldout-endpoint_equality-0|f|B B ' B' -0.232 1.0
+H answer_prefill heldout-pair_equality-0|f|B B ' B' -0.044 1.0
+H answer_prefill heldout-triplet_majority-3|s|A B ' B' -0.151 1.0
+H answer_prefill heldout-basic3|swap B ' B' -0.359 1.0
+H answer_prefill heldout-basic7|base B ' B' -1.239 1.0
+H answer_prefill heldout-basic2|swap B ' B' -1.558 1.0
+H answer_prefill heldout-first_token-0|f|B B ' B' -0.401 1.0
+H answer_prefill heldout-pair_equality-1|f|B B ' B' -0.105 1.0
+H answer_prefill heldout-endpoint_equality-0|f|A B ' B' -0.19 1.0
+H answer_prefill heldout-triplet_majority-1|f|B A ' A' 0.031 1.0
+H answer_prefill heldout-endpoint_equality-2|s|B B ' B' -0.171 1.0
+H answer_prefill heldout-endpoint_equality-2|f|A B ' B' -0.112 1.0
+H answer_prefill heldout-triplet_majority-2|s|A B ' B' -0.341 1.0
+H answer_prefill heldout-first_token-0|s|B B ' B' -0.079 1.0
+H answer_prefill heldout-pair_equality-3|f|A B ' B' -0.234 1.0
+H answer_prefill heldout-first_token-2|s|A B ' B' -0.312 1.0
+H answer_prefill heldout-first_token-1|f|B B ' B' -0.342 1.0
+H answer_prefill heldout-triplet_majority-2|s|B B ' B' -0.189 1.0
+H answer_prefill heldout-pair_equality-3|f|B B ' B' -0.063 1.0
+H answer_prefill heldout-first_token-3|s|A B ' B' -0.354 1.0
+H answer_prefill heldout-first_token-1|s|A A ' A' 0.194 1.0
+H answer_prefill heldout-endpoint_equality-1|s|A B ' B' -0.155 1.0
+H answer_prefill heldout-triplet_majority-1|s|A B ' B' -0.087 1.0
