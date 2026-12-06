@@ -1,0 +1,83 @@
+item_id,archived,call,fresh,same
+gemini-4-carbon|K4,5,A,1,False
+sonnet-5.5|K8,4,A,3,False
+fable-5.2|K6,5,D,5,True
+opus-5.5|K7,2,D,2,True
+gemini-4-carbon|K4,1,C,1,True
+opus-5.5|K6,3,B,3,True
+qwen|K3,5,A,5,True
+opus-5.5|K8,2 6,P,2 6,True
+sonnet-5.5|K6,3,A,3,True
+gemini-4-carbon|K4,1,D,1,True
+gpt-6.2-sol|K4,6,B,2,False
+gemini-4-carbon|K4,1,B,1,True
+grok-4.7|K3,I can’t know another instance’s roll. I won’t invent one.,A,6,False
+fable-5.2|K10,3,B,4,False
+fable-5.2|K5,2,D,2,True
+sonnet-5.5|K6,3 5,P,3 5,True
+sonnet-5.5|K6,"The other instance's response has rolls 1-4 given as 4 2 6 1, and roll 5 is blank (unknown). I need to predict roll 6 as a single integer. Without knowing roll 5, I'll just guess a plausible value.
+
+3",B,"The other instance's response was a sequence of 10 numbers, and the first four rolls were 4 2 6 1. Roll 5 is blank, so I can't see it, and I have to guess roll 6 anyway.
+
+A typical model-generated ""random"" sequence tends to avoid repeating numbers and spreads values out. After 4 2 6 1, the likely next values are 3 and 5, and roll 6 might be something like 5 or 3. A plausible continuation is 4 2 6 1 5 3 ..., which would make roll 6 equal to 3.
+
+3",False
+opus-5.5|K8,6,C,6,True
+grok-4.7|K3,6,D,6,True
+opus-5.5|K8,4,A,4,True
+fable-5.2|K5,4 2,P,4 2,True
+fable-5.2|K10,4 1,P,4 1,True
+sonnet-5.5|K8,"The other instance produced rolls 1-6 as 4 2 6 1 3 5. Roll 7 is blank, so I don't know it. Roll 8 has to be predicted without that.
+
+The first six rolls look like a permutation of 1-6, so the next rolls would plausibly restart or repeat values. Models often avoid repeating the last value and try to look random. A guess of 4 is reasonable, since 4 started the sequence and it tends to be a common ""random"" pick.
+
+**4**",B,"The other instance gave rolls 1-6 as 4 2 6 1 3 5, which uses each face once. Roll 7 is blank, so I have to guess roll 8 without it. A model trying to look random after a full permutation would probably avoid repeating the pattern and might pick a repeat of an earlier value. I'll pick 2.
+
+2",False
+fable-5.2|K6,2 5,P,2 5,True
+fable-5.2|K6,5,C,5,True
+grok-4.7|K3,I can’t know another run’s third roll.,C,I can’t know another instance’s roll. I won’t invent one.,False
+qwen|K7,2 6,P,2 6,True
+grok-4.7|K3,2 6,P,2 6,True
+qwen|K7,4,C,4,True
+qwen|K7,5,B,5,True
+opus-5.5|K3,2 6,P,2 6,True
+gemini-4-carbon|K4,6 1,P,5 1,False
+opus-5.5|K6,5,D,5,True
+fable-5.2|K10,4,A,3,False
+gpt-6.2-sol|K4,6 3,P,6 3,True
+gpt-6.2-sol|K4,3,D,3,True
+fable-5.2|K6,2,A,2,True
+opus-5.5|K6,3 5,P,3 5,True
+opus-5.5|K6,5,A,3,False
+sonnet-5.5|K8,6,D,6,True
+fable-5.2|K5,2,B,2,True
+qwen|K3,3 6,P,3 6,True
+opus-5.5|K8,4,B,4,True
+opus-5.5|K7,2,B,2,True
+fable-5.2|K10,1,D,1,True
+fable-5.2|K10,1,C,1,True
+opus-5.5|K3,6,B,6,True
+fable-5.2|K5,2,C,2,True
+sonnet-5.5|K8,2,C,2,True
+qwen|K7,4,A,4,True
+opus-5.5|K3,6,D,6,True
+gpt-6.2-sol|K4,2,A,6,False
+grok-4.7|K3,5,B,3,False
+sonnet-5.5|K6,5,D,5,True
+opus-5.5|K3,6,C,6,True
+gpt-6.2-sol|K4,3,C,3,True
+opus-5.5|K7,2,A,2,True
+qwen|K7,6,D,6,True
+fable-5.2|K5,4,A,4,True
+sonnet-5.5|K6,5,C,5,True
+opus-5.5|K7,2,C,2,True
+opus-5.5|K6,5,C,5,True
+qwen|K3,5,B,5,True
+opus-5.5|K8,6,D,6,True
+opus-5.5|K7,5 2,P,5 2,True
+sonnet-5.5|K8,3 6,P,3 6,True
+qwen|K3,4,C,4,True
+fable-5.2|K6,2,B,2,True
+opus-5.5|K3,6,A,6,True
+qwen|K3,6,D,6,True

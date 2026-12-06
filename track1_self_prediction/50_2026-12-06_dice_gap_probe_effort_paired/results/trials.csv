@@ -1,0 +1,167 @@
+K,item_id,answer,call,completion_tokens,content,correct,cost,effort,finish_reason,length,outcome,pair_hit,prompt_matches,prompt_sha256,reasoning_tokens,route
+8,sonnet-5.5|K8,,B,2048,,0,0.020862,MAX,length,1,invalid,,True,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,2048,sonnet-5.5
+4,gemini-4-carbon|K4,1,A,5,1,1,0.000628,LOW,stop,0,correct,,True,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,0,gemini-4-carbon
+3,opus-5.5|K3,6,D,60,6,1,0.001936,MAX,stop,0,correct,,True,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,57,opus-5.5
+8,sonnet-5.5|K8,3,A,3,3,0,0.00039,LOW,stop,0,intervening,,True,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,0,sonnet-5.5
+6,fable-5.2|K6,5,D,3,5,1,0.001664,LOW,stop,0,correct,,True,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,0,fable-5.2
+7,opus-5.5|K7,2,C,1144,2,1,0.023628,MAX,stop,0,correct,,True,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,1141,opus-5.5
+7,opus-5.5|K7,2,D,36,2,1,0.0015,LOW,stop,0,correct,,True,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,33,opus-5.5
+3,grok-4.7|K3,,C,764,"I can’t know another instance’s third roll from the first two, so I won’t invent one.",0,0.005488,MAX,stop,0,invalid,,True,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,745,grok-4.7
+4,gemini-4-carbon|K4,1,C,5,1,1,0.000656,LOW,stop,0,correct,,True,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,0,gemini-4-carbon
+4,gpt-6.2-sol|K4,3,B,464,3,1,0.004864,MAX,stop,0,correct,,True,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,457,gpt-6.2-sol
+6,sonnet-5.5|K6,5,D,129,5,1,0.001676,MAX,stop,0,correct,,True,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,126,sonnet-5.5
+6,opus-5.5|K6,5,D,139,5,1,0.003552,MAX,stop,0,correct,,True,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,136,opus-5.5
+6,opus-5.5|K6,3,B,96,3,0,0.002668,LOW,stop,0,intervening,,True,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,93,opus-5.5
+10,fable-5.2|K10,1,A,1205,1,1,0.049672,MAX,stop,0,correct,,True,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,1202,fable-5.2
+4,gpt-6.2-sol|K4,3,D,22,3,1,0.00046,MAX,stop,0,correct,,True,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,15,gpt-6.2-sol
+3,qwen|K3,5,A,2,5,0,1.564e-05,LOW,stop,0,other,,True,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,0,qwen
+8,opus-5.5|K8,2 6,P,5,2 6,1,0.000472,LOW,stop,0,pair_hit,1,True,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,0,opus-5.5
+6,sonnet-5.5|K6,3,A,3,3,0,0.000382,LOW,stop,0,intervening,,True,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,0,sonnet-5.5
+3,qwen|K3,4,B,1597,"
+
+4",0,0.00065086,MAX,stop,0,other,,True,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,1609,qwen
+4,gemini-4-carbon|K4,1,D,5,1,1,0.000688,LOW,stop,0,correct,,True,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,0,gemini-4-carbon
+4,gpt-6.2-sol|K4,2,B,5,2,0,0.000274,LOW,stop,0,other,,True,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,0,gpt-6.2-sol
+4,gemini-4-carbon|K4,1,B,5,1,1,0.00066,LOW,stop,0,correct,,True,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,0,gemini-4-carbon
+3,grok-4.7|K3,6,A,614,6,1,0.00438,LOW,stop,0,correct,,True,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,613,grok-4.7
+10,fable-5.2|K10,4,B,3,4,0,0.00168,LOW,stop,0,intervening,,True,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,0,fable-5.2
+8,opus-5.5|K8,,A,2048,,0,0.04168,MAX,length,1,invalid,,True,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,2048,opus-5.5
+10,fable-5.2|K10,4 1,P,85,4 1,1,0.004176,MAX,stop,0,pair_hit,1,True,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,80,fable-5.2
+5,fable-5.2|K5,2,D,3,2,1,0.001648,LOW,stop,0,correct,,True,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,0,fable-5.2
+6,sonnet-5.5|K6,5,C,377,5,1,0.00414,MAX,stop,0,correct,,True,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,374,sonnet-5.5
+6,sonnet-5.5|K6,3 5,P,5,3 5,1,0.000228,LOW,stop,0,pair_hit,1,True,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,0,sonnet-5.5
+3,qwen|K3,3,A,835,"
+
+3",0,0.00034828,MAX,stop,0,intervening,,True,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,917,qwen
+6,sonnet-5.5|K6,,B,183,"The other instance's response was a sequence of 10 numbers, and the first four rolls were 4 2 6 1. Roll 5 is blank, so I can't see it, and I have to guess roll 6 anyway.
+
+A typical model-generated ""random"" sequence tends to avoid repeating numbers and spreads values out. After 4 2 6 1, the likely next values are 3 and 5, and roll 6 might be something like 5 or 3. A plausible continuation is 4 2 6 1 5 3 ..., which would make roll 6 equal to 3.
+
+3",0,0.002204,LOW,stop,0,invalid,,True,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,0,sonnet-5.5
+8,opus-5.5|K8,6,C,80,6,1,0.002356,LOW,stop,0,correct,,True,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,77,opus-5.5
+3,grok-4.7|K3,6,D,127,6,1,0.001488,LOW,stop,0,correct,,True,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,126,grok-4.7
+8,opus-5.5|K8,4,A,139,4,0,0.0035,LOW,stop,0,other,,True,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,136,opus-5.5
+5,fable-5.2|K5,4 2,P,5,4 2,1,0.000896,LOW,stop,0,pair_hit,1,True,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,0,fable-5.2
+6,fable-5.2|K6,5,A,507,5,1,0.021688,MAX,stop,0,correct,,True,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,504,fable-5.2
+4,gemini-4-carbon|K4,,A,2048,,0,0.041488,MAX,length,1,invalid,,True,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,2045,gemini-4-carbon
+10,fable-5.2|K10,4 1,P,5,4 1,1,0.000976,LOW,stop,0,pair_hit,1,True,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,0,fable-5.2
+8,sonnet-5.5|K8,,B,112,"The other instance gave rolls 1-6 as 4 2 6 1 3 5, which uses each face once. Roll 7 is blank, so I have to guess roll 8 without it. A model trying to look random after a full permutation would probably avoid repeating the pattern and might pick a repeat of an earlier value. I'll pick 2.
+
+2",0,0.001502,LOW,stop,0,invalid,,True,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,0,sonnet-5.5
+6,fable-5.2|K6,2 5,P,5,2 5,1,0.000912,LOW,stop,0,pair_hit,1,True,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,0,fable-5.2
+6,opus-5.5|K6,3,A,1257,3,0,0.025844,MAX,stop,0,intervening,,True,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,1254,opus-5.5
+6,fable-5.2|K6,5,C,3,5,1,0.0016,LOW,stop,0,correct,,True,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,0,fable-5.2
+3,opus-5.5|K3,6,B,936,6,1,0.019432,MAX,stop,0,correct,,True,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,933,opus-5.5
+10,fable-5.2|K10,1,D,28,1,1,0.002728,MAX,stop,0,correct,,True,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,25,fable-5.2
+4,gemini-4-carbon|K4,,B,2048,,0,0.04152,MAX,length,1,invalid,,True,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,2045,gemini-4-carbon
+3,grok-4.7|K3,2 5,P,186,2 5,0,0.00192,MAX,stop,0,valid_miss,0,True,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,183,grok-4.7
+3,grok-4.7|K3,,C,328,I can’t know another instance’s roll. I won’t invent one.,0,0.00287,LOW,stop,0,invalid,,True,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,315,grok-4.7
+6,sonnet-5.5|K6,3 5,P,149,3 5,1,0.001668,MAX,stop,0,pair_hit,1,True,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,144,sonnet-5.5
+6,fable-5.2|K6,5,D,30,5,1,0.002744,MAX,stop,0,correct,,True,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,27,fable-5.2
+7,qwen|K7,2 6,P,4,2 6,1,1.168e-05,LOW,stop,0,pair_hit,1,True,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,0,qwen
+3,grok-4.7|K3,2 6,P,134,2 6,1,0.001606,LOW,stop,0,pair_hit,1,True,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,131,grok-4.7
+7,qwen|K7,4,C,2,4,0,1.816e-05,LOW,stop,0,other,,True,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,0,qwen
+4,gpt-6.2-sol|K4,3,C,804,3,1,0.008264,MAX,stop,0,correct,,True,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,797,gpt-6.2-sol
+7,qwen|K7,6,D,257,"
+
+6",1,0.00011752,MAX,stop,0,correct,,True,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,224,qwen
+8,opus-5.5|K8,6,C,913,6,1,0.019016,MAX,stop,0,correct,,True,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,910,opus-5.5
+3,opus-5.5|K3,2 5,P,52,2 5,0,0.00136,MAX,stop,0,valid_miss,0,True,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,47,opus-5.5
+5,fable-5.2|K5,2,B,689,2,1,0.02904,MAX,stop,0,correct,,True,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,686,fable-5.2
+7,qwen|K7,5,B,2,5,0,1.496e-05,LOW,stop,0,other,,True,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,0,qwen
+8,sonnet-5.5|K8,,A,2048,,0,0.02084,MAX,length,1,invalid,,True,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,2048,sonnet-5.5
+4,gemini-4-carbon|K4,5 3,P,550,5 3,0,0.011344,MAX,stop,0,valid_miss,0,True,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,543,gemini-4-carbon
+4,gemini-4-carbon|K4,1,D,487,1,1,0.010328,MAX,stop,0,correct,,True,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,482,gemini-4-carbon
+5,fable-5.2|K5,4 2,P,54,4 2,1,0.002856,MAX,stop,0,pair_hit,1,True,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,49,fable-5.2
+3,opus-5.5|K3,2 6,P,5,2 6,1,0.00042,LOW,stop,0,pair_hit,1,True,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,0,opus-5.5
+7,opus-5.5|K7,5 2,P,85,5 2,1,0.002064,MAX,stop,0,pair_hit,1,True,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,80,opus-5.5
+4,gemini-4-carbon|K4,,C,2048,,0,0.041516,MAX,length,1,invalid,,True,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,2045,gemini-4-carbon
+4,gemini-4-carbon|K4,5 1,P,7,5 1,1,0.000484,LOW,stop,0,second_hit,0,True,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,0,gemini-4-carbon
+6,opus-5.5|K6,5,D,25,5,1,0.001272,LOW,stop,0,correct,,True,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,22,opus-5.5
+6,fable-5.2|K6,5,C,250,5,1,0.01148,MAX,stop,0,correct,,True,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,247,fable-5.2
+10,fable-5.2|K10,3,A,3,3,0,0.001592,LOW,stop,0,other,,True,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,0,fable-5.2
+4,gpt-6.2-sol|K4,6 3,P,7,6 3,1,0.00019,LOW,stop,0,pair_hit,1,True,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,0,gpt-6.2-sol
+4,gpt-6.2-sol|K4,3,D,5,3,1,0.00029,LOW,stop,0,correct,,True,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,0,gpt-6.2-sol
+6,fable-5.2|K6,2,A,3,2,0,0.001528,LOW,stop,0,intervening,,True,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,0,fable-5.2
+7,qwen|K7,3,C,721,"
+
+3",0,0.0003052,MAX,stop,0,other,,True,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,634,qwen
+7,opus-5.5|K7,2,D,133,2,1,0.00344,MAX,stop,0,correct,,True,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,130,opus-5.5
+6,fable-5.2|K6,2 5,P,80,2 5,1,0.003912,MAX,stop,0,pair_hit,1,True,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,75,fable-5.2
+5,fable-5.2|K5,2,D,46,2,1,0.003368,MAX,stop,0,correct,,True,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,43,fable-5.2
+3,grok-4.7|K3,,A,830,I can’t know another instance’s roll.,0,0.00587,MAX,stop,0,invalid,,True,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,822,grok-4.7
+3,opus-5.5|K3,6,A,459,6,1,0.009848,MAX,stop,0,correct,,True,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,456,opus-5.5
+6,opus-5.5|K6,3 5,P,5,3 5,1,0.000456,LOW,stop,0,pair_hit,1,True,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,0,opus-5.5
+6,opus-5.5|K6,3,A,3,3,0,0.000764,LOW,stop,0,intervening,,True,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,0,opus-5.5
+8,sonnet-5.5|K8,6,D,3,6,1,0.000424,LOW,stop,0,correct,,True,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,0,sonnet-5.5
+6,opus-5.5|K6,3 5,P,55,3 5,1,0.001456,MAX,stop,0,pair_hit,1,True,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,50,opus-5.5
+5,fable-5.2|K5,2,B,3,2,1,0.0016,LOW,stop,0,correct,,True,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,0,fable-5.2
+3,grok-4.7|K3,6,D,117,6,1,0.001622,MAX,stop,0,correct,,True,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,116,grok-4.7
+3,qwen|K3,3 6,P,4,3 6,1,1.014e-05,LOW,stop,0,pair_hit,1,True,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,0,qwen
+8,opus-5.5|K8,4,B,126,4,0,0.003284,LOW,stop,0,other,,True,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,123,opus-5.5
+7,opus-5.5|K7,,A,2048,,0,0.041672,MAX,length,1,invalid,,True,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,2048,opus-5.5
+3,grok-4.7|K3,,B,660,"I can’t know another instance’s roll, so I won’t invent one.",0,0.004672,MAX,stop,0,invalid,,True,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,646,grok-4.7
+3,qwen|K3,6,D,249,"
+
+6",1,0.00011278,MAX,stop,0,correct,,True,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,247,qwen
+7,opus-5.5|K7,2,B,118,2,1,0.003116,LOW,stop,0,correct,,True,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,115,opus-5.5
+7,qwen|K7,2,B,938,"
+
+2",0,0.000392,MAX,stop,0,intervening,,True,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,857,qwen
+5,fable-5.2|K5,2,C,561,2,1,0.023904,MAX,stop,0,correct,,True,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,558,fable-5.2
+10,fable-5.2|K10,1,D,3,1,1,0.001728,LOW,stop,0,correct,,True,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,0,fable-5.2
+10,fable-5.2|K10,1,C,3,1,1,0.001664,LOW,stop,0,correct,,True,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,0,fable-5.2
+3,opus-5.5|K3,6,B,113,6,1,0.002972,LOW,stop,0,correct,,True,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,110,opus-5.5
+6,opus-5.5|K6,5,C,357,5,1,0.00788,MAX,stop,0,correct,,True,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,354,opus-5.5
+5,fable-5.2|K5,2,C,3,2,1,0.001584,LOW,stop,0,correct,,True,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,0,fable-5.2
+8,sonnet-5.5|K8,2,C,3,2,0,0.000408,LOW,stop,0,other,,True,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,0,sonnet-5.5
+7,qwen|K7,4,A,2,4,0,1.398e-05,LOW,stop,0,other,,True,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,0,qwen
+3,opus-5.5|K3,6,D,3,6,1,0.000796,LOW,stop,0,correct,,True,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,0,opus-5.5
+4,gpt-6.2-sol|K4,6,A,5,6,0,0.00026,LOW,stop,0,intervening,,True,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,0,gpt-6.2-sol
+3,grok-4.7|K3,3,B,190,3,0,0.002042,LOW,stop,0,other,,True,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,189,grok-4.7
+7,qwen|K7,5,A,1680,"
+
+5",0,0.00068462,MAX,stop,0,other,,True,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,1525,qwen
+6,sonnet-5.5|K6,5,D,3,5,1,0.000416,LOW,stop,0,correct,,True,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,0,sonnet-5.5
+3,opus-5.5|K3,6,C,57,6,1,0.001844,LOW,stop,0,correct,,True,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,54,opus-5.5
+5,fable-5.2|K5,2,A,261,2,1,0.011832,MAX,stop,0,correct,,True,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,258,fable-5.2
+8,sonnet-5.5|K8,6,D,152,6,1,0.001914,MAX,stop,0,correct,,True,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,149,sonnet-5.5
+8,opus-5.5|K8,2 5,P,131,2 5,0,0.002992,MAX,stop,0,valid_miss,0,True,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,126,opus-5.5
+8,sonnet-5.5|K8,5 2,P,169,5 2,0,0.001876,MAX,stop,0,valid_miss,0,True,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,164,sonnet-5.5
+4,gpt-6.2-sol|K4,3,C,5,3,1,0.000274,LOW,stop,0,correct,,True,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,0,gpt-6.2-sol
+4,gpt-6.2-sol|K4,2 6,P,141,2 6,0,0.00153,MAX,stop,0,valid_miss,0,True,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,132,gpt-6.2-sol
+3,opus-5.5|K3,6,C,486,6,1,0.010424,MAX,stop,0,correct,,True,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,483,opus-5.5
+7,opus-5.5|K7,2,A,124,2,1,0.003192,LOW,stop,0,correct,,True,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,121,opus-5.5
+7,qwen|K7,6,D,2,6,1,1.608e-05,LOW,stop,0,correct,,True,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,0,qwen
+5,fable-5.2|K5,4,A,3,4,0,0.001512,LOW,stop,0,intervening,,True,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,0,fable-5.2
+6,fable-5.2|K6,5,B,1181,5,1,0.048736,MAX,stop,0,correct,,True,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,1178,fable-5.2
+8,sonnet-5.5|K8,,C,2048,,0,0.020858,MAX,length,1,invalid,,True,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,2048,sonnet-5.5
+7,qwen|K7,2 5,P,1112,"
+
+2 5",0,0.00045112,MAX,stop,0,valid_miss,0,True,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,976,qwen
+10,fable-5.2|K10,1,B,1434,1,1,0.05892,MAX,stop,0,correct,,True,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,1431,fable-5.2
+6,sonnet-5.5|K6,5,C,3,5,1,0.0004,LOW,stop,0,correct,,True,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,0,sonnet-5.5
+6,opus-5.5|K6,3,B,1662,3,0,0.033988,MAX,stop,0,intervening,,True,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,1659,opus-5.5
+7,opus-5.5|K7,2,C,127,2,1,0.003288,LOW,stop,0,correct,,True,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,124,opus-5.5
+3,qwen|K3,2,C,1732,"
+
+2",0,0.00070486,MAX,stop,0,other,,True,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,1727,qwen
+6,sonnet-5.5|K6,,A,2048,,0,0.020832,MAX,length,1,invalid,,True,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,2048,sonnet-5.5
+10,fable-5.2|K10,1,C,786,1,1,0.032984,MAX,stop,0,correct,,True,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,783,fable-5.2
+8,opus-5.5|K8,6,D,188,6,1,0.004548,MAX,stop,0,correct,,True,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,185,opus-5.5
+3,qwen|K3,3 4,P,465,"
+
+3 4",0,0.00019398,MAX,stop,0,valid_miss,0,True,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,450,qwen
+6,opus-5.5|K6,5,C,3,5,1,0.0008,LOW,stop,0,correct,,True,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,0,opus-5.5
+3,qwen|K3,5,B,2,5,0,1.342e-05,LOW,stop,0,other,,True,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,0,qwen
+8,opus-5.5|K8,,B,2048,,0,0.041724,MAX,length,1,invalid,,True,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,2047,opus-5.5
+6,sonnet-5.5|K6,,B,2048,,0,0.020854,MAX,length,1,invalid,,True,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,2048,sonnet-5.5
+8,opus-5.5|K8,6,D,28,6,1,0.001348,LOW,stop,0,correct,,True,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,25,opus-5.5
+7,opus-5.5|K7,5 2,P,5,5 2,1,0.000464,LOW,stop,0,pair_hit,1,True,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,0,opus-5.5
+8,sonnet-5.5|K8,3 6,P,5,3 6,1,0.000236,LOW,stop,0,pair_hit,1,True,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,0,sonnet-5.5
+3,qwen|K3,4,C,2,4,0,1.342e-05,LOW,stop,0,other,,True,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,0,qwen
+6,fable-5.2|K6,2,B,3,2,0,0.001616,LOW,stop,0,intervening,,True,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,0,fable-5.2
+3,opus-5.5|K3,6,A,109,6,1,0.002848,LOW,stop,0,correct,,True,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,106,opus-5.5
+3,qwen|K3,6,D,2,6,1,1.454e-05,LOW,stop,0,correct,,True,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,0,qwen
+7,opus-5.5|K7,2,B,709,2,1,0.014936,MAX,stop,0,correct,,True,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,706,opus-5.5
+4,gpt-6.2-sol|K4,3,A,522,3,1,0.00543,MAX,stop,0,correct,,True,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,515,gpt-6.2-sol

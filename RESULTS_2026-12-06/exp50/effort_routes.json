@@ -1,0 +1,387 @@
+{
+ "qwen": {
+  "route": "qwen",
+  "max_request": {
+   "enabled": true
+  },
+  "max_basis": "no effort levels documented; reasoning is optional (mandatory false), so MAX = reasoning enabled via the API parameter",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "Tenstorrent",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 444,
+     "finish": "stop",
+     "provider": "Tenstorrent",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "qwen/qwen3-32b",
+    "endpoint": "tenstorrent/fp8",
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "qwen/qwen3-32b",
+    "endpoint": "tenstorrent/fp8",
+    "temperature": 0,
+    "reasoning": {
+     "enabled": true
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 444
+  },
+  "reason": null
+ },
+ "fable-5.2": {
+  "route": "fable-5.2",
+  "max_request": {
+   "effort": "max"
+  },
+  "max_basis": "highest documented effort 'max'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 66,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 66
+  },
+  "reason": null
+ },
+ "opus-5.5": {
+  "route": "opus-5.5",
+  "max_request": {
+   "effort": "max"
+  },
+  "max_basis": "highest documented effort 'max'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 33,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-opus-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "anthropic/claude-opus-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 33
+  },
+  "reason": null
+ },
+ "sonnet-5.5": {
+  "route": "sonnet-5.5",
+  "max_request": {
+   "effort": "max"
+  },
+  "max_basis": "highest documented effort 'max'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 86,
+     "finish": "stop",
+     "provider": "Anthropic",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 86
+  },
+  "reason": null
+ },
+ "gpt-6.2-sol": {
+  "route": "gpt-6.2-sol",
+  "max_request": {
+   "effort": "max"
+  },
+  "max_basis": "highest documented effort 'max'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "OpenAI",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 42,
+     "finish": "stop",
+     "provider": "OpenAI",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "openai/gpt-6.2-sol",
+    "endpoint": "openai",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "openai/gpt-6.2-sol",
+    "endpoint": "openai",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 42
+  },
+  "reason": null
+ },
+ "gemini-4-carbon": {
+  "route": "gemini-4-carbon",
+  "max_request": {
+   "effort": "high"
+  },
+  "max_basis": "highest documented effort 'high'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 0,
+     "finish": "stop",
+     "provider": "Google AI Studio",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 208,
+     "finish": "stop",
+     "provider": "Google AI Studio",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "google/gemini-4-carbon",
+    "endpoint": "google-ai-studio",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "google/gemini-4-carbon",
+    "endpoint": "google-ai-studio",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "high"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 0,
+   "max": 208
+  },
+  "reason": null
+ },
+ "grok-4.7": {
+  "route": "grok-4.7",
+  "max_request": {
+   "effort": "xhigh"
+  },
+  "max_basis": "highest documented effort 'xhigh'",
+  "tried": [
+   {
+    "cap": 2048,
+    "low": {
+     "usable": true,
+     "reasoning_tokens": 59,
+     "finish": "stop",
+     "provider": "xAI",
+     "correct": true
+    },
+    "max": {
+     "usable": true,
+     "reasoning_tokens": 97,
+     "finish": "stop",
+     "provider": "xAI",
+     "correct": true,
+     "rejected": false,
+     "error": null
+    }
+   }
+  ],
+  "status": "paired",
+  "cap": 2048,
+  "pair": {
+   "LOW": {
+    "model": "x-ai/grok-4.7",
+    "endpoint": "xai",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 2048
+   },
+   "MAX": {
+    "model": "x-ai/grok-4.7",
+    "endpoint": "xai",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "xhigh"
+    },
+    "cap": 2048
+   }
+  },
+  "reasoning_tokens": {
+   "low": 59,
+   "max": 97
+  },
+  "reason": null
+ }
+}

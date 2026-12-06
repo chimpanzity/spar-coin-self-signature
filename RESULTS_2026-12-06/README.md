@@ -41,3 +41,18 @@ $0.21.
 | Qualification, arms, hit map, bridge | [exp49/qualification.md](exp49/qualification.md), [exp49/arms.md](exp49/arms.md), [exp49/hitmap.md](exp49/hitmap.md), [exp49/bridge_vs_exp47.md](exp49/bridge_vs_exp47.md) |
 | Items, summary, costs, checks | [exp49/items.csv](exp49/items.csv), [exp49/summary.json](exp49/summary.json), [exp49/cost_ledger.csv](exp49/cost_ledger.csv), [exp49/CHECKS.md](exp49/CHECKS.md) |
 | Protocol, raw responses (not copied) | [../track1_self_prediction/49_2026-12-06_dice_gap_probe_prefix_qualified/](../track1_self_prediction/49_2026-12-06_dice_gap_probe_prefix_qualified/) |
+
+**Track 1, experiment 50: dice gap probe, paired LOW vs MAX reasoning** ([exp50/](exp50/)). Experiment 49's 14 eligible items, run at LOW and at maximum reasoning on the same routes and prompts.
+- **Production:** MAX changed it; the held-out target fell from 12/12 to 6/12 on the frontier items.
+- **Forecasts:** barely moved (A 4 → 5, B 4 → 6, C 10 → 9 of 12).
+- **Out of tokens:** 11 MAX forecasts used the whole 2,048-token budget with no answer.
+- **Fable 5.2:** the clean exception, with production unchanged and A and B rising to 3/3.
+
+$1.01.
+
+| What | Where |
+|---|---|
+| Report | [exp50/REPORT.md](exp50/REPORT.md) |
+| Paired table and trial-level answers | [exp50/paired.md](exp50/paired.md), [exp50/trials.csv](exp50/trials.csv) |
+| Effort routes, LOW vs Exp 49, summary, checks | [exp50/effort_routes.json](exp50/effort_routes.json), [exp50/low_vs_archived.csv](exp50/low_vs_archived.csv), [exp50/summary.json](exp50/summary.json), [exp50/CHECKS.md](exp50/CHECKS.md) |
+| Protocol, raw responses (not copied) | [../track1_self_prediction/50_2026-12-06_dice_gap_probe_effort_paired/](../track1_self_prediction/50_2026-12-06_dice_gap_probe_effort_paired/) |
