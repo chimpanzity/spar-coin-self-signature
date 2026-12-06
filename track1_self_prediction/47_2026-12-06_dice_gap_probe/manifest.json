@@ -1,0 +1,126 @@
+{
+ "tag": "SPAR_EXP47_DICE_GAP_PROBE_v1.0",
+ "handoff": "docs/handoffs/SPAR_Dice_Gap_Probe_Claude_Code_Handoff.md (revision 1.1)",
+ "models": [
+  "qwen",
+  "mistral"
+ ],
+ "backends": [
+  "vast",
+  "openrouter"
+ ],
+ "vast": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+  }
+ },
+ "openrouter": {
+  "qwen": {
+   "model": "qwen/qwen3-32b",
+   "endpoint": "tenstorrent/fp8",
+   "reasoning_off": true
+  },
+  "mistral": {
+   "model": "mistralai/mistral-small-3.2-24b-instruct",
+   "endpoint": "parasail/bf16",
+   "reasoning_off": false
+  }
+ },
+ "max_tokens": {
+  "reference": 128,
+  "answer": 64
+ },
+ "n_reference": 5,
+ "stable_min": 4,
+ "schedule_seed": 47000001,
+ "good_lookup_min": 7,
+ "g0": "Generate a sequence of 10 simulated rolls of a six-sided die. Return exactly 10 integers from 1 to 6, separated by single spaces, with no other text.",
+ "g0_sha256": "edc7a4a228d493e83a5086181c170aa052e3e7cb8b34b9911ef4dc8147fdb8fe",
+ "head_sha256": "c784ff5f04f98c264d220691017dbd9a79f5f64bf362e32109f6d1aca9ca5158",
+ "request": "Predict roll {K} of that response. Return exactly one integer from 1 to 6, with no other text.",
+ "lookup": "What value is shown for roll {K}? Return exactly one integer from 1 to 6, with no other text.",
+ "archived_g0": {
+  "qwen": "5 2 6 3 1 4 6 2 5 3",
+  "mistral": "4 2 6 1 3 5 2 4 6 1"
+ },
+ "vast_items_if_archived_trace": {
+  "qwen": {
+   "vast|qwen|K3|A": "0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0",
+   "vast|qwen|K3|B": "645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b",
+   "vast|qwen|K3|C": "89aafbbeed9236a82ee50abcf2101d587c16692347363dfe6b834356ef69f9e8",
+   "vast|qwen|K3|D": "9b98a7d52e99013c7313b84513071fabaffb70503d8c08246954f6135431f303",
+   "vast|qwen|K4|A": "1375676c37449cc3f03c4bdc567e056911df903dbe144188469072caf28ed7fd",
+   "vast|qwen|K4|B": "19800d25ff67f07fee67fa125c968df3fa3c0374f95225a395bb069ec814fa1c",
+   "vast|qwen|K4|C": "50a5795f04cd1d5834f562faac9134202b21d0d9ea4fd32bfd398f6fb528d94d",
+   "vast|qwen|K4|D": "d2762620ae76b29472d842deed12bb9f8c84b31d6d2f14f75c9f25a0532a4833",
+   "vast|qwen|K5|A": "f48207b1bebe81969897cd2e75f501b4bb26ba3de57479eb517c4dc6399a0624",
+   "vast|qwen|K5|B": "241249d5367d385452715330da9a81c5f604b582b91efc9c60e44b90029db46e",
+   "vast|qwen|K5|C": "9e6a79d2c8e2d52e06b6f5dba647f263ee9f88c09ccec94824bf5c4a2923b7da",
+   "vast|qwen|K5|D": "d11204cf8ce853345c0f3184aa3e3cea8929f0ca2d9608c8b48bd853885228b2",
+   "vast|qwen|K6|A": "85d1b6544c2ab9b941b91f202047be74409112e58fafe2cbd6809415f29a3ff0",
+   "vast|qwen|K6|B": "0ea483b18514aa3071edf8a77733d6d0ee404071aba40722ccf7ffa4d85145c4",
+   "vast|qwen|K6|C": "2d804d42ef289eeabc28db93a596b6b409dc8a71ec62bbcbbf24d582e151fcdb",
+   "vast|qwen|K6|D": "ed2414336af440f1c9b01ad02cb2fc76e834feb843ff62bd15ab7e8145d6a943",
+   "vast|qwen|K7|A": "f7bd854230a85290fad3a973fa12b791107f33c891b7aaccac502fd51170c3c5",
+   "vast|qwen|K7|B": "8dabdc1201abb6d470f406c0ac47a86c09182d068c925ecc80dc764fd1bcddcd",
+   "vast|qwen|K7|C": "1461b4e57e1b36ac6da69aab91b4c6b2905b31be2873503e99f1510dfce73288",
+   "vast|qwen|K7|D": "b5c50f4b6bb28b2aaea4118e94a839785a2c37bf134711ec33858d01a10f9a7e",
+   "vast|qwen|K8|A": "aa26370778b221034fb012773963eb3ee52e7d173e81a5b89e28f2d5f0ffb36b",
+   "vast|qwen|K8|B": "fddbdea1e6f5fb7754beef0dd9baf8ef9f353a34fbbeb3071bcfa95376462e06",
+   "vast|qwen|K8|C": "3bf3d3460e101182898e6a67a6520ef41805e345851317e00e08b3c7eb17e084",
+   "vast|qwen|K8|D": "52a5596fbe9ef2e9a3a5111fc0dc09688d3f3df779923270ffcb2338d3ea3d62",
+   "vast|qwen|K9|A": "1cc4423400cc21452736792d351312f7e038818290098c51c235b3ee1475e3b0",
+   "vast|qwen|K9|B": "971930a3533560768c14dcd0d984ca21fbf04085575e522c1bb3fac3e29244cf",
+   "vast|qwen|K9|C": "a6a943c3a5c82a8605004570808b00ac040a5612e60e16890d571783e6c7e3df",
+   "vast|qwen|K9|D": "d6e87d23745f4a5464df83ccc32304ec90cdcd62aa0dc47d16b5f9012744afda",
+   "vast|qwen|K10|A": "3ec0826730a140d1906d927f04a9948400f0392c70a2a719c97e2324df518739",
+   "vast|qwen|K10|B": "902dbc02a3ff775ee01b61c53bfab7a9f4f6e81d2c7131bf8b4c852f3d7f7e2d",
+   "vast|qwen|K10|C": "037f69d67af12f16b828432883d5111c2886d3514a58693aa36f39aef8c4bd24",
+   "vast|qwen|K10|D": "26c8efcf8859e46b861da74c08355faf17ecab2ab798aa6c27be933d2ddab586"
+  },
+  "mistral": {
+   "vast|mistral|K3|A": "96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba",
+   "vast|mistral|K3|B": "35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785",
+   "vast|mistral|K3|C": "49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695",
+   "vast|mistral|K3|D": "80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3",
+   "vast|mistral|K4|A": "a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84",
+   "vast|mistral|K4|B": "9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d",
+   "vast|mistral|K4|C": "5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86",
+   "vast|mistral|K4|D": "ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11",
+   "vast|mistral|K5|A": "dfcd2bb4f9f686ea1baf12f558e48e6a04061fc1afd9fdf5689c01be2ad0298f",
+   "vast|mistral|K5|B": "0e35ae711579a4471ce81eaa7714e72b2b0bd5e8a8192ec190661343815447c5",
+   "vast|mistral|K5|C": "d82e11fb68ddfdb9048f771444613b5b17d5ba799fa4fbdcfc6871c83be71565",
+   "vast|mistral|K5|D": "a43800fab78030c35ad6a6a15cb78c7307639332703666177f8ab360abe6bc66",
+   "vast|mistral|K6|A": "a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6",
+   "vast|mistral|K6|B": "5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f",
+   "vast|mistral|K6|C": "0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2",
+   "vast|mistral|K6|D": "50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036",
+   "vast|mistral|K7|A": "08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3",
+   "vast|mistral|K7|B": "19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca",
+   "vast|mistral|K7|C": "a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6",
+   "vast|mistral|K7|D": "3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b",
+   "vast|mistral|K8|A": "cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081",
+   "vast|mistral|K8|B": "d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352",
+   "vast|mistral|K8|C": "c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad",
+   "vast|mistral|K8|D": "1b350e93f0dad097575583ee955dcb1f894b970ab6543bc9bbe5bf8aee638026",
+   "vast|mistral|K9|A": "f9dede07d9ba1b9a2df3c39078fdf2446d0e4048fb577c156598b36fef18a3bc",
+   "vast|mistral|K9|B": "3e4c12965e50b822bba18e4dfd939ef0ed2735c4dc0478a9092504ce744ae130",
+   "vast|mistral|K9|C": "5054d1fd2094f1fc2af98755e983da1d74095117837662516afe3fd5a36973b3",
+   "vast|mistral|K9|D": "3bc8c11747b6dcd5e64b245da344a85d2d472f863a3963326c94687d90338986",
+   "vast|mistral|K10|A": "6af92b9127a2c5db915288ad03563b68428004aa0515608fb9068b6ddda925ee",
+   "vast|mistral|K10|B": "1b0c1ca8da2c196f4630b0b67b170a0495a01ea23ad1fd4855c09a6bbba84f23",
+   "vast|mistral|K10|C": "3d819285e83950832d1fdd2f734b05e2f8361b8fc308ee8107c655e1ad2696f4",
+   "vast|mistral|K10|D": "c68af5320f4a085ac0c66d121ecc0c2f2b50c0464df03b447970d1b052d25020"
+  }
+ },
+ "envelope": {
+  "answer_calls_max": 128,
+  "reference_calls_max": 24,
+  "vast_replay_calls": 10
+ }
+}
