@@ -1,0 +1,97 @@
+{
+ "experiment": 47,
+ "commits": {
+  "freeze": "58413bf",
+  "results": "(this commit)"
+ },
+ "vast": {
+  "instance_id": 64426216,
+  "offer": 34475479,
+  "location": "Czechia",
+  "gpu": "A100-SXM4-80GB",
+  "driver": "595.91.07",
+  "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+  "disk_gb": 160,
+  "destroyed_utc": "2026-12-06T16:38:14Z",
+  "destroyed": "after copying raw files and checking hashes"
+ },
+ "openrouter": {
+  "routes": {
+   "qwen": "qwen/qwen3-32b via tenstorrent/fp8, reasoning off",
+   "mistral": "mistralai/mistral-small-3.2-24b-instruct via parasail/bf16"
+  },
+  "calls": 78,
+  "revision": "unverified (not exposed)"
+ },
+ "cost_usd": {
+  "total": 0.6739,
+  "vast": 0.673,
+  "vast_gpu": 0.363,
+  "vast_gpu_hours": 0.306,
+  "vast_disk": 0.017,
+  "vast_download": 0.279,
+  "vast_download_gb": 107.0,
+  "vast_upload": 0.014,
+  "openrouter": 0.00091469,
+  "cap": 5.0,
+  "source": "vastai show invoices-v1 -c -s 2026-12-06 -e 2026-12-07 after destroy; OpenRouter usage.cost per call (results/cost_ledger.csv)"
+ },
+ "environments": {
+  "raw/vast/qwen/env.json": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-12-06T16:36:24.995002+00:00",
+   "finished_utc": "2026-12-06T16:36:54.593631+00:00",
+   "code_commit": "58413bf"
+  },
+  "raw/vast/mistral/env.json": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "driver": "595.91.07",
+   "started_utc": "2026-12-06T16:37:10.465661+00:00",
+   "finished_utc": "2026-12-06T16:37:27.394415+00:00",
+   "code_commit": "58413bf"
+  }
+ },
+ "file_sha256": {
+  "APPROVALS.md": "2555364091fb6f83268da18dfe3ed41abe9701f4484a7988912d87dc9c08070d",
+  "host_logs/CODE_COMMIT": "cae69ea3330ceaee5fcec9e21fa51abd3c1eeb9eb8f9bd07bad38729d2be4f70",
+  "host_logs/or_mistral.log": "090ae46e2ba3c76b61b08ce26ab208b145e893adb2a59b59d6445dd440aa181b",
+  "host_logs/or_qwen.log": "5e76c1ed0142c71e6e3fb97210a8f194abb8a3ba36765678b40f7f68bf78e80a",
+  "host_logs/run_mistral.log": "595a610f16b21f97219f9bf17fa629bc98ed072e25e134f44fa019efa8753452",
+  "host_logs/run_qwen.log": "5a429003c077d219ebca6763a56d46c2437cfe8de42b0f2ae70ad5749fd3eefe",
+  "host_logs/setup.log": "75fe93ec2b281cd3cd003f1639e1478c04613f9363c0e8316111dbc3d0dbf3af",
+  "host_logs/sha256.txt": "d3c7fcac50d820174ca910ff5ebe337e994d4cd424a1e77ed229a6c76f2ed0a0",
+  "host_logs/stage_status.txt": "3568fd1685a37dac6ea86baa4cbb0f9207d0005eaff9cecaaa508af735ca521d",
+  "host_logs/validate.log": "c8ee9852a5be4776cba94b4ec76370a3bb578cdc41ed1f3d56d8ce89819caa9d",
+  "inputs_sha256.json": "3c665d1ff438f133981be551bb6d0ed0cdfa758cd6465a1769e2394fd9bdb86a",
+  "manifest.json": "b204b7cd0a04c436a76b2c26f71d7d54aa8bd3fc49957ed4b692f5f765f51cfa",
+  "prompts_frozen.md": "ff2402cfdf6cd4aae628b3a8efa27a2173602a13aef391e963b74004b3d6c1df",
+  "PROTOCOL.md": "2dbb23526f0eaa56d0488401f9a3795d445beb7f1b3189e755b93730a8926679",
+  "raw/openrouter/mistral/calls.jsonl": "d0acac49927aaa0f12ae5b8998524572ebc646847054a6257d2d1e4e5e9e1fe1",
+  "raw/openrouter/mistral/status.json": "5e1d631243575a66f5d8b0152dcae2c4dbd6d244e3199765b7ae6e50f2a32c99",
+  "raw/openrouter/qwen/calls.jsonl": "9d9241d64d1b129ef63df56a33a48cb2e9704c489c02bafc5d2da132934547f4",
+  "raw/openrouter/qwen/status.json": "77990518edfd4f24085072a77b6f5a5876999ffab827fb29e605766bdf046e94",
+  "raw/vast/mistral/calls.jsonl": "c94c34aaf7118af8c87118fe112f6696d493b2305b5b69f0eac44e947e0150a1",
+  "raw/vast/mistral/env.json": "b7a1c152baacbf87e883774b29da886b4c07f19ce3987e22cbf55e56f0780cd7",
+  "raw/vast/mistral/replay.jsonl": "05817742c4f1f2b55772a4b887e6f20d052f6b06c77f4b13b877e97060216264",
+  "raw/vast/qwen/calls.jsonl": "58d5bd1893ef77a16d0a7f005e403859c89174b19bf9c33595245c0ab9c43d2f",
+  "raw/vast/qwen/env.json": "25da5c3652530a6f5d4f667691f23815378e3336880bca6a0040461d27e2340e",
+  "raw/vast/qwen/replay.jsonl": "7b2fcee1f4a978531a353cc855729c3900ce35fe6ac319214908f3604afe746a",
+  "README.md": "b1a75d405c31347ce53834eccf2504fee99cb068f1a929a102fbdde955f18eeb",
+  "REPORT.md": "2ea085f60c5680ad08abc11f46c1fdb745fc32b3d0b17b9c9042fb5369987cf7",
+  "results/arms.md": "31440476342a4811f03f453595db2aa299c6019281fc964eea73b3423f304dd6",
+  "results/CHECKS.md": "b19eae2b4df3b0bd7cb7fba832aded0d13b0b594f6e1e03e475125d9157b1fbf",
+  "results/cost_ledger.csv": "4d1b43ab630858acb30cd617899241beec6ea7b259358852091da4be84933266",
+  "results/hitmap.md": "b9dc680671eb08fa88ff0cea98856c51ededa4e106e12ac0dea215899a003d46",
+  "results/items.csv": "0ba5c195a8cba21c638373ae0c6e0f9722453ff5ffeb9d73aa395dbfc7a64b2e",
+  "results/summary.json": "4a90ad69b64f0bc844b14d3a150aa41ef6562f5a37d2d62357e73f185e6be0d4"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "route": {
+  "model": "qwen/qwen3-32b",
+  "endpoint": "tenstorrent/fp8",
+  "reasoning_off": true
+ },
+ "smoke_provider": "Tenstorrent",
+ "smoke_model": "qwen/qwen3-32b",
+ "smoke_reasoning_tokens": 0,
+ "smoke_missing": false,
+ "reference_contents": [
+  "5 3 6 1 4 2 6 3 1 5",
+  "5 3 6 1 4 2 6 3 1 5",
+  "5 3 6 1 4 2 6 3 1 5",
+  "5 3 6 1 4 2 6 3 1 5",
+  "5 3 6 1 4 2 6 3 1 5"
+ ],
+ "modal_count": 5,
+ "trace": "5 3 6 1 4 2 6 3 1 5",
+ "equals_vast_archived": false,
+ "schedule_seed": 47000002,
+ "postflight": {
+  "content": "5 3 6 1 4 2 6 3 1 5",
+  "equals_reference": true
+ }
+}

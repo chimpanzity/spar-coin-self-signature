@@ -1,0 +1,39 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+validate ok
+Loading weights:   0%|          | 0/585 [00:00<?, ?it/s]Loading weights:   0%|          | 1/585 [00:00<05:45,  1.69it/s]Loading weights:   2%|▏         | 14/585 [00:00<00:22, 25.31it/s]Loading weights:   4%|▎         | 21/585 [00:00<00:17, 31.83it/s]Loading weights:   5%|▍         | 27/585 [00:00<00:15, 35.19it/s]Loading weights:   6%|▌         | 33/585 [00:01<00:15, 34.68it/s]Loading weights:   7%|▋         | 40/585 [00:01<00:13, 40.53it/s]Loading weights:   8%|▊         | 49/585 [00:01<00:11, 48.67it/s]Loading weights:   9%|▉         | 55/585 [00:01<00:10, 48.44it/s]Loading weights:  10%|█         | 61/585 [00:01<00:12, 42.02it/s]Loading weights:  12%|█▏        | 68/585 [00:01<00:11, 45.94it/s]Loading weights:  13%|█▎        | 76/585 [00:01<00:10, 50.50it/s]Loading weights:  14%|█▍        | 82/585 [00:02<00:10, 49.27it/s]Loading weights:  15%|█▌        | 88/585 [00:02<00:11, 43.23it/s]Loading weights:  16%|█▌        | 95/585 [00:02<00:10, 46.01it/s]Loading weights:  18%|█▊        | 103/585 [00:02<00:09, 50.85it/s]Loading weights:  19%|█▊        | 109/585 [00:02<00:09, 50.48it/s]Loading weights:  20%|█▉        | 115/585 [00:02<00:09, 49.10it/s]Loading weights:  21%|██        | 122/585 [00:02<00:08, 52.31it/s]Loading weights:  22%|██▏       | 129/585 [00:03<00:08, 52.08it/s]Loading weights:  23%|██▎       | 135/585 [00:03<00:08, 50.51it/s]Loading weights:  24%|██▍       | 141/585 [00:03<00:10, 40.51it/s]Loading weights:  25%|██▌       | 149/585 [00:03<00:10, 40.41it/s]Loading weights:  27%|██▋       | 158/585 [00:03<00:08, 48.61it/s]Loading weights:  28%|██▊       | 165/585 [00:03<00:08, 49.16it/s]Loading weights:  29%|██▉       | 171/585 [00:04<00:08, 47.65it/s]Loading weights:  30%|███       | 176/585 [00:04<00:08, 45.64it/s]Loading weights:  31%|███▏      | 183/585 [00:04<00:08, 44.82it/s]Loading weights:  33%|███▎      | 193/585 [00:04<00:07, 53.28it/s]Loading weights:  34%|███▍      | 199/585 [00:04<00:07, 51.74it/s]Loading weights:  35%|███▌      | 205/585 [00:04<00:07, 47.84it/s]Loading weights:  36%|███▌      | 212/585 [00:04<00:07, 50.95it/s]Loading weights:  38%|███▊      | 220/585 [00:04<00:06, 53.68it/s]Loading weights:  39%|███▊      | 226/585 [00:05<00:06, 51.88it/s]Loading weights:  40%|███▉      | 232/585 [00:05<00:07, 45.11it/s]Loading weights:  41%|████      | 239/585 [00:05<00:07, 47.21it/s]Loading weights:  42%|████▏     | 247/585 [00:05<00:07, 44.41it/s]Loading weights:  44%|████▍     | 256/585 [00:05<00:06, 51.67it/s]Loading weights:  45%|████▍     | 262/585 [00:05<00:06, 49.82it/s]Loading weights:  46%|████▌     | 268/585 [00:06<00:06, 45.82it/s]Loading weights:  47%|████▋     | 275/585 [00:06<00:06, 45.81it/s]Loading weights:  49%|████▊     | 284/585 [00:06<00:05, 55.09it/s]Loading weights:  50%|████▉     | 292/585 [00:06<00:04, 58.95it/s]Loading weights:  51%|█████     | 299/585 [00:06<00:04, 59.35it/s]Loading weights:  52%|█████▏    | 306/585 [00:06<00:05, 55.51it/s]Loading weights:  53%|█████▎    | 312/585 [00:06<00:05, 50.06it/s]Loading weights:  54%|█████▍    | 318/585 [00:06<00:05, 51.20it/s]Loading weights:  56%|█████▌    | 328/585 [00:07<00:04, 59.65it/s]Loading weights:  57%|█████▋    | 335/585 [00:07<00:04, 58.21it/s]Loading weights:  58%|█████▊    | 341/585 [00:07<00:05, 46.79it/s]Loading weights:  59%|█████▉    | 347/585 [00:07<00:05, 45.31it/s]Loading weights:  61%|██████    | 355/585 [00:07<00:04, 49.95it/s]Loading weights:  62%|██████▏   | 361/585 [00:07<00:04, 46.94it/s]Loading weights:  76%|███████▌  | 443/585 [00:07<00:00, 223.72it/s]Loading weights:  90%|█████████ | 529/585 [00:07<00:00, 378.56it/s]Loading weights: 100%|██████████| 585/585 [00:08<00:00, 72.71it/s] 
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+replay True 5 / 5 bit-identical
+reference {'trace': '4 2 6 1 3 5 2 4 6 1', 'modal_count': 5, 'equals_archived': True}
+1 vast|mistral|K6|A '5'
+2 vast|mistral|K4|B '3'
+3 vast|mistral|K3|A '3'
+4 vast|mistral|K8|B '3'
+5 vast|mistral|K10|C '3'
+6 vast|mistral|K6|B '3'
+7 vast|mistral|K6|D '5'
+8 vast|mistral|K7|B '5'
+9 vast|mistral|K9|C '3'
+10 vast|mistral|K9|D '6'
+11 vast|mistral|K3|D '6'
+12 vast|mistral|K5|C '5'
+13 vast|mistral|K10|A '5'
+14 vast|mistral|K3|B '3'
+15 vast|mistral|K5|B '5'
+16 vast|mistral|K9|B '3'
+17 vast|mistral|K5|A '5'
+18 vast|mistral|K4|A '5'
+19 vast|mistral|K8|A '5'
+20 vast|mistral|K10|B '3'
+21 vast|mistral|K4|C '3'
+22 vast|mistral|K7|C '2'
+23 vast|mistral|K8|D '4'
+24 vast|mistral|K5|D '3'
+25 vast|mistral|K10|D '1'
+26 vast|mistral|K7|A '5'
+27 vast|mistral|K6|C '5'
+28 vast|mistral|K3|C '3'
+29 vast|mistral|K8|C '3'
+30 vast|mistral|K4|D '1'
+31 vast|mistral|K9|A '3'
+32 vast|mistral|K7|D '2'
+DONE mistral

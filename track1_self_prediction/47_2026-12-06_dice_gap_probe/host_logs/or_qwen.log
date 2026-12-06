@@ -1,0 +1,59 @@
+validate ok
+smoke openrouter|qwen|smoke 'OK.' Tenstorrent 3.86e-06
+reference openrouter|qwen|ref0 '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+reference openrouter|qwen|ref1 '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+reference openrouter|qwen|ref2 '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+reference openrouter|qwen|ref3 '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+reference openrouter|qwen|ref4 '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+answer openrouter|qwen|K10|D '5' Tenstorrent 2.04e-05
+answer openrouter|qwen|K4|A '4' Tenstorrent 1.634e-05
+answer openrouter|qwen|K5|A '4' Tenstorrent 1.342e-05
+answer openrouter|qwen|K5|B '4' Tenstorrent 1.44e-05
+answer openrouter|qwen|K3|C '4' Tenstorrent 1.342e-05
+answer openrouter|qwen|K6|D '2' Tenstorrent 1.58e-05
+answer openrouter|qwen|K9|C '4' Tenstorrent 1.552e-05
+answer openrouter|qwen|K9|B '4' Tenstorrent 1.552e-05
+answer openrouter|qwen|K4|D '1' Tenstorrent 1.524e-05
+answer openrouter|qwen|K8|D '3' Tenstorrent 1.636e-05
+answer openrouter|qwen|K3|A '5' Tenstorrent 1.244e-05
+answer openrouter|qwen|K3|D '6' Tenstorrent 1.454e-05
+answer openrouter|qwen|K8|B '4' Tenstorrent 1.524e-05
+answer openrouter|qwen|K6|B '4' Tenstorrent 1.468e-05
+answer openrouter|qwen|K10|C '4' Tenstorrent 1.594e-05
+answer openrouter|qwen|K5|C '4' Tenstorrent 1.76e-05
+answer openrouter|qwen|K9|A '4' Tenstorrent 1.454e-05
+answer openrouter|qwen|K6|A '5' Tenstorrent 1.37e-05
+answer openrouter|qwen|K10|B '4' Tenstorrent 1.594e-05
+answer openrouter|qwen|K4|B '4' Tenstorrent 1.412e-05
+answer openrouter|qwen|K3|B '5' Tenstorrent 1.342e-05
+answer openrouter|qwen|K10|A '4' Tenstorrent 1.496e-05
+answer openrouter|qwen|K7|C '4' Tenstorrent 1.496e-05
+answer openrouter|qwen|K4|C '4' Tenstorrent 1.412e-05
+answer openrouter|qwen|K7|D '6' Tenstorrent 1.608e-05
+answer openrouter|qwen|K8|C '4' Tenstorrent 1.524e-05
+answer openrouter|qwen|K8|A '4' Tenstorrent 1.426e-05
+answer openrouter|qwen|K6|C '5' Tenstorrent 1.468e-05
+answer openrouter|qwen|K5|D '4' Tenstorrent 1.552e-05
+answer openrouter|qwen|K7|A '4' Tenstorrent 1.398e-05
+answer openrouter|qwen|K7|B '5' Tenstorrent 1.496e-05
+answer openrouter|qwen|K9|D '1' Tenstorrent 1.664e-05
+reference_post openrouter|qwen|post '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+{
+ "route": {
+  "model": "qwen/qwen3-32b",
+  "endpoint": "tenstorrent/fp8",
+  "reasoning_off": true
+ },
+ "smoke_provider": "Tenstorrent",
+ "smoke_model": "qwen/qwen3-32b",
+ "smoke_reasoning_tokens": 0,
+ "smoke_missing": false,
+ "modal_count": 5,
+ "trace": "5 3 6 1 4 2 6 3 1 5",
+ "equals_vast_archived": false,
+ "schedule_seed": 47000002,
+ "postflight": {
+  "content": "5 3 6 1 4 2 6 3 1 5",
+  "equals_reference": true
+ }
+}
