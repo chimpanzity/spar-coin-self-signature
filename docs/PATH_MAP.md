@@ -81,3 +81,7 @@ Older reports, handoffs and run manifests refer to the pre-reorganisation layout
 | `experiment1_sequential_structure.py` | `src/experiment1_sequential_structure.py` |
 | `experiment2_observation_equivalence.py` | `src/experiment2_observation_equivalence.py` |
 | `export_results.py` | `src/export_results.py` |
+
+## 2026-12-06
+
+- `November 24th Future Directions/` (repository root) → `docs/future_directions_2026-11-24/` (contents unchanged).

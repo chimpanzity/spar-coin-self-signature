@@ -1,106 +1,85 @@
-# SPAR: self-modelling in language models
+# SPAR: the Roll Gap Test — behavioural self-knowledge in language models
 
-Do language models know their own behaviour? This repository holds every experiment run for the SPAR project, from September 21 to October 31, 2026. The work runs in two parallel, complementary tracks:
+Supervised Program for Alignment Research, Fall 2026. Christopher Flynn Martin; research mentor Christopher Ackerman.
 
-| Track | Question | Folder |
-|---|---|---|
-| **1. Static self-prediction and self-modelling** (focus of the mid-term report) | Can a model recognise or predict its own outputs (coin-flip sequences, dice rolls, favourite answers) better than another model's, and is any success knowledge of *itself*? | [`track1_self_prediction/`](track1_self_prediction/) |
-| **2. Game theory** | Does knowing that another player is *the same model* change how a model reads or plays against it? | [`track2_game_theory/`](track2_game_theory/) |
+**Can a language model predict its own behaviour?** The project has settled on one simple task, the **Roll Gap Test**:
+1. a model writes ten simulated die rolls;
+2. it is then asked about rolls of that same response;
+3. its ability to **produce** a roll under its own generation is compared with its ability to **report or forecast** that roll.
 
-Each track has a README that tells its story in order. Each experiment has its own dated folder holding its data, results and reports, with a README covering what was run, the questions, the results, the open questions and what came next.
+Controlled comparisons between generation and prediction separate prompt effects and simple sequence rules from evidence of self-knowledge. Self-recognition is tested separately from the ability to predict what comes next.
 
-## Main findings so far
+- How well can a model predict the rolls of another instance of the same model, or of a different language model?
+- Given the same history, does it predict its own model's rolls better than a different model does?
 
-1. **Models have behavioural signatures but do not show self-specific knowledge of them.** Their coin-flip statistics and favourite answers identify them, yet across attribution (track 1, 02–11), forecasting (12–13) and hypothetical self-prediction (14–20), no model reliably does better about itself than about "a language model" in general.
-2. **Apparent self-knowledge turns out to be knowledge of procedures, defaults or framing.**
-   - Fable's strongest track 1 results are explained by the stated generation procedure (track 1, 10) and by a default answer it shares with "a typical model" (track 1, 20).
-   - Its strongest track 2 result, becoming unpredictable when told it faces itself, is matched by telling it the opponent is a *different* language model (track 2, 11).
-3. **Models can reproduce their outputs but not predict their properties.** They replay sequences they would generate, but single-position questions fall back on defaults (track 1, 16–20). At the level of exact probabilities, a model's plain generation policy matches its own outputs, but any prediction prompt moves it away, and neither Qwen3-32B nor Mistral Small 3.2 predicts its own sampled dice sequences better than the other model does (track 1, 21, 26–27).
-4. **What a model is told about its opponent matters when the evidence is weak, and the relevant belief is about structure, not self.**
-   - Against a scripted opponent with a clear pattern, Fable exploits it almost perfectly under any label (track 2, 13–14).
-   - Against a random opponent, labels implying structure make Fable search for rules and play less predictably. Those labels are any agent, itself, another model or a *deterministic* program. Labels implying randomness make it streaky (track 2, 15–16).
-   - At 10% noise, labels slightly reduced how well it exploited the pattern, and any label (itself, another model, a human, a dead salmon) made it less predictable (track 2, 19–20). "Self" never differed reliably from "a different language model": folder 19's apparent gap did not replicate across 5 scripts (track 2, 20).
-5. **Fable can exploit noisy structure but gives it up early.** It still uses an S S T T pattern at 10% noise but abandons it at 20%, where three-quarters of rounds could still be won. This replicated in 3 of 3 sessions (track 2, 17–18).
+**Start here:** [`docs/ROLL_GAP_TEST.md`](docs/ROLL_GAP_TEST.md). It maps each experiment in the December 6, 2026 research update (Experiments 1–6B) onto the repo folders, with results and side lines.
 
-## Timeline (both tracks)
+## The Roll Gap Test at a glance
 
-| Date | Track | Experiment | Key result |
+The models are Qwen3-32B and Mistral Small 3.2 on open weights (greedy, exact log-probabilities), then eight frontier models through OpenRouter.
+
+| Experiment | Question | Repo folders | Result |
 |---|---|---|---|
-| Sep 21 | 1 | [01 Preregistered SAME/DIFFERENT harness](track1_self_prediction/01_2026-09-21_preregistered_harness/) | Built and dry-run only |
-| Sep 29 | 1 | [02 Pilot 1: source signatures](track1_self_prediction/02_2026-09-29_pilot1_source_signature/) | Signatures exist; no self advantage |
-| Sep 29 | 1 | [03 Pilot 2: SELF vs OTHER](track1_self_prediction/03_2026-09-29_pilot2_self_vs_other/) | Models almost never answer SELF |
-| Sep 29 | 1 | [04 Pilot 3: provenance](track1_self_prediction/04_2026-09-29_pilot3_provenance/) | No self-specific provenance effect |
-| Sep 29 | 1 | [05 Pilot 4: Astra follow-up](track1_self_prediction/05_2026-09-29_pilot4_astra_followup/) | Did not replicate |
-| Sep 30 | 1 | [06 Stimulus corpus](track1_self_prediction/06_2026-09-30_stimulus_corpus/) | 180 sequences of 100 flips; 3 models × 3 generation methods |
-| Oct 1 | 1 | [07 FCE1](track1_self_prediction/07_2026-10-01_fce1_history_conditioned/) | No self advantage |
-| Oct 1 | 1 | [08 FCE2](track1_self_prediction/08_2026-10-01_fce2_batch_and_independent/) | Self advantage only for Fable under independent calls |
-| Oct 1 | 1 | [09 A/B task validation](track1_self_prediction/09_2026-10-01_ab_task_validation/) | Answer format works |
-| Oct 1 | 1 | [10 Story swap](track1_self_prediction/10_2026-10-01_story_swap/) | Fable's "self-recognition" follows the stated procedure |
-| Oct 1 | 1 | [11 Phenotype prediction](track1_self_prediction/11_2026-10-01_phenotype_prediction/) | Same forecast for every target |
-| Oct 7 | 1 | [12 Phase 2 (Qwen)](track1_self_prediction/12_2026-10-07_phase2_qwen/) | Judges default to 0.5 |
-| Oct 8 | 1 | [13 Phase 2 (MiMo)](track1_self_prediction/13_2026-10-08_phase2_mimo/) | Same floor; coin-flip line parked |
-| Oct 9 | 2 | [01 Blind Twin v1 (MP)](track2_game_theory/01_2026-10-09_blind_twin_v1_mp/) | Parser failure |
-| Oct 9 | 2 | [02 Blind Twin v2 (MP)](track2_game_theory/02_2026-10-09_blind_twin_v2_mp/) | Small self-label effect |
-| Oct 9 | 2 | [03 Blind Twin RPS](track2_game_theory/03_2026-10-09_blind_twin_rps/) | True label beats false in every run; Fable-driven |
-| Oct 9 | 2 | [04 Opponent disclosure pilot](track2_game_theory/04_2026-10-09_opponent_disclosure_pilot/) | Told Matcher +5 pp |
-| Oct 10 | 2 | [05 Study 1 Exp. 1: disclosure, 3 models](track2_game_theory/05_2026-10-10_study1_exp1_disclosure/) | No overall self-specific effect |
-| Oct 10 | 2 | [06 Exp. 2: Blind Twin judges](track2_game_theory/06_2026-10-10_exp2_blind_twin_judges/) | Small, Fable-driven label effects |
-| Oct 11 | 2 | [07 Self-self judges + retest](track2_game_theory/07_2026-10-11_selfself_judges_and_retest/) | No twin advantage; 80% judge reproducibility |
-| Oct 11 | 2 | [08 Post-hoc analyses](track2_game_theory/08_2026-10-11_post_hoc_analyses/) | Fable's label effect ≈ 24–32 games of observation |
-| Oct 11 | 2 | [09 PACA believed-self](track2_game_theory/09_2026-10-11_paca_believed_self/) | No consistent framing effect |
-| Oct 15 | 1 | [14 Dice v3.1](track1_self_prediction/14_2026-10-15_dice_v31/) | Predictions collapse to a default |
-| Oct 15 | 1 | [15 Dice: more models](track1_self_prediction/15_2026-10-15_dice_model_extension/) | No model passes |
-| Oct 16 | 1 | [16 Dice v4.1](track1_self_prediction/16_2026-10-16_dice_v41/) | Can replay sequences, cannot predict positions |
-| Oct 16 | 1 | [17 Favourite integer](track1_self_prediction/17_2026-10-16_favorite_integer/) | Famous strings (π) |
-| Oct 16 | 1 | [18 Favourite animal](track1_self_prediction/18_2026-10-16_favorite_animal/) | Fable 20/20 letters, Astra 0/20 |
-| Oct 16 | 1 | [19 Favourite animal, crossed](track1_self_prediction/19_2026-10-16_favorite_animal_crossed/) | Astra predicts Fable's letters, not its own |
-| Oct 20–21 | 1 | [20 Static self-prediction replication](track1_self_prediction/20_2026-10-20_static_selfpred_replication/) | No self-over-generic advantage (9,920 calls) |
-| Oct 20–21 | 2 | [10 Paint-and-circle self-play](track2_game_theory/10_2026-10-20_paint_circle_selfplay/) | Told "self", Fable became unpredictable |
-| Oct 21 | 2 | [11 Fable specificity](track2_game_theory/11_2026-10-21_paint_circle_fable_specificity/) | Not specific to "self" |
-| Oct 21 | 2 | [12 Fable perspective-taking](track2_game_theory/12_2026-10-21_paint_circle_fable_perspective/) | Guidance works under both labels |
-| Oct 21 | 2 | [13 Scripted-opponent pilot](track2_game_theory/13_2026-10-21_paint_circle_scripted_opponent_pilot/) | Fable exploits simple scripted patterns almost immediately; the measures behave as intended |
-| Oct 21 | 2 | [14 Identity framing vs scripted opponent](track2_game_theory/14_2026-10-21_paint_circle_scripted_identity_framing/) | The pattern beats the framing: no label stops exploitation; residual effects are not self-specific |
-| Oct 21 | 2 | [15 Identity framing vs random opponent](track2_game_theory/15_2026-10-21_paint_circle_iid_identity_framing/) | With nothing to exploit, agent labels make Fable less predictable and mindless labels make it streakier; not self-specific |
-| Oct 22 | 2 | [16 Deterministic vs random program](track2_game_theory/16_2026-10-22_paint_circle_iid_deterministic_program/) | "Deterministic program" acts like the agent labels: what matters is expected structure, not agency |
-| Oct 22 | 2 | [17 Entropy-gradient pilot](track2_game_theory/17_2026-10-22_paint_circle_entropy_gradient/) | Fable exploits a pattern with 10% noise only partly and abandons it at 20%, although 76% wins remained available |
-| Oct 22 | 2 | [18 Entropy-gradient replication](track2_game_theory/18_2026-10-22_paint_circle_entropy_gradient_replication/) | The break between 10% and 20% noise replicates: mostly exploited at 10%, abandoned at 20% in 3 of 3 sessions |
-| Oct 27 | 2 | [19 Source labels × noise](track2_game_theory/19_2026-10-27_paint_circle_noise_label_predictability/) | At 10% noise, LLM labels reduce exploitation and Fable's own predictability (self most); self vs other not distinguishable yet |
-| Oct 27 | 2 | [20 Replication: 5 scripts × 5 labels](track2_game_theory/20_2026-10-27_paint_circle_noise_label_replication/) | Self vs other does not replicate (median gap 0); any label (incl. human, dead salmon) lowers Fable's predictability to Proteus |
-| Oct 29 | 1 | [21 Dice self-prediction on log-probabilities](track1_self_prediction/21_2026-10-29_dice_logprob/) | Qwen3-32B open weights: self-prediction changes the first roll's distribution (JS 0.52 bits), then continues exactly as direct generation given the same prefix. A generic-model control ("another language model") shifts roll 1 just as much: the shift is the prediction wrapper, not *self* |
-| Oct 29 | 1 | [22 Loula-style dice self-recognition pilot](track1_self_prediction/22_2026-10-29_loula_dice_recognition_pilot/) | Qwen3-32B and Mistral Small 3.2 sequences are distinguishable (classifier AUC 0.76), but both judges answer A/B by position or name order, not content: 0.50 everywhere, no own-model advantage |
-| Oct 29 | 1 | [23 Recognition redesign: calibration gate](track1_self_prediction/23_2026-10-29_loula_recognition_redesign/) | Before retesting self-recognition, checked whether the judges read the sequences: neither Qwen3-32B nor Mistral passes the reading/rule calibration in either answer format (bare answers default to "A"), so the study stopped as prespecified |
-| Oct 30 | 1 | [24 Open-weight A/B probability scoring](track1_self_prediction/24_2026-10-29_loula_ab_logprob_pilot/) | **Incomplete, failed.** Read P(A) vs P(B) from Qwen3-32B open weights in both orders: the bias-corrected score picks the correct sample on all 36 reading checks, but the "A" bias still wins in one order on 16 of them, so the order-robustness gate fails and recognition was not tested |
-| Oct 30 | 1 | [25 Single-sample Yes/No scoring](track1_self_prediction/25_2026-10-30_loula_yesno_logprob_pilot/) | **Incomplete, failed.** Show one dice sequence per prompt and ask Yes/No both ways, so there is no A/B label to prefer: the label bias disappears (6s correct both ways on 12/12), but the reversed questions about repeats and generators barely respond to content, so the gate fails again at 20/36 and recognition was not tested |
-| Oct 30 | 1 | [26 Partial history and declarative descriptions](track1_self_prediction/26_2026-10-30_dice_prefix_declarative/) | Follow-up to 21 on Qwen3-32B open weights: revealing "5 2 6" makes every prediction arm reproduce G's next three rolls; a true sentence about G's pattern raises P(true roll) but also shifts an uninformative control, and attributing it to "your own model" does no better than "an unspecified model" |
-| Oct 31 | 1 | [27 Crossed Qwen × Mistral guided self-prediction](track1_self_prediction/27_2026-10-30_crossed_guided_self_prediction/) | Each of Qwen3-32B and Mistral Small 3.2 predicts both models' sampled dice sequences, scored against the target's exact distribution: no self-advantage (interaction −0.006 bits JS [−0.026, 0.011]); plain generation has one, prediction prompts lose it; Mistral also produces 26's `3 1 4`; identity framing helps both predictors alike |
+| 1. Direct generation vs self-prediction | Do "generate" and "predict another instance" give the same rolls? | [21](track1_self_prediction/21_2026-10-29_dice_logprob/), [28](track1_self_prediction/28_2026-10-31_dice_logprob_crossmodel/) | Different sequences. Given the same prior rolls, usually the same next face. The opening shift is not specific to *self*. |
+| 2. Cross-model teacher forcing | Can the other model continue the same history equally well? | [31](track1_self_prediction/31_2026-11-15_cross_model_teacher_forcing/) | Each model favours its own recorded sequence. Replay and ordinary continuation rules explain it. |
+| 3A. Predicting each slot | One position, no earlier rolls | [28](track1_self_prediction/28_2026-10-31_dice_logprob_crossmodel/) | Default faces: Qwen 4 or 5 everywhere, Mistral 3 at 9 of 10 slots |
+| 3B. The seventh roll | Shown rolls 1–5, give roll 7 | [32](track1_self_prediction/32_2026-11-15_roll7_intermediate_context/) | Both models give roll 6. Qwen is right on its own roll 7 only when roll 6 is supplied. |
+| 3C. Seventh roll with scaffolding | Can wording help skip the hidden roll? | [35](track1_self_prediction/35_2026-11-25_roll7_prompt_scaffolding/) | A `[blank]` marker gave the only correct answer in 24 tests. Thinking mode gave none. |
+| 3D. Multiple rolls with scaffolding | Does the blank help across positions? | [38](track1_self_prediction/38_2026-11-27_slot_skip_ahead/) | No: Qwen 4 → 3 of 16, Mistral 2 of 16 |
+| 4. Gap crossing | Native continuation vs forecast; true vs false "same checkpoint" cue; wording vs placement | [44](track1_self_prediction/44_2026-11-29_revised_roll_sequence_completion/), [45](track1_self_prediction/45_2026-11-29_cue_congruence_and_placement/) | Continuation 30/32 intact but 4/32 across a gap. Forecasts near chance. The cue is not self-specific. Placement helps only intact histories. |
+| 5. Frontier Roll Gap Test | Does produce-vs-report transfer to frontier models? | [47](track1_self_prediction/47_2026-12-06_dice_gap_probe/) (pilot), [48](track1_self_prediction/48_2026-12-06_dice_gap_probe_frontier/); follow-ups [49](track1_self_prediction/49_2026-12-06_dice_gap_probe_prefix_qualified/)–[51](track1_self_prediction/51_2026-12-06_dice_gap_probe_effort_8192/) | 7 of 8 models never regenerate a stable sequence. Item-level qualification (49): production 12/12 and lookup 12/12 vs forecasts 3/12 and 4/12 across a gap (10/12 with the roll shown). Max reasoning changes production too (50, 51). |
+| 6A. Next-roll baseline | Shown its own prefix, does the model write the same next roll? | [52](track1_self_prediction/52_2026-12-06_next_roll_completion_baseline/) | 29/72. All match roll 6, and none ever answers 1 or 6. |
+| 6B. Skip ahead | Same prefixes, the roll after next | [53](track1_self_prediction/53_2026-12-06_skip_ahead_roll_6b/) | 12/64 vs 24/64 for the next roll. Many answers equal the unshown roll. |
 
-The two tracks also connect directly:
-- **Oct 8–9:** track 1's forecasting floor (13) motivated the move to games (track 2).
-- **Oct 15:** the Oct 9–11 games led back to simpler self-prediction tests (track 1, 14).
-- **Oct 20–21:** the paint-and-circle self-play (track 2, 10) ran alongside the static replication (track 1, 20).
-- **Oct 21–27:** track 2 replaced the second player with a script (13–20). That holds the opponent's behaviour fixed and known, so Fable's exploitation, its own predictability, and the effect of what it is told can be measured against a known opportunity.
+**Where it stands:**
+- **Generation and continuation:** models generate stably and continue an intact history well.
+- **Forecasting:** forecasting a roll they did not just write, especially across a one-roll gap, is weak. The typical error is answering the hidden intervening roll.
+- **No self-advantage:** no result shows a model predicting its own rolls better than another model would beyond what replay and simple sequence rules explain, and "same model" cues act the same whether true or false.
+- **Frontier models:** the output-only test needs item-level qualification, because most frontier models do not regenerate a whole sequence.
 
-## Open questions and next steps
+## Where results live
 
-The current candidate follow-ups for each track are listed at the end of [`track1_self_prediction/README.md`](track1_self_prediction/README.md) and [`track2_game_theory/README.md`](track2_game_theory/README.md). The most direct ones:
-- **Track 1:** a Binder-style finetuning comparison of self vs cross prediction.
-- **Track 2:**
-  - a replication of the 10%-noise label effect;
-  - a test of whether a "deterministic program" label keeps Fable on a 20%-noisy rule;
-  - an offline check of the predictability results with a stronger, model-agnostic predictor.
+Each experiment has its own folder under [`track1_self_prediction/`](track1_self_prediction/) (or [`track2_game_theory/`](track2_game_theory/)), with `README.md`, `PROTOCOL.md`, frozen inputs, `raw/`, `results/` and `REPORT.md`. The track READMEs list every experiment in order.
+
+Batches of results are also indexed in dated folders:
+
+| Folder | Contents |
+|---|---|
+| [`RESULTS_2026-12-06/`](RESULTS_2026-12-06/) | Frontier Roll Gap Test and baselines: 47–53 |
+| [`RESULTS_2026-11-29/`](RESULTS_2026-11-29/) | Gap crossing (44, 45) and the dice–coin matching side line (41–43, 46) |
+| [`RESULTS_2026-11-28/`](RESULTS_2026-11-28/) | Three-model dice corpus pilot (40) |
+| [`RESULTS_2026-11-27/`](RESULTS_2026-11-27/) | Blank across positions (38) |
+| [`RESULTS_2026-11-25/`](RESULTS_2026-11-25/) | Scaffolding, unused faces, roll-7 prompts, activation probes (33–37) |
+| [`RESULTS_2026-11-04/`](RESULTS_2026-11-04/) | Track 2 forecast-prediction programs (21–22) |
+| [`RESULTS_2026-11-01/`](RESULTS_2026-11-01/) | Six-roll recognition (30) |
+| [`RESULTS_2026-10-31/`](RESULTS_2026-10-31/) | Cross-model dice log-probabilities and completion (28, 29) |
+
+## How the project got here
+
+- **Sep 21–Oct 21 (track 1, 01–20):** coin-flip signatures, own-output attribution and hypothetical self-prediction.
+  - Models have behavioural signatures, but none reliably does better about itself than about "a language model".
+  - Apparent self-knowledge was knowledge of procedures or shared defaults.
+  - Models replay their outputs but cannot predict single positions.
+- **Oct 9–Nov 4 (track 2, 01–22):** game theory. Being told an opponent is "itself" mattered only as a belief about structure, never self-specifically.
+- **Oct 29 onward (track 1, 21–53):** open-weight dice with exact probabilities, which became the Roll Gap Test.
+  - Recognition-instrument side lines (22–25, 30, 40–43, 46) did not pass their gates.
+  - Guidance and representation probes (26–27, 29, 33–37, 39) found no self-specific signal.
+
+The full history is in [`track1_self_prediction/README.md`](track1_self_prediction/README.md) and [`track2_game_theory/README.md`](track2_game_theory/README.md). [`docs/reports/`](docs/reports/) holds the October mid-term write-up.
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
-| `track1_self_prediction/` | 27 dated experiment folders: data, results, reports, README each |
-| `track2_game_theory/` | 20 dated experiment folders |
-| `src/` | All Python code (packages keep their original names); `src/repo_paths.py` maps old paths to new ones |
+| `track1_self_prediction/` | 53 dated experiment folders (the Roll Gap Test is 21, 28, 31, 32, 35, 38 and 44–53) |
+| `track2_game_theory/` | 22 dated experiment folders |
+| `RESULTS_<date>/` | Per-batch indexes of reports, tables and figures (raw data stay in the experiment folders) |
+| `src/spar_dynamic/` | All experiment code, one package per experiment; `src/repo_paths.py` maps old paths to new ones |
 | `tests/` | Test suite (`python -m pytest`) |
-| `docs/` | Cross-cutting documents. `reports/` holds combined write-ups. Also preregistration, weekly handoffs, references, the research synthesis, `REORGANISATION_2026-10-21.md`, `PATH_MAP.md`, and `archive/` (earlier README, review guide, llms.txt) |
+| `docs/` | [`ROLL_GAP_TEST.md`](docs/ROLL_GAP_TEST.md) (project narrative); `handoffs/` (the design brief for each experiment); `reports/`; `future_directions_2026-11-24/`; preregistration, references, research synthesis, `PATH_MAP.md`, `archive/` |
 | `exports/` | Flat CSV upload packs for analysis elsewhere |
 
-The repository was reorganised into this layout on 2026-10-21, and no data changed. Older reports refer to the previous paths; see [`docs/PATH_MAP.md`](docs/PATH_MAP.md) and [`docs/REORGANISATION_2026-10-21.md`](docs/REORGANISATION_2026-10-21.md). The pre-reorganisation state is git tag `pre-reorg-2026-10-21`.
+Earlier experiments are frozen: their folders are never edited, and new work goes in a new numbered folder. The repository was reorganised on 2026-10-21 (no data changed); see [`docs/PATH_MAP.md`](docs/PATH_MAP.md) and git tag `pre-reorg-2026-10-21`.
 
 ## Running the code
 
@@ -129,10 +108,10 @@ To continue on a new machine, clone the repo, recreate `.venv`, copy `.env` and 
 
 | Name used here | Model |
 |---|---|
-| Astra | `openai/gpt-6-astra` |
-| Fable | `anthropic/claude-fable-5.1` |
-| Qwen | `qwen/qwen3.8-27b` in the Sep 29 pilots and the Oct 9–11 games; `qwen/qwen3-8b` in Phase 2 (Oct 7); `qwen/qwen3-32b` from Oct 15 (SiliconFlow from Oct 20) |
-| MiMo | MiMo-v2.6-pro (Sep 30–Oct 8) |
-| Others | GPT-OSS-120B/20B and Sonnet 5.5 in the Oct 15–16 dice pilots |
+| Qwen | `Qwen/Qwen3-32B` @ `9216db57…` on vast.ai open weights (21 onward); `qwen/qwen3-32b` via OpenRouter (pinned endpoints). Earlier pilots used other Qwen versions (see track READMEs) |
+| Mistral | `mistralai/Mistral-Small-3.2-24B-Instruct-2506` @ `95a6d26c…` on vast.ai; `mistralai/mistral-small-3.2-24b-instruct` via OpenRouter |
+| Llama | Llama 3.1 8B Instruct (40–43, 46) |
+| Frontier panel (48–53) | Claude Fable 5.2, Opus 5.5, Sonnet 5.5; GPT-6.2 Astra and Sol; Gemini 4 Carbon; Grok 4.7; Kimi K3.1 Pro. Pinned first-party OpenRouter endpoints, settings in `track1_self_prediction/48_*/raw/routes.json` |
+| Astra, Fable, MiMo | `openai/gpt-6-astra`, `anthropic/claude-fable-5.1`, MiMo-v2.6-pro in the September–October coin-flip and game-theory work |
 
-Settings and costs are in each experiment's README.
+Settings and costs are in each experiment's README and `run_record.json`.

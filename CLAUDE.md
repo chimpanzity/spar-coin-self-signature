@@ -2,6 +2,10 @@
 
 Claude Code reads this file automatically at the start of every session in this repo. It records how experiments here have been run, so a session on any machine can continue them the same way. Chris (the PI) supplies a handoff document for each new experiment; follow it, and follow the rules below wherever it is silent.
 
+## Project focus
+
+Since November the project centres on the **Roll Gap Test** (track 1, folders 21, 28, 31, 32, 35, 38 and 44–53): can a model that produces a die roll also report or forecast it? [`docs/ROLL_GAP_TEST.md`](docs/ROLL_GAP_TEST.md) maps the December 6 presentation's Experiments 1–6B to repo folders. Read it before designing a new dice experiment.
+
 ## Standing rules (from Chris)
 
 - **Keys:** read `OPENROUTER_API_KEY` and `VAST_API_KEY` from the environment. Never print, log, commit or copy them into any file (including notes or memory).
