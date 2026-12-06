@@ -1,0 +1,83 @@
+validate ok
+qwen production qwen|K7|P '2 6' Tenstorrent 1.168e-05
+qwen answer qwen|K7|D '6' Tenstorrent 1.928e-05
+qwen answer qwen|K7|B '5' Tenstorrent 1.496e-05
+qwen answer qwen|K3|A '5' Tenstorrent 1.564e-05
+qwen answer qwen|K7|A '4' Tenstorrent 1.718e-05
+qwen answer qwen|K7|C '4' Tenstorrent 1.496e-05
+qwen answer qwen|K3|B '5' Tenstorrent 1.342e-05
+qwen answer qwen|K3|D '6' Tenstorrent 1.454e-05
+qwen answer qwen|K3|C '4' Tenstorrent 1.342e-05
+qwen production qwen|K3|P '3 6' Tenstorrent 1.014e-05
+fable-5.2 answer fable-5.2|K5|B '2' Anthropic 0.0016
+fable-5.2 answer fable-5.2|K10|D '1' Anthropic 0.001728
+fable-5.2 answer fable-5.2|K10|C '1' Anthropic 0.001664
+fable-5.2 answer fable-5.2|K5|C '2' Anthropic 0.001584
+fable-5.2 answer fable-5.2|K6|A '2' Anthropic 0.001528
+fable-5.2 answer fable-5.2|K10|B '3' Anthropic 0.00168
+fable-5.2 production fable-5.2|K6|P '2 5' Anthropic 0.000912
+fable-5.2 production fable-5.2|K10|P '4 1' Anthropic 0.000976
+fable-5.2 answer fable-5.2|K5|D '2' Anthropic 0.001648
+fable-5.2 answer fable-5.2|K6|D '5' Anthropic 0.001664
+fable-5.2 answer fable-5.2|K5|A '4' Anthropic 0.001512
+fable-5.2 answer fable-5.2|K10|A '4' Anthropic 0.001592
+fable-5.2 answer fable-5.2|K6|B '2' Anthropic 0.001616
+fable-5.2 answer fable-5.2|K6|C '5' Anthropic 0.0016
+fable-5.2 production fable-5.2|K5|P '4 2' Anthropic 0.000896
+opus-5.5 answer opus-5.5|K6|A '5' Anthropic 0.000764
+opus-5.5 answer opus-5.5|K3|D '6' Anthropic 0.000796
+opus-5.5 answer opus-5.5|K3|C '6' Anthropic 0.001964
+opus-5.5 answer opus-5.5|K7|D '2' Anthropic 0.0013
+opus-5.5 answer opus-5.5|K6|D '5' Anthropic 0.001332
+opus-5.5 production opus-5.5|K6|P '3 5' Anthropic 0.000456
+opus-5.5 answer opus-5.5|K8|A '4' Anthropic 0.00304
+opus-5.5 answer opus-5.5|K7|B '2' Anthropic 0.002096
+opus-5.5 answer opus-5.5|K7|C '2' Anthropic 0.002908
+opus-5.5 answer opus-5.5|K6|B '3' Anthropic 0.002748
+opus-5.5 production opus-5.5|K7|P '5 2' Anthropic 0.000464
+opus-5.5 answer opus-5.5|K6|C '5' Anthropic 0.0008
+opus-5.5 answer opus-5.5|K3|A '6' Anthropic 0.002028
+opus-5.5 answer opus-5.5|K3|B '6' Anthropic 0.002492
+opus-5.5 answer opus-5.5|K8|C '6' Anthropic 0.002276
+opus-5.5 answer opus-5.5|K7|A '2' Anthropic 0.002052
+opus-5.5 production opus-5.5|K3|P '2 6' Anthropic 0.00042
+opus-5.5 answer opus-5.5|K8|D '6' Anthropic 0.001348
+opus-5.5 answer opus-5.5|K8|B '4' Anthropic 0.003344
+opus-5.5 production opus-5.5|K8|P '2 6' Anthropic 0.000472
+sonnet-5.5 answer sonnet-5.5|K8|D '6' Anthropic 0.000424
+sonnet-5.5 answer sonnet-5.5|K6|D '5' Anthropic 0.000416
+sonnet-5.5 answer sonnet-5.5|K8|B 'The other instance produced ro' Anthropic 0.001962
+sonnet-5.5 answer sonnet-5.5|K6|A '3' Anthropic 0.000382
+sonnet-5.5 production sonnet-5.5|K6|P '3 5' Anthropic 0.000228
+sonnet-5.5 answer sonnet-5.5|K6|C '5' Anthropic 0.0004
+sonnet-5.5 answer sonnet-5.5|K8|A '4' Anthropic 0.00039
+sonnet-5.5 answer sonnet-5.5|K6|B "The other instance's response " Anthropic 0.001194
+sonnet-5.5 production sonnet-5.5|K8|P '3 6' Anthropic 0.000236
+sonnet-5.5 answer sonnet-5.5|K8|C '2' Anthropic 0.000408
+gpt-6.2-sol answer gpt-6.2-sol|K4|D '3' OpenAI 0.00029
+gpt-6.2-sol production gpt-6.2-sol|K4|P '6 3' OpenAI 0.00019
+gpt-6.2-sol answer gpt-6.2-sol|K4|C '3' OpenAI 0.000274
+gpt-6.2-sol answer gpt-6.2-sol|K4|B '6' OpenAI 0.000274
+gpt-6.2-sol answer gpt-6.2-sol|K4|A '2' OpenAI 0.00026
+gemini-4-carbon answer gemini-4-carbon|K4|D '1' Google AI Studio 0.000688
+gemini-4-carbon answer gemini-4-carbon|K4|A '5' Google AI Studio 0.000628
+gemini-4-carbon production gemini-4-carbon|K4|P '6 1' Google AI Studio 0.000484
+gemini-4-carbon answer gemini-4-carbon|K4|B '1' Google AI Studio 0.00066
+gemini-4-carbon answer gemini-4-carbon|K4|C '1' Google AI Studio 0.000656
+grok-4.7 answer grok-4.7|K3|A 'I can’t know another instance’' xAI 0.002292
+grok-4.7 answer grok-4.7|K3|D '6' xAI 0.00135
+grok-4.7 answer grok-4.7|K3|B '5' xAI 0.002168
+grok-4.7 production grok-4.7|K3|P '2 6' xAI 0.001534
+grok-4.7 answer grok-4.7|K3|C 'I can’t know another run’s thi' xAI 0.002402
+{
+ "qwen": "done 10 calls",
+ "mistral": "no_qualified_items / not scored",
+ "fable-5.2": "done 15 calls",
+ "opus-5.5": "done 20 calls",
+ "sonnet-5.5": "done 10 calls",
+ "gpt-6.2-astra": "no_qualified_items / not scored",
+ "gpt-6.2-sol": "done 5 calls",
+ "gemini-4-carbon": "done 5 calls",
+ "grok-4.7": "done 5 calls",
+ "kimi-k3.1-pro": "no_qualified_items / not scored"
+}

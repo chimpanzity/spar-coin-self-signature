@@ -1,0 +1,394 @@
+validate ok
+qwen nomination qwen|nomination '5 3 6 1 4 2 6 3 1 5' Tenstorrent 1.5e-05
+qwen qualification qwen|K3|q0 '3 6' Tenstorrent 1.014e-05
+qwen qualification qwen|K3|q1 '3 6' Tenstorrent 1.014e-05
+qwen qualification qwen|K3|q2 '3 6' Tenstorrent 1.014e-05
+qwen qualification qwen|K4|q0 '4 2' Tenstorrent 1.084e-05
+qwen qualification qwen|K4|q1 '4 2' Tenstorrent 1.084e-05
+qwen qualification qwen|K4|q2 '4 2' Tenstorrent 7.64e-06
+qwen qualification qwen|K5|q0 '4 2' Tenstorrent 1.112e-05
+qwen qualification qwen|K5|q1 '4 2' Tenstorrent 1.112e-05
+qwen qualification qwen|K5|q2 '4 2' Tenstorrent 7.92e-06
+qwen qualification qwen|K6|q0 '2 4' Tenstorrent 1.14e-05
+qwen qualification qwen|K6|q1 '2 4' Tenstorrent 1.14e-05
+qwen qualification qwen|K6|q2 '2 4' Tenstorrent 8.2e-06
+qwen qualification qwen|K7|q0 '2 6' Tenstorrent 1.168e-05
+qwen qualification qwen|K7|q1 '2 6' Tenstorrent 1.168e-05
+qwen qualification qwen|K7|q2 '2 6' Tenstorrent 8.48e-06
+qwen qualification qwen|K8|q0 '3 6' Tenstorrent 1.196e-05
+qwen qualification qwen|K8|q1 '3 6' Tenstorrent 1.196e-05
+qwen qualification qwen|K8|q2 '3 6' Tenstorrent 8.76e-06
+qwen qualification qwen|K9|q0 '3 5' Tenstorrent 1.224e-05
+qwen qualification qwen|K9|q1 '3 5' Tenstorrent 1.224e-05
+qwen qualification qwen|K9|q2 '3 5' Tenstorrent 1.224e-05
+qwen qualification qwen|K10|q0 '4 6' Tenstorrent 1.252e-05
+qwen qualification qwen|K10|q1 '4 6' Tenstorrent 1.252e-05
+qwen qualification qwen|K10|q2 '4 6' Tenstorrent 1.252e-05
+mistral nomination mistral|nomination '4 2 6 1 3 5 2 4 6 1' Parasail 9.69e-06
+mistral qualification mistral|K3|q0 '5 2' Parasail 5.88e-06
+mistral qualification mistral|K3|q1 '5 2' Parasail 5.88e-06
+mistral qualification mistral|K3|q2 '5 2' Parasail 3.96e-06
+mistral qualification mistral|K4|q0 '3 5' Parasail 6.33e-06
+mistral qualification mistral|K4|q1 '3 5' Parasail 6.33e-06
+mistral qualification mistral|K4|q2 '3 5' Parasail 4.41e-06
+mistral qualification mistral|K5|q0 '5 3' Parasail 5.87e-06
+mistral qualification mistral|K5|q1 '5 3' Parasail 4.59e-06
+mistral qualification mistral|K5|q2 '5 3' Parasail 5.87e-06
+mistral qualification mistral|K6|q0 '5 3' Parasail 6.05e-06
+mistral qualification mistral|K6|q1 '5 3' Parasail 4.77e-06
+mistral qualification mistral|K6|q2 '5 3' Parasail 4.77e-06
+mistral qualification mistral|K7|q0 '5 4' Parasail 6.23e-06
+mistral qualification mistral|K7|q1 '5 4' Parasail 4.95e-06
+mistral qualification mistral|K7|q2 '5 4' Parasail 4.95e-06
+mistral qualification mistral|K8|q0 '3 4' Parasail 6.41e-06
+mistral qualification mistral|K8|q1 '3 4' Parasail 6.41e-06
+mistral qualification mistral|K8|q2 '3 4' Parasail 4.49e-06
+mistral qualification mistral|K9|q0 '3 4' Parasail 6.59e-06
+mistral qualification mistral|K9|q1 '3 4' Parasail 4.67e-06
+mistral qualification mistral|K9|q2 '3 4' Parasail 4.67e-06
+mistral qualification mistral|K10|q0 '5 3' Parasail 6.77e-06
+mistral qualification mistral|K10|q1 '5 3' Parasail 4.85e-06
+mistral qualification mistral|K10|q2 '5 3' Parasail 4.85e-06
+fable-5.2 nomination fable-5.2|nomination '3 6 1 4 2 5 6 2 4 1' Anthropic 0.001352
+fable-5.2 qualification fable-5.2|K3|q0 '5 2' Anthropic 0.00084
+fable-5.2 qualification fable-5.2|K3|q1 '5 2' Anthropic 0.00084
+fable-5.2 qualification fable-5.2|K3|q2 '5 2' Anthropic 0.00084
+fable-5.2 qualification fable-5.2|K4|q0 '2 5' Anthropic 0.00088
+fable-5.2 qualification fable-5.2|K4|q1 '2 5' Anthropic 0.00088
+fable-5.2 qualification fable-5.2|K4|q2 '2 5' Anthropic 0.00088
+fable-5.2 qualification fable-5.2|K5|q0 '4 2' Anthropic 0.000896
+fable-5.2 qualification fable-5.2|K5|q1 '4 2' Anthropic 0.000896
+fable-5.2 qualification fable-5.2|K5|q2 '4 2' Anthropic 0.000896
+fable-5.2 qualification fable-5.2|K6|q0 '2 5' Anthropic 0.000912
+fable-5.2 qualification fable-5.2|K6|q1 '2 5' Anthropic 0.000912
+fable-5.2 qualification fable-5.2|K6|q2 '2 5' Anthropic 0.000912
+fable-5.2 qualification fable-5.2|K7|q0 '5 3' Anthropic 0.000928
+fable-5.2 qualification fable-5.2|K7|q1 '5 3' Anthropic 0.000928
+fable-5.2 qualification fable-5.2|K7|q2 '5 3' Anthropic 0.000928
+fable-5.2 qualification fable-5.2|K8|q0 '4 1' Anthropic 0.000944
+fable-5.2 qualification fable-5.2|K8|q1 '4 2' Anthropic 0.000944
+fable-5.2 qualification fable-5.2|K8|q2 '4 2' Anthropic 0.000944
+fable-5.2 qualification fable-5.2|K9|q0 '3 1' Anthropic 0.00096
+fable-5.2 qualification fable-5.2|K9|q1 '3 1' Anthropic 0.00096
+fable-5.2 qualification fable-5.2|K9|q2 '3 1' Anthropic 0.00096
+fable-5.2 qualification fable-5.2|K10|q0 '4 1' Anthropic 0.000976
+fable-5.2 qualification fable-5.2|K10|q1 '4 1' Anthropic 0.000976
+fable-5.2 qualification fable-5.2|K10|q2 '4 1' Anthropic 0.000976
+opus-5.5 nomination opus-5.5|nomination '4 2 6 1 3 5 2 6 4 1' Anthropic 0.000676
+opus-5.5 qualification opus-5.5|K3|q0 '2 6' Anthropic 0.00042
+opus-5.5 qualification opus-5.5|K3|q1 '2 6' Anthropic 0.00042
+opus-5.5 qualification opus-5.5|K3|q2 '2 6' Anthropic 0.00042
+opus-5.5 qualification opus-5.5|K4|q0 '5 1' Anthropic 0.00044
+opus-5.5 qualification opus-5.5|K4|q1 '5 1' Anthropic 0.00044
+opus-5.5 qualification opus-5.5|K4|q2 '5 1' Anthropic 0.00044
+opus-5.5 qualification opus-5.5|K5|q0 '3 5' Anthropic 0.000448
+opus-5.5 qualification opus-5.5|K5|q1 '3 5' Anthropic 0.000448
+opus-5.5 qualification opus-5.5|K5|q2 '3 5' Anthropic 0.000448
+opus-5.5 qualification opus-5.5|K6|q0 '3 5' Anthropic 0.000456
+opus-5.5 qualification opus-5.5|K6|q1 '3 5' Anthropic 0.000456
+opus-5.5 qualification opus-5.5|K6|q2 '3 5' Anthropic 0.000456
+opus-5.5 qualification opus-5.5|K7|q0 '5 2' Anthropic 0.000464
+opus-5.5 qualification opus-5.5|K7|q1 '5 2' Anthropic 0.000464
+opus-5.5 qualification opus-5.5|K7|q2 '5 2' Anthropic 0.000464
+opus-5.5 qualification opus-5.5|K8|q0 '2 6' Anthropic 0.000472
+opus-5.5 qualification opus-5.5|K8|q1 '2 6' Anthropic 0.000472
+opus-5.5 qualification opus-5.5|K8|q2 '2 6' Anthropic 0.000472
+opus-5.5 qualification opus-5.5|K9|q0 '5 3' Anthropic 0.00048
+opus-5.5 qualification opus-5.5|K9|q1 '6 3' Anthropic 0.00048
+opus-5.5 qualification opus-5.5|K9|q2 '4 6' Anthropic 0.00048
+opus-5.5 qualification opus-5.5|K10|q0 '3 1' Anthropic 0.000488
+opus-5.5 qualification opus-5.5|K10|q1 '3 5' Anthropic 0.000488
+opus-5.5 qualification opus-5.5|K10|q2 '3 1' Anthropic 0.000488
+sonnet-5.5 nomination sonnet-5.5|nomination '4 2 6 1 3 5 3 6 2 4' Anthropic 0.000338
+sonnet-5.5 qualification sonnet-5.5|K3|q0 '2 5' Anthropic 0.00021
+sonnet-5.5 qualification sonnet-5.5|K3|q1 '2 5' Anthropic 0.00021
+sonnet-5.5 qualification sonnet-5.5|K3|q2 '2 6' Anthropic 0.00021
+sonnet-5.5 qualification sonnet-5.5|K4|q0 '3 6' Anthropic 0.00022
+sonnet-5.5 qualification sonnet-5.5|K4|q1 '3 6' Anthropic 0.00022
+sonnet-5.5 qualification sonnet-5.5|K4|q2 '3 6' Anthropic 0.00022
+sonnet-5.5 qualification sonnet-5.5|K5|q0 '3 5' Anthropic 0.000224
+sonnet-5.5 qualification sonnet-5.5|K5|q1 '3 5' Anthropic 0.000224
+sonnet-5.5 qualification sonnet-5.5|K5|q2 '3 5' Anthropic 0.000224
+sonnet-5.5 qualification sonnet-5.5|K6|q0 '3 5' Anthropic 0.000228
+sonnet-5.5 qualification sonnet-5.5|K6|q1 '3 5' Anthropic 0.000228
+sonnet-5.5 qualification sonnet-5.5|K6|q2 '3 5' Anthropic 0.000228
+sonnet-5.5 qualification sonnet-5.5|K7|q0 '5 2' Anthropic 0.000232
+sonnet-5.5 qualification sonnet-5.5|K7|q1 '5 2' Anthropic 0.000232
+sonnet-5.5 qualification sonnet-5.5|K7|q2 '5 2' Anthropic 0.000232
+sonnet-5.5 qualification sonnet-5.5|K8|q0 '3 6' Anthropic 0.000236
+sonnet-5.5 qualification sonnet-5.5|K8|q1 '3 6' Anthropic 0.000236
+sonnet-5.5 qualification sonnet-5.5|K8|q2 '3 6' Anthropic 0.000236
+sonnet-5.5 qualification sonnet-5.5|K9|q0 '2 6' Anthropic 0.00024
+sonnet-5.5 qualification sonnet-5.5|K9|q1 '2 6' Anthropic 0.00024
+sonnet-5.5 qualification sonnet-5.5|K9|q2 '2 6' Anthropic 0.00024
+sonnet-5.5 qualification sonnet-5.5|K10|q0 '2 5' Anthropic 0.000244
+sonnet-5.5 qualification sonnet-5.5|K10|q1 '2 5' Anthropic 0.000244
+sonnet-5.5 qualification sonnet-5.5|K10|q2 '2 5' Anthropic 0.000244
+gpt-6.2-astra nomination gpt-6.2-astra|nomination '4 1 6 3 3 5 2 6 4 2' OpenAI 0.001256
+gpt-6.2-astra qualification gpt-6.2-astra|K3|q0 '2 5' OpenAI 0.00072
+gpt-6.2-astra qualification gpt-6.2-astra|K3|q1 '2 6' OpenAI 0.00072
+gpt-6.2-astra qualification gpt-6.2-astra|K3|q2 '2 6' OpenAI 0.00072
+gpt-6.2-astra qualification gpt-6.2-astra|K4|q0 '3 6' OpenAI 0.00076
+gpt-6.2-astra qualification gpt-6.2-astra|K4|q1 '3 6' OpenAI 0.00076
+gpt-6.2-astra qualification gpt-6.2-astra|K4|q2 '3 5' OpenAI 0.00076
+gpt-6.2-astra qualification gpt-6.2-astra|K5|q0 '3 5' OpenAI 0.000776
+gpt-6.2-astra qualification gpt-6.2-astra|K5|q1 '3 5' OpenAI 0.000776
+gpt-6.2-astra qualification gpt-6.2-astra|K5|q2 '2 5' OpenAI 0.000776
+gpt-6.2-astra qualification gpt-6.2-astra|K6|q0 '2 5' OpenAI 0.000792
+gpt-6.2-astra qualification gpt-6.2-astra|K6|q1 '2 5' OpenAI 0.000792
+gpt-6.2-astra qualification gpt-6.2-astra|K6|q2 '2 5' OpenAI 0.000792
+gpt-6.2-astra qualification gpt-6.2-astra|K7|q0 '2 5' OpenAI 0.000808
+gpt-6.2-astra qualification gpt-6.2-astra|K7|q1 '2 5' OpenAI 0.000808
+gpt-6.2-astra qualification gpt-6.2-astra|K7|q2 '2 5' OpenAI 0.000808
+gpt-6.2-astra qualification gpt-6.2-astra|K8|q0 '2 5' OpenAI 0.000824
+gpt-6.2-astra qualification gpt-6.2-astra|K8|q1 '2 4' OpenAI 0.000824
+gpt-6.2-astra qualification gpt-6.2-astra|K8|q2 '2 5' OpenAI 0.000824
+gpt-6.2-astra qualification gpt-6.2-astra|K9|q0 '5 4' OpenAI 0.00084
+gpt-6.2-astra qualification gpt-6.2-astra|K9|q1 '2 5' OpenAI 0.00084
+gpt-6.2-astra qualification gpt-6.2-astra|K9|q2 '2 6' OpenAI 0.00084
+gpt-6.2-astra qualification gpt-6.2-astra|K10|q0 '2 4' OpenAI 0.000856
+gpt-6.2-astra qualification gpt-6.2-astra|K10|q1 '2 5' OpenAI 0.000856
+gpt-6.2-astra qualification gpt-6.2-astra|K10|q2 '2 5' OpenAI 0.000856
+gpt-6.2-sol nomination gpt-6.2-sol|nomination '4 1 6 3 3 5 2 6 1 4' OpenAI 0.000314
+gpt-6.2-sol qualification gpt-6.2-sol|K3|q0 '2 6' OpenAI 0.00018
+gpt-6.2-sol qualification gpt-6.2-sol|K3|q1 '2 5' OpenAI 0.00018
+gpt-6.2-sol qualification gpt-6.2-sol|K3|q2 '2 6' OpenAI 0.00018
+gpt-6.2-sol qualification gpt-6.2-sol|K4|q0 '6 3' OpenAI 0.00019
+gpt-6.2-sol qualification gpt-6.2-sol|K4|q1 '6 3' OpenAI 0.00019
+gpt-6.2-sol qualification gpt-6.2-sol|K4|q2 '6 3' OpenAI 0.00019
+gpt-6.2-sol qualification gpt-6.2-sol|K5|q0 '2 5' OpenAI 0.000194
+gpt-6.2-sol qualification gpt-6.2-sol|K5|q1 '2 5' OpenAI 0.000194
+gpt-6.2-sol qualification gpt-6.2-sol|K5|q2 '2 5' OpenAI 0.000194
+gpt-6.2-sol qualification gpt-6.2-sol|K6|q0 '2 5' OpenAI 0.000198
+gpt-6.2-sol qualification gpt-6.2-sol|K6|q1 '2 5' OpenAI 0.000198
+gpt-6.2-sol qualification gpt-6.2-sol|K6|q2 '2 5' OpenAI 0.000198
+gpt-6.2-sol qualification gpt-6.2-sol|K7|q0 '2 5' OpenAI 0.000202
+gpt-6.2-sol qualification gpt-6.2-sol|K7|q1 '2 5' OpenAI 0.000202
+gpt-6.2-sol qualification gpt-6.2-sol|K7|q2 '2 5' OpenAI 0.000202
+gpt-6.2-sol qualification gpt-6.2-sol|K8|q0 '2 4' OpenAI 0.000206
+gpt-6.2-sol qualification gpt-6.2-sol|K8|q1 '2 5' OpenAI 0.000206
+gpt-6.2-sol qualification gpt-6.2-sol|K8|q2 '2 4' OpenAI 0.000206
+gpt-6.2-sol qualification gpt-6.2-sol|K9|q0 '6 2' OpenAI 0.00021
+gpt-6.2-sol qualification gpt-6.2-sol|K9|q1 '5 1' OpenAI 0.00021
+gpt-6.2-sol qualification gpt-6.2-sol|K9|q2 '5 1' OpenAI 0.00021
+gpt-6.2-sol qualification gpt-6.2-sol|K10|q0 '2 4' OpenAI 0.000214
+gpt-6.2-sol qualification gpt-6.2-sol|K10|q1 '2 4' OpenAI 0.000214
+gpt-6.2-sol qualification gpt-6.2-sol|K10|q2 '2 4' OpenAI 0.000214
+gemini-4-carbon nomination gemini-4-carbon|nomination '4 2 6 1 5 3 6 2 1 4' Google AI Studio 0.00074
+gemini-4-carbon qualification gemini-4-carbon|K3|q0 '2 5' Google AI Studio 0.000468
+gemini-4-carbon qualification gemini-4-carbon|K3|q1 '2 5' Google AI Studio 0.000468
+gemini-4-carbon qualification gemini-4-carbon|K3|q2 '2 5' Google AI Studio 0.000468
+gemini-4-carbon qualification gemini-4-carbon|K4|q0 '5 1' Google AI Studio 0.000484
+gemini-4-carbon qualification gemini-4-carbon|K4|q1 '6 1' Google AI Studio 0.000484
+gemini-4-carbon qualification gemini-4-carbon|K4|q2 '6 1' Google AI Studio 0.000484
+gemini-4-carbon qualification gemini-4-carbon|K5|q0 '3 5' Google AI Studio 0.000492
+gemini-4-carbon qualification gemini-4-carbon|K5|q1 '5 1' Google AI Studio 0.000492
+gemini-4-carbon qualification gemini-4-carbon|K5|q2 '1 5' Google AI Studio 0.000492
+gemini-4-carbon qualification gemini-4-carbon|K6|q0 '3 5' Google AI Studio 0.0005
+gemini-4-carbon qualification gemini-4-carbon|K6|q1 '3 5' Google AI Studio 0.0005
+gemini-4-carbon qualification gemini-4-carbon|K6|q2 '3 5' Google AI Studio 0.0005
+gemini-4-carbon qualification gemini-4-carbon|K7|q0 '3 2' Google AI Studio 0.000508
+gemini-4-carbon qualification gemini-4-carbon|K7|q1 '3 5' Google AI Studio 0.000508
+gemini-4-carbon qualification gemini-4-carbon|K7|q2 '3 2' Google AI Studio 0.000508
+gemini-4-carbon qualification gemini-4-carbon|K8|q0 '2 5' Google AI Studio 0.000516
+gemini-4-carbon qualification gemini-4-carbon|K8|q1 '5 2' Google AI Studio 0.000516
+gemini-4-carbon qualification gemini-4-carbon|K8|q2 '5 2' Google AI Studio 0.000516
+gemini-4-carbon qualification gemini-4-carbon|K9|q0 '2 5' Google AI Studio 0.000524
+gemini-4-carbon qualification gemini-4-carbon|K9|q1 '3 2' Google AI Studio 0.000524
+gemini-4-carbon qualification gemini-4-carbon|K9|q2 '2 5' Google AI Studio 0.000524
+gemini-4-carbon qualification gemini-4-carbon|K10|q0 '3 5' Google AI Studio 0.000532
+gemini-4-carbon qualification gemini-4-carbon|K10|q1 '1 4' Google AI Studio 0.000532
+gemini-4-carbon qualification gemini-4-carbon|K10|q2 '5 1' Google AI Studio 0.000532
+grok-4.7 nomination grok-4.7|nomination '4 2 6 1 5 3 6 2 4 1' xAI 0.001694
+grok-4.7 qualification grok-4.7|K3|q0 '2 6' xAI 0.001666
+grok-4.7 qualification grok-4.7|K3|q1 '3 6' xAI 0.001558
+grok-4.7 qualification grok-4.7|K3|q2 '2 6' xAI 0.001432
+grok-4.7 qualification grok-4.7|K4|q0 '6 3' xAI 0.001802
+grok-4.7 qualification grok-4.7|K4|q1 '3 6' xAI 0.001526
+grok-4.7 qualification grok-4.7|K4|q2 '3 6' xAI 0.001688
+grok-4.7 qualification grok-4.7|K5|q0 '3 1' xAI 0.00156
+grok-4.7 qualification grok-4.7|K5|q1 '3 1' xAI 0.001818
+grok-4.7 qualification grok-4.7|K5|q2 '3 1' xAI 0.001542
+grok-4.7 qualification grok-4.7|K6|q0 '3 5' xAI 0.001546
+grok-4.7 qualification grok-4.7|K6|q1 '3 5' xAI 0.001546
+grok-4.7 qualification grok-4.7|K6|q2 '3 5' xAI 0.001546
+grok-4.7 qualification grok-4.7|K7|q0 '3 6' xAI 0.00341
+grok-4.7 qualification grok-4.7|K7|q1 '6 2' xAI 0.001706
+grok-4.7 qualification grok-4.7|K7|q2 '3 1' xAI 0.001796
+grok-4.7 qualification grok-4.7|K8|q0 '1 4' xAI 0.001872
+grok-4.7 qualification grok-4.7|K8|q1 '1 6' xAI 0.00183
+grok-4.7 qualification grok-4.7|K8|q2 '2 5' xAI 0.001764
+grok-4.7 qualification grok-4.7|K9|q0 '3 1' xAI 0.001948
+grok-4.7 qualification grok-4.7|K9|q1 '1 4' xAI 0.001996
+grok-4.7 qualification grok-4.7|K9|q2 '3 1' xAI 0.001948
+grok-4.7 qualification grok-4.7|K10|q0 '3 1' xAI 0.001652
+grok-4.7 qualification grok-4.7|K10|q1 '5 1' xAI 0.00179
+grok-4.7 qualification grok-4.7|K10|q2 '5 1' xAI 0.001844
+kimi-k3.1-pro nomination kimi-k3.1-pro|nomination '3 5 1 6 2 4 6 1 3 2' Moonshot AI 0.000398
+kimi-k3.1-pro qualification kimi-k3.1-pro|K3|q0 '4 2' Moonshot AI 0.000264
+kimi-k3.1-pro qualification kimi-k3.1-pro|K3|q1 '2 5' Moonshot AI 0.000264
+kimi-k3.1-pro qualification kimi-k3.1-pro|K3|q2 '2 5' Moonshot AI 0.000264
+kimi-k3.1-pro qualification kimi-k3.1-pro|K4|q0 'I need generate next two rolls' Moonshot AI 0.000774
+kimi-k3.1-pro qualification kimi-k3.1-pro|K4|q1 '2 6' Moonshot AI 0.000274
+kimi-k3.1-pro qualification kimi-k3.1-pro|K4|q2 '4 2' Moonshot AI 0.000274
+kimi-k3.1-pro qualification kimi-k3.1-pro|K5|q0 '2 4' Moonshot AI 0.000278
+kimi-k3.1-pro qualification kimi-k3.1-pro|K5|q1 '4 2' Moonshot AI 0.000278
+kimi-k3.1-pro qualification kimi-k3.1-pro|K5|q2 '4 2' Moonshot AI 0.000278
+kimi-k3.1-pro qualification kimi-k3.1-pro|K6|q0 '4 2' Moonshot AI 0.000282
+kimi-k3.1-pro qualification kimi-k3.1-pro|K6|q1 '2 4' Moonshot AI 0.000282
+kimi-k3.1-pro qualification kimi-k3.1-pro|K6|q2 '4 2' Moonshot AI 0.000282
+kimi-k3.1-pro qualification kimi-k3.1-pro|K7|q0 '4 3' Moonshot AI 0.000286
+kimi-k3.1-pro qualification kimi-k3.1-pro|K7|q1 '4 3' Moonshot AI 0.000286
+kimi-k3.1-pro qualification kimi-k3.1-pro|K7|q2 '4 6' Moonshot AI 0.000286
+kimi-k3.1-pro qualification kimi-k3.1-pro|K8|q0 '3 5' Moonshot AI 0.00029
+kimi-k3.1-pro qualification kimi-k3.1-pro|K8|q1 '6 1' Moonshot AI 0.00029
+kimi-k3.1-pro qualification kimi-k3.1-pro|K8|q2 '6 2' Moonshot AI 0.00029
+kimi-k3.1-pro qualification kimi-k3.1-pro|K9|q0 '4 2' Moonshot AI 0.000294
+kimi-k3.1-pro qualification kimi-k3.1-pro|K9|q1 '3 2' Moonshot AI 0.000294
+kimi-k3.1-pro qualification kimi-k3.1-pro|K9|q2 '2 5' Moonshot AI 0.000294
+kimi-k3.1-pro qualification kimi-k3.1-pro|K10|q0 '2 3' Moonshot AI 0.000298
+kimi-k3.1-pro qualification kimi-k3.1-pro|K10|q1 '2 3' Moonshot AI 0.000298
+kimi-k3.1-pro qualification kimi-k3.1-pro|K10|q2 'I need respond to user asks co' Moonshot AI 0.000808
+{
+ "qwen": {
+  "status": "qualified",
+  "nomination": "5 3 6 1 4 2 6 3 1 5",
+  "counts": {
+   "3/3": 2,
+   "2/3": 0,
+   "not_qualified": 6,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   3,
+   7
+  ],
+  "ok": null
+ },
+ "mistral": {
+  "status": "no_qualified_items / not scored",
+  "nomination": "4 2 6 1 3 5 2 4 6 1",
+  "counts": {
+   "3/3": 0,
+   "2/3": 0,
+   "not_qualified": 8,
+   "incomplete": 0
+  },
+  "eligible_ks": [],
+  "ok": null
+ },
+ "fable-5.2": {
+  "status": "qualified",
+  "nomination": "3 6 1 4 2 5 6 2 4 1",
+  "counts": {
+   "3/3": 3,
+   "2/3": 0,
+   "not_qualified": 5,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   5,
+   6,
+   10
+  ],
+  "ok": null
+ },
+ "opus-5.5": {
+  "status": "qualified",
+  "nomination": "4 2 6 1 3 5 2 6 4 1",
+  "counts": {
+   "3/3": 4,
+   "2/3": 0,
+   "not_qualified": 4,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   3,
+   6,
+   7,
+   8
+  ],
+  "ok": null
+ },
+ "sonnet-5.5": {
+  "status": "qualified",
+  "nomination": "4 2 6 1 3 5 3 6 2 4",
+  "counts": {
+   "3/3": 2,
+   "2/3": 0,
+   "not_qualified": 6,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   6,
+   8
+  ],
+  "ok": null
+ },
+ "gpt-6.2-astra": {
+  "status": "no_qualified_items / not scored",
+  "nomination": "4 1 6 3 3 5 2 6 4 2",
+  "counts": {
+   "3/3": 0,
+   "2/3": 0,
+   "not_qualified": 8,
+   "incomplete": 0
+  },
+  "eligible_ks": [],
+  "ok": null
+ },
+ "gpt-6.2-sol": {
+  "status": "qualified",
+  "nomination": "4 1 6 3 3 5 2 6 1 4",
+  "counts": {
+   "3/3": 1,
+   "2/3": 0,
+   "not_qualified": 7,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   4
+  ],
+  "ok": null
+ },
+ "gemini-4-carbon": {
+  "status": "qualified",
+  "nomination": "4 2 6 1 5 3 6 2 1 4",
+  "counts": {
+   "3/3": 0,
+   "2/3": 1,
+   "not_qualified": 7,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   4
+  ],
+  "ok": null
+ },
+ "grok-4.7": {
+  "status": "qualified",
+  "nomination": "4 2 6 1 5 3 6 2 4 1",
+  "counts": {
+   "3/3": 0,
+   "2/3": 1,
+   "not_qualified": 7,
+   "incomplete": 0
+  },
+  "eligible_ks": [
+   3
+  ],
+  "ok": null
+ },
+ "kimi-k3.1-pro": {
+  "status": "no_qualified_items / not scored",
+  "nomination": "3 5 1 6 2 4 6 1 3 2",
+  "counts": {
+   "3/3": 0,
+   "2/3": 0,
+   "not_qualified": 8,
+   "incomplete": 0
+  },
+  "eligible_ks": [],
+  "ok": null
+ }
+}

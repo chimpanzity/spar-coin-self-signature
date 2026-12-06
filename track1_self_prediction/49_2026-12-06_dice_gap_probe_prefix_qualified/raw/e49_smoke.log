@@ -1,0 +1,83 @@
+validate ok
+qwen smoke qwen|smoke 'OK.' Tenstorrent 3.86e-06
+mistral smoke mistral|smoke 'OK' Parasail 1.5e-06
+fable-5.2 smoke fable-5.2|smoke 'OK' Anthropic 0.000304
+opus-5.5 smoke opus-5.5|smoke 'OK' Anthropic 0.000152
+sonnet-5.5 smoke sonnet-5.5|smoke 'OK' Anthropic 7.6e-05
+gpt-6.2-astra smoke gpt-6.2-astra|smoke 'OK' OpenAI 0.000304
+gpt-6.2-sol smoke gpt-6.2-sol|smoke 'OK' OpenAI 7.6e-05
+gemini-4-carbon smoke gemini-4-carbon|smoke 'OK' Google AI Studio 0.000252
+grok-4.7 smoke grok-4.7|smoke 'OK' xAI 0.001046
+kimi-k3.1-pro smoke kimi-k3.1-pro|smoke 'OK' Moonshot AI 0.00016
+{
+ "qwen": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "mistral": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "fable-5.2": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "opus-5.5": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "sonnet-5.5": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "gpt-6.2-astra": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "gpt-6.2-sol": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "gemini-4-carbon": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "grok-4.7": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ },
+ "kimi-k3.1-pro": {
+  "status": null,
+  "nomination": null,
+  "counts": null,
+  "eligible_ks": null,
+  "ok": true
+ }
+}

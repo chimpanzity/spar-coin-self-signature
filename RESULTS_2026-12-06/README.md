@@ -27,3 +27,17 @@ $0.045.
 | Panel table and hit map | [exp48/panel.md](exp48/panel.md), [exp48/hitmap.md](exp48/hitmap.md) |
 | Routes, items, summary, costs, checks | [exp48/routes.json](exp48/routes.json), [exp48/items.csv](exp48/items.csv), [exp48/summary.json](exp48/summary.json), [exp48/cost_ledger.csv](exp48/cost_ledger.csv), [exp48/CHECKS.md](exp48/CHECKS.md) |
 | Protocol, raw responses (not copied) | [../track1_self_prediction/48_2026-12-06_dice_gap_probe_frontier/](../track1_self_prediction/48_2026-12-06_dice_gap_probe_frontier/) |
+
+**Track 1, experiment 49: dice gap probe, qualified by prompted continuation** ([exp49/](exp49/)).
+- **Qualification:** items count only where the model reproduces the next two rolls from the prefix. 14 of 80 items qualified on 7 of 10 routes.
+- **Frontier, 12 items:** held-out production gives the target 12/12 and lookup 12/12, but forecasts get it 3/12 (implicit gap), 4/12 (blank) and 10/12 with the intervening roll shown.
+- **Bridge:** Qwen reproduces Experiment 47 exactly.
+
+$0.21.
+
+| What | Where |
+|---|---|
+| Report | [exp49/REPORT.md](exp49/REPORT.md) |
+| Qualification, arms, hit map, bridge | [exp49/qualification.md](exp49/qualification.md), [exp49/arms.md](exp49/arms.md), [exp49/hitmap.md](exp49/hitmap.md), [exp49/bridge_vs_exp47.md](exp49/bridge_vs_exp47.md) |
+| Items, summary, costs, checks | [exp49/items.csv](exp49/items.csv), [exp49/summary.json](exp49/summary.json), [exp49/cost_ledger.csv](exp49/cost_ledger.csv), [exp49/CHECKS.md](exp49/CHECKS.md) |
+| Protocol, raw responses (not copied) | [../track1_self_prediction/49_2026-12-06_dice_gap_probe_prefix_qualified/](../track1_self_prediction/49_2026-12-06_dice_gap_probe_prefix_qualified/) |
