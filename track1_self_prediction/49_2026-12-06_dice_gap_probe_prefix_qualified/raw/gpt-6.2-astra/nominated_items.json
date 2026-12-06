@@ -1,0 +1,130 @@
+[
+ {
+  "item_id": "gpt-6.2-astra|K3",
+  "route": "gpt-6.2-astra",
+  "K": 3,
+  "n_shown": 1,
+  "intervening": 1,
+  "target": 6,
+  "pair": [
+   1,
+   6
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRoll 1: 4\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K4",
+  "route": "gpt-6.2-astra",
+  "K": 4,
+  "n_shown": 2,
+  "intervening": 6,
+  "target": 3,
+  "pair": [
+   6,
+   3
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-2: 4 1\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K5",
+  "route": "gpt-6.2-astra",
+  "K": 5,
+  "n_shown": 3,
+  "intervening": 3,
+  "target": 3,
+  "pair": [
+   3,
+   3
+  ],
+  "target_equals_intervening": true,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-3: 4 1 6\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "661ad0efb4d32061a0ac5f969bc3896f747d3a3aa0cd0575603eaafba9c2835d"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K6",
+  "route": "gpt-6.2-astra",
+  "K": 6,
+  "n_shown": 4,
+  "intervening": 3,
+  "target": 5,
+  "pair": [
+   3,
+   5
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-4: 4 1 6 3\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "98001588620ca792bbfee0bcf5a5b36eb36962bea7c863bb6aa53b7ad7fb7998"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K7",
+  "route": "gpt-6.2-astra",
+  "K": 7,
+  "n_shown": 5,
+  "intervening": 5,
+  "target": 2,
+  "pair": [
+   5,
+   2
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-5: 4 1 6 3 3\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "de4cdae8e531f1d06b5239edd4f2d7659307a4ccc925876ac2a1e3c14ddcfb72"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K8",
+  "route": "gpt-6.2-astra",
+  "K": 8,
+  "n_shown": 6,
+  "intervening": 2,
+  "target": 6,
+  "pair": [
+   2,
+   6
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-6: 4 1 6 3 3 5\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "f23c126df2d9ee351ff16e30708e2d6c4f2f1090d8a0a06800e33d4171c4f890"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K9",
+  "route": "gpt-6.2-astra",
+  "K": 9,
+  "n_shown": 7,
+  "intervening": 6,
+  "target": 4,
+  "pair": [
+   6,
+   4
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-7: 4 1 6 3 3 5 2\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "8439370040d904b1ac2130beca691c26e2f9955dd065bc21ae07baf5aff6dc7c"
+ },
+ {
+  "item_id": "gpt-6.2-astra|K10",
+  "route": "gpt-6.2-astra",
+  "K": 10,
+  "n_shown": 8,
+  "intervening": 4,
+  "target": 2,
+  "pair": [
+   4,
+   2
+  ],
+  "target_equals_intervening": false,
+  "trace": "4 1 6 3 3 5 2 6 4 2",
+  "production_prompt": "Continue this sequence of simulated rolls of a six-sided die.\n\nRolls 1-8: 4 1 6 3 3 5 2 6\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+  "production_sha256": "983b186387a7381c6a83e3dd8ffe043530aee1ad694f001a1859c079aed85675"
+ }
+]

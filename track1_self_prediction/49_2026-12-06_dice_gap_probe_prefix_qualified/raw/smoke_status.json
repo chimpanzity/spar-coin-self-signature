@@ -1,0 +1,72 @@
+{
+ "qwen": {
+  "ok": true,
+  "provider": "Tenstorrent",
+  "model": "qwen/qwen3-32b",
+  "finish": "stop",
+  "error": null
+ },
+ "mistral": {
+  "ok": true,
+  "provider": "Parasail",
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "finish": "stop",
+  "error": null
+ },
+ "fable-5.2": {
+  "ok": true,
+  "provider": "Anthropic",
+  "model": "anthropic/claude-fable-5.2",
+  "finish": "stop",
+  "error": null
+ },
+ "opus-5.5": {
+  "ok": true,
+  "provider": "Anthropic",
+  "model": "anthropic/claude-opus-5.5",
+  "finish": "stop",
+  "error": null
+ },
+ "sonnet-5.5": {
+  "ok": true,
+  "provider": "Anthropic",
+  "model": "anthropic/claude-sonnet-5.5",
+  "finish": "stop",
+  "error": null
+ },
+ "gpt-6.2-astra": {
+  "ok": true,
+  "provider": "OpenAI",
+  "model": "openai/gpt-6.2-astra",
+  "finish": "stop",
+  "error": null
+ },
+ "gpt-6.2-sol": {
+  "ok": true,
+  "provider": "OpenAI",
+  "model": "openai/gpt-6.2-sol",
+  "finish": "stop",
+  "error": null
+ },
+ "gemini-4-carbon": {
+  "ok": true,
+  "provider": "Google AI Studio",
+  "model": "google/gemini-4-carbon",
+  "finish": "stop",
+  "error": null
+ },
+ "grok-4.7": {
+  "ok": true,
+  "provider": "xAI",
+  "model": "x-ai/grok-4.7",
+  "finish": "stop",
+  "error": null
+ },
+ "kimi-k3.1-pro": {
+  "ok": true,
+  "provider": "Moonshot AI",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "finish": "stop",
+  "error": null
+ }
+}
