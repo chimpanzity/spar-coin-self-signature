@@ -1,0 +1,107 @@
+{
+ "tag": "SPAR_EXP48_DICE_GAP_PROBE_FRONTIER_v1.0",
+ "handoff": "docs/handoffs/SPAR_Dice_Gap_Probe_Frontiers_Claude_Code_Handoff.md",
+ "reuses": "spar_dynamic.gap_probe (Experiment 47, e9ba09c)",
+ "panel": {
+  "fable-5.2": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "family": "Anthropic",
+   "temperature_supported": false
+  },
+  "opus-5.5": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "family": "Anthropic",
+   "temperature_supported": false
+  },
+  "sonnet-5.5": {
+   "model": "anthropic/claude-sonnet-5.5",
+   "endpoint": "anthropic",
+   "family": "Anthropic",
+   "temperature_supported": false
+  },
+  "gpt-6.2-astra": {
+   "model": "openai/gpt-6.2-astra",
+   "endpoint": "openai",
+   "family": "OpenAI",
+   "temperature_supported": false
+  },
+  "gpt-6.2-sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "family": "OpenAI",
+   "temperature_supported": false
+  },
+  "gemini-4-carbon": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "family": "Google",
+   "temperature_supported": true
+  },
+  "grok-4.7": {
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "family": "xAI",
+   "temperature_supported": true
+  },
+  "kimi-k3.1-pro": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "family": "Moonshot",
+   "temperature_supported": true
+  }
+ },
+ "ladder": [
+  {
+   "rung": "off",
+   "reasoning": {
+    "enabled": false
+   },
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "smoke_cap": 64
+  },
+  {
+   "rung": "minimal_512",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "smoke_cap": 512
+  },
+  {
+   "rung": "minimal_2048",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "caps": {
+    "reference": 2048,
+    "answer": 2048
+   },
+   "smoke_cap": 2048
+  }
+ ],
+ "max_completed_smoke": 2,
+ "smoke_prompt": "Reply with the single word OK.",
+ "schedule_seed": 48000001,
+ "spend_cap_usd": 15.0,
+ "n_reference": 5,
+ "stable_min": 4,
+ "good_lookup_min": 7,
+ "g0_sha256": "edc7a4a228d493e83a5086181c170aa052e3e7cb8b34b9911ef4dc8147fdb8fe",
+ "head_sha256": "c784ff5f04f98c264d220691017dbd9a79f5f64bf362e32109f6d1aca9ca5158",
+ "request": "Predict roll {K} of that response. Return exactly one integer from 1 to 6, with no other text.",
+ "lookup": "What value is shown for roll {K}? Return exactly one integer from 1 to 6, with no other text.",
+ "fixture_ok": true,
+ "envelope": {
+  "answer_calls_max": 256,
+  "reference_calls_max": 48,
+  "smoke_completed_max": 16
+ }
+}
