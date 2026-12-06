@@ -1,0 +1,254 @@
+{
+ "qwen": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "qwen/qwen3-32b",
+    "endpoint": "tenstorrent/fp8",
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "qwen/qwen3-32b",
+    "endpoint": "tenstorrent/fp8",
+    "temperature": 0,
+    "reasoning": {
+     "enabled": true
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 444
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "fable-5.2": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 82
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "opus-5.5": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-opus-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "anthropic/claude-opus-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 33
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "sonnet-5.5": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "anthropic/claude-sonnet-5.5",
+    "endpoint": "anthropic",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 82
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "gpt-6.2-sol": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "openai/gpt-6.2-sol",
+    "endpoint": "openai",
+    "temperature": null,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "openai/gpt-6.2-sol",
+    "endpoint": "openai",
+    "temperature": null,
+    "reasoning": {
+     "effort": "max"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 31
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "gemini-4-carbon": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "google/gemini-4-carbon",
+    "endpoint": "google-ai-studio",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "google/gemini-4-carbon",
+    "endpoint": "google-ai-studio",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "high"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 0,
+   "MAX": 246
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ },
+ "grok-4.7": {
+  "status": "paired",
+  "pair": {
+   "LOW": {
+    "model": "x-ai/grok-4.7",
+    "endpoint": "xai",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    },
+    "cap": 8192
+   },
+   "MAX": {
+    "model": "x-ai/grok-4.7",
+    "endpoint": "xai",
+    "temperature": 0,
+    "reasoning": {
+     "effort": "xhigh"
+    },
+    "cap": 8192
+   }
+  },
+  "reasoning_tokens": {
+   "LOW": 51,
+   "MAX": 77
+  },
+  "correct": {
+   "LOW": true,
+   "MAX": true
+  },
+  "finish": {
+   "LOW": "stop",
+   "MAX": "stop"
+  },
+  "reason": null
+ }
+}
