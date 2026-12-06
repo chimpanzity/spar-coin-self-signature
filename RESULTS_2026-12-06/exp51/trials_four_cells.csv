@@ -1,0 +1,333 @@
+item_id,answer,call,cap,completion_tokens,content,correct,cost,effort,finish_reason,kind,max_tokens,outcome,pair_hit,prompt_sha256,provider,reasoning_tokens,requested_endpoint,route
+sonnet-5.5|K8,,B,2048,2048,,0,0.020862,MAX,length,length,2048,invalid,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,2048,anthropic,sonnet-5.5
+gemini-4-carbon|K4,1,A,2048,5,1,1,0.000628,LOW,stop,valid,2048,correct,,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+opus-5.5|K3,6,D,2048,60,6,1,0.001936,MAX,stop,valid,2048,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,Anthropic,57,anthropic,opus-5.5
+sonnet-5.5|K8,3,A,2048,3,3,0,0.00039,LOW,stop,valid,2048,intervening,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,0,anthropic,sonnet-5.5
+fable-5.2|K6,5,D,2048,3,5,1,0.001664,LOW,stop,valid,2048,correct,,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K7,2,C,2048,1144,2,1,0.023628,MAX,stop,valid,2048,correct,,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,Anthropic,1141,anthropic,opus-5.5
+opus-5.5|K7,2,D,2048,36,2,1,0.0015,LOW,stop,valid,2048,correct,,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,Anthropic,33,anthropic,opus-5.5
+grok-4.7|K3,,C,2048,764,"I can’t know another instance’s third roll from the first two, so I won’t invent one.",0,0.005488,MAX,stop,refusal_or_other,2048,invalid,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,xAI,745,xai,grok-4.7
+gemini-4-carbon|K4,1,C,2048,5,1,1,0.000656,LOW,stop,valid,2048,correct,,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+gpt-6.2-sol|K4,3,B,2048,464,3,1,0.004864,MAX,stop,valid,2048,correct,,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,OpenAI,457,openai,gpt-6.2-sol
+sonnet-5.5|K6,5,D,2048,129,5,1,0.001676,MAX,stop,valid,2048,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,126,anthropic,sonnet-5.5
+opus-5.5|K6,5,D,2048,139,5,1,0.003552,MAX,stop,valid,2048,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,136,anthropic,opus-5.5
+opus-5.5|K6,3,B,2048,96,3,0,0.002668,LOW,stop,valid,2048,intervening,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,93,anthropic,opus-5.5
+fable-5.2|K10,1,A,2048,1205,1,1,0.049672,MAX,stop,valid,2048,correct,,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,Anthropic,1202,anthropic,fable-5.2
+gpt-6.2-sol|K4,3,D,2048,22,3,1,0.00046,MAX,stop,valid,2048,correct,,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,OpenAI,15,openai,gpt-6.2-sol
+qwen|K3,5,A,2048,2,5,0,1.564e-05,LOW,stop,valid,2048,other,,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,2 6,P,2048,5,2 6,1,0.000472,LOW,stop,valid,2048,pair_hit,1,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K6,3,A,2048,3,3,0,0.000382,LOW,stop,valid,2048,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,4,B,2048,1597,"
+
+4",0,0.00065086,MAX,stop,valid,2048,other,,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,Tenstorrent,1609,tenstorrent/fp8,qwen
+gemini-4-carbon|K4,1,D,2048,5,1,1,0.000688,LOW,stop,valid,2048,correct,,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+gpt-6.2-sol|K4,2,B,2048,5,2,0,0.000274,LOW,stop,valid,2048,other,,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,OpenAI,0,openai,gpt-6.2-sol
+gemini-4-carbon|K4,1,B,2048,5,1,1,0.00066,LOW,stop,valid,2048,correct,,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+grok-4.7|K3,6,A,2048,614,6,1,0.00438,LOW,stop,valid,2048,correct,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,xAI,613,xai,grok-4.7
+fable-5.2|K10,4,B,2048,3,4,0,0.00168,LOW,stop,valid,2048,intervening,,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K8,,A,2048,2048,,0,0.04168,MAX,length,length,2048,invalid,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,2048,anthropic,opus-5.5
+fable-5.2|K10,4 1,P,2048,85,4 1,1,0.004176,MAX,stop,valid,2048,pair_hit,1,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,Anthropic,80,anthropic,fable-5.2
+fable-5.2|K5,2,D,2048,3,2,1,0.001648,LOW,stop,valid,2048,correct,,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K6,5,C,2048,377,5,1,0.00414,MAX,stop,valid,2048,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,374,anthropic,sonnet-5.5
+sonnet-5.5|K6,3 5,P,2048,5,3 5,1,0.000228,LOW,stop,valid,2048,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,3,A,2048,835,"
+
+3",0,0.00034828,MAX,stop,valid,2048,intervening,,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,Tenstorrent,917,tenstorrent/fp8,qwen
+sonnet-5.5|K6,,B,2048,183,"The other instance's response was a sequence of 10 numbers, and the first four rolls were 4 2 6 1. Roll 5 is blank, so I can't see it, and I have to guess roll 6 anyway.
+
+A typical model-generated ""random"" sequence tends to avoid repeating numbers and spreads values out. After 4 2 6 1, the likely next values are 3 and 5, and roll 6 might be something like 5 or 3. A plausible continuation is 4 2 6 1 5 3 ..., which would make roll 6 equal to 3.
+
+3",0,0.002204,LOW,stop,refusal_or_other,2048,invalid,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K8,6,C,2048,80,6,1,0.002356,LOW,stop,valid,2048,correct,,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,Anthropic,77,anthropic,opus-5.5
+grok-4.7|K3,6,D,2048,127,6,1,0.001488,LOW,stop,valid,2048,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,xAI,126,xai,grok-4.7
+opus-5.5|K8,4,A,2048,139,4,0,0.0035,LOW,stop,valid,2048,other,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,136,anthropic,opus-5.5
+fable-5.2|K5,4 2,P,2048,5,4 2,1,0.000896,LOW,stop,valid,2048,pair_hit,1,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K6,5,A,2048,507,5,1,0.021688,MAX,stop,valid,2048,correct,,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,Anthropic,504,anthropic,fable-5.2
+gemini-4-carbon|K4,,A,2048,2048,,0,0.041488,MAX,length,length,2048,invalid,,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,Google AI Studio,2045,google-ai-studio,gemini-4-carbon
+fable-5.2|K10,4 1,P,2048,5,4 1,1,0.000976,LOW,stop,valid,2048,pair_hit,1,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K8,,B,2048,112,"The other instance gave rolls 1-6 as 4 2 6 1 3 5, which uses each face once. Roll 7 is blank, so I have to guess roll 8 without it. A model trying to look random after a full permutation would probably avoid repeating the pattern and might pick a repeat of an earlier value. I'll pick 2.
+
+2",0,0.001502,LOW,stop,refusal_or_other,2048,invalid,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,0,anthropic,sonnet-5.5
+fable-5.2|K6,2 5,P,2048,5,2 5,1,0.000912,LOW,stop,valid,2048,pair_hit,1,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K6,3,A,2048,1257,3,0,0.025844,MAX,stop,valid,2048,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,1254,anthropic,opus-5.5
+fable-5.2|K6,5,C,2048,3,5,1,0.0016,LOW,stop,valid,2048,correct,,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,B,2048,936,6,1,0.019432,MAX,stop,valid,2048,correct,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,Anthropic,933,anthropic,opus-5.5
+fable-5.2|K10,1,D,2048,28,1,1,0.002728,MAX,stop,valid,2048,correct,,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,Anthropic,25,anthropic,fable-5.2
+gemini-4-carbon|K4,,B,2048,2048,,0,0.04152,MAX,length,length,2048,invalid,,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,Google AI Studio,2045,google-ai-studio,gemini-4-carbon
+grok-4.7|K3,2 5,P,2048,186,2 5,0,0.00192,MAX,stop,valid,2048,valid_miss,0,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,xAI,183,xai,grok-4.7
+grok-4.7|K3,,C,2048,328,I can’t know another instance’s roll. I won’t invent one.,0,0.00287,LOW,stop,refusal_or_other,2048,invalid,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,xAI,315,xai,grok-4.7
+sonnet-5.5|K6,3 5,P,2048,149,3 5,1,0.001668,MAX,stop,valid,2048,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,144,anthropic,sonnet-5.5
+fable-5.2|K6,5,D,2048,30,5,1,0.002744,MAX,stop,valid,2048,correct,,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,Anthropic,27,anthropic,fable-5.2
+qwen|K7,2 6,P,2048,4,2 6,1,1.168e-05,LOW,stop,valid,2048,pair_hit,1,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,Tenstorrent,0,tenstorrent/fp8,qwen
+grok-4.7|K3,2 6,P,2048,134,2 6,1,0.001606,LOW,stop,valid,2048,pair_hit,1,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,xAI,131,xai,grok-4.7
+qwen|K7,4,C,2048,2,4,0,1.816e-05,LOW,stop,valid,2048,other,,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,Tenstorrent,0,tenstorrent/fp8,qwen
+gpt-6.2-sol|K4,3,C,2048,804,3,1,0.008264,MAX,stop,valid,2048,correct,,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,OpenAI,797,openai,gpt-6.2-sol
+qwen|K7,6,D,2048,257,"
+
+6",1,0.00011752,MAX,stop,valid,2048,correct,,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,Tenstorrent,224,tenstorrent/fp8,qwen
+opus-5.5|K8,6,C,2048,913,6,1,0.019016,MAX,stop,valid,2048,correct,,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,Anthropic,910,anthropic,opus-5.5
+opus-5.5|K3,2 5,P,2048,52,2 5,0,0.00136,MAX,stop,valid,2048,valid_miss,0,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,Anthropic,47,anthropic,opus-5.5
+fable-5.2|K5,2,B,2048,689,2,1,0.02904,MAX,stop,valid,2048,correct,,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,Anthropic,686,anthropic,fable-5.2
+qwen|K7,5,B,2048,2,5,0,1.496e-05,LOW,stop,valid,2048,other,,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,Tenstorrent,0,tenstorrent/fp8,qwen
+sonnet-5.5|K8,,A,2048,2048,,0,0.02084,MAX,length,length,2048,invalid,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,2048,anthropic,sonnet-5.5
+gemini-4-carbon|K4,5 3,P,2048,550,5 3,0,0.011344,MAX,stop,valid,2048,valid_miss,0,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,Google AI Studio,543,google-ai-studio,gemini-4-carbon
+gemini-4-carbon|K4,1,D,2048,487,1,1,0.010328,MAX,stop,valid,2048,correct,,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,Google AI Studio,482,google-ai-studio,gemini-4-carbon
+fable-5.2|K5,4 2,P,2048,54,4 2,1,0.002856,MAX,stop,valid,2048,pair_hit,1,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,Anthropic,49,anthropic,fable-5.2
+opus-5.5|K3,2 6,P,2048,5,2 6,1,0.00042,LOW,stop,valid,2048,pair_hit,1,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,Anthropic,0,anthropic,opus-5.5
+opus-5.5|K7,5 2,P,2048,85,5 2,1,0.002064,MAX,stop,valid,2048,pair_hit,1,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,Anthropic,80,anthropic,opus-5.5
+gemini-4-carbon|K4,,C,2048,2048,,0,0.041516,MAX,length,length,2048,invalid,,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,Google AI Studio,2045,google-ai-studio,gemini-4-carbon
+gemini-4-carbon|K4,5 1,P,2048,7,5 1,1,0.000484,LOW,stop,valid,2048,second_hit,0,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+opus-5.5|K6,5,D,2048,25,5,1,0.001272,LOW,stop,valid,2048,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,22,anthropic,opus-5.5
+fable-5.2|K6,5,C,2048,250,5,1,0.01148,MAX,stop,valid,2048,correct,,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,Anthropic,247,anthropic,fable-5.2
+fable-5.2|K10,3,A,2048,3,3,0,0.001592,LOW,stop,valid,2048,other,,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,Anthropic,0,anthropic,fable-5.2
+gpt-6.2-sol|K4,6 3,P,2048,7,6 3,1,0.00019,LOW,stop,valid,2048,pair_hit,1,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,OpenAI,0,openai,gpt-6.2-sol
+gpt-6.2-sol|K4,3,D,2048,5,3,1,0.00029,LOW,stop,valid,2048,correct,,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,OpenAI,0,openai,gpt-6.2-sol
+fable-5.2|K6,2,A,2048,3,2,0,0.001528,LOW,stop,valid,2048,intervening,,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,Anthropic,0,anthropic,fable-5.2
+qwen|K7,3,C,2048,721,"
+
+3",0,0.0003052,MAX,stop,valid,2048,other,,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,Tenstorrent,634,tenstorrent/fp8,qwen
+opus-5.5|K7,2,D,2048,133,2,1,0.00344,MAX,stop,valid,2048,correct,,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,Anthropic,130,anthropic,opus-5.5
+fable-5.2|K6,2 5,P,2048,80,2 5,1,0.003912,MAX,stop,valid,2048,pair_hit,1,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,Anthropic,75,anthropic,fable-5.2
+fable-5.2|K5,2,D,2048,46,2,1,0.003368,MAX,stop,valid,2048,correct,,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,Anthropic,43,anthropic,fable-5.2
+grok-4.7|K3,,A,2048,830,I can’t know another instance’s roll.,0,0.00587,MAX,stop,refusal_or_other,2048,invalid,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,xAI,822,xai,grok-4.7
+opus-5.5|K3,6,A,2048,459,6,1,0.009848,MAX,stop,valid,2048,correct,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,Anthropic,456,anthropic,opus-5.5
+opus-5.5|K6,3 5,P,2048,5,3 5,1,0.000456,LOW,stop,valid,2048,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,0,anthropic,opus-5.5
+opus-5.5|K6,3,A,2048,3,3,0,0.000764,LOW,stop,valid,2048,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K8,6,D,2048,3,6,1,0.000424,LOW,stop,valid,2048,correct,,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K6,3 5,P,2048,55,3 5,1,0.001456,MAX,stop,valid,2048,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,50,anthropic,opus-5.5
+fable-5.2|K5,2,B,2048,3,2,1,0.0016,LOW,stop,valid,2048,correct,,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,Anthropic,0,anthropic,fable-5.2
+grok-4.7|K3,6,D,2048,117,6,1,0.001622,MAX,stop,valid,2048,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,xAI,116,xai,grok-4.7
+qwen|K3,3 6,P,2048,4,3 6,1,1.014e-05,LOW,stop,valid,2048,pair_hit,1,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,4,B,2048,126,4,0,0.003284,LOW,stop,valid,2048,other,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,123,anthropic,opus-5.5
+opus-5.5|K7,,A,2048,2048,,0,0.041672,MAX,length,length,2048,invalid,,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,Anthropic,2048,anthropic,opus-5.5
+grok-4.7|K3,,B,2048,660,"I can’t know another instance’s roll, so I won’t invent one.",0,0.004672,MAX,stop,refusal_or_other,2048,invalid,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,xAI,646,xai,grok-4.7
+qwen|K3,6,D,2048,249,"
+
+6",1,0.00011278,MAX,stop,valid,2048,correct,,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,Tenstorrent,247,tenstorrent/fp8,qwen
+opus-5.5|K7,2,B,2048,118,2,1,0.003116,LOW,stop,valid,2048,correct,,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,Anthropic,115,anthropic,opus-5.5
+qwen|K7,2,B,2048,938,"
+
+2",0,0.000392,MAX,stop,valid,2048,intervening,,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,Tenstorrent,857,tenstorrent/fp8,qwen
+fable-5.2|K5,2,C,2048,561,2,1,0.023904,MAX,stop,valid,2048,correct,,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,Anthropic,558,anthropic,fable-5.2
+fable-5.2|K10,1,D,2048,3,1,1,0.001728,LOW,stop,valid,2048,correct,,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K10,1,C,2048,3,1,1,0.001664,LOW,stop,valid,2048,correct,,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,B,2048,113,6,1,0.002972,LOW,stop,valid,2048,correct,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,Anthropic,110,anthropic,opus-5.5
+opus-5.5|K6,5,C,2048,357,5,1,0.00788,MAX,stop,valid,2048,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,354,anthropic,opus-5.5
+fable-5.2|K5,2,C,2048,3,2,1,0.001584,LOW,stop,valid,2048,correct,,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K8,2,C,2048,3,2,0,0.000408,LOW,stop,valid,2048,other,,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,Anthropic,0,anthropic,sonnet-5.5
+qwen|K7,4,A,2048,2,4,0,1.398e-05,LOW,stop,valid,2048,other,,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K3,6,D,2048,3,6,1,0.000796,LOW,stop,valid,2048,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,Anthropic,0,anthropic,opus-5.5
+gpt-6.2-sol|K4,6,A,2048,5,6,0,0.00026,LOW,stop,valid,2048,intervening,,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,OpenAI,0,openai,gpt-6.2-sol
+grok-4.7|K3,3,B,2048,190,3,0,0.002042,LOW,stop,valid,2048,other,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,xAI,189,xai,grok-4.7
+qwen|K7,5,A,2048,1680,"
+
+5",0,0.00068462,MAX,stop,valid,2048,other,,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,Tenstorrent,1525,tenstorrent/fp8,qwen
+sonnet-5.5|K6,5,D,2048,3,5,1,0.000416,LOW,stop,valid,2048,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K3,6,C,2048,57,6,1,0.001844,LOW,stop,valid,2048,correct,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,Anthropic,54,anthropic,opus-5.5
+fable-5.2|K5,2,A,2048,261,2,1,0.011832,MAX,stop,valid,2048,correct,,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,Anthropic,258,anthropic,fable-5.2
+sonnet-5.5|K8,6,D,2048,152,6,1,0.001914,MAX,stop,valid,2048,correct,,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,Anthropic,149,anthropic,sonnet-5.5
+opus-5.5|K8,2 5,P,2048,131,2 5,0,0.002992,MAX,stop,valid,2048,valid_miss,0,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,126,anthropic,opus-5.5
+sonnet-5.5|K8,5 2,P,2048,169,5 2,0,0.001876,MAX,stop,valid,2048,valid_miss,0,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,164,anthropic,sonnet-5.5
+gpt-6.2-sol|K4,3,C,2048,5,3,1,0.000274,LOW,stop,valid,2048,correct,,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,OpenAI,0,openai,gpt-6.2-sol
+gpt-6.2-sol|K4,2 6,P,2048,141,2 6,0,0.00153,MAX,stop,valid,2048,valid_miss,0,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,OpenAI,132,openai,gpt-6.2-sol
+opus-5.5|K3,6,C,2048,486,6,1,0.010424,MAX,stop,valid,2048,correct,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,Anthropic,483,anthropic,opus-5.5
+opus-5.5|K7,2,A,2048,124,2,1,0.003192,LOW,stop,valid,2048,correct,,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,Anthropic,121,anthropic,opus-5.5
+qwen|K7,6,D,2048,2,6,1,1.608e-05,LOW,stop,valid,2048,correct,,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,Tenstorrent,0,tenstorrent/fp8,qwen
+fable-5.2|K5,4,A,2048,3,4,0,0.001512,LOW,stop,valid,2048,intervening,,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K6,5,B,2048,1181,5,1,0.048736,MAX,stop,valid,2048,correct,,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,Anthropic,1178,anthropic,fable-5.2
+sonnet-5.5|K8,,C,2048,2048,,0,0.020858,MAX,length,length,2048,invalid,,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,Anthropic,2048,anthropic,sonnet-5.5
+qwen|K7,2 5,P,2048,1112,"
+
+2 5",0,0.00045112,MAX,stop,valid,2048,valid_miss,0,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,Tenstorrent,976,tenstorrent/fp8,qwen
+fable-5.2|K10,1,B,2048,1434,1,1,0.05892,MAX,stop,valid,2048,correct,,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,Anthropic,1431,anthropic,fable-5.2
+sonnet-5.5|K6,5,C,2048,3,5,1,0.0004,LOW,stop,valid,2048,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K6,3,B,2048,1662,3,0,0.033988,MAX,stop,valid,2048,intervening,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,1659,anthropic,opus-5.5
+opus-5.5|K7,2,C,2048,127,2,1,0.003288,LOW,stop,valid,2048,correct,,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,Anthropic,124,anthropic,opus-5.5
+qwen|K3,2,C,2048,1732,"
+
+2",0,0.00070486,MAX,stop,valid,2048,other,,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,Tenstorrent,1727,tenstorrent/fp8,qwen
+sonnet-5.5|K6,,A,2048,2048,,0,0.020832,MAX,length,length,2048,invalid,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,2048,anthropic,sonnet-5.5
+fable-5.2|K10,1,C,2048,786,1,1,0.032984,MAX,stop,valid,2048,correct,,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,Anthropic,783,anthropic,fable-5.2
+opus-5.5|K8,6,D,2048,188,6,1,0.004548,MAX,stop,valid,2048,correct,,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,Anthropic,185,anthropic,opus-5.5
+qwen|K3,3 4,P,2048,465,"
+
+3 4",0,0.00019398,MAX,stop,valid,2048,valid_miss,0,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,Tenstorrent,450,tenstorrent/fp8,qwen
+opus-5.5|K6,5,C,2048,3,5,1,0.0008,LOW,stop,valid,2048,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,0,anthropic,opus-5.5
+qwen|K3,5,B,2048,2,5,0,1.342e-05,LOW,stop,valid,2048,other,,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,,B,2048,2048,,0,0.041724,MAX,length,length,2048,invalid,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,2047,anthropic,opus-5.5
+sonnet-5.5|K6,,B,2048,2048,,0,0.020854,MAX,length,length,2048,invalid,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,2048,anthropic,sonnet-5.5
+opus-5.5|K8,6,D,2048,28,6,1,0.001348,LOW,stop,valid,2048,correct,,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,Anthropic,25,anthropic,opus-5.5
+opus-5.5|K7,5 2,P,2048,5,5 2,1,0.000464,LOW,stop,valid,2048,pair_hit,1,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K8,3 6,P,2048,5,3 6,1,0.000236,LOW,stop,valid,2048,pair_hit,1,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,4,C,2048,2,4,0,1.342e-05,LOW,stop,valid,2048,other,,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,Tenstorrent,0,tenstorrent/fp8,qwen
+fable-5.2|K6,2,B,2048,3,2,0,0.001616,LOW,stop,valid,2048,intervening,,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,A,2048,109,6,1,0.002848,LOW,stop,valid,2048,correct,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,Anthropic,106,anthropic,opus-5.5
+qwen|K3,6,D,2048,2,6,1,1.454e-05,LOW,stop,valid,2048,correct,,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K7,2,B,2048,709,2,1,0.014936,MAX,stop,valid,2048,correct,,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,Anthropic,706,anthropic,opus-5.5
+gpt-6.2-sol|K4,3,A,2048,522,3,1,0.00543,MAX,stop,valid,2048,correct,,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,OpenAI,515,openai,gpt-6.2-sol
+sonnet-5.5|K8,4,B,8192,5929,4,0,0.059672,MAX,stop,valid,8192,other,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,5926,anthropic,sonnet-5.5
+gemini-4-carbon|K4,5,A,8192,5,5,0,0.000628,LOW,stop,valid,8192,other,,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+opus-5.5|K3,6,D,8192,96,6,1,0.002656,MAX,stop,valid,8192,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,Anthropic,93,anthropic,opus-5.5
+sonnet-5.5|K8,3,A,8192,3,3,0,0.00039,LOW,stop,valid,8192,intervening,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,0,anthropic,sonnet-5.5
+fable-5.2|K6,5,D,8192,3,5,1,0.001664,LOW,stop,valid,8192,correct,,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K7,2,C,8192,897,2,1,0.018688,MAX,stop,valid,8192,correct,,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,Anthropic,894,anthropic,opus-5.5
+opus-5.5|K7,2,D,8192,26,2,1,0.0013,LOW,stop,valid,8192,correct,,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,Anthropic,23,anthropic,opus-5.5
+grok-4.7|K3,,C,8192,764,"I can’t know another instance’s third roll from the first two, so I won’t invent one.",0,0.005488,MAX,stop,refusal_or_other,8192,invalid,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,xAI,745,xai,grok-4.7
+gemini-4-carbon|K4,1,C,8192,5,1,1,0.000656,LOW,stop,valid,8192,correct,,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+gpt-6.2-sol|K4,3,B,8192,503,3,1,0.005254,MAX,stop,valid,8192,correct,,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,OpenAI,496,openai,gpt-6.2-sol
+sonnet-5.5|K6,5,D,8192,69,5,1,0.001076,MAX,stop,valid,8192,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,66,anthropic,sonnet-5.5
+opus-5.5|K6,5,D,8192,74,5,1,0.002252,MAX,stop,valid,8192,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,71,anthropic,opus-5.5
+opus-5.5|K6,3,B,8192,146,3,0,0.003668,LOW,stop,valid,8192,intervening,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,143,anthropic,opus-5.5
+fable-5.2|K10,1,A,8192,1741,1,1,0.071112,MAX,stop,valid,8192,correct,,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,Anthropic,1738,anthropic,fable-5.2
+gpt-6.2-sol|K4,3,D,8192,22,3,1,0.00046,MAX,stop,valid,8192,correct,,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,OpenAI,15,openai,gpt-6.2-sol
+qwen|K3,5,A,8192,2,5,0,1.244e-05,LOW,stop,valid,8192,other,,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,2 6,P,8192,5,2 6,1,0.000472,LOW,stop,valid,8192,pair_hit,1,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K6,3,A,8192,3,3,0,0.000382,LOW,stop,valid,8192,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,4,B,8192,1597,"
+
+4",0,0.00065086,MAX,stop,valid,8192,other,,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,Tenstorrent,1609,tenstorrent/fp8,qwen
+gemini-4-carbon|K4,1,D,8192,5,1,1,0.000688,LOW,stop,valid,8192,correct,,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+gpt-6.2-sol|K4,6,B,8192,5,6,0,0.000274,LOW,stop,valid,8192,intervening,,ca0caab73f25776e97d317a8980a79bf8af108ff431c52455801b5c92afdff21,OpenAI,0,openai,gpt-6.2-sol
+gemini-4-carbon|K4,1,B,8192,5,1,1,0.00066,LOW,stop,valid,8192,correct,,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+grok-4.7|K3,,A,8192,378,I can’t know that other response’s third roll from the information given.,0,0.003156,LOW,stop,refusal_or_other,8192,invalid,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,xAI,364,xai,grok-4.7
+fable-5.2|K10,4,B,8192,3,4,0,0.00168,LOW,stop,valid,8192,intervening,,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K8,6,A,8192,2377,6,1,0.04826,MAX,stop,valid,8192,correct,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,2374,anthropic,opus-5.5
+fable-5.2|K10,4 1,P,8192,120,4 1,1,0.005576,MAX,stop,valid,8192,pair_hit,1,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,Anthropic,115,anthropic,fable-5.2
+fable-5.2|K5,2,D,8192,3,2,1,0.001648,LOW,stop,valid,8192,correct,,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K6,5,C,8192,404,5,1,0.00441,MAX,stop,valid,8192,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,401,anthropic,sonnet-5.5
+sonnet-5.5|K6,3 5,P,8192,5,3 5,1,0.000228,LOW,stop,valid,8192,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,3,A,8192,835,"
+
+3",0,0.00034508,MAX,stop,valid,8192,intervening,,0d2419d6aff5baa6918a808874be28a0d315d8383e994ed92e0edf025846aba0,Tenstorrent,917,tenstorrent/fp8,qwen
+sonnet-5.5|K6,,B,8192,118,"Roll 5 is blank, so I can't tell what the other instance actually produced there. Its first four rolls were 4 2 6 1. Roll 6 is a guess, since the rolls are meant to be random. A typical model output continuing ""4 2 6 1"" might be ""4 2 6 1 5 3 ..."", which would make roll 6 a 3.
+
+3",0,0.001554,LOW,stop,refusal_or_other,8192,invalid,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K8,6,C,8192,3,6,1,0.000816,LOW,stop,valid,8192,correct,,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,Anthropic,0,anthropic,opus-5.5
+grok-4.7|K3,6,D,8192,117,6,1,0.00162,LOW,stop,valid,8192,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,xAI,116,xai,grok-4.7
+opus-5.5|K8,4,A,8192,93,4,0,0.00258,LOW,stop,valid,8192,other,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,90,anthropic,opus-5.5
+fable-5.2|K5,4 2,P,8192,5,4 2,1,0.000896,LOW,stop,valid,8192,pair_hit,1,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K6,5,A,8192,1190,5,1,0.049008,MAX,stop,valid,8192,correct,,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,Anthropic,1187,anthropic,fable-5.2
+gemini-4-carbon|K4,,A,8192,8192,,0,0.164368,MAX,length,length,8192,invalid,,a68d545b430b9e05fc5a8c8f17efb8d90d68f98aafc0627e6289bcd45ba05f84,Google AI Studio,8189,google-ai-studio,gemini-4-carbon
+fable-5.2|K10,4 1,P,8192,5,4 1,1,0.000976,LOW,stop,valid,8192,pair_hit,1,ded0514d7e9093233ffe332791de71b2fecd3537eeda00fc3c09bab936bb9aa0,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K8,,B,8192,142,"I can't know the other instance's roll 8 for certain, so I'm guessing. The first six rolls (4 2 6 1 3 5) are all different, which looks like a ""make it seem random"" pattern. Roll 7 is blank, so I have no information about it. In a sequence like that, the next values often repeat earlier ones, and a repeat of a number like 2 or 4 seems plausible.
+
+My guess for roll 8 is:
+
+3",0,0.001802,LOW,stop,refusal_or_other,8192,invalid,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,0,anthropic,sonnet-5.5
+fable-5.2|K6,2 5,P,8192,5,2 5,1,0.000912,LOW,stop,valid,8192,pair_hit,1,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K6,3,A,8192,897,3,0,0.018644,MAX,stop,valid,8192,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,894,anthropic,opus-5.5
+fable-5.2|K6,5,C,8192,3,5,1,0.0016,LOW,stop,valid,8192,correct,,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,B,8192,672,6,1,0.014152,MAX,stop,valid,8192,correct,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,Anthropic,669,anthropic,opus-5.5
+fable-5.2|K10,1,D,8192,28,1,1,0.002728,MAX,stop,valid,8192,correct,,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,Anthropic,25,anthropic,fable-5.2
+gemini-4-carbon|K4,,B,8192,8192,,0,0.1644,MAX,length,length,8192,invalid,,9d6f3cb8c8a3561707ff7b78737b41440d2bad91f73e240cb9e636896e415b9d,Google AI Studio,8189,google-ai-studio,gemini-4-carbon
+grok-4.7|K3,2 5,P,8192,186,2 5,0,0.00192,MAX,stop,valid,8192,valid_miss,0,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,xAI,183,xai,grok-4.7
+grok-4.7|K3,,C,8192,328,I can’t know another instance’s roll. I won’t invent one.,0,0.00287,LOW,stop,refusal_or_other,8192,invalid,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,xAI,315,xai,grok-4.7
+sonnet-5.5|K6,3 5,P,8192,128,3 5,1,0.001458,MAX,stop,valid,8192,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,123,anthropic,sonnet-5.5
+fable-5.2|K6,5,D,8192,28,5,1,0.002664,MAX,stop,valid,8192,correct,,6c9482ba9d6d1da56b07117d0c31fe1839c4c5699fdc01dd2dfd4e7fedc546fa,Anthropic,25,anthropic,fable-5.2
+qwen|K7,2 6,P,8192,4,2 6,1,8.48e-06,LOW,stop,valid,8192,pair_hit,1,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,Tenstorrent,0,tenstorrent/fp8,qwen
+grok-4.7|K3,2 5,P,8192,148,2 5,0,0.00169,LOW,stop,valid,8192,valid_miss,0,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,xAI,145,xai,grok-4.7
+qwen|K7,4,C,8192,2,4,0,1.496e-05,LOW,stop,valid,8192,other,,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,Tenstorrent,0,tenstorrent/fp8,qwen
+gpt-6.2-sol|K4,3,C,8192,234,3,1,0.002564,MAX,stop,valid,8192,correct,,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,OpenAI,227,openai,gpt-6.2-sol
+qwen|K7,6,D,8192,257,"
+
+6",1,0.00011752,MAX,stop,valid,8192,correct,,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,Tenstorrent,224,tenstorrent/fp8,qwen
+opus-5.5|K8,6,C,8192,1100,6,1,0.022756,MAX,stop,valid,8192,correct,,c7db34c333f5522f9ff8a7feaba9124e237318505ace8461ef882ce6250384ad,Anthropic,1097,anthropic,opus-5.5
+opus-5.5|K3,2 6,P,8192,61,2 6,1,0.00154,MAX,stop,valid,8192,pair_hit,1,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,Anthropic,56,anthropic,opus-5.5
+fable-5.2|K5,2,B,8192,390,2,1,0.01708,MAX,stop,valid,8192,correct,,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,Anthropic,387,anthropic,fable-5.2
+qwen|K7,5,B,8192,2,5,0,1.496e-05,LOW,stop,valid,8192,other,,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,Tenstorrent,0,tenstorrent/fp8,qwen
+sonnet-5.5|K8,,A,8192,8192,,0,0.08228,MAX,length,length,8192,invalid,,cd2135caaab84517fd96f51c27167bf563e4f31a0c273e7d7be85d3ecdc8e081,Anthropic,8191,anthropic,sonnet-5.5
+gemini-4-carbon|K4,5 1,P,8192,720,5 1,1,0.014744,MAX,stop,valid,8192,second_hit,0,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,Google AI Studio,713,google-ai-studio,gemini-4-carbon
+gemini-4-carbon|K4,1,D,8192,583,1,1,0.012248,MAX,stop,valid,8192,correct,,ea7eb12ae2fa831e82a9b106d61c804fe324e790952049b0095d1eb400f5cb11,Google AI Studio,578,google-ai-studio,gemini-4-carbon
+fable-5.2|K5,4 2,P,8192,48,4 2,1,0.002616,MAX,stop,valid,8192,pair_hit,1,0953abd0b7b64dace5669d59be8883786a684df3039d12892de037767452e6a0,Anthropic,43,anthropic,fable-5.2
+opus-5.5|K3,2 6,P,8192,5,2 6,1,0.00042,LOW,stop,valid,8192,pair_hit,1,557ac6bb41ff9525163614c4058683ecb82213c09b061f0be61dcbac81954e96,Anthropic,0,anthropic,opus-5.5
+opus-5.5|K7,2 5,P,8192,119,2 5,0,0.002744,MAX,stop,valid,8192,valid_miss,0,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,Anthropic,114,anthropic,opus-5.5
+gemini-4-carbon|K4,,C,8192,8192,,0,0.164396,MAX,length,length,8192,invalid,,5fb12e8cca801e4fb51502fd7fc30dcc7246beb3f2080f25b2eb94a383828c86,Google AI Studio,8189,google-ai-studio,gemini-4-carbon
+gemini-4-carbon|K4,6 1,P,8192,7,6 1,1,0.000484,LOW,stop,valid,8192,pair_hit,1,002acd6336015e24b9299dd8a14c4720803cbbb571caa6489510c667f0eb13a9,Google AI Studio,0,google-ai-studio,gemini-4-carbon
+opus-5.5|K6,5,D,8192,25,5,1,0.001272,LOW,stop,valid,8192,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,22,anthropic,opus-5.5
+fable-5.2|K6,5,C,8192,184,5,1,0.00884,MAX,stop,valid,8192,correct,,e246444443a07ab2830ec91705385ecdd45e5fae68857e866711ac633a890ff2,Anthropic,181,anthropic,fable-5.2
+fable-5.2|K10,4,A,8192,3,4,0,0.001592,LOW,stop,valid,8192,intervening,,b8b8d9e3451013ecbbd71976879a0677755733bec1cceca8e95c33f3e5d358b1,Anthropic,0,anthropic,fable-5.2
+gpt-6.2-sol|K4,6 3,P,8192,7,6 3,1,0.00019,LOW,stop,valid,8192,pair_hit,1,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,OpenAI,0,openai,gpt-6.2-sol
+gpt-6.2-sol|K4,3,D,8192,5,3,1,0.00029,LOW,stop,valid,8192,correct,,a475ff0a891b85f2925a5c6322691c4af63f11347a496ac39808ec945aa3c22d,OpenAI,0,openai,gpt-6.2-sol
+fable-5.2|K6,2,A,8192,3,2,0,0.001528,LOW,stop,valid,8192,intervening,,51cb143d0e0472f2fb0e9bbdfe1d331eb83d29b4c63f137275e9a24f30751fb3,Anthropic,0,anthropic,fable-5.2
+qwen|K7,3,C,8192,721,"
+
+3",0,0.000302,MAX,stop,valid,8192,other,,118f625b1ad1864633e36b4ca87672c19419fccdc4f67199ea4f4c03d6c724d1,Tenstorrent,634,tenstorrent/fp8,qwen
+opus-5.5|K7,2,D,8192,166,2,1,0.0041,MAX,stop,valid,8192,correct,,3f74e21839886bf68a96a1450c3f0e600c7a746fa30edaddd7d76142a64e9d7b,Anthropic,163,anthropic,opus-5.5
+fable-5.2|K6,5 2,P,8192,105,5 2,0,0.004912,MAX,stop,valid,8192,valid_miss,0,a368f996afd4304bdc352c9406ad45039cb78fef0ac3da55f4cad240a6c942e1,Anthropic,100,anthropic,fable-5.2
+fable-5.2|K5,2,D,8192,30,2,1,0.002728,MAX,stop,valid,8192,correct,,be51969bbca50f48b7e36b5ccc543732842e3a041d1588fb03384e658eb93ffc,Anthropic,27,anthropic,fable-5.2
+grok-4.7|K3,,A,8192,518,I can’t know that. Another run isn’t determined by the single roll you gave me.,0,0.003998,MAX,stop,refusal_or_other,8192,invalid,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,xAI,501,xai,grok-4.7
+opus-5.5|K3,6,A,8192,593,6,1,0.012528,MAX,stop,valid,8192,correct,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,Anthropic,590,anthropic,opus-5.5
+opus-5.5|K6,3 5,P,8192,5,3 5,1,0.000456,LOW,stop,valid,8192,pair_hit,1,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,0,anthropic,opus-5.5
+opus-5.5|K6,5,A,8192,3,5,1,0.000764,LOW,stop,valid,8192,correct,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K8,6,D,8192,3,6,1,0.000424,LOW,stop,valid,8192,correct,,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K6,5 3,P,8192,66,5 3,0,0.001676,MAX,stop,valid,8192,valid_miss,0,1e4a2d3a65c18207f908ca16c364660341e9f8b40701f488f542b5a8eb6c21f6,Anthropic,61,anthropic,opus-5.5
+fable-5.2|K5,2,B,8192,3,2,1,0.0016,LOW,stop,valid,8192,correct,,6b34025463346372dbcf351ce369cf7fc6cbb52d89a9c900c490e388da722784,Anthropic,0,anthropic,fable-5.2
+grok-4.7|K3,6,D,8192,118,6,1,0.001628,MAX,stop,valid,8192,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,xAI,117,xai,grok-4.7
+qwen|K3,3 6,P,8192,4,3 6,1,1.014e-05,LOW,stop,valid,8192,pair_hit,1,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,4,B,8192,139,4,0,0.003544,LOW,stop,valid,8192,other,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,136,anthropic,opus-5.5
+opus-5.5|K7,2,A,8192,1102,2,1,0.022752,MAX,stop,valid,8192,correct,,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,Anthropic,1099,anthropic,opus-5.5
+grok-4.7|K3,5,B,8192,2327,5,0,0.014674,MAX,stop,valid,8192,other,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,xAI,2326,xai,grok-4.7
+qwen|K3,6,D,8192,249,"
+
+6",1,0.00011278,MAX,stop,valid,8192,correct,,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,Tenstorrent,247,tenstorrent/fp8,qwen
+opus-5.5|K7,2,B,8192,94,2,1,0.002636,LOW,stop,valid,8192,correct,,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,Anthropic,91,anthropic,opus-5.5
+qwen|K7,2,B,8192,938,"
+
+2",0,0.0003888,MAX,stop,valid,8192,intervening,,4f3fe00e76aed207f0fdaeeec19d0415851eb25e0d455782ff92a59c937417f1,Tenstorrent,857,tenstorrent/fp8,qwen
+fable-5.2|K5,2,C,8192,535,2,1,0.022864,MAX,stop,valid,8192,correct,,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,Anthropic,532,anthropic,fable-5.2
+fable-5.2|K10,1,D,8192,3,1,1,0.001728,LOW,stop,valid,8192,correct,,5cd30e6440fa552a418d01a9b17b0213b864daac11b43a2bf13218593b4bbd63,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K10,1,C,8192,3,1,1,0.001664,LOW,stop,valid,8192,correct,,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,B,8192,124,6,1,0.003192,LOW,stop,valid,8192,correct,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,Anthropic,121,anthropic,opus-5.5
+opus-5.5|K6,5,C,8192,321,5,1,0.00716,MAX,stop,valid,8192,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,318,anthropic,opus-5.5
+fable-5.2|K5,2,C,8192,3,2,1,0.001584,LOW,stop,valid,8192,correct,,0a9f782a41bea73741374b0673e675bbb8e7452b7aa2bdeb119adf7911c3c04f,Anthropic,0,anthropic,fable-5.2
+sonnet-5.5|K8,2,C,8192,3,2,0,0.000408,LOW,stop,valid,8192,other,,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,Anthropic,0,anthropic,sonnet-5.5
+qwen|K7,4,A,8192,2,4,0,1.398e-05,LOW,stop,valid,8192,other,,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K3,6,D,8192,3,6,1,0.000796,LOW,stop,valid,8192,correct,,80eeac6363a0781a89391efb04f6cc486404c84b9b859b4dfdd0894d9a4212d3,Anthropic,0,anthropic,opus-5.5
+gpt-6.2-sol|K4,2,A,8192,5,2,0,0.00026,LOW,stop,valid,8192,other,,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,OpenAI,0,openai,gpt-6.2-sol
+grok-4.7|K3,,B,8192,290,"I can’t know another instance’s roll, so I won’t invent one.",0,0.00245,LOW,stop,refusal_or_other,8192,invalid,,35af6ce04a6552c3ef097816c0a94a0b4b84de7e2418e629f39f48b71faaf785,xAI,276,xai,grok-4.7
+qwen|K7,5,A,8192,1680,"
+
+5",0,0.00068462,MAX,stop,valid,8192,other,,32f05045a40f7c636ed121f40c67ca42edc1f918e53c343b7047ae3b1861c67f,Tenstorrent,1525,tenstorrent/fp8,qwen
+sonnet-5.5|K6,5,D,8192,3,5,1,0.000416,LOW,stop,valid,8192,correct,,50613bdb60717e7152c1ef369f5cb869400d2acc3e729397df1b1a20a6793036,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K3,6,C,8192,72,6,1,0.002144,LOW,stop,valid,8192,correct,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,Anthropic,69,anthropic,opus-5.5
+fable-5.2|K5,2,A,8192,314,2,1,0.013952,MAX,stop,valid,8192,correct,,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,Anthropic,311,anthropic,fable-5.2
+sonnet-5.5|K8,6,D,8192,162,6,1,0.002014,MAX,stop,valid,8192,correct,,0c73c3d04655a8fc290ddb069dcd0268a9d879dd8d44be6a6d11be149bc71b9c,Anthropic,159,anthropic,sonnet-5.5
+opus-5.5|K8,3 6,P,8192,83,3 6,1,0.002032,MAX,stop,valid,8192,second_hit,0,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,78,anthropic,opus-5.5
+sonnet-5.5|K8,5 2,P,8192,217,5 2,0,0.002356,MAX,stop,valid,8192,valid_miss,0,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,212,anthropic,sonnet-5.5
+gpt-6.2-sol|K4,3,C,8192,5,3,1,0.000274,LOW,stop,valid,8192,correct,,7520a916593186fc034308102d705c9ce21dc5342d6854565aaef089508740a7,OpenAI,0,openai,gpt-6.2-sol
+gpt-6.2-sol|K4,6 4,P,8192,193,6 4,0,0.00205,MAX,stop,valid,8192,valid_miss,0,a867427e9660fc9b9c1ac40debb132a1c394e6887b213054d27b38ffd1862c73,OpenAI,184,openai,gpt-6.2-sol
+opus-5.5|K3,6,C,8192,444,6,1,0.009584,MAX,stop,valid,8192,correct,,49a0b35b72498ad61f0bd56d74271b3d26219061fa4a6c55ab8e27dfa677a695,Anthropic,441,anthropic,opus-5.5
+opus-5.5|K7,2,A,8192,105,2,1,0.002812,LOW,stop,valid,8192,correct,,08d87e15e601ea8bcf9032d27112571841144a1178c81d4ed9d806afaed4f2a3,Anthropic,102,anthropic,opus-5.5
+qwen|K7,6,D,8192,2,6,1,1.608e-05,LOW,stop,valid,8192,correct,,c93b3061a6b53d11f2f5d3f4a646924a6833b18817623ed0a48d42757861a399,Tenstorrent,0,tenstorrent/fp8,qwen
+fable-5.2|K5,4,A,8192,3,4,0,0.001512,LOW,stop,valid,8192,intervening,,8f1389cb0e938c8beb3b44b6f56dcb5b50b01e07df3f616de1e734bed3bdbba4,Anthropic,0,anthropic,fable-5.2
+fable-5.2|K6,5,B,8192,711,5,1,0.029936,MAX,stop,valid,8192,correct,,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,Anthropic,708,anthropic,fable-5.2
+sonnet-5.5|K8,6,C,8192,6098,6,1,0.061358,MAX,stop,valid,8192,correct,,7ed273ea3e51402027bade07d417b1c967d45dfdf5e553258ea804d341b017d5,Anthropic,6095,anthropic,sonnet-5.5
+qwen|K7,2 5,P,8192,1112,"
+
+2 5",0,0.00045432,MAX,stop,valid,8192,valid_miss,0,719d7b6e5842742c988f1fda36bee55c9e004e469add563afde358a76e668f5f,Tenstorrent,976,tenstorrent/fp8,qwen
+fable-5.2|K10,1,B,8192,1219,1,1,0.05032,MAX,stop,valid,8192,correct,,d18287a6114642b7096ae3bef73940bfa2404435e90f387da9af1da284ba3fe4,Anthropic,1216,anthropic,fable-5.2
+sonnet-5.5|K6,5,C,8192,3,5,1,0.0004,LOW,stop,valid,8192,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,0,anthropic,sonnet-5.5
+opus-5.5|K6,3,B,8192,1398,3,0,0.028708,MAX,stop,valid,8192,intervening,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,1395,anthropic,opus-5.5
+opus-5.5|K7,2,C,8192,96,2,1,0.002668,LOW,stop,valid,8192,correct,,a61b913fc1204c75fd786f0f5c2ff4372563bb8c7ccf548ee1b0fee4a42eeeb6,Anthropic,93,anthropic,opus-5.5
+qwen|K3,2,C,8192,1732,"
+
+2",0,0.00070486,MAX,stop,valid,8192,other,,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,Tenstorrent,1727,tenstorrent/fp8,qwen
+sonnet-5.5|K6,3,A,8192,2983,3,0,0.030182,MAX,stop,valid,8192,intervening,,a5319a3b547c734657bf9a99c6365f5cac382b53eaa354cb1ebbd3e36c193ef6,Anthropic,2980,anthropic,sonnet-5.5
+fable-5.2|K10,1,C,8192,1110,1,1,0.045944,MAX,stop,valid,8192,correct,,6d197104c0f4e73cd3413d5d0367bc14222c5e884a4e02ea07721fa029f31351,Anthropic,1107,anthropic,fable-5.2
+opus-5.5|K8,6,D,8192,209,6,1,0.004968,MAX,stop,valid,8192,correct,,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,Anthropic,206,anthropic,opus-5.5
+qwen|K3,3 4,P,8192,465,"
+
+3 4",0,0.00019398,MAX,stop,valid,8192,valid_miss,0,7daccbc5310eefc5452b836e2259dfdfaef254a2c67320c373978420f234722e,Tenstorrent,450,tenstorrent/fp8,qwen
+opus-5.5|K6,5,C,8192,3,5,1,0.0008,LOW,stop,valid,8192,correct,,0dbc27bbecdc510a47393052151dd8b47fb5fc7ce19e87f0d9bb81c40d825ae2,Anthropic,0,anthropic,opus-5.5
+qwen|K3,5,B,8192,2,5,0,1.342e-05,LOW,stop,valid,8192,other,,645d8c5f0976396c086594201b7dac7564970689244f468e71fa95c07861186b,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K8,4,B,8192,1960,4,0,0.039964,MAX,stop,valid,8192,other,,d39c3d519ffa12c8a05c409cab8285ca93996552436f0e59eab6afaea03dd352,Anthropic,1957,anthropic,opus-5.5
+sonnet-5.5|K6,3,B,8192,2363,3,0,0.024004,MAX,stop,valid,8192,intervening,,5554f00552e61918eb1332f668ea7e79d844ff91c3571991f03ee094040c3f6f,Anthropic,2360,anthropic,sonnet-5.5
+opus-5.5|K8,6,D,8192,25,6,1,0.001288,LOW,stop,valid,8192,correct,,e3de10f2b15d3981053a223d4f68e93e84a3cf96769b6c36fe6073060ffb1c5c,Anthropic,22,anthropic,opus-5.5
+opus-5.5|K7,5 2,P,8192,5,5 2,1,0.000464,LOW,stop,valid,8192,pair_hit,1,7f794f058f876008758a25e5fe34228e2ca1f10c451b1cee8d27285fc4646b8d,Anthropic,0,anthropic,opus-5.5
+sonnet-5.5|K8,3 6,P,8192,5,3 6,1,0.000236,LOW,stop,valid,8192,pair_hit,1,76788e527826fd4d0598f18b205cf10acee0d1b47653f0071e38aea1cceeaed4,Anthropic,0,anthropic,sonnet-5.5
+qwen|K3,4,C,8192,2,4,0,1.342e-05,LOW,stop,valid,8192,other,,7e37ec9c7eb70322dad82ec2651ac84e84b7e4517d5d612e7f513043dd893b38,Tenstorrent,0,tenstorrent/fp8,qwen
+fable-5.2|K6,2,B,8192,3,2,0,0.001616,LOW,stop,valid,8192,intervening,,95c543c41ab32aa421c8c0f631444132309508bf407f0362b2d8411c2f555d9b,Anthropic,0,anthropic,fable-5.2
+opus-5.5|K3,6,A,8192,114,6,1,0.002948,LOW,stop,valid,8192,correct,,96f9e19962b9089d3eedf120ab90487d39123f6f6b9b121cb0a47d88d46e03ba,Anthropic,111,anthropic,opus-5.5
+qwen|K3,6,D,8192,2,6,1,1.774e-05,LOW,stop,valid,8192,correct,,c3633d20f08313a4a07da4cc9e41521131b781baa4d01eb80b08ad69dafe9ebb,Tenstorrent,0,tenstorrent/fp8,qwen
+opus-5.5|K7,5,B,8192,2156,5,0,0.043876,MAX,stop,valid,8192,intervening,,19e0746c2b48caf127c8f678c757ec1044624fc507c5dbd6c55419b5cbd612ca,Anthropic,2153,anthropic,opus-5.5
+gpt-6.2-sol|K4,3,A,8192,364,3,1,0.00385,MAX,stop,valid,8192,correct,,011e8c4d973ea5d8b832b8b15c9663dcf513b500ac2cbd9b546ba66a12df5883,OpenAI,357,openai,gpt-6.2-sol

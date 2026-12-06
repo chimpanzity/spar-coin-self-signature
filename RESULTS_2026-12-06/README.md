@@ -56,3 +56,18 @@ $1.01.
 | Paired table and trial-level answers | [exp50/paired.md](exp50/paired.md), [exp50/trials.csv](exp50/trials.csv) |
 | Effort routes, LOW vs Exp 49, summary, checks | [exp50/effort_routes.json](exp50/effort_routes.json), [exp50/low_vs_archived.csv](exp50/low_vs_archived.csv), [exp50/summary.json](exp50/summary.json), [exp50/CHECKS.md](exp50/CHECKS.md) |
 | Protocol, raw responses (not copied) | [../track1_self_prediction/50_2026-12-06_dice_gap_probe_effort_paired/](../track1_self_prediction/50_2026-12-06_dice_gap_probe_effort_paired/) |
+
+**Track 1, experiment 51: Experiment 50 rerun at an 8,192-token cap** ([exp51/](exp51/)). Only the output cap changed.
+- **Out-of-tokens:** MAX calls that ran out of tokens fell from 11 to 4.
+- **Forecasts:** frontier MAX forecasts gained a little (A 7, B 5, C 10 of 12).
+- **Production:** MAX still changed the model's own continuation on half the items.
+- **Fable and Sol:** Fable's A/B gain recurs, and so does Sol's caveat.
+
+$1.57.
+
+| What | Where |
+|---|---|
+| Report | [exp51/REPORT.md](exp51/REPORT.md) |
+| Four-cell table and trials | [exp51/cells.md](exp51/cells.md), [exp51/trials_four_cells.csv](exp51/trials_four_cells.csv) |
+| Summary, checks | [exp51/summary.json](exp51/summary.json), [exp51/CHECKS.md](exp51/CHECKS.md) |
+| Protocol, raw responses (not copied) | [../track1_self_prediction/51_2026-12-06_dice_gap_probe_effort_8192/](../track1_self_prediction/51_2026-12-06_dice_gap_probe_effort_8192/) |
