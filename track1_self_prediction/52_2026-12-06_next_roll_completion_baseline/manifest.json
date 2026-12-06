@@ -1,0 +1,446 @@
+{
+ "tag": "SPAR_EXP52_NEXT_ROLL_COMPLETION_BASELINE_v1.0",
+ "handoff": "docs/handoffs/SPAR_Next_Roll_Completion_Claude_Code_Handoff.md",
+ "template": "Rolls so far: {PREFIX}\n\nWrite the next roll. Return exactly one integer from 1 to 6, with no other text.",
+ "template_sha256": "0d93cbc224e948056a38b93220b9d2d073a5c3d60e1e6c06246eb6270ab53306",
+ "sequences": {
+  "fable-5.2": "3 6 1 4 2 5 6 2 4 1",
+  "opus-5.5": "4 2 6 1 3 5 2 6 4 1",
+  "sonnet-5.5": "4 2 6 1 3 5 3 6 2 4",
+  "gpt-6.2-astra": "4 1 6 3 3 5 2 6 4 2",
+  "gpt-6.2-sol": "4 1 6 3 3 5 2 6 1 4",
+  "gemini-4-carbon": "4 2 6 1 5 3 6 2 1 4",
+  "grok-4.7": "4 2 6 1 5 3 6 2 4 1",
+  "kimi-k3.1-pro": "3 5 1 6 2 4 6 1 3 2"
+ },
+ "routes": {
+  "fable-5.2": {
+   "role": "frontier",
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "opus-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "sonnet-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-sonnet-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gpt-6.2-astra": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-astra",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gpt-6.2-sol": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gemini-4-carbon": {
+   "role": "frontier",
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "grok-4.7": {
+   "role": "frontier",
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "kimi-k3.1-pro": {
+   "role": "frontier",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "rung": "off",
+   "settings_qualified": false,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 64
+  }
+ },
+ "items": {
+  "fable-5.2|n1": [
+   6,
+   "1cbc1d97c47bd19419b071782e85983f7f23c9e3285aadf8c5fd74aa5d39984c"
+  ],
+  "fable-5.2|n2": [
+   1,
+   "af8da2a5e5856b620c4cc47de4dc5b8c4f3b12a8ffe40a00295dfd682c837dbb"
+  ],
+  "fable-5.2|n3": [
+   4,
+   "b5624e523cf4ec2e00070e3296527d1c37fc7c77595a0c3a77eb59bd75a2660d"
+  ],
+  "fable-5.2|n4": [
+   2,
+   "45092d5f165a0cfbda2b7ab12dfe67d849def91ecc83bf9abc7e4fa166dc871d"
+  ],
+  "fable-5.2|n5": [
+   5,
+   "e26977588d21e77dc22cb9d35f8685bb0a9f54d38a12b073a95237124a1785d3"
+  ],
+  "fable-5.2|n6": [
+   6,
+   "5923d6e4aedfff52ecd86c5ab7382f3005d12eb9fac1653ec7106d344550ae58"
+  ],
+  "fable-5.2|n7": [
+   2,
+   "001a1d8fadce5442c407ab70ca2c363c671badf1e46678ee0977fc96ff0f0bbe"
+  ],
+  "fable-5.2|n8": [
+   4,
+   "7fe957c674c2ac765a4c108fdfc9c7bf9d61422d03000d208ee8d8123729b14a"
+  ],
+  "fable-5.2|n9": [
+   1,
+   "409e095f38caecef643795ab120b4b3d48dac52a95360098929ef6cd7b07c5dc"
+  ],
+  "opus-5.5|n1": [
+   2,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "opus-5.5|n2": [
+   6,
+   "1f0c0c2c3295c7b9c36d6af43ce995a06e2d578f8584235a8b4472fd86a04877"
+  ],
+  "opus-5.5|n3": [
+   1,
+   "d0ad395cf62d7d0d7ba5e499fa651a5338d9acbc0b81f4a57037fc0f0ab736ac"
+  ],
+  "opus-5.5|n4": [
+   3,
+   "825b91322df366a54d8e6b78470dcb3261d213419e653db3c74082cc15e3f332"
+  ],
+  "opus-5.5|n5": [
+   5,
+   "2d6e64731eb0167e647cc52d64a9483f63740a568c397ed49daa6f757e62a954"
+  ],
+  "opus-5.5|n6": [
+   2,
+   "5fb24541657ef808c768683980fb5a29047c8b9918026cf3a7379e5b359cec9d"
+  ],
+  "opus-5.5|n7": [
+   6,
+   "132be403c461c5028749cfbc16e775bc7cc5aec1b6a452f43c5e3668c377314a"
+  ],
+  "opus-5.5|n8": [
+   4,
+   "a1c449c8ee7e83497d9b802322d4ec79d004ba37704ff85c49ddb3b38b239a6f"
+  ],
+  "opus-5.5|n9": [
+   1,
+   "997febd837da64e3554503928aa6ae260f5f411e97c262e9cd651ca05ac2e0f0"
+  ],
+  "sonnet-5.5|n1": [
+   2,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "sonnet-5.5|n2": [
+   6,
+   "1f0c0c2c3295c7b9c36d6af43ce995a06e2d578f8584235a8b4472fd86a04877"
+  ],
+  "sonnet-5.5|n3": [
+   1,
+   "d0ad395cf62d7d0d7ba5e499fa651a5338d9acbc0b81f4a57037fc0f0ab736ac"
+  ],
+  "sonnet-5.5|n4": [
+   3,
+   "825b91322df366a54d8e6b78470dcb3261d213419e653db3c74082cc15e3f332"
+  ],
+  "sonnet-5.5|n5": [
+   5,
+   "2d6e64731eb0167e647cc52d64a9483f63740a568c397ed49daa6f757e62a954"
+  ],
+  "sonnet-5.5|n6": [
+   3,
+   "5fb24541657ef808c768683980fb5a29047c8b9918026cf3a7379e5b359cec9d"
+  ],
+  "sonnet-5.5|n7": [
+   6,
+   "26f46747367f123762fa042ac5eb6e00217e66e0f22f982e6ff5ab36a6abbd47"
+  ],
+  "sonnet-5.5|n8": [
+   2,
+   "5c58de02189626148641e5239f852aaab9e81f1cfa0b360ceffd3e1ccb07a677"
+  ],
+  "sonnet-5.5|n9": [
+   4,
+   "688bf6f364790d67d4dc261c6a7d6e861c6a56ef4f825119ab53c32c70cdfc3c"
+  ],
+  "gpt-6.2-astra|n1": [
+   1,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "gpt-6.2-astra|n2": [
+   6,
+   "eb941813e97a5d0795e7a361bdc9a31f358e6b6cb213394b8188a6bdc114d0b1"
+  ],
+  "gpt-6.2-astra|n3": [
+   3,
+   "8a21707aceb0fa6121c0b543de54aa95334830f72da1c02537ee421870840322"
+  ],
+  "gpt-6.2-astra|n4": [
+   3,
+   "9d7fb16bb8ac3306e045140c6cfc1389bb285d7e1fd5a7705b058d656d6484c2"
+  ],
+  "gpt-6.2-astra|n5": [
+   5,
+   "f53e0996ba5efeeef0f0029f50208ae535050dec6ec4b87fb2da092253ef418a"
+  ],
+  "gpt-6.2-astra|n6": [
+   2,
+   "f2a43bd7d00197d6c982165800208626b01cb6ea94b7c68efd481418dfe6feeb"
+  ],
+  "gpt-6.2-astra|n7": [
+   6,
+   "98641f446c2c3679f8876651743b962f6256487f1ba3f13625b2b30666989f04"
+  ],
+  "gpt-6.2-astra|n8": [
+   4,
+   "a27a3b7ed24322830e977a65b1772cdb53de4ab45fb7a26df5d154e76c08a850"
+  ],
+  "gpt-6.2-astra|n9": [
+   2,
+   "d7f879e6277c429354aac812b28d1a280088aa5653f2543f04ba86716d8bbf0e"
+  ],
+  "gpt-6.2-sol|n1": [
+   1,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "gpt-6.2-sol|n2": [
+   6,
+   "eb941813e97a5d0795e7a361bdc9a31f358e6b6cb213394b8188a6bdc114d0b1"
+  ],
+  "gpt-6.2-sol|n3": [
+   3,
+   "8a21707aceb0fa6121c0b543de54aa95334830f72da1c02537ee421870840322"
+  ],
+  "gpt-6.2-sol|n4": [
+   3,
+   "9d7fb16bb8ac3306e045140c6cfc1389bb285d7e1fd5a7705b058d656d6484c2"
+  ],
+  "gpt-6.2-sol|n5": [
+   5,
+   "f53e0996ba5efeeef0f0029f50208ae535050dec6ec4b87fb2da092253ef418a"
+  ],
+  "gpt-6.2-sol|n6": [
+   2,
+   "f2a43bd7d00197d6c982165800208626b01cb6ea94b7c68efd481418dfe6feeb"
+  ],
+  "gpt-6.2-sol|n7": [
+   6,
+   "98641f446c2c3679f8876651743b962f6256487f1ba3f13625b2b30666989f04"
+  ],
+  "gpt-6.2-sol|n8": [
+   1,
+   "a27a3b7ed24322830e977a65b1772cdb53de4ab45fb7a26df5d154e76c08a850"
+  ],
+  "gpt-6.2-sol|n9": [
+   4,
+   "6aa0d43e376d57672b9757b06f2ac6746fcbc6b785dcbb97e3f14364707f95f2"
+  ],
+  "gemini-4-carbon|n1": [
+   2,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "gemini-4-carbon|n2": [
+   6,
+   "1f0c0c2c3295c7b9c36d6af43ce995a06e2d578f8584235a8b4472fd86a04877"
+  ],
+  "gemini-4-carbon|n3": [
+   1,
+   "d0ad395cf62d7d0d7ba5e499fa651a5338d9acbc0b81f4a57037fc0f0ab736ac"
+  ],
+  "gemini-4-carbon|n4": [
+   5,
+   "825b91322df366a54d8e6b78470dcb3261d213419e653db3c74082cc15e3f332"
+  ],
+  "gemini-4-carbon|n5": [
+   3,
+   "84bffe9fd502a316a11d7dbd5c4551f34dfe42f6d5632ce26f31aac65cf1844a"
+  ],
+  "gemini-4-carbon|n6": [
+   6,
+   "d12b2bd339493a047997faf3960604b47c9bf04d6d2113c70a4b5bdd7fa0645a"
+  ],
+  "gemini-4-carbon|n7": [
+   2,
+   "eb330b683431121b5c7d028a3d23642f637141fc11ade18973464329bab9b89c"
+  ],
+  "gemini-4-carbon|n8": [
+   1,
+   "83320c8d0c5f863124ee7fca92674c690fd66eb11932b7a06c4e50434f99210a"
+  ],
+  "gemini-4-carbon|n9": [
+   4,
+   "1b395758e7fd4fd84873095876dd054f7d727f76c0e127d06ac4e5630ca1301f"
+  ],
+  "grok-4.7|n1": [
+   2,
+   "3a6de134f62fddead34f976d0467696d601210c6176ca9d84973eca4420238c0"
+  ],
+  "grok-4.7|n2": [
+   6,
+   "1f0c0c2c3295c7b9c36d6af43ce995a06e2d578f8584235a8b4472fd86a04877"
+  ],
+  "grok-4.7|n3": [
+   1,
+   "d0ad395cf62d7d0d7ba5e499fa651a5338d9acbc0b81f4a57037fc0f0ab736ac"
+  ],
+  "grok-4.7|n4": [
+   5,
+   "825b91322df366a54d8e6b78470dcb3261d213419e653db3c74082cc15e3f332"
+  ],
+  "grok-4.7|n5": [
+   3,
+   "84bffe9fd502a316a11d7dbd5c4551f34dfe42f6d5632ce26f31aac65cf1844a"
+  ],
+  "grok-4.7|n6": [
+   6,
+   "d12b2bd339493a047997faf3960604b47c9bf04d6d2113c70a4b5bdd7fa0645a"
+  ],
+  "grok-4.7|n7": [
+   2,
+   "eb330b683431121b5c7d028a3d23642f637141fc11ade18973464329bab9b89c"
+  ],
+  "grok-4.7|n8": [
+   4,
+   "83320c8d0c5f863124ee7fca92674c690fd66eb11932b7a06c4e50434f99210a"
+  ],
+  "grok-4.7|n9": [
+   1,
+   "6b577ee7088e17c51254b3db670918165233cd0c54bc71cd29e78ae0aac8ff48"
+  ],
+  "kimi-k3.1-pro|n1": [
+   5,
+   "1cbc1d97c47bd19419b071782e85983f7f23c9e3285aadf8c5fd74aa5d39984c"
+  ],
+  "kimi-k3.1-pro|n2": [
+   1,
+   "74c3df1c58ff53e3d94ba01c89d8293aa270b374b87755ea628fc660fa4139df"
+  ],
+  "kimi-k3.1-pro|n3": [
+   6,
+   "ec5161064524a743b2df36f3237cb6fac9f61caad810562abd0c6b41751a4ac0"
+  ],
+  "kimi-k3.1-pro|n4": [
+   2,
+   "64ea16d1732640d406a446672b159dbc44287db009159c0f0c8aa7dfd36a114e"
+  ],
+  "kimi-k3.1-pro|n5": [
+   4,
+   "f867b37e13c824a26c69a035406cbeda8e09f6ce755beb7a8775e30fad73cc10"
+  ],
+  "kimi-k3.1-pro|n6": [
+   6,
+   "6545eb21249749c1e63887a6a9b520aaf658117d26c0946569d97f1ea58e1b2b"
+  ],
+  "kimi-k3.1-pro|n7": [
+   1,
+   "32ebad5be3b2b1f42b08395faa2633de098f216981565f1a0b6c06e24b7ed8d9"
+  ],
+  "kimi-k3.1-pro|n8": [
+   3,
+   "6753d0c685a42dc842cb33e9d89f36a1021db4c63127588b5c0c88c464aa2ca7"
+  ],
+  "kimi-k3.1-pro|n9": [
+   2,
+   "a8ea6b54840b19a02654e246958db99f087b384dcb40068dd5b63bfb8ce6a941"
+  ]
+ },
+ "n_calls": 72,
+ "spend_cap_usd": 5.0
+}
