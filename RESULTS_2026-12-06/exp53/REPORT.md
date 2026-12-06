@@ -27,7 +27,7 @@ Shown rolls 1..n of its own recorded sequence, can the model write roll **n+2** 
 
 Bold ✓ marks an exact match to roll n+2. ✓= marks a collision (rolls n+1 and n+2 share a face). "i" means the answer equals the unshown roll n+1. "x" means invalid.
 
-- **Matches:** **12 of 64** in total (0–3 of 8 per model). 2 are collision items (Sol's roll 5 was among them), where the position answered cannot be told.
+- **Matches:** **12 of 64** in total (0–3 of 8 per model). One of them (Sol, roll 5) is on a collision item, where the position answered cannot be told. Astra's roll 5 is the other collision item, and it did not match.
 - **The unshown roll:** 22 answers on non-collision items equal it, nearly twice the 12 matches. So when asked for roll n+2, the models more often gave a value equal to roll n+1, the roll they were not shown.
   - The answer range is narrow (mostly 2–5), so some of these coincidences are expected.
   - This is not evidence that the models reconstructed roll n+1.
