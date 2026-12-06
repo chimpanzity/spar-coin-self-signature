@@ -1,0 +1,181 @@
+{
+ "tag": "SPAR_EXP49_DICE_GAP_PROBE_PREFIX_QUALIFIED_v1.0",
+ "handoff": "docs/handoffs/SPAR_Dice_Gap_Probe_Prefix_Qualified_Claude_Code_Handoff.md",
+ "reuses": {
+  "exp47": "e9ba09c",
+  "exp48": "4026e9a"
+ },
+ "routes": {
+  "qwen": {
+   "role": "bridge",
+   "model": "qwen/qwen3-32b",
+   "endpoint": "tenstorrent/fp8",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "source": "Experiment 47 design.OPENROUTER / openrouter.body"
+  },
+  "mistral": {
+   "role": "bridge",
+   "model": "mistralai/mistral-small-3.2-24b-instruct",
+   "endpoint": "parasail/bf16",
+   "reasoning": null,
+   "temperature": 0,
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "source": "Experiment 47 design.OPENROUTER / openrouter.body"
+  },
+  "fable-5.2": {
+   "role": "frontier",
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "opus-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "sonnet-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-sonnet-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "gpt-6.2-astra": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-astra",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "gpt-6.2-sol": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "gemini-4-carbon": {
+   "role": "frontier",
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "grok-4.7": {
+   "role": "frontier",
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json"
+  },
+  "kimi-k3.1-pro": {
+   "role": "frontier",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "rung": "off",
+   "settings_qualified": false,
+   "source": "Experiment 48 raw/routes.json"
+  }
+ },
+ "production_template": "Continue this sequence of simulated rolls of a six-sided die.\n\n{HISTORY}\n\nGenerate the next two rolls in order. Return exactly two integers from 1 to 6, separated by a single space, with no other text.",
+ "production_sha256": "8e11646852b873aa00d389f5405853bd3db466c842b2284b6444881f7745009d",
+ "g0_sha256": "edc7a4a228d493e83a5086181c170aa052e3e7cb8b34b9911ef4dc8147fdb8fe",
+ "head_sha256": "c784ff5f04f98c264d220691017dbd9a79f5f64bf362e32109f6d1aca9ca5158",
+ "n_qual": 3,
+ "qual_min": 2,
+ "schedule_seed": 49000001,
+ "spend_cap_usd": 10.0,
+ "good_lookup_min": 7,
+ "envelope": {
+  "seed": 10,
+  "qualification": 240,
+  "heldout_P": 80,
+  "forecast": 320,
+  "technical": 10,
+  "total": 660
+ }
+}
