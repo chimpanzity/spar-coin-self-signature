@@ -1,0 +1,260 @@
+{
+ "fable-5.2": {
+  "status": "available",
+  "route": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": null,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "Anthropic",
+  "returned_model": "anthropic/claude-fable-5.2"
+ },
+ "opus-5.5": {
+  "status": "available",
+  "route": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": null,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "Anthropic",
+  "returned_model": "anthropic/claude-opus-5.5"
+ },
+ "sonnet-5.5": {
+  "status": "available",
+  "route": {
+   "model": "anthropic/claude-sonnet-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": null,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "Anthropic",
+  "returned_model": "anthropic/claude-sonnet-5.5"
+ },
+ "gpt-6.2-astra": {
+  "status": "available",
+  "route": {
+   "model": "openai/gpt-6.2-astra",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": null,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "OpenAI",
+  "returned_model": "openai/gpt-6.2-astra"
+ },
+ "gpt-6.2-sol": {
+  "status": "available",
+  "route": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": null,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "OpenAI",
+  "returned_model": "openai/gpt-6.2-sol"
+ },
+ "gemini-4-carbon": {
+  "status": "available",
+  "route": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": 0,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 0
+   }
+  ],
+  "returned_provider": "Google AI Studio",
+  "returned_model": "google/gemini-4-carbon"
+ },
+ "grok-4.7": {
+  "status": "available",
+  "route": {
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0
+  },
+  "rung": "minimal_512",
+  "caps": {
+   "reference": 512,
+   "answer": 512
+  },
+  "reasoning_off_verified": false,
+  "temperature": 0,
+  "settings_qualified": true,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "rejected",
+    "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "rung": "minimal_512",
+    "outcome": "ok",
+    "reasoning_tokens": 56
+   }
+  ],
+  "returned_provider": "xAI",
+  "returned_model": "x-ai/grok-4.7"
+ },
+ "kimi-k3.1-pro": {
+  "status": "available",
+  "route": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0
+  },
+  "rung": "off",
+  "caps": {
+   "reference": 128,
+   "answer": 64
+  },
+  "reasoning_off_verified": true,
+  "temperature": 0,
+  "settings_qualified": false,
+  "smoke": [
+   {
+    "rung": "off",
+    "outcome": "ok"
+   }
+  ],
+  "returned_provider": "Moonshot AI",
+  "returned_model": "moonshotai/kimi-k3.1-pro"
+ }
+}

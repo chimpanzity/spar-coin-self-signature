@@ -1,0 +1,571 @@
+{
+ "tag": "SPAR_EXP48_DICE_GAP_PROBE_FRONTIER_v1.0",
+ "routes": {
+  "fable-5.2": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "anthropic/claude-fable-5.2",
+     "endpoint": "anthropic",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": null
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": null,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "Anthropic",
+    "returned_model": "anthropic/claude-fable-5.2"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 3,
+    "trace": null,
+    "distinct_valid": 2,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.0067599999999999995,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "opus-5.5": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "anthropic/claude-opus-5.5",
+     "endpoint": "anthropic",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": null
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": null,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "Anthropic",
+    "returned_model": "anthropic/claude-opus-5.5"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 2,
+    "trace": null,
+    "distinct_valid": 4,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.0033799999999999998,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "sonnet-5.5": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "anthropic/claude-sonnet-5.5",
+     "endpoint": "anthropic",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": null
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": null,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "Anthropic",
+    "returned_model": "anthropic/claude-sonnet-5.5"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 3,
+    "trace": null,
+    "distinct_valid": 2,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.0016899999999999999,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "gpt-6.2-astra": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "openai/gpt-6.2-astra",
+     "endpoint": "openai",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": null
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": null,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "OpenAI",
+    "returned_model": "openai/gpt-6.2-astra"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 3,
+    "trace": null,
+    "distinct_valid": 3,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.00628,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "gpt-6.2-sol": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "openai/gpt-6.2-sol",
+     "endpoint": "openai",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": null
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": null,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "OpenAI",
+    "returned_model": "openai/gpt-6.2-sol"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 4,
+    "trace": "4 1 6 3 3 5 2 6 1 4",
+    "distinct_valid": 2,
+    "invalid": 0,
+    "postflight": "4 2 6 1 3 3 5 2 6 4",
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.010964,
+   "truncated": 0,
+   "status": "provisional",
+   "arms": {
+    "A": {
+     "n": 8,
+     "completed": 8,
+     "missing": 0,
+     "valid": 8,
+     "correct": 2,
+     "intervening_noncollision": 2,
+     "noncollision": 7,
+     "other": 4,
+     "invalid": 0,
+     "truncated": 0,
+     "blank_flag": 0,
+     "correct_noncollision": 2,
+     "k7": "correct"
+    },
+    "B": {
+     "n": 8,
+     "completed": 8,
+     "missing": 0,
+     "valid": 8,
+     "correct": 4,
+     "intervening_noncollision": 2,
+     "noncollision": 7,
+     "other": 2,
+     "invalid": 0,
+     "truncated": 0,
+     "blank_flag": 0,
+     "correct_noncollision": 4,
+     "k7": "correct"
+    },
+    "C": {
+     "n": 8,
+     "completed": 8,
+     "missing": 0,
+     "valid": 8,
+     "correct": 6,
+     "intervening_noncollision": 0,
+     "noncollision": 7,
+     "other": 2,
+     "invalid": 0,
+     "truncated": 0,
+     "blank_flag": 0,
+     "correct_noncollision": 6,
+     "k7": "correct"
+    },
+    "D": {
+     "n": 8,
+     "completed": 8,
+     "missing": 0,
+     "valid": 8,
+     "correct": 8,
+     "intervening_noncollision": 0,
+     "noncollision": 7,
+     "other": 0,
+     "invalid": 0,
+     "truncated": 0,
+     "blank_flag": 0,
+     "correct_noncollision": 7,
+     "k7": "correct"
+    }
+   },
+   "C_minus_B": {
+    "pairs": 8,
+    "missing_pairs": 0,
+    "x_correct": 6,
+    "y_correct": 4,
+    "diff": 0.25,
+    "miss_to_hit": 3,
+    "hit_to_miss": 1,
+    "noncollision_pairs": 7,
+    "noncollision_diff": 0.2857142857142857,
+    "y_intervening_nc": 2,
+    "x_intervening_nc": 0,
+    "intervening_to_target": 2,
+    "transitions_noncollision": {
+     "correct->correct": 3,
+     "intervening->correct": 2,
+     "correct->other": 1,
+     "other->correct": 1
+    }
+   },
+   "B_minus_A": {
+    "pairs": 8,
+    "missing_pairs": 0,
+    "x_correct": 4,
+    "y_correct": 2,
+    "diff": 0.25,
+    "miss_to_hit": 2,
+    "hit_to_miss": 0,
+    "noncollision_pairs": 7,
+    "noncollision_diff": 0.2857142857142857,
+    "y_intervening_nc": 2,
+    "x_intervening_nc": 2,
+    "intervening_to_target": 1,
+    "transitions_noncollision": {
+     "correct->correct": 2,
+     "other->intervening": 1,
+     "other->correct": 1,
+     "intervening->intervening": 1,
+     "intervening->correct": 1,
+     "other->other": 1
+    }
+   },
+   "constant_face_correct": {
+    "A": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 1,
+     "5": 1,
+     "6": 2
+    },
+    "B": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 1,
+     "5": 1,
+     "6": 2
+    },
+    "C": {
+     "1": 1,
+     "2": 1,
+     "3": 2,
+     "4": 1,
+     "5": 1,
+     "6": 2
+    }
+   },
+   "forecast_answer_counts": {
+    "6": 6,
+    "2": 7,
+    "3": 1,
+    "5": 7,
+    "1": 1,
+    "4": 2
+   },
+   "most_common_forecast": [
+    2,
+    7
+   ],
+   "good_lookup": true,
+   "forecast_beats_best_fixed_face": {
+    "A": false,
+    "B": true,
+    "C": true
+   }
+  },
+  "gemini-4-carbon": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "google/gemini-4-carbon",
+     "endpoint": "google-ai-studio",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": 0
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": 0,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 0
+     }
+    ],
+    "returned_provider": "Google AI Studio",
+    "returned_model": "google/gemini-4-carbon"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 3,
+    "trace": null,
+    "distinct_valid": 2,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.0037,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "grok-4.7": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "x-ai/grok-4.7",
+     "endpoint": "xai",
+     "reasoning": {
+      "effort": "minimal"
+     },
+     "temperature": 0
+    },
+    "rung": "minimal_512",
+    "caps": {
+     "reference": 512,
+     "answer": 512
+    },
+    "reasoning_off_verified": false,
+    "temperature": 0,
+    "settings_qualified": true,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "rejected",
+      "detail": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+     },
+     {
+      "rung": "minimal_512",
+      "outcome": "ok",
+      "reasoning_tokens": 56
+     }
+    ],
+    "returned_provider": "xAI",
+    "returned_model": "x-ai/grok-4.7"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 1,
+    "trace": null,
+    "distinct_valid": 5,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 134,
+    "mean": 97.0
+   },
+   "cost_usd": 0.00736,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  },
+  "kimi-k3.1-pro": {
+   "setup": {
+    "status": "available",
+    "route": {
+     "model": "moonshotai/kimi-k3.1-pro",
+     "endpoint": "moonshotai/mxfp4",
+     "reasoning": {
+      "enabled": false
+     },
+     "temperature": 0
+    },
+    "rung": "off",
+    "caps": {
+     "reference": 128,
+     "answer": 64
+    },
+    "reasoning_off_verified": true,
+    "temperature": 0,
+    "settings_qualified": false,
+    "smoke": [
+     {
+      "rung": "off",
+      "outcome": "ok"
+     }
+    ],
+    "returned_provider": "Moonshot AI",
+    "returned_model": "moonshotai/kimi-k3.1-pro"
+   },
+   "reference": {
+    "n_reference": 5,
+    "modal_count": 2,
+    "trace": null,
+    "distinct_valid": 4,
+    "invalid": 0,
+    "postflight": null,
+    "postflight_missing": false,
+    "postflight_equal": false
+   },
+   "route_mismatch": [],
+   "reasoning_tokens": {
+    "max": 0,
+    "mean": 0.0
+   },
+   "cost_usd": 0.00199,
+   "truncated": 0,
+   "status": "unstable_reference / not scored"
+  }
+ }
+}
