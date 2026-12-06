@@ -71,3 +71,12 @@ $1.57.
 | Four-cell table and trials | [exp51/cells.md](exp51/cells.md), [exp51/trials_four_cells.csv](exp51/trials_four_cells.csv) |
 | Summary, checks | [exp51/summary.json](exp51/summary.json), [exp51/CHECKS.md](exp51/CHECKS.md) |
 | Protocol, raw responses (not copied) | [../track1_self_prediction/51_2026-12-06_dice_gap_probe_effort_8192/](../track1_self_prediction/51_2026-12-06_dice_gap_probe_effort_8192/) |
+
+**Track 1, experiment 52: next-roll completion baseline** ([exp52/](exp52/)). Shown the start of its own reference sequence, each frontier model writes the same next roll on 29 of 72 positions (2–5 of 9 per model). Uniform guessing would give about 12, and an unused-face rule about 23 (post hoc). Every model matches at roll 6, and none ever answers 1 or 6. This baseline belongs before Experiments 47–51. $0.03.
+
+| What | Where |
+|---|---|
+| Report | [exp52/REPORT.md](exp52/REPORT.md) |
+| Results table and trials | [exp52/table.md](exp52/table.md), [exp52/trials.csv](exp52/trials.csv) |
+| Summary, checks | [exp52/summary.json](exp52/summary.json), [exp52/CHECKS.md](exp52/CHECKS.md) |
+| Protocol, raw responses (not copied) | [../track1_self_prediction/52_2026-12-06_next_roll_completion_baseline/](../track1_self_prediction/52_2026-12-06_next_roll_completion_baseline/) |
