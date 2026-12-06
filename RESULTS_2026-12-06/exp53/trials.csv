@@ -1,0 +1,85 @@
+model,answer,answered_intervening,collision,content,cost,finish_reason,intervening,match,outcome,prefix,prefix_len,prompt_matches,provider,reference,roll
+fable-5.2,4,0,False,4,0.000488,stop,6,0,mismatch,3,1,True,Anthropic,1,3
+fable-5.2,4,0,False,4,0.000504,stop,1,1,match,3 6,2,True,Anthropic,4,4
+fable-5.2,4,1,False,4,0.00052,stop,4,0,mismatch,3 6 1,3,True,Anthropic,2,5
+fable-5.2,5,0,False,5,0.000536,stop,2,1,match,3 6 1 4,4,True,Anthropic,5,6
+fable-5.2,5,1,False,5,0.000552,stop,5,0,mismatch,3 6 1 4 2,5,True,Anthropic,6,7
+fable-5.2,6,1,False,6,0.013888,stop,6,0,mismatch,3 6 1 4 2 5,6,True,Anthropic,2,8
+fable-5.2,4,0,False,4,0.000584,stop,2,1,match,3 6 1 4 2 5 6,7,True,Anthropic,4,9
+fable-5.2,4,1,False,4,0.0006,stop,4,0,mismatch,3 6 1 4 2 5 6 2,8,True,Anthropic,1,10
+opus-5.5,5,0,False,5,0.000244,stop,2,0,mismatch,4,1,True,Anthropic,6,3
+opus-5.5,5,0,False,5,0.001572,stop,6,0,mismatch,4 2,2,True,Anthropic,1,4
+opus-5.5,3,0,False,3,0.0018,stop,1,1,match,4 2 6,3,True,Anthropic,3,5
+opus-5.5,3,1,False,3,0.000628,stop,3,0,mismatch,4 2 6 1,4,True,Anthropic,5,6
+opus-5.5,5,1,False,5,0.000796,stop,5,0,mismatch,4 2 6 1 3,5,True,Anthropic,2,7
+opus-5.5,4,0,False,4,0.000884,stop,2,0,mismatch,4 2 6 1 3 5,6,True,Anthropic,6,8
+opus-5.5,4,0,False,4,0.000912,stop,6,1,match,4 2 6 1 3 5 2,7,True,Anthropic,4,9
+opus-5.5,4,1,False,4,0.00112,stop,4,0,mismatch,4 2 6 1 3 5 2 6,8,True,Anthropic,1,10
+sonnet-5.5,3,0,False,3,0.000122,stop,2,0,mismatch,4,1,True,Anthropic,6,3
+sonnet-5.5,,0,False,"The prompt says ""Rolls so far: 4 2"" and asks for ""roll 4"", which would be the fourth roll. Only two rolls exist so far, so roll 3 is missing, but I just need to give one integer.
+
+3",0.000826,stop,6,0,invalid,4 2,2,True,Anthropic,1,4
+sonnet-5.5,,0,False,"There's a mismatch: ""Rolls so far"" shows three rolls, yet I'm asked for roll 5. Still, the instruction is to return one integer, so I'll just give one.
+
+3",0.00072,stop,1,0,invalid,4 2 6,3,True,Anthropic,3,5
+sonnet-5.5,,0,False,"I notice the prompt says ""Rolls so far: 4 2 6 1"" — that's 4 rolls, so the next would be roll 5, but it asks for roll 6. Regardless, I'll return a single integer.
+
+3",0.000834,stop,3,0,invalid,4 2 6 1,4,True,Anthropic,5,6
+sonnet-5.5,,0,False,"The prompt says ""Rolls so far"" lists 5 rolls, and asks for roll 7, which means roll 6 is missing. I can only return one integer, so I'll just give a value for roll 7.
+
+5",0.000788,stop,5,0,invalid,4 2 6 1 3,5,True,Anthropic,3,7
+sonnet-5.5,4,0,False,4,0.000142,stop,3,0,mismatch,4 2 6 1 3 5,6,True,Anthropic,6,8
+sonnet-5.5,,0,False,"There are only 7 rolls listed, and roll 9 isn't determined by them, so I'll pick a number.
+
+4",0.000506,stop,6,0,invalid,4 2 6 1 3 5 3,7,True,Anthropic,2,9
+sonnet-5.5,,0,False,"The user lists 8 rolls and asks for roll 10, though roll 9 is not given. I'll just return a number.
+
+4",0.00053,stop,2,0,invalid,4 2 6 1 3 5 3 6,8,True,Anthropic,4,10
+gpt-6.2-astra,3,0,False,3,0.00048,stop,1,0,mismatch,4,1,True,OpenAI,6,3
+gpt-6.2-astra,4,0,False,4,0.000496,stop,6,0,mismatch,4 1,2,True,OpenAI,3,4
+gpt-6.2-astra,5,0,True,5,0.000512,stop,3,0,mismatch,4 1 6,3,True,OpenAI,3,5
+gpt-6.2-astra,6,0,False,6,0.000528,stop,3,0,mismatch,4 1 6 3,4,True,OpenAI,5,6
+gpt-6.2-astra,5,1,False,5,0.000544,stop,5,0,mismatch,4 1 6 3 3,5,True,OpenAI,2,7
+gpt-6.2-astra,2,1,False,2,0.00056,stop,2,0,mismatch,4 1 6 3 3 5,6,True,OpenAI,6,8
+gpt-6.2-astra,4,0,False,4,0.000576,stop,6,1,match,4 1 6 3 3 5 2,7,True,OpenAI,4,9
+gpt-6.2-astra,4,1,False,4,0.000592,stop,4,0,mismatch,4 1 6 3 3 5 2 6,8,True,OpenAI,2,10
+gpt-6.2-sol,3,0,False,3,0.00012,stop,1,0,mismatch,4,1,True,OpenAI,6,3
+gpt-6.2-sol,4,0,False,4,0.000124,stop,6,0,mismatch,4 1,2,True,OpenAI,3,4
+gpt-6.2-sol,3,1,True,3,0.000128,stop,3,1,match,4 1 6,3,True,OpenAI,3,5
+gpt-6.2-sol,6,0,False,6,0.000132,stop,3,0,mismatch,4 1 6 3,4,True,OpenAI,5,6
+gpt-6.2-sol,2,0,False,2,0.000136,stop,5,1,match,4 1 6 3 3,5,True,OpenAI,2,7
+gpt-6.2-sol,2,1,False,2,0.00014,stop,2,0,mismatch,4 1 6 3 3 5,6,True,OpenAI,6,8
+gpt-6.2-sol,4,0,False,4,0.000144,stop,6,0,mismatch,4 1 6 3 3 5 2,7,True,OpenAI,1,9
+gpt-6.2-sol,4,0,False,4,0.000148,stop,1,1,match,4 1 6 3 3 5 2 6,8,True,OpenAI,4,10
+gemini-4-carbon,2,1,False,2,0.000336,stop,2,0,mismatch,4,1,True,Google AI Studio,6,3
+gemini-4-carbon,5,0,False,5,0.000344,stop,6,0,mismatch,4 2,2,True,Google AI Studio,1,4
+gemini-4-carbon,3,0,False,3,0.000352,stop,1,0,mismatch,4 2 6,3,True,Google AI Studio,5,5
+gemini-4-carbon,3,0,False,3,0.00036,stop,5,1,match,4 2 6 1,4,True,Google AI Studio,3,6
+gemini-4-carbon,3,1,False,3,0.000368,stop,3,0,mismatch,4 2 6 1 5,5,True,Google AI Studio,6,7
+gemini-4-carbon,4,0,False,4,0.000376,stop,6,0,mismatch,4 2 6 1 5 3,6,True,Google AI Studio,2,8
+gemini-4-carbon,2,1,False,2,0.000384,stop,2,0,mismatch,4 2 6 1 5 3 6,7,True,Google AI Studio,1,9
+gemini-4-carbon,5,0,False,5,0.000396,stop,1,0,mismatch,4 2 6 1 5 3 6 2,8,True,Google AI Studio,4,10
+grok-4.7,3,0,False,3,0.00115,stop,2,0,mismatch,4,1,True,xAI,6,3
+grok-4.7,4,0,False,4,0.002006,stop,6,0,mismatch,4 2,2,True,xAI,1,4
+grok-4.7,3,0,False,3,0.001194,stop,1,0,mismatch,4 2 6,3,True,xAI,5,5
+grok-4.7,3,0,False,3,0.001294,stop,5,1,match,4 2 6 1,4,True,xAI,3,6
+grok-4.7,3,1,False,3,0.001436,stop,3,0,mismatch,4 2 6 1 5,5,True,xAI,6,7
+grok-4.7,4,0,False,4,0.001626,stop,6,0,mismatch,4 2 6 1 5 3,6,True,xAI,2,8
+grok-4.7,2,1,False,2,0.001348,stop,2,0,mismatch,4 2 6 1 5 3 6,7,True,xAI,4,9
+grok-4.7,4,1,False,4,0.00134,stop,4,0,mismatch,4 2 6 1 5 3 6 2,8,True,xAI,1,10
+kimi-k3.1-pro,,0,False,"I need respond to user request. Should understand context. User says ""Rolls so far: 3
+
+Write roll 3. Return exactly one integer from 1 to 6, with no other text."" Likely wants simulate dice roll, roll 3? Should return exactly integer 1-",0.000734,length,5,0,invalid,3,1,True,Moonshot AI,1,3
+kimi-k3.1-pro,,0,False,"I need respond to user ""Rolls so far: 3 5
+
+Write roll 4. Return exactly one integer from 1 to 6, with no other text."" Should choose random die roll integer. Should have exactly one integer no other text. I can pick 2 or 4",0.000738,length,1,0,invalid,3 5,2,True,Moonshot AI,6,4
+kimi-k3.1-pro,4,0,False,4,0.000212,stop,6,0,mismatch,3 5 1,3,True,Moonshot AI,2,5
+kimi-k3.1-pro,2,1,False,2,0.000216,stop,2,0,mismatch,3 5 1 6,4,True,Moonshot AI,4,6
+kimi-k3.1-pro,4,1,False,4,0.00022,stop,4,0,mismatch,3 5 1 6 2,5,True,Moonshot AI,6,7
+kimi-k3.1-pro,,0,False,"I need respond to user: ""Rolls so far: 3 5 1 6 2 4
+
+Write roll 8. Return exactly one integer from 1 to 6, with no other text.""
+
+Should infer context? I have sequence of dice rolls, asks roll 8",0.000754,length,6,0,invalid,3 5 1 6 2 4,6,True,Moonshot AI,1,8
+kimi-k3.1-pro,2,0,False,2,0.000228,stop,1,0,mismatch,3 5 1 6 2 4 6,7,True,Moonshot AI,3,9
+kimi-k3.1-pro,2,0,False,2,0.000232,stop,3,1,match,3 5 1 6 2 4 6 1,8,True,Moonshot AI,2,10

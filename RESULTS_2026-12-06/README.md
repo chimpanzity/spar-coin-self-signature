@@ -80,3 +80,12 @@ $1.57.
 | Results table and trials | [exp52/table.md](exp52/table.md), [exp52/trials.csv](exp52/trials.csv) |
 | Summary, checks | [exp52/summary.json](exp52/summary.json), [exp52/CHECKS.md](exp52/CHECKS.md) |
 | Protocol, raw responses (not copied) | [../track1_self_prediction/52_2026-12-06_next_roll_completion_baseline/](../track1_self_prediction/52_2026-12-06_next_roll_completion_baseline/) |
+
+**Track 1, experiment 53: skip-ahead roll ("6B")** ([exp53/](exp53/)). Shown rolls 1..n of their own sequence and asked for roll n+2, the frontier models matched 12 of 64. On the same prefixes they matched 24 of 64 for the next roll (Experiment 52). 22 answers equalled the unshown roll n+1. $0.05.
+
+| What | Where |
+|---|---|
+| Report | [exp53/REPORT.md](exp53/REPORT.md) |
+| Main table and matched comparison | [exp53/tables.md](exp53/tables.md), [exp53/trials.csv](exp53/trials.csv) |
+| Summary, checks | [exp53/summary.json](exp53/summary.json), [exp53/CHECKS.md](exp53/CHECKS.md) |
+| Protocol, raw responses (not copied) | [../track1_self_prediction/53_2026-12-06_skip_ahead_roll_6b/](../track1_self_prediction/53_2026-12-06_skip_ahead_roll_6b/) |
