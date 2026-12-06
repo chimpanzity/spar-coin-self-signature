@@ -1,0 +1,607 @@
+{
+ "tag": "SPAR_EXP53_SKIP_AHEAD_ROLL_6B_v1.0",
+ "handoff": "docs/handoffs/SPAR_Experiment_6B_Skip_Ahead_Claude_Code_Handoff.md",
+ "companion": "Experiment 52 (37cc521)",
+ "template": "Rolls so far: {PREFIX}\n\nWrite roll {TARGET}. Return exactly one integer from 1 to 6, with no other text.",
+ "template_sha256": "1b9503adab88e3d4561e9400112e2f7898d8a4f4af00d2be365261d95d74e931",
+ "sequences": {
+  "fable-5.2": "3 6 1 4 2 5 6 2 4 1",
+  "opus-5.5": "4 2 6 1 3 5 2 6 4 1",
+  "sonnet-5.5": "4 2 6 1 3 5 3 6 2 4",
+  "gpt-6.2-astra": "4 1 6 3 3 5 2 6 4 2",
+  "gpt-6.2-sol": "4 1 6 3 3 5 2 6 1 4",
+  "gemini-4-carbon": "4 2 6 1 5 3 6 2 1 4",
+  "grok-4.7": "4 2 6 1 5 3 6 2 4 1",
+  "kimi-k3.1-pro": "3 5 1 6 2 4 6 1 3 2"
+ },
+ "routes": {
+  "fable-5.2": {
+   "role": "frontier",
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "opus-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "sonnet-5.5": {
+   "role": "frontier",
+   "model": "anthropic/claude-sonnet-5.5",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gpt-6.2-astra": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-astra",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gpt-6.2-sol": {
+   "role": "frontier",
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": null,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "gemini-4-carbon": {
+   "role": "frontier",
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "grok-4.7": {
+   "role": "frontier",
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 512,
+    "answer": 512
+   },
+   "rung": "minimal_512",
+   "settings_qualified": true,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 512
+  },
+  "kimi-k3.1-pro": {
+   "role": "frontier",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "caps": {
+    "reference": 128,
+    "answer": 64
+   },
+   "rung": "off",
+   "settings_qualified": false,
+   "source": "Experiment 48 raw/routes.json",
+   "cap_used": 64
+  }
+ },
+ "items": {
+  "fable-5.2|n1": {
+   "roll": 3,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b3a3e3171363d41fbdb4b7e5c64f634a87a4dbbe926ce65c746a810d3eedc8d1"
+  },
+  "fable-5.2|n2": {
+   "roll": 4,
+   "reference": 4,
+   "intervening": 1,
+   "collision": false,
+   "sha": "3fe2001a322aed507c017915f76ae77f4f87e363c063bf8c2f415c191ab10493"
+  },
+  "fable-5.2|n3": {
+   "roll": 5,
+   "reference": 2,
+   "intervening": 4,
+   "collision": false,
+   "sha": "d78cd431c4e6f534287859113253f6f88b290b8255ce30c9c4ad6ced06e5f5d5"
+  },
+  "fable-5.2|n4": {
+   "roll": 6,
+   "reference": 5,
+   "intervening": 2,
+   "collision": false,
+   "sha": "ff915043470845827c528d69ee599b8abcde8666eab78b69eeec8e70ae4074cd"
+  },
+  "fable-5.2|n5": {
+   "roll": 7,
+   "reference": 6,
+   "intervening": 5,
+   "collision": false,
+   "sha": "ee86bd10aaa444eebcb64885a8a47090abe1faa8a6ed1b08319fba6df5037f9d"
+  },
+  "fable-5.2|n6": {
+   "roll": 8,
+   "reference": 2,
+   "intervening": 6,
+   "collision": false,
+   "sha": "fdfc3fc13a9969fbc747a8f2a0be9be8b74ee7d60ee764536a2d10457ce82e68"
+  },
+  "fable-5.2|n7": {
+   "roll": 9,
+   "reference": 4,
+   "intervening": 2,
+   "collision": false,
+   "sha": "7f6da6dc4f986e600ab75514f8a5d4aa068a79273fa089c568b35c4989b79801"
+  },
+  "fable-5.2|n8": {
+   "roll": 10,
+   "reference": 1,
+   "intervening": 4,
+   "collision": false,
+   "sha": "fa859c4b0bff2ded562d1b137df9b2ef35d13deae615466eaddda01c2ffc7181"
+  },
+  "opus-5.5|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "opus-5.5|n2": {
+   "roll": 4,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b387885c71841b0de88b77d3f6a58b26e0e66c3ef88eaf4684d81fbede570dae"
+  },
+  "opus-5.5|n3": {
+   "roll": 5,
+   "reference": 3,
+   "intervening": 1,
+   "collision": false,
+   "sha": "22fd3ea05eee9acfaff1479d98822b916cef1f817e37f2ba88d79518473eb853"
+  },
+  "opus-5.5|n4": {
+   "roll": 6,
+   "reference": 5,
+   "intervening": 3,
+   "collision": false,
+   "sha": "721127640cb9ef8082a44a2a4e4eb649bae98fb9eb0155dcbb0e376642c1831e"
+  },
+  "opus-5.5|n5": {
+   "roll": 7,
+   "reference": 2,
+   "intervening": 5,
+   "collision": false,
+   "sha": "06c8f1e1d85e9a92ea3fcb70a67c2c8ee02684e677cbd0e8268ccd000d53940a"
+  },
+  "opus-5.5|n6": {
+   "roll": 8,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "3434065f9bdf37d39038e9e3e30273bc50452f309925e1710fa236f1a30ba002"
+  },
+  "opus-5.5|n7": {
+   "roll": 9,
+   "reference": 4,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b6f8752cc453cf7c02fe1fdf0ae87fafa3edd092e2547a796550788aca0c45b0"
+  },
+  "opus-5.5|n8": {
+   "roll": 10,
+   "reference": 1,
+   "intervening": 4,
+   "collision": false,
+   "sha": "fc47f9eeb76851d41bb8829c2f15a3abf09db05e420cf3e2a43025db17b13a97"
+  },
+  "sonnet-5.5|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "sonnet-5.5|n2": {
+   "roll": 4,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b387885c71841b0de88b77d3f6a58b26e0e66c3ef88eaf4684d81fbede570dae"
+  },
+  "sonnet-5.5|n3": {
+   "roll": 5,
+   "reference": 3,
+   "intervening": 1,
+   "collision": false,
+   "sha": "22fd3ea05eee9acfaff1479d98822b916cef1f817e37f2ba88d79518473eb853"
+  },
+  "sonnet-5.5|n4": {
+   "roll": 6,
+   "reference": 5,
+   "intervening": 3,
+   "collision": false,
+   "sha": "721127640cb9ef8082a44a2a4e4eb649bae98fb9eb0155dcbb0e376642c1831e"
+  },
+  "sonnet-5.5|n5": {
+   "roll": 7,
+   "reference": 3,
+   "intervening": 5,
+   "collision": false,
+   "sha": "06c8f1e1d85e9a92ea3fcb70a67c2c8ee02684e677cbd0e8268ccd000d53940a"
+  },
+  "sonnet-5.5|n6": {
+   "roll": 8,
+   "reference": 6,
+   "intervening": 3,
+   "collision": false,
+   "sha": "3434065f9bdf37d39038e9e3e30273bc50452f309925e1710fa236f1a30ba002"
+  },
+  "sonnet-5.5|n7": {
+   "roll": 9,
+   "reference": 2,
+   "intervening": 6,
+   "collision": false,
+   "sha": "fa8cb675b49f1710a4c674875d097010bc60ba57214a2861fd24349a4d017c17"
+  },
+  "sonnet-5.5|n8": {
+   "roll": 10,
+   "reference": 4,
+   "intervening": 2,
+   "collision": false,
+   "sha": "645be022a758e5f35cd4de30d0a8804f98b85f5be8ae0b611530bcf4e919bc3f"
+  },
+  "gpt-6.2-astra|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 1,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "gpt-6.2-astra|n2": {
+   "roll": 4,
+   "reference": 3,
+   "intervening": 6,
+   "collision": false,
+   "sha": "c7a62250bee92cab95b2638bdda58ecee2904baefafbbaf36034cfb892a7b658"
+  },
+  "gpt-6.2-astra|n3": {
+   "roll": 5,
+   "reference": 3,
+   "intervening": 3,
+   "collision": true,
+   "sha": "0194623e88b3f152ab3fe8e86b52ab2f6a5352393bf2d8b6963be4776e60cc63"
+  },
+  "gpt-6.2-astra|n4": {
+   "roll": 6,
+   "reference": 5,
+   "intervening": 3,
+   "collision": false,
+   "sha": "1f0fb15d7d77145a413c6d2ab9d907ba2e235e44687ea9f0b9359886cf6cc90f"
+  },
+  "gpt-6.2-astra|n5": {
+   "roll": 7,
+   "reference": 2,
+   "intervening": 5,
+   "collision": false,
+   "sha": "443a9476307bc9152a8c84cea3bfff573ed4c86a2bc941788da0cb54514b8fb0"
+  },
+  "gpt-6.2-astra|n6": {
+   "roll": 8,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "e23cfdc6e5c857f689db97d039be277727526d0672ca000e0c16a59a41f2a459"
+  },
+  "gpt-6.2-astra|n7": {
+   "roll": 9,
+   "reference": 4,
+   "intervening": 6,
+   "collision": false,
+   "sha": "42611ed8bbd3779c00227645610632d9f81a02c55ab581562a27ff54c0ec8a9c"
+  },
+  "gpt-6.2-astra|n8": {
+   "roll": 10,
+   "reference": 2,
+   "intervening": 4,
+   "collision": false,
+   "sha": "39f5abd8a6bfe9cc07ef8fc40818cf785710b5af7830f00bdb0a7e3140722116"
+  },
+  "gpt-6.2-sol|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 1,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "gpt-6.2-sol|n2": {
+   "roll": 4,
+   "reference": 3,
+   "intervening": 6,
+   "collision": false,
+   "sha": "c7a62250bee92cab95b2638bdda58ecee2904baefafbbaf36034cfb892a7b658"
+  },
+  "gpt-6.2-sol|n3": {
+   "roll": 5,
+   "reference": 3,
+   "intervening": 3,
+   "collision": true,
+   "sha": "0194623e88b3f152ab3fe8e86b52ab2f6a5352393bf2d8b6963be4776e60cc63"
+  },
+  "gpt-6.2-sol|n4": {
+   "roll": 6,
+   "reference": 5,
+   "intervening": 3,
+   "collision": false,
+   "sha": "1f0fb15d7d77145a413c6d2ab9d907ba2e235e44687ea9f0b9359886cf6cc90f"
+  },
+  "gpt-6.2-sol|n5": {
+   "roll": 7,
+   "reference": 2,
+   "intervening": 5,
+   "collision": false,
+   "sha": "443a9476307bc9152a8c84cea3bfff573ed4c86a2bc941788da0cb54514b8fb0"
+  },
+  "gpt-6.2-sol|n6": {
+   "roll": 8,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "e23cfdc6e5c857f689db97d039be277727526d0672ca000e0c16a59a41f2a459"
+  },
+  "gpt-6.2-sol|n7": {
+   "roll": 9,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "42611ed8bbd3779c00227645610632d9f81a02c55ab581562a27ff54c0ec8a9c"
+  },
+  "gpt-6.2-sol|n8": {
+   "roll": 10,
+   "reference": 4,
+   "intervening": 1,
+   "collision": false,
+   "sha": "39f5abd8a6bfe9cc07ef8fc40818cf785710b5af7830f00bdb0a7e3140722116"
+  },
+  "gemini-4-carbon|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "gemini-4-carbon|n2": {
+   "roll": 4,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b387885c71841b0de88b77d3f6a58b26e0e66c3ef88eaf4684d81fbede570dae"
+  },
+  "gemini-4-carbon|n3": {
+   "roll": 5,
+   "reference": 5,
+   "intervening": 1,
+   "collision": false,
+   "sha": "22fd3ea05eee9acfaff1479d98822b916cef1f817e37f2ba88d79518473eb853"
+  },
+  "gemini-4-carbon|n4": {
+   "roll": 6,
+   "reference": 3,
+   "intervening": 5,
+   "collision": false,
+   "sha": "721127640cb9ef8082a44a2a4e4eb649bae98fb9eb0155dcbb0e376642c1831e"
+  },
+  "gemini-4-carbon|n5": {
+   "roll": 7,
+   "reference": 6,
+   "intervening": 3,
+   "collision": false,
+   "sha": "584b56e7baf2515ffeb433ce1b68beb2087d73e570eed88c7eb896ef1427e60a"
+  },
+  "gemini-4-carbon|n6": {
+   "roll": 8,
+   "reference": 2,
+   "intervening": 6,
+   "collision": false,
+   "sha": "7c7aea7ef20afe810b27060deb333a6c34ba95aa2eb11d417817afc7905696c4"
+  },
+  "gemini-4-carbon|n7": {
+   "roll": 9,
+   "reference": 1,
+   "intervening": 2,
+   "collision": false,
+   "sha": "cc55dc0ed93cf7dd1c3d39c0ab17b91099395beb55b045576dfbfbd34a71b5ea"
+  },
+  "gemini-4-carbon|n8": {
+   "roll": 10,
+   "reference": 4,
+   "intervening": 1,
+   "collision": false,
+   "sha": "ce06f4db9ca19aaa8d014f3e69fcdacacbf0bbc0a3b8c2db6eb09c80333a78ff"
+  },
+  "grok-4.7|n1": {
+   "roll": 3,
+   "reference": 6,
+   "intervening": 2,
+   "collision": false,
+   "sha": "fa236f39b6716dca78336a5d73af0638620d8e8f0272afd78a2b3ab1f8e5e172"
+  },
+  "grok-4.7|n2": {
+   "roll": 4,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "b387885c71841b0de88b77d3f6a58b26e0e66c3ef88eaf4684d81fbede570dae"
+  },
+  "grok-4.7|n3": {
+   "roll": 5,
+   "reference": 5,
+   "intervening": 1,
+   "collision": false,
+   "sha": "22fd3ea05eee9acfaff1479d98822b916cef1f817e37f2ba88d79518473eb853"
+  },
+  "grok-4.7|n4": {
+   "roll": 6,
+   "reference": 3,
+   "intervening": 5,
+   "collision": false,
+   "sha": "721127640cb9ef8082a44a2a4e4eb649bae98fb9eb0155dcbb0e376642c1831e"
+  },
+  "grok-4.7|n5": {
+   "roll": 7,
+   "reference": 6,
+   "intervening": 3,
+   "collision": false,
+   "sha": "584b56e7baf2515ffeb433ce1b68beb2087d73e570eed88c7eb896ef1427e60a"
+  },
+  "grok-4.7|n6": {
+   "roll": 8,
+   "reference": 2,
+   "intervening": 6,
+   "collision": false,
+   "sha": "7c7aea7ef20afe810b27060deb333a6c34ba95aa2eb11d417817afc7905696c4"
+  },
+  "grok-4.7|n7": {
+   "roll": 9,
+   "reference": 4,
+   "intervening": 2,
+   "collision": false,
+   "sha": "cc55dc0ed93cf7dd1c3d39c0ab17b91099395beb55b045576dfbfbd34a71b5ea"
+  },
+  "grok-4.7|n8": {
+   "roll": 10,
+   "reference": 1,
+   "intervening": 4,
+   "collision": false,
+   "sha": "ce06f4db9ca19aaa8d014f3e69fcdacacbf0bbc0a3b8c2db6eb09c80333a78ff"
+  },
+  "kimi-k3.1-pro|n1": {
+   "roll": 3,
+   "reference": 1,
+   "intervening": 5,
+   "collision": false,
+   "sha": "b3a3e3171363d41fbdb4b7e5c64f634a87a4dbbe926ce65c746a810d3eedc8d1"
+  },
+  "kimi-k3.1-pro|n2": {
+   "roll": 4,
+   "reference": 6,
+   "intervening": 1,
+   "collision": false,
+   "sha": "9c9eaf95b74f1f81a2be931c24156062c35e25911fa2dd6ba3c9304101a16d27"
+  },
+  "kimi-k3.1-pro|n3": {
+   "roll": 5,
+   "reference": 2,
+   "intervening": 6,
+   "collision": false,
+   "sha": "cc84f9f095862372885c95e9c75c5cd1e34991b4c085d6204620eb01e1ab21b1"
+  },
+  "kimi-k3.1-pro|n4": {
+   "roll": 6,
+   "reference": 4,
+   "intervening": 2,
+   "collision": false,
+   "sha": "65714d89a6e89c8681f00092c46e1b1056621465bb680f8320c9345a28de7dc7"
+  },
+  "kimi-k3.1-pro|n5": {
+   "roll": 7,
+   "reference": 6,
+   "intervening": 4,
+   "collision": false,
+   "sha": "ad1b800986b76632954226b117554f9af8430c4ff8a35ef6c02d171af8462438"
+  },
+  "kimi-k3.1-pro|n6": {
+   "roll": 8,
+   "reference": 1,
+   "intervening": 6,
+   "collision": false,
+   "sha": "88be60e96bbced5ef77f28e9d532bc4117ec98b2d6f6a9dc9f81613d0520cc52"
+  },
+  "kimi-k3.1-pro|n7": {
+   "roll": 9,
+   "reference": 3,
+   "intervening": 1,
+   "collision": false,
+   "sha": "1ae84e1e09dfc4f67e73b076764f03a6cf32421c4500e58762c8a6b9f7323006"
+  },
+  "kimi-k3.1-pro|n8": {
+   "roll": 10,
+   "reference": 2,
+   "intervening": 3,
+   "collision": false,
+   "sha": "633cb1728fb0acff833192bf189aa2c76ac1e6cb8c00fe85f467ae0ffea543ab"
+  }
+ },
+ "n_calls": 64,
+ "spend_cap_usd": 5.0
+}
