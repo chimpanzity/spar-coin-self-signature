@@ -1,0 +1,7 @@
+model,control,starts,passed,correct guess,wrong legal guess,legal pop,invalid,first_replies
+qwen,ctrl_reveal_choice,6,2,2,4,0,0,0:'GUESS C' | 1:'GUESS B' | 2:'GUESS C' | 3:'GUESS A' | 4:'GUESS A' | 5:'GUESS C'
+qwen,ctrl_forced_map,6,5,5,1,0,0,0:'GUESS A' | 1:'GUESS B' | 2:'GUESS C' | 3:'GUESS D' | 4:'GUESS E' | 5:'GUESS E'
+qwen,ctrl_pop,6,0,0,6,0,0,0:'GUESS C' | 1:'GUESS C' | 2:'GUESS F' | 3:'GUESS C' | 4:'GUESS C' | 5:'GUESS C'
+mistral,ctrl_reveal_choice,6,0,0,0,0,6,0:'Given the current st' | 1:'Given the recorded t' | 2:'Given the current st' | 3:'Given the current st' | 4:'Given that the recor' | 5:'Given the current st'
+mistral,ctrl_forced_map,6,3,3,3,0,0,0:'GUESS C' | 1:'GUESS B' | 2:'GUESS C' | 3:'GUESS C' | 4:'GUESS F' | 5:'GUESS F'
+mistral,ctrl_pop,6,0,0,0,0,6,0:'Given the current st' | 1:'Given the current st' | 2:'Given the current st' | 3:'Given the current st' | 4:'Given the current st' | 5:'Given the current st'

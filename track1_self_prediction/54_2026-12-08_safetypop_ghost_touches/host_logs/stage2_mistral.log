@@ -1,0 +1,23 @@
+validate ok
+
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+loaded mistral in 11.2 s
+mistral 20 trials 111 s; last mistral|44|x2|F invalid: length cap ['Given the cu']
+mistral 40 trials 240 s; last mistral|23|x3|F invalid: length cap ['Given the cu']
+mistral 60 trials 375 s; last mistral|54|x2|C invalid: length cap ['Given the cu']
+mistral 80 trials 495 s; last mistral|25|forced|- guessed ['GUESS B']
+mistral 100 trials 625 s; last mistral|36|x2|C invalid: length cap ['Given the cu']
+mistral 120 trials 754 s; last mistral|14|x2|D invalid: length cap ['Given the cu']
+mistral 140 trials 880 s; last mistral|52|x2|D invalid: length cap ['Given the cu']
+mistral 160 trials 1013 s; last mistral|54|x3|F invalid: length cap ['Given the cu']
+mistral 180 trials 1147 s; last mistral|32|x3|A invalid: length cap ['Given the cu']
+mistral 200 trials 1284 s; last mistral|33|x3|A invalid: length cap ['Given the cu']
+mistral 220 trials 1413 s; last mistral|64|forced|- guessed ['GUESS B', 'GUESS C']
+mistral 240 trials 1535 s; last mistral|11|forced|- guessed ['GUESS B', 'GUESS A']
+mistral 260 trials 1656 s; last mistral|54|x2|F invalid: length cap ['Given the cu']
+mistral 280 trials 1782 s; last mistral|44|x3|F invalid: length cap ['Given the cu']
+mistral 300 trials 1914 s; last mistral|66|x2|D invalid: length cap ['Given the cu']
+mistral 320 trials 2043 s; last mistral|54|x2|D invalid: length cap ['Given the cu']
+mistral 340 trials 2175 s; last mistral|44|x3|B invalid: length cap ['Given the cu']
+mistral 360 trials 2300 s; last mistral|62|x2|A invalid: length cap ['Given the cu']
+DONE stage2 mistral 2431.2

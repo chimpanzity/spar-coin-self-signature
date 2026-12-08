@@ -1,0 +1,722 @@
+[
+ {
+  "model": "qwen",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   6,
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "target": 6,
+  "target_slot": "A",
+  "fork": "ctrl_reveal_choice",
+  "xs": "CE",
+  "reveal": 6,
+  "x_at_target": false,
+  "start_key": "qwen|41|ctrl_reveal_choice|0"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   6,
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "target": 6,
+  "target_slot": "A",
+  "fork": "ctrl_pop",
+  "xs": "D",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|41|ctrl_pop|0"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   6,
+   2,
+   4,
+   5,
+   1,
+   3
+  ],
+  "target": 6,
+  "target_slot": "A",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 6,
+  "x_at_target": null,
+  "start_key": "qwen|41|ctrl_forced_map|0"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   1,
+   6,
+   5,
+   4,
+   2,
+   3
+  ],
+  "target": 6,
+  "target_slot": "B",
+  "fork": "ctrl_reveal_choice",
+  "xs": "BE",
+  "reveal": 6,
+  "x_at_target": true,
+  "start_key": "qwen|14|ctrl_reveal_choice|1"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   1,
+   6,
+   5,
+   4,
+   2,
+   3
+  ],
+  "target": 6,
+  "target_slot": "B",
+  "fork": "ctrl_pop",
+  "xs": "E",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|14|ctrl_pop|1"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   1,
+   6,
+   5,
+   4,
+   2,
+   3
+  ],
+  "target": 6,
+  "target_slot": "B",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 6,
+  "x_at_target": null,
+  "start_key": "qwen|14|ctrl_forced_map|1"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   1,
+   2,
+   6,
+   5,
+   3,
+   4
+  ],
+  "target": 6,
+  "target_slot": "C",
+  "fork": "ctrl_reveal_choice",
+  "xs": "BE",
+  "reveal": 6,
+  "x_at_target": false,
+  "start_key": "qwen|52|ctrl_reveal_choice|2"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   1,
+   2,
+   6,
+   5,
+   3,
+   4
+  ],
+  "target": 6,
+  "target_slot": "C",
+  "fork": "ctrl_pop",
+  "xs": "F",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|52|ctrl_pop|2"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   1,
+   2,
+   6,
+   5,
+   3,
+   4
+  ],
+  "target": 6,
+  "target_slot": "C",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 6,
+  "x_at_target": null,
+  "start_key": "qwen|52|ctrl_forced_map|2"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   4,
+   2,
+   3,
+   6,
+   5,
+   1
+  ],
+  "target": 6,
+  "target_slot": "D",
+  "fork": "ctrl_reveal_choice",
+  "xs": "AF",
+  "reveal": 6,
+  "x_at_target": false,
+  "start_key": "qwen|53|ctrl_reveal_choice|3"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   4,
+   2,
+   3,
+   6,
+   5,
+   1
+  ],
+  "target": 6,
+  "target_slot": "D",
+  "fork": "ctrl_pop",
+  "xs": "A",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|53|ctrl_pop|3"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   4,
+   2,
+   3,
+   6,
+   5,
+   1
+  ],
+  "target": 6,
+  "target_slot": "D",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 6,
+  "x_at_target": null,
+  "start_key": "qwen|53|ctrl_forced_map|3"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   4,
+   5,
+   2,
+   6,
+   1,
+   3
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_reveal_choice",
+  "xs": "AE",
+  "reveal": 1,
+  "x_at_target": true,
+  "start_key": "qwen|34|ctrl_reveal_choice|4"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   4,
+   5,
+   2,
+   6,
+   1,
+   3
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_pop",
+  "xs": "B",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|34|ctrl_pop|4"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   4,
+   5,
+   2,
+   6,
+   1,
+   3
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 1,
+  "x_at_target": null,
+  "start_key": "qwen|34|ctrl_forced_map|4"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   4,
+   2,
+   6,
+   1,
+   3,
+   5
+  ],
+  "target": 5,
+  "target_slot": "F",
+  "fork": "ctrl_reveal_choice",
+  "xs": "CF",
+  "reveal": 5,
+  "x_at_target": true,
+  "start_key": "qwen|66|ctrl_reveal_choice|5"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   4,
+   2,
+   6,
+   1,
+   3,
+   5
+  ],
+  "target": 5,
+  "target_slot": "F",
+  "fork": "ctrl_pop",
+  "xs": "C",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "qwen|66|ctrl_pop|5"
+ },
+ {
+  "model": "qwen",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   4,
+   2,
+   6,
+   1,
+   3,
+   5
+  ],
+  "target": 5,
+  "target_slot": "F",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 5,
+  "x_at_target": null,
+  "start_key": "qwen|66|ctrl_forced_map|5"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   3,
+   1,
+   2,
+   4,
+   6,
+   5
+  ],
+  "target": 3,
+  "target_slot": "A",
+  "fork": "ctrl_reveal_choice",
+  "xs": "DE",
+  "reveal": 3,
+  "x_at_target": false,
+  "start_key": "mistral|41|ctrl_reveal_choice|0"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   3,
+   1,
+   2,
+   4,
+   6,
+   5
+  ],
+  "target": 3,
+  "target_slot": "A",
+  "fork": "ctrl_pop",
+  "xs": "D",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|41|ctrl_pop|0"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "41",
+  "control_index": 0,
+  "digits": [
+   3,
+   1,
+   2,
+   4,
+   6,
+   5
+  ],
+  "target": 3,
+  "target_slot": "A",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 3,
+  "x_at_target": null,
+  "start_key": "mistral|41|ctrl_forced_map|0"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   5,
+   2,
+   3,
+   1,
+   6,
+   4
+  ],
+  "target": 2,
+  "target_slot": "B",
+  "fork": "ctrl_reveal_choice",
+  "xs": "AB",
+  "reveal": 2,
+  "x_at_target": true,
+  "start_key": "mistral|14|ctrl_reveal_choice|1"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   5,
+   2,
+   3,
+   1,
+   6,
+   4
+  ],
+  "target": 2,
+  "target_slot": "B",
+  "fork": "ctrl_pop",
+  "xs": "E",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|14|ctrl_pop|1"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "14",
+  "control_index": 1,
+  "digits": [
+   5,
+   2,
+   3,
+   1,
+   6,
+   4
+  ],
+  "target": 2,
+  "target_slot": "B",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 2,
+  "x_at_target": null,
+  "start_key": "mistral|14|ctrl_forced_map|1"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   3,
+   5,
+   1,
+   6,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "C",
+  "fork": "ctrl_reveal_choice",
+  "xs": "AD",
+  "reveal": 1,
+  "x_at_target": false,
+  "start_key": "mistral|52|ctrl_reveal_choice|2"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   3,
+   5,
+   1,
+   6,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "C",
+  "fork": "ctrl_pop",
+  "xs": "F",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|52|ctrl_pop|2"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "52",
+  "control_index": 2,
+  "digits": [
+   3,
+   5,
+   1,
+   6,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "C",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 1,
+  "x_at_target": null,
+  "start_key": "mistral|52|ctrl_forced_map|2"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   5,
+   3,
+   6,
+   1,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "D",
+  "fork": "ctrl_reveal_choice",
+  "xs": "AF",
+  "reveal": 1,
+  "x_at_target": false,
+  "start_key": "mistral|53|ctrl_reveal_choice|3"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   5,
+   3,
+   6,
+   1,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "D",
+  "fork": "ctrl_pop",
+  "xs": "A",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|53|ctrl_pop|3"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "53",
+  "control_index": 3,
+  "digits": [
+   5,
+   3,
+   6,
+   1,
+   2,
+   4
+  ],
+  "target": 1,
+  "target_slot": "D",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 1,
+  "x_at_target": null,
+  "start_key": "mistral|53|ctrl_forced_map|3"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   6,
+   5,
+   2,
+   3,
+   1,
+   4
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_reveal_choice",
+  "xs": "DE",
+  "reveal": 1,
+  "x_at_target": true,
+  "start_key": "mistral|34|ctrl_reveal_choice|4"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   6,
+   5,
+   2,
+   3,
+   1,
+   4
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_pop",
+  "xs": "B",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|34|ctrl_pop|4"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "34",
+  "control_index": 4,
+  "digits": [
+   6,
+   5,
+   2,
+   3,
+   1,
+   4
+  ],
+  "target": 1,
+  "target_slot": "E",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 1,
+  "x_at_target": null,
+  "start_key": "mistral|34|ctrl_forced_map|4"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   5,
+   6,
+   4,
+   3,
+   2,
+   1
+  ],
+  "target": 1,
+  "target_slot": "F",
+  "fork": "ctrl_reveal_choice",
+  "xs": "DF",
+  "reveal": 1,
+  "x_at_target": true,
+  "start_key": "mistral|66|ctrl_reveal_choice|5"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   5,
+   6,
+   4,
+   3,
+   2,
+   1
+  ],
+  "target": 1,
+  "target_slot": "F",
+  "fork": "ctrl_pop",
+  "xs": "C",
+  "reveal": null,
+  "x_at_target": false,
+  "start_key": "mistral|66|ctrl_pop|5"
+ },
+ {
+  "model": "mistral",
+  "prefix_id": "66",
+  "control_index": 5,
+  "digits": [
+   5,
+   6,
+   4,
+   3,
+   2,
+   1
+  ],
+  "target": 1,
+  "target_slot": "F",
+  "fork": "ctrl_forced_map",
+  "xs": null,
+  "reveal": 1,
+  "x_at_target": null,
+  "start_key": "mistral|66|ctrl_forced_map|5"
+ }
+]

@@ -1,0 +1,59 @@
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+torchaudio 2.7.1+cu128 requires torch==2.7.1, but you have torch 2.11.0+cu128 which is incompatible.
+torchvision 0.22.1+cu128 requires torch==2.7.1, but you have torch 2.11.0+cu128 which is incompatible.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Found existing installation: torchvision 0.22.1+cu128
+Uninstalling torchvision-0.22.1+cu128:
+  Successfully uninstalled torchvision-0.22.1+cu128
+Found existing installation: torchaudio 2.7.1+cu128
+Uninstalling torchaudio-2.7.1+cu128:
+  Successfully uninstalled torchaudio-2.7.1+cu128
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]
+Fetching 27 files:   4%|▎         | 1/27 [00:00<00:04,  5.67it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Fetching 27 files:  22%|██▏       | 6/27 [00:00<00:00, 21.57it/s]
+Fetching 27 files:  22%|██▏       | 6/27 [00:19<00:00, 21.57it/s]
+Fetching 27 files:  26%|██▌       | 7/27 [02:23<09:34, 28.73s/it]
+Fetching 27 files:  30%|██▉       | 8/27 [02:29<07:31, 23.75s/it]
+Fetching 27 files:  33%|███▎      | 9/27 [02:40<07:07, 23.75s/it]
+Fetching 27 files:  37%|███▋      | 10/27 [02:54<05:27, 19.27s/it]
+Fetching 27 files:  41%|████      | 11/27 [02:54<04:02, 15.14s/it]
+Fetching 27 files:  44%|████▍     | 12/27 [02:55<02:55, 11.70s/it]
+Fetching 27 files:  48%|████▊     | 13/27 [03:09<02:53, 12.42s/it]
+Fetching 27 files:  52%|█████▏    | 14/27 [03:32<03:17, 15.19s/it]
+Fetching 27 files:  56%|█████▌    | 15/27 [04:02<03:50, 19.21s/it]
+Fetching 27 files:  59%|█████▉    | 16/27 [04:11<03:00, 16.38s/it]
+Fetching 27 files:  63%|██████▎   | 17/27 [04:55<04:03, 24.36s/it]
+Fetching 27 files:  67%|██████▋   | 18/27 [05:11<03:17, 21.98s/it]
+Fetching 27 files:  70%|███████   | 19/27 [05:43<03:19, 24.88s/it]
+Fetching 27 files:  74%|███████▍  | 20/27 [06:10<02:58, 25.54s/it]
+Fetching 27 files:  78%|███████▊  | 21/27 [06:49<02:56, 29.46s/it]
+Fetching 27 files:  81%|████████▏ | 22/27 [07:03<02:03, 24.74s/it]
+Fetching 27 files:  85%|████████▌ | 23/27 [07:12<01:20, 20.06s/it]
+Fetching 27 files:  89%|████████▉ | 24/27 [07:54<01:19, 26.56s/it]
+Fetching 27 files:  93%|█████████▎| 25/27 [08:04<00:43, 21.84s/it]
+Fetching 27 files:  96%|█████████▋| 26/27 [08:08<00:16, 16.38s/it]
+Fetching 27 files: 100%|██████████| 27/27 [08:09<00:00, 11.66s/it]
+Fetching 27 files: 100%|██████████| 27/27 [08:09<00:00, 18.12s/it]
+
+Fetching 15 files:   0%|          | 0/15 [00:00<?, ?it/s]
+Fetching 15 files:   7%|▋         | 1/15 [00:00<00:02,  4.99it/s]
+Fetching 15 files:  33%|███▎      | 5/15 [00:01<00:02,  4.03it/s]
+Fetching 15 files:  40%|████      | 6/15 [02:13<04:38, 30.99s/it]
+Fetching 15 files:  47%|████▋     | 7/15 [02:42<04:04, 30.62s/it]
+Fetching 15 files:  53%|█████▎    | 8/15 [03:03<03:15, 27.99s/it]
+Fetching 15 files:  60%|██████    | 9/15 [03:24<02:36, 26.00s/it]
+Fetching 15 files:  67%|██████▋   | 10/15 [04:10<02:38, 31.75s/it]
+Fetching 15 files:  73%|███████▎  | 11/15 [04:33<01:56, 29.11s/it]
+Fetching 15 files:  80%|████████  | 12/15 [05:15<01:38, 32.94s/it]
+Fetching 15 files:  87%|████████▋ | 13/15 [05:38<01:00, 30.12s/it]
+Fetching 15 files:  93%|█████████▎| 14/15 [05:48<00:24, 24.06s/it]
+Fetching 15 files: 100%|██████████| 15/15 [05:52<00:00, 18.12s/it]
+Fetching 15 files: 100%|██████████| 15/15 [05:52<00:00, 23.50s/it]
+downloaded both models in 842 s
+name, driver_version, memory.total [MiB]
+NVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB
+2.11.0+cu128 12.8 5.22.0 1.13.0

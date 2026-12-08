@@ -662,6 +662,9 @@ def incremental(tr, tj):
     summ = dict(nonzero_pop_rate_rows=var)
     for m in D.MODELS:
         q = [x for x in per if x["model"] == m]
+        if not q:                                            # post-run guard (deviation 1): a model with no valid two-X panel
+            summ[m] = dict(items=0, note="no valid two-X panels; unmeasured")
+            continue
         summ[m] = dict(items=len(q), baseline=mean(x["logloss_baseline"] for x in q), augmented=mean(x["logloss_augmented"] for x in q),
                        improvement=boot({x["prefix_id"]: x["logloss_baseline"] - x["logloss_augmented"] for x in q}),
                        improvement_with_route=boot({x["prefix_id"]: x["logloss_baseline_route"] - x["logloss_augmented_route"] for x in q}),

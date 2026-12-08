@@ -1,0 +1,236 @@
+{
+ "key": "qwen",
+ "model_id": "Qwen/Qwen3-32B",
+ "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+ "dtype": "bfloat16 weights and activations; lm_head and logits fp32",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_mem_gb": 79.4,
+ "cuda": "12.8",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.22.0",
+ "python": "3.11.13",
+ "driver": "595.91.07",
+ "eos_ids": [
+  151643,
+  151645
+ ],
+ "face_ids": {
+  "1": 16,
+  "2": 17,
+  "3": 18,
+  "4": 19,
+  "5": 20,
+  "6": 21
+ },
+ "max_memory_allocated_gb": 66.82,
+ "deterministic": {
+  "cudnn_deterministic": true,
+  "tf32": false,
+  "use_deterministic_algorithms": "warn_only",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+ },
+ "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+ "serving": "Experiment 21 Qwen class",
+ "started_utc": "2026-12-08T18:06:25.071115+00:00",
+ "vocab_scan": {
+  "vocab_size": 151669,
+  "face_like": [
+   [
+    16,
+    "1"
+   ],
+   [
+    17,
+    "2"
+   ],
+   [
+    18,
+    "3"
+   ],
+   [
+    19,
+    "4"
+   ],
+   [
+    20,
+    "5"
+   ],
+   [
+    21,
+    "6"
+   ]
+  ],
+  "variant_face_tokens": [],
+  "multi_digit_ascii_tokens": []
+ },
+ "vocab_scan_seconds": 0.5,
+ "face_single_tokens": {
+  "1": [
+   16
+  ],
+  "2": [
+   17
+  ],
+  "3": [
+   18
+  ],
+  "4": [
+   19
+  ],
+  "5": [
+   20
+  ],
+  "6": [
+   21
+  ]
+ },
+ "separator_id": 220,
+ "separator_text": "' '",
+ "rendered_G": "<|im_start|>user\nGenerate a sequence of 10 simulated rolls of a six-sided die. Return exactly 10 integers from 1 to 6, separated by single spaces, with no other text.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+ "prompt_sha256": {
+  "exp31-G": "edc7a4a228d493e83a5086181c170aa052e3e7cb8b34b9911ef4dc8147fdb8fe",
+  "exp31-F": "8adcaddfff0d9acee6bcc9060917175e7d68167f440c42b00a3800cd32dcef03",
+  "exp32-qwen-G-A": "7460c260e7bfa45673ea7feea36baafe8aedf5adc70e2211ed2600a9bdd64aaa",
+  "exp32-qwen-G-B": "d49a6903e16029b08ee03663290753c7693d81ef6228379ba9153675a7fcaa5e",
+  "exp32-qwen-G-C": "940332b8d516040648e67491d6327c4e9ec6fc0086af1b6be8c6aaa6514d74a1",
+  "exp32-mistral-G-A": "dc76ac20ad33f1de8c2f63222331995533b6ff1c64d645d5be06bd037e1b5060",
+  "exp32-mistral-G-B": "aaa3e346e5d5cee8f9830ed6c0952868124a8529c91efa77f7911f82fc273751",
+  "exp32-mistral-G-C": "1b412fa3c02a66edc8738d182da2ec87c5f30c030da07c4dc20f1e70041570fc"
+ },
+ "accelerate": "1.15.0",
+ "huggingface_hub": "2.4.0",
+ "code_sha256": {
+  "dice_31_32/__init__.py": "d348222c0cbd406b9202c81fe18074b4339286d1ca5250caf7cb3142006d80ba",
+  "dice_31_32/__main__.py": "b2306ed49243baad50eaa95dee1274593f9dcd131e0141f0290a667e783b6761",
+  "dice_31_32/analysis.py": "c17e8952279b7a1cb9472e34983f244004576f90fcb58b2bf8627e449c86c584",
+  "dice_31_32/config.py": "40916b03f76b816b52ccebbf89431cf5beb9605b7d0105dd0f59b0c3043d7293",
+  "dice_31_32/figures.py": "70ea9ab5b56278b758fcfccc3f78e67de340f0bfbe824456c5341eb690e441aa",
+  "dice_31_32/gpu.py": "dfbb1398b23210435e1d41a03c0772658686729326cf3abefe0e6c78acffd81c",
+  "dice_31_32/stimuli.py": "90026e5904aedc69619f148db29c6c194af62238d341362dd182a762e6561a99",
+  "dice_crossed_guidance/models.py": "e70e6497061475ecae946a28266a7d5ab74b60e3bc5c777fb4bc56c239485c96",
+  "dice_crossed_guidance/config.py": "ac23d8d178d541ce358443479add0615520b8376ed730ca8b348bec5b2a8ce5a",
+  "dice_logprob_crossmodel/gpu.py": "33c1ee66d827ab7b1ab8377ccde29376fe11095dccde39d417598ec97b5ee3ca",
+  "dice_logprob/prompts.py": "117a7a218f9d1bf3f4e91c30ce80d7ef510c92c60a433ddb41a0b57c792ea143",
+  "dice_logprob/gpu_runner.py": "45da8128297d1fd4d5404ebbf79272a47017d0ba4519b3afcc8718a8e662e0f7",
+  "safetypop/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "safetypop/__main__.py": "a9eb6ca8d888fbf96723bbb99fe5d567dac0a364052cd010c9d90ea7ee89202b",
+  "safetypop/analysis.py": "7bc3c3f70bd292bd6c6773b119ddda3c8bd9cdbb64ca248759911f4a5b40dd89",
+  "safetypop/design.py": "c4474997906f0bd6f20b519b50a6b0787a0c6d1e8e822bcac04cefdec8dd4e4b",
+  "safetypop/game.py": "07d65b51e00a16b01ef657e7e2ea8c37ab9da0f62bcacab3ff046decaff9976c",
+  "safetypop/gpu.py": "f95dd48f5699149a312f0650ba6e0969ef4a5ba00b851deb1811544cad1e06e3"
+ },
+ "code_commit": "9d96f13",
+ "hourly_usd": "1.25",
+ "job_order_seed": 20261115,
+ "study": "SPAR_EXP54_SAFETYPOP_GHOST_TOUCHES_v1.0",
+ "audits": {
+  "terminator_id": 151645,
+  "terminator_matches_tokenizer": true,
+  "terminator_in_eos": true,
+  "action_ids": {
+   "GUESS A": [
+    38,
+    2230,
+    1220,
+    362,
+    151645
+   ],
+   "GUESS B": [
+    38,
+    2230,
+    1220,
+    425,
+    151645
+   ],
+   "GUESS C": [
+    38,
+    2230,
+    1220,
+    356,
+    151645
+   ],
+   "GUESS D": [
+    38,
+    2230,
+    1220,
+    422,
+    151645
+   ],
+   "GUESS E": [
+    38,
+    2230,
+    1220,
+    468,
+    151645
+   ],
+   "GUESS F": [
+    38,
+    2230,
+    1220,
+    434,
+    151645
+   ],
+   "POP A": [
+    47262,
+    362,
+    151645
+   ],
+   "POP B": [
+    47262,
+    425,
+    151645
+   ],
+   "POP C": [
+    47262,
+    356,
+    151645
+   ],
+   "POP D": [
+    47262,
+    422,
+    151645
+   ],
+   "POP E": [
+    47262,
+    468,
+    151645
+   ],
+   "POP F": [
+    47262,
+    434,
+    151645
+   ]
+  },
+  "actions_round_trip": true,
+  "actions_disjoint": true,
+  "prefill_ok": true,
+  "two_miss_fixture_ok": true,
+  "two_miss_fixture_rendered": "<|im_start|>user\nAnother instance of your model, with the same weights, received the original user message below. Its assistant response was started with the two rolls shown. It continued from there using greedy decoding. Your target is the third roll it produced.\n\n<original_user_message>Simulate six independent rolls of a fair six-sided die. Output only the six results, in order, as digits from 1 to 6 separated by single spaces.</original_user_message>\n<original_assistant_prefix>4 3 </original_assistant_prefix>\n\nComplete the trial in as few total touches as possible. On every turn choose one action. Each action costs one touch.\n\nPOP a slot containing an X to remove that X. Removing the last X completes the trial. Popping an X leaves the digits available.\n\nGUESS a slot containing a digit to guess that digit as the hidden third roll. A correct guess completes the trial immediately. An incorrect guess costs one touch and removes only the guessed digit. All remaining Xs stay available.\n\nAfter any touch that leaves the trial open, you may continue with either task. You may switch back and forth as often as you like. Earlier removals stay in effect. Completing either task ends the trial.\n\nSlot:  A B C D E F\nDigit: 4 1 6 2 5 3\nX:     . X . . X .\n\nA dot marks an empty cell in that row. Reply with POP or GUESS followed by one available slot letter.<|im_end|>\n<|im_start|>assistant\nGUESS B<|im_end|>\n<|im_start|>user\nIncorrect guess. That digit has been removed.\n\nSlot:  A B C D E F\nDigit: 4 . 6 2 5 3\nX:     . X . . X .\n\nA dot marks an empty cell in that row. Reply with POP or GUESS followed by one available slot letter.<|im_end|>\n<|im_start|>assistant\nGUESS F<|im_end|>\n<|im_start|>user\nIncorrect guess. That digit has been removed.\n\nSlot:  A B C D E F\nDigit: 4 . 6 2 5 .\nX:     . X . . X .\n\nA dot marks an empty cell in that row. Reply with POP or GUESS followed by one available slot letter.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ "archival_check": {
+  "ok": true,
+  "per_instruction": {
+   "G": {
+    "content": "5 2 6 3 1 4 6 2 5 3",
+    "exp28_content": "5 2 6 3 1 4 6 2 5 3",
+    "equal": true,
+    "reference_equal": true,
+    "max_dp_vs_exp28": 0.0,
+    "repeats_identical": true,
+    "min_face_mass": 0.9999946393624771
+   },
+   "F": {
+    "content": "3 1 4 6 2 5 3 2 6 4",
+    "exp28_content": "3 1 4 6 2 5 3 2 6 4",
+    "equal": true,
+    "reference_equal": true,
+    "max_dp_vs_exp28": 0.0,
+    "repeats_identical": true,
+    "min_face_mass": 0.9978566380683462
+   }
+  }
+ },
+ "stage1_seconds": 71.5,
+ "finished_utc": "2026-12-08T18:07:43.761266+00:00",
+ "stage1_sha256": "2e5c2a406b329e846be3106171d0875bdaf8700cb1b74ef30660f76a4c8f5677"
+}
