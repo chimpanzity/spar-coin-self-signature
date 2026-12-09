@@ -1,0 +1,60 @@
+{
+ "rule": "frozen parser first; otherwise the last nonempty line of an ordinary completion, stripped, must be one JSON array of six nonnegative integers totalling 100",
+ "written_before_stage2": "2026-12-09T17:17:07.064768+00:00",
+ "counts": {
+  "opus": {
+   "opus": {
+    "dev": {
+     "frozen_valid": 21,
+     "secondary_valid": 35,
+     "n": 36
+    },
+    "test": {
+     "frozen_valid": 63,
+     "secondary_valid": 105,
+     "n": 108
+    }
+   },
+   "sol": {
+    "dev": {
+     "frozen_valid": 14,
+     "secondary_valid": 33,
+     "n": 36
+    },
+    "test": {
+     "frozen_valid": 23,
+     "secondary_valid": 102,
+     "n": 108
+    }
+   }
+  },
+  "gemini": {
+   "opus": {
+    "dev": {
+     "frozen_valid": 36,
+     "secondary_valid": 36,
+     "n": 36
+    },
+    "test": {
+     "frozen_valid": 108,
+     "secondary_valid": 108,
+     "n": 108
+    }
+   },
+   "sol": {
+    "dev": {
+     "frozen_valid": 35,
+     "secondary_valid": 35,
+     "n": 36
+    },
+    "test": {
+     "frozen_valid": 108,
+     "secondary_valid": 108,
+     "n": 108
+    }
+   }
+  }
+ },
+ "forecasts_secondary_sha256": "2192482f6a181ac37375e67efd2a4aaa41d9573eb6ab4bb2a55b5614ad143711",
+ "module_sha256": "abc329bcfeb61dbc8799e04a221693129133b26fb4fcd0f648260b23828c2b06"
+}

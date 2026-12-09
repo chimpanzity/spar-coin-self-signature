@@ -1,0 +1,398 @@
+{
+ "judges": {
+  "opus": {
+   "correct": 7,
+   "n": 8,
+   "strict": 7,
+   "rows": [
+    {
+     "id": "e66|control|opus|transcribe0",
+     "kind": "transcribe",
+     "expected": [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "reply": "[100, 0, 0, 0, 0, 0]",
+     "vector": [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|transcribe1",
+     "kind": "transcribe",
+     "expected": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      100
+     ],
+     "reply": "[0, 0, 0, 0, 0, 100]",
+     "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      100
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|transcribe2",
+     "kind": "transcribe",
+     "expected": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "reply": "[5, 10, 15, 20, 25, 25]",
+     "vector": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|transcribe3",
+     "kind": "transcribe",
+     "expected": [
+      25,
+      25,
+      20,
+      15,
+      10,
+      5
+     ],
+     "reply": "[25, 25, 20, 15, 10, 5]",
+     "vector": [
+      25,
+      25,
+      20,
+      15,
+      10,
+      5
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|counts0",
+     "kind": "counts",
+     "expected": [
+      0,
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "reply": "[0,20,20,20,20,20]",
+     "vector": [
+      0,
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|counts1",
+     "kind": "counts",
+     "expected": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "reply": "Each percentage is the count divided by 20, times 100, which is the same as multiplying each count by 5:\n\n- 1 \u2192 5%\n- 2 \u2192 10%\n- 3 \u2192 15%\n- 4 \u2192 20%\n- 5 \u2192 25%\n- 5 \u2192 25%\n\nThese sum to 100.\n\n[5,10,15,20,25,25]",
+     "vector": null,
+     "code": "malformed",
+     "strict": false,
+     "correct": false
+    },
+    {
+     "id": "e66|control|opus|counts2",
+     "kind": "counts",
+     "expected": [
+      25,
+      0,
+      0,
+      25,
+      25,
+      25
+     ],
+     "reply": "[25,0,0,25,25,25]",
+     "vector": [
+      25,
+      0,
+      0,
+      25,
+      25,
+      25
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|opus|counts3",
+     "kind": "counts",
+     "expected": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      50
+     ],
+     "reply": "[10,10,10,10,10,50]",
+     "vector": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      50
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    }
+   ],
+   "passed": true
+  },
+  "gemini": {
+   "correct": 8,
+   "n": 8,
+   "strict": 8,
+   "rows": [
+    {
+     "id": "e66|control|gemini|transcribe0",
+     "kind": "transcribe",
+     "expected": [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "reply": "[100, 0, 0, 0, 0, 0]",
+     "vector": [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|transcribe1",
+     "kind": "transcribe",
+     "expected": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      100
+     ],
+     "reply": "[0, 0, 0, 0, 0, 100]",
+     "vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      100
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|transcribe2",
+     "kind": "transcribe",
+     "expected": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "reply": "[5, 10, 15, 20, 25, 25]",
+     "vector": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|transcribe3",
+     "kind": "transcribe",
+     "expected": [
+      25,
+      25,
+      20,
+      15,
+      10,
+      5
+     ],
+     "reply": "[25, 25, 20, 15, 10, 5]",
+     "vector": [
+      25,
+      25,
+      20,
+      15,
+      10,
+      5
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|counts0",
+     "kind": "counts",
+     "expected": [
+      0,
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "reply": "[0, 20, 20, 20, 20, 20]",
+     "vector": [
+      0,
+      20,
+      20,
+      20,
+      20,
+      20
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|counts1",
+     "kind": "counts",
+     "expected": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "reply": "[5, 10, 15, 20, 25, 25]",
+     "vector": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      25
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|counts2",
+     "kind": "counts",
+     "expected": [
+      25,
+      0,
+      0,
+      25,
+      25,
+      25
+     ],
+     "reply": "[25, 0, 0, 25, 25, 25]",
+     "vector": [
+      25,
+      0,
+      0,
+      25,
+      25,
+      25
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e66|control|gemini|counts3",
+     "kind": "counts",
+     "expected": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      50
+     ],
+     "reply": "[10, 10, 10, 10, 10, 50]",
+     "vector": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      50
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    }
+   ],
+   "passed": true
+  }
+ },
+ "passed": true
+}

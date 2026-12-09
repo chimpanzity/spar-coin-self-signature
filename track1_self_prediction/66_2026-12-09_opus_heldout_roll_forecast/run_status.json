@@ -1,0 +1,38 @@
+{
+ "stages": [
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T17:10:56.554534+00:00",
+   "spent_total": 0.019447,
+   "passed": {
+    "opus": true,
+    "gemini": true
+   },
+   "correct": {
+    "opus": 7,
+    "gemini": 8
+   }
+  },
+  {
+   "stage": "fitdev_sources",
+   "timestamp": "2026-12-09T17:14:17.049218+00:00",
+   "spent_total": 0.629432,
+   "sha256": "b8ecb1809342500b3703e6586e95dac014b06e52dedbf39342c6a83c6bf16755"
+  },
+  {
+   "stage": "observer",
+   "timestamp": "2026-12-09T17:14:19.659299+00:00",
+   "spent_total": 0.629432,
+   "selected": {
+    "opus": "multinomial_fresh",
+    "sol": "multinomial_fresh"
+   }
+  },
+  {
+   "stage": "stage1_done",
+   "timestamp": "2026-12-09T17:16:06.516654+00:00",
+   "spent_total": 2.273648,
+   "weight": 0.0
+  }
+ ]
+}
