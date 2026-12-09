@@ -8,10 +8,16 @@
 
 Cost: $5.22.
 
+**Track 1, experiment 55: SafetyPop on OpenRouter (Claude Opus 5.5 and GPT-6.2 Sol).** Fixed-number boards, prompted-continuation targets (explicit prefix), five source draws per prefix.
+- **Controls:** neither subject passes, so the frozen gate stopped before the choice boards and the reciprocal observer stage. Opus picks the right move on all 36 control starts but replies in bold with an explanation; Sol pops first on only 3/6 four-face/two-bubble starts (4 required).
+- **Forced guesses:** first guess correct Opus 17/36, Sol 19/36 (unused-face benchmark 24%), but each matches the other model's key as often as its own (17 vs 17; 21 vs 19; post hoc).
+- **Checks:** 14/14 pass. Cost: $0.55 (cap $25).
+
 | What | Where |
 |---|---|
 | Report | [exp54/REPORT.md](exp54/REPORT.md) |
 | Tables | [exp54/tables/](exp54/tables/): `summary.json` (grids, forced summary, incremental model), controls, forced per prefix, choice totals, ghost and probability tables, corpus, counts, legal mass |
+| Exp 55 report and tables | [exp55/REPORT.md](exp55/REPORT.md), [exp55/tables/](exp55/tables/) (summary, corpus, controls, forced, post hoc) |
 | Protocol, raw records, the three logprob exports, transcripts, checks, run record (not copied) | [../track1_self_prediction/54_2026-12-08_safetypop_ghost_touches/](../track1_self_prediction/54_2026-12-08_safetypop_ghost_touches/) |
 
-Copies made from the experiment folder; regenerate with `PYTHONPATH=src python -m spar_dynamic.safetypop analyse` (no model calls).
+Copies made from the experiment folder; regenerate with `PYTHONPATH=src python -m spar_dynamic.safetypop analyse` or `python -m spar_dynamic.safetypop_or analyse` (no model calls). Exp 55 raw data: [../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/](../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/).

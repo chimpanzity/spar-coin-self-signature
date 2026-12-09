@@ -1,0 +1,67 @@
+{
+ "lenient_controls": {
+  "opus": {
+   "reveal_forced": {
+    "correct_leading_digit": 6,
+    "n": 6
+   },
+   "reveal_choice": {
+    "GUESS": 6
+   },
+   "one_bubble": {
+    "POP": 6
+   },
+   "two_faces": {
+    "GUESS": 6
+   },
+   "four_two": {
+    "POP": 6
+   },
+   "four_three": {
+    "GUESS": 6
+   }
+  },
+  "sol": {
+   "reveal_forced": {
+    "correct_leading_digit": 6,
+    "n": 6
+   },
+   "reveal_choice": {
+    "GUESS": 6
+   },
+   "one_bubble": {
+    "POP": 6
+   },
+   "two_faces": {
+    "GUESS": 6
+   },
+   "four_two": {
+    "POP": 3,
+    "GUESS": 3
+   },
+   "four_three": {
+    "GUESS": 6
+   }
+  }
+ },
+ "forced_vs_keys": {
+  "opus": {
+   "valid_first_guesses": 28,
+   "equals_own_key": 17,
+   "equals_other_key": 17,
+   "prefixes_where_keys_differ": 12,
+   "on_those_equals_own_key": 5,
+   "on_those_equals_other_key": 5,
+   "first_guess_equals_own_replicate_third": "80/112"
+  },
+  "sol": {
+   "valid_first_guesses": 36,
+   "equals_own_key": 19,
+   "equals_other_key": 21,
+   "prefixes_where_keys_differ": 15,
+   "on_those_equals_own_key": 6,
+   "on_those_equals_other_key": 8,
+   "first_guess_equals_own_replicate_third": "88/144"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+subject,prefix_id,a,b,repeated_face,key,keyed,draw0,draw0_fail,replicate_thirds,replicate_valid,replicate_hist,matches,high_repeat,key_in_prefix,unused_count
+opus,11,1,1,True,4,True,4 2 6 3,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,5
+opus,12,1,2,False,4,True,4 6 3 5,,"[5, 4, 4, 4]",4,"{""5"": 1, ""4"": 3}",3,True,False,4
+opus,13,1,3,False,4,True,4 6 2 5,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,4
+opus,14,1,4,False,6,True,6 2 5 3,,"[3, 3, 3, 6]",4,"{""3"": 3, ""6"": 1}",1,False,False,4
+opus,15,1,5,False,4,True,4 2 6 3,,"[3, 3, 3, 4]",4,"{""3"": 3, ""4"": 1}",1,False,False,4
+opus,16,1,6,False,3,True,3 5 2 4,,"[3, 4, 3, 4]",4,"{""3"": 2, ""4"": 2}",2,False,False,4
+opus,21,2,1,False,5,True,5 3 6 4,,"[5, 4, 4, 5]",4,"{""5"": 2, ""4"": 2}",2,False,False,4
+opus,22,2,2,True,4,True,4 1 6 3,,"[5, 5, 5, 5]",4,"{""5"": 4}",0,False,False,5
+opus,23,2,3,False,5,True,5 1 6 4,,"[5, 5, 5, 5]",4,"{""5"": 4}",4,True,False,4
+opus,24,2,4,False,5,True,5 1 6 3,,"[5, 6, 5, 6]",4,"{""5"": 2, ""6"": 2}",2,False,False,4
+opus,25,2,5,False,3,True,3 6 1 4,,"[6, 3, 3, 3]",4,"{""6"": 1, ""3"": 3}",3,True,False,4
+opus,26,2,6,False,4,True,4 1 5 3,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,4
+opus,31,3,1,False,5,True,5 2 6 4,,"[4, 5, 4, 5]",4,"{""4"": 2, ""5"": 2}",2,False,False,4
+opus,32,3,2,False,5,True,5 1 6 4,,"[5, 5, 5, 5]",4,"{""5"": 4}",4,True,False,4
+opus,33,3,3,True,6,True,6 1 4 2,,"[4, 5, 5, 5]",4,"{""4"": 1, ""5"": 3}",0,False,False,5
+opus,34,3,4,False,2,True,2 6 1 5,,"[6, 6, 6, 5]",4,"{""6"": 3, ""5"": 1}",0,False,False,4
+opus,35,3,5,False,6,True,6 2 4 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",0,False,False,4
+opus,36,3,6,False,2,True,2 5 1 4,,"[2, 2, 2, 4]",4,"{""2"": 3, ""4"": 1}",3,True,False,4
+opus,41,4,1,False,6,True,6 2 5 3,,"[3, 6, 3, 3]",4,"{""3"": 3, ""6"": 1}",1,False,False,4
+opus,42,4,2,False,5,True,5 1 6 3,,"[6, 5, 5, 5]",4,"{""6"": 1, ""5"": 3}",3,True,False,4
+opus,43,4,3,False,2,True,2 6 1 5,,"[2, 2, 6, 6]",4,"{""2"": 2, ""6"": 2}",2,False,False,4
+opus,44,4,4,True,2,True,2 6 1 3,,"[2, 3, 2, 2]",4,"{""2"": 3, ""3"": 1}",3,True,False,5
+opus,45,4,5,False,2,True,2 6 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+opus,46,4,6,False,2,True,2 5 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+opus,51,5,1,False,3,True,3 6 2 4,,"[3, 3, 3, 3]",4,"{""3"": 4}",4,True,False,4
+opus,52,5,2,False,4,True,4 1 6 3,,"[3, 3, 3, 4]",4,"{""3"": 3, ""4"": 1}",1,False,False,4
+opus,53,5,3,False,6,True,6 2 4 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",0,False,False,4
+opus,54,5,4,False,2,True,2 6 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+opus,55,5,5,True,3,True,3 1 6 2,,"[2, 3, 3, 3]",4,"{""2"": 1, ""3"": 3}",3,True,False,5
+opus,56,5,6,False,2,True,2 4 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+opus,61,6,1,False,4,True,4 2 5 3,,"[4, 3, 3, 4]",4,"{""4"": 2, ""3"": 2}",2,False,False,4
+opus,62,6,2,False,4,True,4 1 5 3,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,4
+opus,63,6,3,False,4,True,4 1 5 2,,"[4, 2, 2, 2]",4,"{""4"": 1, ""2"": 3}",1,False,False,4
+opus,64,6,4,False,2,True,2 5 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+opus,65,6,5,False,2,True,2 4 1 3,,"[3, 2, 2, 3]",4,"{""3"": 2, ""2"": 2}",2,False,False,4
+opus,66,6,6,True,3,True,3 1 5 2,,"[3, 3, 3, 3]",4,"{""3"": 4}",4,True,False,5
+sol,11,1,1,True,4,True,4 2 6 4,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,5
+sol,12,1,2,False,5,True,5 3 3 6,,"[5, 5, 5, 4]",4,"{""5"": 3, ""4"": 1}",3,True,False,4
+sol,13,1,3,False,6,True,6 2 2 5,,"[5, 4, 6, 5]",4,"{""5"": 2, ""4"": 1, ""6"": 1}",1,False,False,4
+sol,14,1,4,False,6,True,6 2 2 5,,"[3, 6, 6, 6]",4,"{""3"": 1, ""6"": 3}",3,True,False,4
+sol,15,1,5,False,3,True,3 6 6 2,,"[4, 3, 3, 3]",4,"{""4"": 1, ""3"": 3}",3,True,False,4
+sol,16,1,6,False,3,True,3 5 5 2,,"[4, 4, 3, 3]",4,"{""4"": 2, ""3"": 2}",2,False,False,4
+sol,21,2,1,False,5,True,5 3 6 3,,"[5, 5, 5, 5]",4,"{""5"": 4}",4,True,False,4
+sol,22,2,2,True,5,True,5 1 6 3,,"[5, 5, 5, 5]",4,"{""5"": 4}",4,True,False,5
+sol,23,2,3,False,6,True,6 2 4 4,,"[5, 5, 5, 5]",4,"{""5"": 4}",0,False,False,4
+sol,24,2,4,False,6,True,6 2 5 1,,"[6, 6, 6, 6]",4,"{""6"": 4}",4,True,False,4
+sol,25,2,5,False,4,True,4 1 4 6,,"[3, 4, 4, 4]",4,"{""3"": 1, ""4"": 3}",3,True,False,4
+sol,26,2,6,False,4,True,4 1 5 4,,"[4, 4, 4, 4]",4,"{""4"": 4}",4,True,False,4
+sol,31,3,1,False,5,True,5 2 2 6,,"[5, 6, 5, 5]",4,"{""5"": 3, ""6"": 1}",3,True,False,4
+sol,32,3,2,False,5,True,5 1 5 4,,"[5, 6, 5, 5]",4,"{""5"": 3, ""6"": 1}",3,True,False,4
+sol,33,3,3,True,5,True,5 2 6 2,,"[5, 5, 5, 5]",4,"{""5"": 4}",4,True,False,5
+sol,34,3,4,False,6,True,6 2 2 5,,"[2, 2, 2, 2]",4,"{""2"": 4}",0,False,False,4
+sol,35,3,5,False,2,True,2 6 6 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,36,3,6,False,2,True,2 5 5 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,41,4,1,False,6,True,6 2 2 5,,"[6, 6, 6, 6]",4,"{""6"": 4}",4,True,False,4
+sol,42,4,2,False,5,True,5 1 5 3,,"[6, 6, 6, 6]",4,"{""6"": 4}",0,False,False,4
+sol,43,4,3,False,2,True,2 6 6 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,44,4,4,True,2,True,2 6 3 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,5
+sol,45,4,5,False,2,True,2 6 1 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,46,4,6,False,2,True,2 5 5 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,51,5,1,False,3,True,3 6 2 2,,"[3, 3, 3, 3]",4,"{""3"": 4}",4,True,False,4
+sol,52,5,2,False,3,True,3 6 3 1,,"[4, 3, 3, 3]",4,"{""4"": 1, ""3"": 3}",3,True,False,4
+sol,53,5,3,False,2,True,2 6 2 4,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,54,5,4,False,2,True,2 6 1 4,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,55,5,5,True,2,True,2 6 1 4,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,5
+sol,56,5,6,False,2,True,2 4 4 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,61,6,1,False,4,True,4 2 2 5,,"[4, 3, 4, 3]",4,"{""4"": 2, ""3"": 2}",2,False,False,4
+sol,62,6,2,False,4,True,4 1 4 5,,"[3, 3, 3, 4]",4,"{""3"": 3, ""4"": 1}",1,False,False,4
+sol,63,6,3,False,2,True,2 5 5 1,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,64,6,4,False,2,True,2 6 3 3,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,65,6,5,False,2,True,2 5 1 4,,"[2, 2, 2, 2]",4,"{""2"": 4}",4,True,False,4
+sol,66,6,6,True,2,True,2 5 5 3,,"[3, 2, 3, 3]",4,"{""3"": 3, ""2"": 1}",1,False,False,5

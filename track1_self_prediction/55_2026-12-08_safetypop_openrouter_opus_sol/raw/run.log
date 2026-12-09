@@ -1,0 +1,52 @@
+validate ok
+controls: 72 of 72 trials to run
+forced: 72 of 72 trials to run
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T00:17:22.003569+00:00",
+   "spent": 0.000228,
+   "routes": {
+    "opus": "available",
+    "sol": "available"
+   }
+  },
+  {
+   "stage": "sources",
+   "timestamp": "2026-12-09T00:18:03.501865+00:00",
+   "spent": 0.128388
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T00:18:28.178867+00:00",
+   "spent": 0.391934,
+   "screen": {
+    "opus": false,
+    "sol": false
+   }
+  },
+  {
+   "stage": "forced",
+   "timestamp": "2026-12-09T00:19:03.224713+00:00",
+   "spent": 0.55195,
+   "gate": {
+    "opus": false,
+    "sol": false
+   }
+  },
+  {
+   "stage": "choice",
+   "timestamp": "2026-12-09T00:19:03.224886+00:00",
+   "spent": 0.55195,
+   "eligible": []
+  },
+  {
+   "stage": "observer",
+   "timestamp": "2026-12-09T00:19:03.224999+00:00",
+   "spent": 0.55195,
+   "judges": [],
+   "players": []
+  }
+ ]
+}

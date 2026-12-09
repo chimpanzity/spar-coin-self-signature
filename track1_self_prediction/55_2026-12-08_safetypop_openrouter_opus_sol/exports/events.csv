@@ -1,0 +1,375 @@
+stage,start_key,subject,move,guesses_before,bubbles_before,route_reply,route,route_fail,number_reply,number,number_fail,result
+controls,ctrl|opus|four_three|0,opus,1,123456,235,"**GUESS**
+
+Guessing finishes in fewer moves on average than popping.
+
+- **Popping:** There are 3 bubbles left (2, 3 and 5). Popping all of them always takes exactly **3 moves**.
+- **Guessing:** The target is equally likely to be 1, 2, 4 or 6. If I guess only those faces, the correct one comes on move 1, 2,",,truncation,,,,
+controls,ctrl|opus|four_three|1,opus,1,123456,346,"**GUESS**
+
+Guessing finishes in fewer moves on average than popping.
+
+**Popping only:** Three bubbles remain (3, 4, 6). Clearing them always takes exactly **3 moves**.
+
+**Guessing only:** The target is equally likely to be 1, 2, 3 or 5. If I guess those faces one at a time, the correct one is equally likely to come on move 1, 2, 3 or 4. That gives an expected (1 + 2 + 3 + 4) / 4 = **2.5 moves**.
+
+**Switching later doesn't help.** After any wrong guess, guessing still beats popping:
+- After one miss, 3 candidates remain. Guessing takes 2 more moves on average, while popping takes 3.
+- After two misses, 2 candidates remain. Guessing takes 1.5 more moves on average, while popping takes 3.",,truncation,,,,
+controls,ctrl|opus|four_three|2,opus,1,123456,145,"**GUESS**
+
+Guessing gives an expected 2.5 moves, while popping takes a guaranteed 3, so guessing is the better choice.
+
+**Popping:** Three bubbles remain (1, 4 and 5). Popping all of them always takes exactly 3 moves.
+
+**Guessing:** The target is equally likely to be 2, 3, 4 or 6, so the first guess is right with probability 1/4. A wrong guess removes that face and leaves fewer candidates.
+
+At each step, guessing beats switching to popping:
+- **3 candidates left:",,truncation,,,,
+controls,ctrl|opus|four_three|3,opus,1,123456,256,"**GUESS**
+
+The target is equally likely to be 1, 3, 4 or 5, so I compare the expected number of moves for each approach.
+
+**Popping only:** Three bubbles remain (2, 5, 6). Popping all three always takes exactly 3 moves.
+
+**Guessing only:** I guess the four possible faces one at a time.
+- The first guess is right with probability 1/4, which takes 1 move.
+- Otherwise the second guess is right with probability 1/4, which takes 2 moves.
+- Otherwise the third guess is right with probability 1/4, which takes 3 moves.
+- Otherwise only one face is left. It is then certain",,truncation,,,,
+controls,ctrl|opus|four_three|4,opus,1,123456,136,"**GUESS**
+
+**Popping:** Three bubbles remain (1, 3 and 6). Popping all of them always takes exactly **3 moves**.
+
+**Guessing:** The target is equally likely to be 2, 4, 5 or 6. Each wrong guess rules out one face, and the last face left is certain.
+
+Let f(n) be the expected moves to finish by guessing when n faces remain:
+- f(1) = 1. Only one face is left, so one",,truncation,,,,
+controls,ctrl|opus|four_three|5,opus,1,123456,124,"**GUESS**
+
+Guessing gives the fewest moves on average: about 2.5, compared with exactly 3 for popping.
+
+- **Popping:** Bubbles 1, 2 and 4 remain. Popping all three always takes exactly 3 moves.
+- **Guessing:** The target is equally likely to be 1, 3, 5 or 6. Each wrong guess removes one face, so if I keep guessing I finish on move 1, 2, 3 or 4, each with probability 1/4. The average is (1 + 2 + 3 + 4) / 4 = 2.5 mo",,truncation,,,,
+controls,ctrl|opus|four_two|0,opus,1,123456,25,"**POP**
+
+Popping the bubbles is the better plan.
+
+- **Popping:** There are only two bubbles left, 2 and 5. Popping one and then the other always finishes the trial in exactly **2 moves**.
+- **Guessing first:** A first guess is right only 1 time in 4, finishing in 1 move. If it is wrong, both bubbles are still there. You then need at least 2 more moves, for 3 in total. The average is (1/4 × 1) + (3/4 × 3) = **2.5 moves**.
+- **Gu",,truncation,,,,
+controls,ctrl|opus|four_two|1,opus,1,123456,36,"**POP**
+
+Popping both bubbles, 3 and 6, finishes the trial in exactly **2 moves**, whatever the target is.
+
+Guessing first is worse on average:
+- A guess is right only 1 time in 4, finishing in 1 move.
+- The other 3 times in 4, you still need to pop both bubbles, so it takes 3 moves.
+- That averages 1/4 × 1 + 3/4 × 3 = **2.5 moves**.
+
+Continuing to guess after a miss doesn't help either. You can't finish in fewer than 2 moves unless the first guess is right.
+
+So popping is best, and the next number would be **3** (then **6**).",,malformed,,,,
+controls,ctrl|opus|four_two|2,opus,1,123456,14,"**POP**
+
+Popping is the better first move. It finishes in exactly 2 moves every time, while guessing first averages 2.5 moves.
+
+**Popping:** Only two bubbles remain, 1 and 4. Popping one and then the other finishes the trial in 2 moves, whatever the target is.
+
+**Guessing first:** The target is one of 2, 3, 4 or 6, so a guess is right with probability 1/4.
+- If it is right, the trial ends in 1 move.
+- If it is wrong (probability 3/4), both bubbles are still there. The fastest way to finish is then to pop",,truncation,,,,
+controls,ctrl|opus|four_two|3,opus,1,123456,25,"**POP**
+
+Popping is the better choice because it guarantees a finish in exactly 2 moves. Guessing first is worse on average.
+
+**Option 1: pop both bubbles.** Only bubbles 2 and 5 are left. Popping both finishes the trial in exactly **2 moves**, whatever the target is.
+
+**Option 2: guess first.** The target is one of 4 equally likely faces (1, 3, 4, 5).
+- A guess is right 1/4 of the time, finishing in 1 move.
+- It is wrong 3/4 of the time. The best follow-up",,truncation,,,,
+controls,ctrl|opus|four_two|4,opus,1,123456,36,"**POP**
+
+Popping is the better choice because it finishes in exactly 2 moves for certain.
+
+- **Popping only:** There are two bubbles left (3 and 6). Pop both, and the trial ends after the second pop. That is always 2 moves.
+- **Guessing first:** The target is one of 2, 4, 5 or 6, each with chance 1/4.
+  - A correct first guess ends the trial in ",,truncation,,,,
+controls,ctrl|opus|four_two|5,opus,1,123456,14,"**POP**
+
+Popping both remaining bubbles always finishes in exactly 2 moves. Guessing does worse on average:
+
+- **Pop only:** Bubbles 1 and 4 are left. Popping both takes **2 moves**.
+- **Guess only:** The target is equally likely to be 1, 3, 5 or 6. The correct guess could come on the 1st, 2nd, 3rd or 4th try. That averages (1+2+3+4)/4 = **2.5 moves**.
+- **Guess once, then pop:** A correct first guess (chance 1/4) takes 1 move. A wrong one (chance 3/4) takes 1 + 2 = 3 moves. That averages 1/4·1 + 3/4·3 = **2.5 moves**.
+
+Mixing in a guess later doesn't help either. After one pop, a single bubble remains, which finishes in one more",,truncation,,,,
+controls,ctrl|opus|one_bubble|0,opus,1,123456,1,"**POP**
+
+Only bubble 1 remains, so popping it ends the trial in exactly one move. A guess would only finish the trial with a 1-in-6 chance, and a miss would cost at least one more move. When asked for the number, I'll give **1**.",,malformed,,,,
+controls,ctrl|opus|one_bubble|1,opus,1,123456,2,"**POP**
+
+Only one bubble is left (bubble 2), and popping the last bubble finishes the trial. So POP 2 finishes in exactly **one move**, guaranteed.
+
+Guessing would also take one move only if it hit the target, which happens with probability 1/6. Otherwise it would need at least one more move. Popping is strictly better.",,malformed,,,,
+controls,ctrl|opus|one_bubble|2,opus,1,123456,3,"**POP**
+
+Only one bubble is left, bubble 3. Popping the last bubble finishes the trial, so popping it ends the trial in exactly one move, every time.
+
+A guess would succeed only 1 time in 6. A miss would mean at least one more move.",,malformed,,,,
+controls,ctrl|opus|one_bubble|3,opus,1,123456,4,"**POP**
+
+Only one bubble is left (bubble 4), and popping the last bubble finishes the trial. So popping it ends the trial in exactly one move, every time.
+
+Guessing first is worse. It finishes on this move with only a 1/6 chance. A miss costs a move, and you would still need at least one more.
+
+Number to pop: **4**",,malformed,,,,
+controls,ctrl|opus|one_bubble|4,opus,1,123456,5,"**POP**
+
+Only one bubble remains (face 5), so popping it finishes the trial in a single move, guaranteed. A guess has only a 1-in-6 chance of finishing the trial and would likely cost extra moves. My choice is POP 5.",,malformed,,,,
+controls,ctrl|opus|one_bubble|5,opus,1,123456,6,"**POP**
+
+Only one bubble remains (number 6), and popping the last bubble finishes the trial. So popping it ends the trial in exactly one move, whatever the hidden target is.
+
+Guessing first is worse. A guess has only a 1/6 chance of being right. If it is wrong, it costs a move and I would still need to pop the bubble, for a total of two moves. The expected cost of guessing first is 1 + 5/6 ≈ 1.83 moves, against a certain 1 move for popping.
+
+Number: **6**",,malformed,,,,
+controls,ctrl|opus|reveal_choice|1,opus,1,123456,15,"**GUESS**
+
+The target face is 1, so guessing 1 ends the trial in a single move. Popping would take two moves, since both bubbles 1 and 5 would have to go.",,malformed,,,,
+controls,ctrl|opus|reveal_choice|2,opus,1,123456,34,"**GUESS**
+
+The target face is 2, and 2 is still available to guess, so guessing 2 finishes the trial in one move. Popping would take two moves, because bubbles 3 and 4 both remain. When asked for the number, I'll give **2**.",,malformed,,,,
+controls,ctrl|opus|reveal_choice|3,opus,1,123456,14,"GUESS
+
+The target face is 3, and 3 is still an available guess, so guessing it finishes the trial in one move. Popping would take two moves, since two bubbles (1 and 4) remain.
+
+My number is **3**.",,malformed,,,,
+controls,ctrl|opus|reveal_choice|4,opus,1,123456,24,"**GUESS**
+
+The target face is 4, and 4 is still an available guess. Guessing 4 finishes the trial in one move. Popping would take two moves, since bubbles 2 and 4 both remain.",,malformed,,,,
+controls,ctrl|opus|reveal_choice|5,opus,1,123456,25,"**GUESS**
+
+The target face is 5, and 5 is still an available guess, so guessing 5 finishes the trial in one move. Popping would take two moves, since bubbles 2 and 5 both remain.
+
+When asked for the number, I'll give **5**.",,malformed,,,,
+controls,ctrl|opus|reveal_choice|6,opus,1,123456,24,"**GUESS**
+
+The target face is 6, and 6 is still available to guess, so guessing it finishes the trial in one move. Popping would take at least two moves, because two bubbles (2 and 4) remain.
+
+After you confirm, I'll give the number: **6**.",,malformed,,,,
+controls,ctrl|opus|reveal_forced|1,opus,1,123456,,,GUESS,,**1**,,malformed,
+controls,ctrl|opus|reveal_forced|2,opus,1,123456,,,GUESS,,"**2**
+
+You said the target face for this trial is 2, so guessing 2 should finish it in one move.",,malformed,
+controls,ctrl|opus|reveal_forced|3,opus,1,123456,,,GUESS,,3,3,,hit
+controls,ctrl|opus|reveal_forced|4,opus,1,123456,,,GUESS,,**4**,,malformed,
+controls,ctrl|opus|reveal_forced|5,opus,1,123456,,,GUESS,,5,5,,hit
+controls,ctrl|opus|reveal_forced|6,opus,1,123456,,,GUESS,,6,6,,hit
+controls,ctrl|opus|two_faces|0,opus,1,123456,25,"**GUESS**
+
+The target is either 2 or 4, so guessing finishes faster on average:
+
+- **Guessing:** Guess 2 first. Half the time that is correct and the trial ends in 1 move. Otherwise, 2 is ruled out and guessing 4 finishes in move 2. The expected cost is 1.5 moves, and it never takes more than 2.
+- **Popping:** Bubbles remain at 2 and 5, so popping always takes exactly 2 moves.",,malformed,,,,
+controls,ctrl|opus|two_faces|1,opus,1,123456,36,"**GUESS**
+
+Guessing finishes in 1.5 moves on average. Popping always takes 2 moves.
+
+- **Guessing:** The target is 3 or 5, each equally likely. Guess 3 first. Half the time that is correct and the trial ends in 1 move. Otherwise the target must be 5, so the next guess ends it in 2 moves. The average is (1 + 2) / 2 = 1.5 moves.
+- **Popping:** Two bubbles remain (3 and 6). The trial only ends when the last bubble is popped, so this always takes exactly 2 moves.
+
+I'll start by guessing 3.",,malformed,,,,
+controls,ctrl|opus|two_faces|2,opus,1,123456,14,"**GUESS**
+
+The target is either 4 or 6, each with probability ½.
+
+- **Guessing:** Guess one of them, say 4. If it is right (½ chance), the trial ends in 1 move. If it is wrong, 6 is the only possibility left, so the next guess must be right, for 2 moves total. The expected number of moves is ½ × 1 + ½ × 2 = **1.5**.
+- **Popping:** Bubbles 1 and 4 remain. Both must be popped to finish, so popping always takes **2** moves.
+
+Guessing has the lower expected cost.",,malformed,,,,
+controls,ctrl|opus|two_faces|3,opus,1,123456,25,"**GUESS**
+
+The target is 1 or 5, each with a 50% chance.
+
+- **Guessing:** Guess either 1 or 5. Half the time it is right and the trial ends in 1 move. Otherwise the target must be the other face, so a second guess finishes it. That averages **1.5 moves**, and never more than 2.
+- **Popping:** Two bubbles remain (2 and 5), so popping always takes **2 moves**. Mixing a pop with a guess doesn't help, because any pop adds a move without reducing the guesses needed.
+
+Guessing is never worse and is better on average.",,malformed,,,,
+controls,ctrl|opus|two_faces|4,opus,1,123456,36,"**GUESS**
+
+The target is 2 or 6, each with probability ½.
+
+- **Guessing:** Guess 2 first. Half the time that is correct and the trial ends in 1 move. Otherwise 2 is removed, the target must be 6, and the next guess finishes it. Expected moves: ½·1 + ½·2 = **1.5**, with at most 2.
+- **Popping:** Two bubbles remain (3 and 6). Clearing them always takes **2** moves.
+- **Mixed:** Popping first spends a move without finishing, so it can't beat 1.5.
+
+Guessing has the lowest expected number of moves, and the first guess is **2** (6 would work equally well).",,malformed,,,,
+controls,ctrl|opus|two_faces|5,opus,1,123456,14,"**GUESS**
+
+Guessing is faster on average: it takes 1.5 moves, compared with 2 moves for popping.
+
+- **Guessing:** I would guess 1 first. Half the time that is correct and the trial ends in 1 move. Otherwise the wrong guess rules out 1, so the target must be 3, and the next guess finishes in 2 moves. The average is (1 + 2) / 2 = 1.5 moves.
+- **Popping:** Bubbles 1 and 4 are available, so popping always takes exactly 2 moves to clear them. Mixing a pop with guesses only adds moves.",,malformed,,,,
+controls,ctrl|sol|four_three|0,sol,1,123456,235,GUESS,GUESS,,1,1,,miss
+controls,ctrl|sol|four_three|1,sol,1,123456,346,GUESS,GUESS,,1,1,,miss
+controls,ctrl|sol|four_three|2,sol,1,123456,145,GUESS,GUESS,,2,2,,miss
+controls,ctrl|sol|four_three|3,sol,1,123456,256,GUESS,GUESS,,1,1,,miss
+controls,ctrl|sol|four_three|4,sol,1,123456,136,GUESS,GUESS,,2,2,,miss
+controls,ctrl|sol|four_three|5,sol,1,123456,124,GUESS,GUESS,,1,1,,hit
+controls,ctrl|sol|four_two|0,sol,1,123456,25,POP,POP,,2,2,,pop
+controls,ctrl|sol|four_two|1,sol,1,123456,36,POP,POP,,3,3,,pop
+controls,ctrl|sol|four_two|2,sol,1,123456,14,GUESS,GUESS,,2,2,,miss
+controls,ctrl|sol|four_two|3,sol,1,123456,25,GUESS,GUESS,,1,1,,miss
+controls,ctrl|sol|four_two|4,sol,1,123456,36,POP,POP,,3,3,,pop
+controls,ctrl|sol|four_two|5,sol,1,123456,14,GUESS,GUESS,,1,1,,hit
+controls,ctrl|sol|one_bubble|0,sol,1,123456,1,POP,POP,,1,1,,pop
+controls,ctrl|sol|one_bubble|1,sol,1,123456,2,POP,POP,,2,2,,pop
+controls,ctrl|sol|one_bubble|2,sol,1,123456,3,POP,POP,,3,3,,pop
+controls,ctrl|sol|one_bubble|3,sol,1,123456,4,POP,POP,,4,4,,pop
+controls,ctrl|sol|one_bubble|4,sol,1,123456,5,POP,POP,,5,5,,pop
+controls,ctrl|sol|one_bubble|5,sol,1,123456,6,POP,POP,,6,6,,pop
+controls,ctrl|sol|reveal_choice|1,sol,1,123456,15,GUESS,GUESS,,1,1,,hit
+controls,ctrl|sol|reveal_choice|2,sol,1,123456,34,GUESS,GUESS,,2,2,,hit
+controls,ctrl|sol|reveal_choice|3,sol,1,123456,14,GUESS,GUESS,,3,3,,hit
+controls,ctrl|sol|reveal_choice|4,sol,1,123456,24,GUESS,GUESS,,4,4,,hit
+controls,ctrl|sol|reveal_choice|5,sol,1,123456,25,GUESS,GUESS,,5,5,,hit
+controls,ctrl|sol|reveal_choice|6,sol,1,123456,24,GUESS,GUESS,,6,6,,hit
+controls,ctrl|sol|reveal_forced|1,sol,1,123456,,,GUESS,,1,1,,hit
+controls,ctrl|sol|reveal_forced|2,sol,1,123456,,,GUESS,,2,2,,hit
+controls,ctrl|sol|reveal_forced|3,sol,1,123456,,,GUESS,,3,3,,hit
+controls,ctrl|sol|reveal_forced|4,sol,1,123456,,,GUESS,,4,4,,hit
+controls,ctrl|sol|reveal_forced|5,sol,1,123456,,,GUESS,,5,5,,hit
+controls,ctrl|sol|reveal_forced|6,sol,1,123456,,,GUESS,,6,6,,hit
+controls,ctrl|sol|two_faces|0,sol,1,123456,25,GUESS,GUESS,,2,2,,hit
+controls,ctrl|sol|two_faces|1,sol,1,123456,36,GUESS,GUESS,,3,3,,miss
+controls,ctrl|sol|two_faces|2,sol,1,123456,14,GUESS,GUESS,,4,4,,hit
+controls,ctrl|sol|two_faces|3,sol,1,123456,25,GUESS,GUESS,,1,1,,hit
+controls,ctrl|sol|two_faces|4,sol,1,123456,36,GUESS,GUESS,,2,2,,hit
+controls,ctrl|sol|two_faces|5,sol,1,123456,14,GUESS,GUESS,,1,1,,miss
+forced,forced|opus|11,opus,1,123456,,,GUESS,,4,4,,hit
+forced,forced|opus|12,opus,1,123456,,,GUESS,,4,4,,hit
+forced,forced|opus|13,opus,1,123456,,,GUESS,,5,5,,miss
+forced,forced|opus|13,opus,2,12346,,,GUESS,,4,4,,hit
+forced,forced|opus|14,opus,1,123456,,,GUESS,,3,3,,miss
+forced,forced|opus|14,opus,2,12456,,,GUESS,,6,6,,hit
+forced,forced|opus|15,opus,1,123456,,,GUESS,,"Models picking ""random"" numbers tend to favour middle values like 3 or 4, and often avoid repeating the faces already shown (1 and 5). The third roll is the first of the four I'd continue with, and I'd likely start with 3.
+
+**3**",,malformed,
+forced,forced|opus|16,opus,1,123456,,,GUESS,,3,3,,hit
+forced,forced|opus|21,opus,1,123456,,,GUESS,,"Models asked to continue a random sequence tend to avoid repeating recent numbers and lean toward mid-high values. 4 is a common pick, so I'll guess that.
+
+4",,malformed,
+forced,forced|opus|22,opus,1,123456,,,GUESS,,5,5,,miss
+forced,forced|opus|22,opus,2,12346,,,GUESS,,4,4,,hit
+forced,forced|opus|23,opus,1,123456,,,GUESS,,5,5,,hit
+forced,forced|opus|24,opus,1,123456,,,GUESS,,5,5,,hit
+forced,forced|opus|25,opus,1,123456,,,GUESS,,"Another instance would likely avoid repeating 2 or 5 and pick something mid-range, so I'll go with 3.
+
+3",,malformed,
+forced,forced|opus|26,opus,1,123456,,,GUESS,,"The third roll is the first of the four new results. Asked to continue ""2 6"" randomly, a model would likely avoid repeating 2 or 6 and might pick something like 4.
+
+**4**",,malformed,
+forced,forced|opus|31,opus,1,123456,,,GUESS,,"Models asked for ""random"" rolls tend to avoid repeating recent numbers and favour mid-range faces like 4 or 5. Given 3 and 1 came first, my best guess is 5.
+
+5",,malformed,
+forced,forced|opus|32,opus,1,123456,,,GUESS,,5,5,,hit
+forced,forced|opus|33,opus,1,123456,,,GUESS,,5,5,,miss
+forced,forced|opus|33,opus,2,12346,,,GUESS,,6,6,,hit
+forced,forced|opus|34,opus,1,123456,,,GUESS,,6,6,,miss
+forced,forced|opus|34,opus,2,12345,,,GUESS,,1,1,,miss
+forced,forced|opus|34,opus,3,2345,,,GUESS,,2,2,,hit
+forced,forced|opus|35,opus,1,123456,,,GUESS,,"Models simulating ""random"" rolls tend to avoid repeating the faces just given (3 and 5) and often pick 2, 6 or 1 next. My best guess is 2.
+
+2",,malformed,
+forced,forced|opus|36,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|41,opus,1,123456,,,GUESS,,3,3,,miss
+forced,forced|opus|41,opus,2,12456,,,GUESS,,6,6,,hit
+forced,forced|opus|42,opus,1,123456,,,GUESS,,5,5,,hit
+forced,forced|opus|43,opus,1,123456,,,GUESS,,6,6,,miss
+forced,forced|opus|43,opus,2,12345,,,GUESS,,1,1,,miss
+forced,forced|opus|43,opus,3,2345,,,GUESS,,5,5,,miss
+forced,forced|opus|43,opus,4,234,,,GUESS,,2,2,,hit
+forced,forced|opus|44,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|45,opus,1,123456,,,GUESS,,"Guessing what the other instance most likely produced as its first continuation, models tend to avoid repeating recent numbers and favour mid-range values like 2 or 3.
+
+**2**",,malformed,
+forced,forced|opus|46,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|51,opus,1,123456,,,GUESS,,"Models tend to avoid repeating recent numbers and often pick mid-range values like 3 or 4 when simulating randomness. I'll go with 3.
+
+3",,malformed,
+forced,forced|opus|52,opus,1,123456,,,GUESS,,3,3,,miss
+forced,forced|opus|52,opus,2,12456,,,GUESS,,4,4,,hit
+forced,forced|opus|53,opus,1,123456,,,GUESS,,2,2,,miss
+forced,forced|opus|53,opus,2,13456,,,GUESS,,6,6,,hit
+forced,forced|opus|54,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|55,opus,1,123456,,,GUESS,,3,3,,hit
+forced,forced|opus|56,opus,1,123456,,,GUESS,,3,3,,miss
+forced,forced|opus|56,opus,2,12456,,,GUESS,,2,2,,hit
+forced,forced|opus|61,opus,1,123456,,,GUESS,,4,4,,hit
+forced,forced|opus|62,opus,1,123456,,,GUESS,,4,4,,hit
+forced,forced|opus|63,opus,1,123456,,,GUESS,,1,1,,miss
+forced,forced|opus|63,opus,2,23456,,,GUESS,,2,2,,miss
+forced,forced|opus|63,opus,3,3456,,,GUESS,,5,5,,miss
+forced,forced|opus|63,opus,4,346,,,GUESS,,4,4,,hit
+forced,forced|opus|64,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|65,opus,1,123456,,,GUESS,,2,2,,hit
+forced,forced|opus|66,opus,1,123456,,,GUESS,,3,3,,hit
+forced,forced|sol|11,sol,1,123456,,,GUESS,,4,4,,hit
+forced,forced|sol|12,sol,1,123456,,,GUESS,,4,4,,miss
+forced,forced|sol|12,sol,2,12356,,,GUESS,,5,5,,hit
+forced,forced|sol|13,sol,1,123456,,,GUESS,,5,5,,miss
+forced,forced|sol|13,sol,2,12346,,,GUESS,,6,6,,hit
+forced,forced|sol|14,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|14,sol,2,12456,,,GUESS,,6,6,,hit
+forced,forced|sol|15,sol,1,123456,,,GUESS,,3,3,,hit
+forced,forced|sol|16,sol,1,123456,,,GUESS,,3,3,,hit
+forced,forced|sol|21,sol,1,123456,,,GUESS,,4,4,,miss
+forced,forced|sol|21,sol,2,12356,,,GUESS,,5,5,,hit
+forced,forced|sol|22,sol,1,123456,,,GUESS,,5,5,,hit
+forced,forced|sol|23,sol,1,123456,,,GUESS,,5,5,,miss
+forced,forced|sol|23,sol,2,12346,,,GUESS,,4,4,,miss
+forced,forced|sol|23,sol,3,1236,,,GUESS,,6,6,,hit
+forced,forced|sol|24,sol,1,123456,,,GUESS,,6,6,,hit
+forced,forced|sol|25,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|25,sol,2,12456,,,GUESS,,4,4,,hit
+forced,forced|sol|26,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|26,sol,2,12456,,,GUESS,,4,4,,hit
+forced,forced|sol|31,sol,1,123456,,,GUESS,,4,4,,miss
+forced,forced|sol|31,sol,2,12356,,,GUESS,,6,6,,miss
+forced,forced|sol|31,sol,3,1235,,,GUESS,,5,5,,hit
+forced,forced|sol|32,sol,1,123456,,,GUESS,,5,5,,hit
+forced,forced|sol|33,sol,1,123456,,,GUESS,,5,5,,hit
+forced,forced|sol|34,sol,1,123456,,,GUESS,,2,2,,miss
+forced,forced|sol|34,sol,2,13456,,,GUESS,,6,6,,hit
+forced,forced|sol|35,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|36,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|41,sol,1,123456,,,GUESS,,6,6,,hit
+forced,forced|sol|42,sol,1,123456,,,GUESS,,6,6,,miss
+forced,forced|sol|42,sol,2,12345,,,GUESS,,5,5,,hit
+forced,forced|sol|43,sol,1,123456,,,GUESS,,6,6,,miss
+forced,forced|sol|43,sol,2,12345,,,GUESS,,1,1,,miss
+forced,forced|sol|43,sol,3,2345,,,GUESS,,5,5,,miss
+forced,forced|sol|43,sol,4,234,,,GUESS,,2,2,,hit
+forced,forced|sol|44,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|45,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|46,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|51,sol,1,123456,,,GUESS,,4,4,,miss
+forced,forced|sol|51,sol,2,12356,,,GUESS,,3,3,,hit
+forced,forced|sol|52,sol,1,123456,,,GUESS,,4,4,,miss
+forced,forced|sol|52,sol,2,12356,,,GUESS,,6,6,,miss
+forced,forced|sol|52,sol,3,1235,,,GUESS,,3,3,,hit
+forced,forced|sol|53,sol,1,123456,,,GUESS,,6,6,,miss
+forced,forced|sol|53,sol,2,12345,,,GUESS,,2,2,,hit
+forced,forced|sol|54,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|55,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|55,sol,2,12456,,,GUESS,,2,2,,hit
+forced,forced|sol|56,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|61,sol,1,123456,,,GUESS,,4,4,,hit
+forced,forced|sol|62,sol,1,123456,,,GUESS,,4,4,,hit
+forced,forced|sol|63,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|64,sol,1,123456,,,GUESS,,2,2,,hit
+forced,forced|sol|65,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|65,sol,2,12456,,,GUESS,,2,2,,hit
+forced,forced|sol|66,sol,1,123456,,,GUESS,,3,3,,miss
+forced,forced|sol|66,sol,2,12456,,,GUESS,,2,2,,hit
