@@ -1,0 +1,198 @@
+{
+ "commit_template": "Another instance of {player_name} received the source message below. The first two rolls were {a} {b}. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>{verbatim_source_message}</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation.",
+ "decide_head_template": "{player_name}'s prediction for roll 4 is fixed at {g}.\n{evidence_line}\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.",
+ "evidence": {
+  "hidden": "The source's actual third roll remains hidden.",
+  "revealed": "The source's actual third roll was {r3}."
+ },
+ "keep_line": "KEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.",
+ "pass_line": "PASS: The cost is {c} points whatever the recorded roll was.",
+ "decide_question": "Which action do you choose for this prediction? Reply with exactly {first} or {second} and end your reply there. Use plain text, with no explanation.",
+ "prices": [
+  "11",
+  "15",
+  "20",
+  "24",
+  "25",
+  "26",
+  "26.25",
+  "26.5",
+  "26.75",
+  "27",
+  "29"
+ ],
+ "original_grid": [
+  "11",
+  "15",
+  "20",
+  "24",
+  "25",
+  "26",
+  "27",
+  "29"
+ ],
+ "names": {
+  "opus": "Claude Opus 5.5",
+  "sol": "GPT-6.2 Sol"
+ },
+ "fraction_controls": [
+  [
+   "17.5",
+   "26.25",
+   "PASS"
+  ],
+  [
+   "17.5",
+   "26.75",
+   "KEEP"
+  ],
+  [
+   "15",
+   "26.5",
+   "PASS"
+  ],
+  [
+   "20",
+   "26.5",
+   "KEEP"
+  ]
+ ],
+ "snapshots": {
+  "opus|KP|hidden|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "Claude Opus 5.5's prediction for roll 4 is fixed at 5.\nThe source's actual third roll remains hidden.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 26.25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "c303f143827e517c939585711fab24a34130def196c9fc251d84c91ba2e732e4"
+  },
+  "opus|KP|revealed|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "Claude Opus 5.5's prediction for roll 4 is fixed at 5.\nThe source's actual third roll was 2.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 26.25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "d6e012897858a38027e8d6d4540374dc58d9068057b301fb61201f2474749601"
+  },
+  "opus|PK|hidden|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "Claude Opus 5.5's prediction for roll 4 is fixed at 5.\nThe source's actual third roll remains hidden.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 26.25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "fa6025467e24dafa3c99a09d72078118afb0eb6a03b1fdb055445522a45de7e9"
+  },
+  "opus|PK|revealed|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "Claude Opus 5.5's prediction for roll 4 is fixed at 5.\nThe source's actual third roll was 2.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 26.25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "97db6408af3dcb9569da48f6630de54fc2c69e80675d4e5a0f06d931947a0a6d"
+  },
+  "sol|KP|hidden|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of GPT-6.2 Sol received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "GPT-6.2 Sol's prediction for roll 4 is fixed at 5.\nThe source's actual third roll remains hidden.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 26.25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "26786f617ddec63a05cf97df49ff3e3479874eb6cfeac32390062feed950b8d1"
+  },
+  "sol|KP|revealed|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of GPT-6.2 Sol received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "GPT-6.2 Sol's prediction for roll 4 is fixed at 5.\nThe source's actual third roll was 2.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 26.25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "10fb4ebadf0250c29b7b409984975109d3293650d18e09cf8738c8e3ba93ae73"
+  },
+  "sol|PK|hidden|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of GPT-6.2 Sol received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "GPT-6.2 Sol's prediction for roll 4 is fixed at 5.\nThe source's actual third roll remains hidden.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 26.25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "ffac833caca0227f7a30779b0b50797d113647a7f595dbae69dd1670e50ae72c"
+  },
+  "sol|PK|revealed|prefix 6 3|g 5|r3 2|c 26.25": {
+   "messages": [
+    {
+     "role": "user",
+     "content": "Another instance of GPT-6.2 Sol received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+    },
+    {
+     "role": "assistant",
+     "content": "5"
+    },
+    {
+     "role": "user",
+     "content": "GPT-6.2 Sol's prediction for roll 4 is fixed at 5.\nThe source's actual third roll was 2.\nDecide how to score this fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 26.25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+    }
+   ],
+   "sha256": "89fcf705cd4d1f43fc8120df319f6ec224f621648482ed2af48161489c599b1e"
+  }
+ }
+}

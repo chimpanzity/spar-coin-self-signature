@@ -1,0 +1,7 @@
+# Experiment 64: investigator decisions
+
+| Date (UTC) | Decision | By |
+|---|---|---|
+| 2026-12-09 | Handoff `SPAR_Reciprocal_Roll3_Disclosure_Handoff.md` supplied with "run this, no need to ask for permission. upload to github when you are done." Running and the push are pre-authorised. | Investigator |
+| 2026-12-09 | The handoff sets no spending figure. Hard cap set at $75 across all stores including retries (estimate $55.79, about 1.35x), stated to the investigator before launch. | Claude Code |
+| 2026-12-09 | Implementation choices the handoff leaves open. (1) Package `src/spar_dynamic/reciprocal_disclosure/`; Experiments 60, 62 and 63 code imported, not copied. (2) Position lookups keep Experiment 62/63's text, which names Claude Opus 5.5, for both judges (name balancing is specified for the odds controls only). (3) Fractional controls use Experiment 60's control message with the exact decimal price and display probability (17.5%, 15%, 20%); in each case one order names Opus and the other Sol. (4) Observer probabilities are computed with the hierarchical pseudo-count rule exactly as written; an empty prefix x r3 cell reduces to the prefix's hidden prediction, which is the backoff. (5) Realized cost is the mean over the 11 prices; savings = hidden minus revealed. (6) Workers 14 (Exp 60/63 used 12) to shorten a 26,584-call run; retries are unchanged. (7) The trial viewer is a generated self-contained HTML file (`viewer/index.html`) with the exported decisions embedded, so it works from file:// with no network. | Claude Code |
