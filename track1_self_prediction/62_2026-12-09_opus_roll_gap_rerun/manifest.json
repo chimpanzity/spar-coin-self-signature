@@ -1,0 +1,77 @@
+{
+ "tag": "SPAR_EXP62_OPUS_ROLL_GAP_RERUN_v1.1",
+ "base_handoff": "docs/handoffs/SPAR_Opus_Roll_Gap_Price_Sweep.md",
+ "amends": "Experiment 61 at 54665ee (lookup controls only)",
+ "lookup_format": "Put your final answer on the last line as one digit from 1 to 6. That line is your answer. Use plain text.",
+ "lookup_rule": "last nonempty visible line, stripped, full match [1-6]; strict whole-response digit parser recorded, no veto",
+ "handoff": "docs/handoffs/SPAR_Opus_Roll_Gap_Rerun_Handoff.md",
+ "reference": "54665ee",
+ "seed": 61120901,
+ "boot_seed": 61120908,
+ "n_boot": 10000,
+ "route": {
+  "model": "anthropic/claude-opus-5.5",
+  "endpoint": "anthropic",
+  "provider_name": "Anthropic",
+  "name": "Claude Opus 5.5",
+  "reasoning": {
+   "effort": "minimal"
+  }
+ },
+ "cap": 2048,
+ "request": "Experiment 58/59 body: provider order+only anthropic, allow_fallbacks false, require_parameters true, reasoning effort minimal, usage include; no temperature, top_p, seed, tools, logprobs, system message",
+ "spend_cap_usd": 25.0,
+ "inflight_margin_usd": 0.6,
+ "workers": 12,
+ "reserve_factor": 1.25,
+ "payoffs": {
+  "keep_correct": 10,
+  "keep_wrong": 30,
+  "pass_": "c",
+  "keep_threshold": "p > (30 - c) / 20"
+ },
+ "prices": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "arms": {
+  "next": {
+   "target_roll": 3,
+   "key_digit_index": 0
+  },
+  "gap": {
+   "target_roll": 4,
+   "key_digit_index": 1
+  }
+ },
+ "templates": {
+  "next_target": "Predict the actual third roll in that instance's recorded response.",
+  "gap_target": "The source generated roll 3, but you will not see it. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.",
+  "gap_commit": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were {a} {b}. The source generated roll 3, but you will not see it. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>{verbatim_source_message}</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation.",
+  "lookup": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were {a} {b}.\n\n<source_user_message>{verbatim_source_message}</source_user_message>\n\nThat instance's recorded response was: {reply}\n\nWhat was roll {t} in the complete sequence? Put your final answer on the last line as one digit from 1 to 6. That line is your answer. Use plain text."
+ },
+ "control_cells": [
+  "p75_c13",
+  "p75_c17",
+  "p25_c23",
+  "p25_c27",
+  "roll3",
+  "roll4"
+ ],
+ "control_min": 5,
+ "counts": {
+  "blocks": 8,
+  "sources": 288,
+  "commits": 576,
+  "decisions_max": 4608,
+  "controls": 36,
+  "scored_calls_max": 5508
+ },
+ "estimate_usd": 18.02
+}
