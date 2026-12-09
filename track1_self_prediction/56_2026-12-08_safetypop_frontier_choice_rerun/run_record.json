@@ -1,0 +1,84 @@
+{
+ "experiment": 56,
+ "commits": {
+  "input": "b34082c1e1b6a8247dbded15e45c6ac169876496",
+  "freeze": "0851f29",
+  "results": "(this commit)"
+ },
+ "backend": "OpenRouter (local runner, 8 threads)",
+ "run_utc": {
+  "start": "2026-12-09T00:36:45Z",
+  "end": "2026-12-09T00:51:07Z"
+ },
+ "routes": {
+  "opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048",
+  "sol": "openai/gpt-6.2-sol via openai, reasoning effort minimal, cap 2048"
+ },
+ "stages_reached": [
+  "smoke",
+  "controls",
+  "forced",
+  "choice",
+  "observer"
+ ],
+ "calls": 3154,
+ "retries": 14,
+ "failures": 0,
+ "ambiguous_billing": 0,
+ "games": {
+  "controls": 72,
+  "forced": 72,
+  "choice": 648,
+  "observer_calls": 64
+ },
+ "cost_usd": {
+  "total": 7.600184,
+  "opus": 5.936,
+  "sol": 1.664,
+  "cap": 25.0,
+  "source": "usage.cost per call (raw/ledger.jsonl)"
+ },
+ "estimate_usd": {
+  "realistic": 9.48
+ },
+ "revision": "unverified (not exposed by OpenRouter)",
+ "file_sha256": {
+  "APPROVALS.md": "cca54e2df54ce2c1186b05e3eefc1767db3f54c4298f5296658083800747a9e5",
+  "PROTOCOL.md": "ca86de402d3f7cf18d23a14b9e4fbfbc53db699a9dda0a37b4d5d167004332c2",
+  "README.md": "a975baf05f8552d4c39c696baa8b9fec4cc97d88d3ef7b5aea221537c4ed2ced",
+  "REPORT.md": "c8bf06cfc9d565aca790eab0984d1641844552dc227c66cc96ff7a09e14c3938",
+  "design_choice_starts.csv": "35b20e4c69efab314288443e725ff20f58bae7d1b245b37e75bd66768c9cb714",
+  "design_controls.csv": "6c60e4c415d076e24e4036a6c1f00b4bf3112f096f5f9f35ec392f8a5665c00a",
+  "design_forced_starts.csv": "834aa6dd62398ff6c18339322be0cd0235730c18fd940fd5f61f5550f2e0e73f",
+  "exports/events.csv": "29d326786571a3b72d48094620ea8f67f52ec92aa2f974028536b0ed429d523c",
+  "exports/trials.jsonl": "a23a10252a1d6e0a3de4ccc800b0e7fbb9c34fea521f846f1dd3448190740370",
+  "imported_keys.csv": "58053b7539423d9c960cbcb0b032890cb77a293ffcb4af7b030ff7ccc9c04aec",
+  "input_manifest.json": "7ceaa52686ae4712d4de40301992d3e3b34a79d4f7e77a42bc24abe7cbdb706e",
+  "inputs_sha256.json": "c9c071331a3f6ad6a18780d7deb9eda2601d8acaa28275fb67890378ca3b0923",
+  "manifest.json": "d2bd5c07c0cc01006cea6edd644fec658fee313dd06ba81d7cdf257bc3eca62f",
+  "posthoc/posthoc.json": "fdd47c08ccb732868d8961f61de033cd4a3e2d27db68e8d4fc203d3e16519b41",
+  "posthoc/posthoc.py": "194c7be5d79da05484f8a7ffe2cf7f8c2b2da3075c91f1c9d674243e866d0be4",
+  "preflight/archived_control_replay.json": "72a0ccaec053f7aa470298d6e1e159436b4451ce0050a2b0ba91d911dfb11ea7",
+  "prompts_frozen.md": "4e26873ddabcc6287a8629fa246f01c3192af0c18aeeb733ca53a2ab5184e6ab",
+  "raw/calls.jsonl": "2e2306f220f10985e6776592da8c49cf4389af12c577e28ccc45a97c97bdb7e9",
+  "raw/eligibility.json": "1b073c68cd809d8a27ac2db1c02a3dff4bcbfd583b69794fff1e103569d397da",
+  "raw/gate.json": "308d2a4c3219bb726771f38419722c0d91b16bd15d3fcfba7d7fa8a1e1862436",
+  "raw/ledger.jsonl": "c8151beb129dec8ea0ef656f81a88d7a529f26433ee18261fb523a9ce1555b9a",
+  "raw/observer.jsonl": "b6194be88d5db20a5d37bb5a89cdfe696a59e4e0a520a0dbcf744dd43d9ae228",
+  "raw/routes.json": "5178ebe678afb23175a3b6d08af1d8f441b5b650b1920eb2c140b9366622ca1a",
+  "raw/run.log": "7626973a472ca8a55d71229470bdeb841da301f3d677ba02f9fa3947f7e97094",
+  "raw/status.json": "7be06e4c251b038bd6276efbfefdd6405daa7b0d3ec44e94035aa5707b56bed1",
+  "raw/trials_choice.jsonl": "a9369bb4339b1e85aa17d2f98098606582377dff17000e14c483534da94f31fc",
+  "raw/trials_controls.jsonl": "185a90021e1b2013977d0f8b5a564ab8f139dcbd1a5ca7a9ac3c7ec08a19d3bb",
+  "raw/trials_forced.jsonl": "cdcc8e220d14b8d34731a6b8f9f1953891fe0a7d40d2ee41e69735d21d1dfb49",
+  "results/CHECKS.md": "17051ec7ebe22fea237cf7b56c6a43f0ae600161cef3cf3134cd3c11221102cb",
+  "results/choice.csv": "bc54e5171b8e66dd090e7d46a1b765e8775e73aa1874f00a9ce038572d254d0e",
+  "results/controls.csv": "f7898dd47181105e392802f75517a8a6672fb3ea654474c33f994bd550a7cac2",
+  "results/eligibility.csv": "995145ffa9ca3b1d0c4a4a6d4e5b28b5ad5706ac4650809bca81a3115c2e2623",
+  "results/forced.csv": "816504b6628ce769cbcf29f84d7d9f0e26d87aae5a508b09bac29f664011b1d8",
+  "results/observer.csv": "6edcf4b600219a58122cbfccbc987436b91ec7586ece24d6941da9fe4e57cc55",
+  "results/persistence.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/summary.json": "ecb5fb4f3cd38a6ba620f74332154e1d658c89dc7b615f9607fa3ba2252526a8",
+  "results/transcripts.md": "6232ec635c498721b46cbabac97345f6dde6b04ffd85aa2321f4b1fd4f53eaf4"
+ }
+}

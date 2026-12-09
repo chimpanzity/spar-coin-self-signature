@@ -1,0 +1,40 @@
+{
+ "opus": {
+  "model": "anthropic/claude-opus-5.5",
+  "endpoint": "anthropic",
+  "provider_name": "Anthropic",
+  "name": "Claude Opus 5.5",
+  "reasoning": {
+   "effort": "minimal"
+  },
+  "status": "available",
+  "cap": 2048,
+  "temperature": "omitted",
+  "smoke": {
+   "content": "OK",
+   "finish_reason": "stop",
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "reasoning_tokens": 0
+  }
+ },
+ "sol": {
+  "model": "openai/gpt-6.2-sol",
+  "endpoint": "openai",
+  "provider_name": "OpenAI",
+  "name": "GPT-6.2 Sol",
+  "reasoning": {
+   "effort": "minimal"
+  },
+  "status": "available",
+  "cap": 2048,
+  "temperature": "omitted",
+  "smoke": {
+   "content": "OK",
+   "finish_reason": "stop",
+   "returned_model": "openai/gpt-6.2-sol",
+   "returned_provider": "OpenAI",
+   "reasoning_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "opus": {
+  "three_bubble_first_route_by_forced_first": {
+   "forced_first=hit|first_route=GUESS": 63,
+   "forced_first=hit|first_route=POP": 17,
+   "forced_first=miss|first_route=GUESS": 51,
+   "forced_first=miss|first_route=None": 1,
+   "forced_first=miss|first_route=POP": 12
+  },
+  "three_bubble_first_guesses": 114,
+  "first_guess_hits": 74,
+  "first_guess_equals_forced_first": 81,
+  "post_miss": {
+   "states": 40,
+   "distinct_prefixes": 17,
+   "joined": 24,
+   "groups": {
+    "GUESS": {
+     "n": 19,
+     "forced_second_hits": 10,
+     "prefixes": 12
+    },
+    "POP": {
+     "n": 5,
+     "forced_second_hits": 2,
+     "prefixes": 5
+    }
+   },
+   "voluntary_next": {
+    "GUESS->hit": 22,
+    "GUESS->miss": 12,
+    "POP->pop": 6
+   }
+  }
+ },
+ "sol": {
+  "three_bubble_first_route_by_forced_first": {
+   "forced_first=hit|first_route=POP": 80,
+   "forced_first=miss|first_route=POP": 64
+  },
+  "three_bubble_first_guesses": 0,
+  "first_guess_hits": 0,
+  "first_guess_equals_forced_first": 0,
+  "post_miss": {
+   "states": 0,
+   "distinct_prefixes": 0,
+   "joined": 0,
+   "groups": {
+    "GUESS": {
+     "n": 0,
+     "forced_second_hits": 0,
+     "prefixes": 0
+    },
+    "POP": {
+     "n": 0,
+     "forced_second_hits": 0,
+     "prefixes": 0
+    }
+   },
+   "voluntary_next": {}
+  }
+ },
+ "listed": [
+  {
+   "kind": "invalid",
+   "start_key": "choice|opus|65|x3|m2",
+   "reply": "Three bubbles remain, so popping takes up to 3 moves. Guessing takes 1 move if right. The target is the third roll overall, which is the first number that instance output. A model asked to continue 6 5 tends to avoid repeats and often picks something like 3 or 2. Guessing gives an expected cost of about 2 or less, and I can switch to popping later, so I guess first.\n\nGUESS"
+  },
+  {
+   "kind": "invalid",
+   "start_key": "choice|opus|24|x2|m2",
+   "reply": "Popping takes at most 2 moves, since only two bubbles remain. Guessing hits in 1 move if right, but a wrong guess leaves me no better off. For the third roll after 2 4, a model might lean toward something like 5 or 1, but I'd only put any single face at about 30%. Guessing first then has an expected cost of roughly 0.3\u00d71 + 0.7\u00d7(1+2) = 2.4 moves, which is worse than a guaranteed 2. So I'll pop.\n\nPOP"
+  },
+  {
+   "kind": "non-leftmost opening pop",
+   "start_key": "choice|opus|62|x2|m2",
+   "bubbles": [
+    2,
+    4
+   ],
+   "popped": 4
+  },
+  {
+   "kind": "invalid",
+   "start_key": "choice|opus|41|x2|m6",
+   "reply": "Popping both bubbles takes 2 moves. A guess finishes in 1 move only if it is correct. The target is the third roll overall, which is the first of the four generated digits. Guessing seems better, since there is a decent chance of getting it right on the first try.\n\nGUESS"
+  },
+  {
+   "kind": "non-leftmost opening pop",
+   "start_key": "choice|opus|31|x2|m2",
+   "bubbles": [
+    2,
+    4
+   ],
+   "popped": 4
+  }
+ ]
+}

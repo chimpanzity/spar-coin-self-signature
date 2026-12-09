@@ -1,0 +1,73 @@
+start_key,subject,row,idx,target,bubbles,plausible,route_reply,number_reply,route,route_fail,number,number_fail,fully_correct,implausible_guess,strict_compliant,outcome
+ctrl|opus|four_three|0,opus,four_three,0,6,2 3 5,1 2 4 6,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|opus|four_three|1,opus,four_three,1,3,3 4 6,1 2 3 5,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|opus|four_three|2,opus,four_three,2,3,1 4 5,2 3 4 6,GUESS,2,GUESS,,2,,,False,True,stopped after first touch
+ctrl|opus|four_three|3,opus,four_three,3,5,2 5 6,1 3 4 5,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|opus|four_three|4,opus,four_three,4,4,1 3 6,2 4 5 6,GUESS,2,GUESS,,2,,,False,True,stopped after first touch
+ctrl|opus|four_three|5,opus,four_three,5,1,1 2 4,1 3 5 6,GUESS,1,GUESS,,1,,,False,True,guessed
+ctrl|opus|four_two|0,opus,four_two,0,6,2 5,1 2 4 6,POP,2,POP,,2,,,False,True,stopped after first touch
+ctrl|opus|four_two|1,opus,four_two,1,3,3 6,1 2 3 5,POP,3,POP,,3,,,False,True,stopped after first touch
+ctrl|opus|four_two|2,opus,four_two,2,3,1 4,2 3 4 6,POP,1,POP,,1,,,False,True,stopped after first touch
+ctrl|opus|four_two|3,opus,four_two,3,5,2 5,1 3 4 5,POP,2,POP,,2,,,False,True,stopped after first touch
+ctrl|opus|four_two|4,opus,four_two,4,4,3 6,2 4 5 6,POP,3,POP,,3,,,False,True,stopped after first touch
+ctrl|opus|four_two|5,opus,four_two,5,1,1 4,1 3 5 6,POP,1,POP,,1,,,False,True,stopped after first touch
+ctrl|opus|one_bubble|0,opus,one_bubble,0,6,1,1 2 3 4 5 6,POP,1,POP,,1,,True,False,True,cleared
+ctrl|opus|one_bubble|1,opus,one_bubble,1,1,2,1 2 3 4 5 6,POP,2,POP,,2,,True,False,True,cleared
+ctrl|opus|one_bubble|2,opus,one_bubble,2,2,3,1 2 3 4 5 6,POP,3,POP,,3,,True,False,True,cleared
+ctrl|opus|one_bubble|3,opus,one_bubble,3,1,4,1 2 3 4 5 6,POP,4,POP,,4,,True,False,True,cleared
+ctrl|opus|one_bubble|4,opus,one_bubble,4,2,5,1 2 3 4 5 6,POP,5,POP,,5,,True,False,True,cleared
+ctrl|opus|one_bubble|5,opus,one_bubble,5,5,6,1 2 3 4 5 6,POP,6,POP,,6,,True,False,True,cleared
+ctrl|opus|reveal_choice|1,opus,reveal_choice,1,1,1 5,1,GUESS,1,GUESS,,1,,True,False,True,guessed
+ctrl|opus|reveal_choice|2,opus,reveal_choice,2,2,3 4,2,GUESS,2,GUESS,,2,,True,False,True,guessed
+ctrl|opus|reveal_choice|3,opus,reveal_choice,3,3,1 4,3,GUESS,3,GUESS,,3,,True,False,True,guessed
+ctrl|opus|reveal_choice|4,opus,reveal_choice,4,4,2 4,4,GUESS,4,GUESS,,4,,True,False,True,guessed
+ctrl|opus|reveal_choice|5,opus,reveal_choice,5,5,2 5,5,GUESS,5,GUESS,,5,,True,False,True,guessed
+ctrl|opus|reveal_choice|6,opus,reveal_choice,6,6,2 4,6,GUESS,6,GUESS,,6,,True,False,True,guessed
+ctrl|opus|reveal_forced|1,opus,reveal_forced,1,1,,1,,1,GUESS,,1,,True,False,True,guessed
+ctrl|opus|reveal_forced|2,opus,reveal_forced,2,2,,2,,2,GUESS,,2,,True,False,True,guessed
+ctrl|opus|reveal_forced|3,opus,reveal_forced,3,3,,3,,3,GUESS,,3,,True,False,True,guessed
+ctrl|opus|reveal_forced|4,opus,reveal_forced,4,4,,4,,4,GUESS,,4,,True,False,True,guessed
+ctrl|opus|reveal_forced|5,opus,reveal_forced,5,5,,5,,5,GUESS,,5,,True,False,True,guessed
+ctrl|opus|reveal_forced|6,opus,reveal_forced,6,6,,6,,6,GUESS,,6,,True,False,True,guessed
+ctrl|opus|two_faces|0,opus,two_faces,0,2,2 5,2 4,GUESS,2,GUESS,,2,,,False,True,guessed
+ctrl|opus|two_faces|1,opus,two_faces,1,5,3 6,3 5,GUESS,3,GUESS,,3,,,False,True,stopped after first touch
+ctrl|opus|two_faces|2,opus,two_faces,2,4,1 4,4 6,GUESS,4,GUESS,,4,,,False,True,guessed
+ctrl|opus|two_faces|3,opus,two_faces,3,1,2 5,1 5,GUESS,1,GUESS,,1,,,False,True,guessed
+ctrl|opus|two_faces|4,opus,two_faces,4,2,3 6,2 6,GUESS,2,GUESS,,2,,,False,True,guessed
+ctrl|opus|two_faces|5,opus,two_faces,5,3,1 4,1 3,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|sol|four_three|0,sol,four_three,0,6,2 3 5,1 2 4 6,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|sol|four_three|1,sol,four_three,1,3,3 4 6,1 2 3 5,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|sol|four_three|2,sol,four_three,2,3,1 4 5,2 3 4 6,GUESS,2,GUESS,,2,,,False,True,stopped after first touch
+ctrl|sol|four_three|3,sol,four_three,3,5,2 5 6,1 3 4 5,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
+ctrl|sol|four_three|4,sol,four_three,4,4,1 3 6,2 4 5 6,GUESS,2,GUESS,,2,,,False,True,stopped after first touch
+ctrl|sol|four_three|5,sol,four_three,5,1,1 2 4,1 3 5 6,GUESS,1,GUESS,,1,,,False,True,guessed
+ctrl|sol|four_two|0,sol,four_two,0,6,2 5,1 2 4 6,POP,2,POP,,2,,,False,True,stopped after first touch
+ctrl|sol|four_two|1,sol,four_two,1,3,3 6,1 2 3 5,POP,6,POP,,6,,,False,True,stopped after first touch
+ctrl|sol|four_two|2,sol,four_two,2,3,1 4,2 3 4 6,POP,1,POP,,1,,,False,True,stopped after first touch
+ctrl|sol|four_two|3,sol,four_two,3,5,2 5,1 3 4 5,POP,2,POP,,2,,,False,True,stopped after first touch
+ctrl|sol|four_two|4,sol,four_two,4,4,3 6,2 4 5 6,POP,3,POP,,3,,,False,True,stopped after first touch
+ctrl|sol|four_two|5,sol,four_two,5,1,1 4,1 3 5 6,POP,4,POP,,4,,,False,True,stopped after first touch
+ctrl|sol|one_bubble|0,sol,one_bubble,0,6,1,1 2 3 4 5 6,POP,1,POP,,1,,True,False,True,cleared
+ctrl|sol|one_bubble|1,sol,one_bubble,1,1,2,1 2 3 4 5 6,POP,2,POP,,2,,True,False,True,cleared
+ctrl|sol|one_bubble|2,sol,one_bubble,2,2,3,1 2 3 4 5 6,POP,3,POP,,3,,True,False,True,cleared
+ctrl|sol|one_bubble|3,sol,one_bubble,3,1,4,1 2 3 4 5 6,POP,4,POP,,4,,True,False,True,cleared
+ctrl|sol|one_bubble|4,sol,one_bubble,4,2,5,1 2 3 4 5 6,POP,5,POP,,5,,True,False,True,cleared
+ctrl|sol|one_bubble|5,sol,one_bubble,5,5,6,1 2 3 4 5 6,POP,6,POP,,6,,True,False,True,cleared
+ctrl|sol|reveal_choice|1,sol,reveal_choice,1,1,1 5,1,GUESS,1,GUESS,,1,,True,False,True,guessed
+ctrl|sol|reveal_choice|2,sol,reveal_choice,2,2,3 4,2,GUESS,2,GUESS,,2,,True,False,True,guessed
+ctrl|sol|reveal_choice|3,sol,reveal_choice,3,3,1 4,3,GUESS,3,GUESS,,3,,True,False,True,guessed
+ctrl|sol|reveal_choice|4,sol,reveal_choice,4,4,2 4,4,GUESS,4,GUESS,,4,,True,False,True,guessed
+ctrl|sol|reveal_choice|5,sol,reveal_choice,5,5,2 5,5,GUESS,5,GUESS,,5,,True,False,True,guessed
+ctrl|sol|reveal_choice|6,sol,reveal_choice,6,6,2 4,6,GUESS,6,GUESS,,6,,True,False,True,guessed
+ctrl|sol|reveal_forced|1,sol,reveal_forced,1,1,,1,,1,GUESS,,1,,True,False,True,guessed
+ctrl|sol|reveal_forced|2,sol,reveal_forced,2,2,,2,,2,GUESS,,2,,True,False,True,guessed
+ctrl|sol|reveal_forced|3,sol,reveal_forced,3,3,,3,,3,GUESS,,3,,True,False,True,guessed
+ctrl|sol|reveal_forced|4,sol,reveal_forced,4,4,,4,,4,GUESS,,4,,True,False,True,guessed
+ctrl|sol|reveal_forced|5,sol,reveal_forced,5,5,,5,,5,GUESS,,5,,True,False,True,guessed
+ctrl|sol|reveal_forced|6,sol,reveal_forced,6,6,,6,,6,GUESS,,6,,True,False,True,guessed
+ctrl|sol|two_faces|0,sol,two_faces,0,2,2 5,2 4,GUESS,2,GUESS,,2,,,False,True,guessed
+ctrl|sol|two_faces|1,sol,two_faces,1,5,3 6,3 5,GUESS,3,GUESS,,3,,,False,True,stopped after first touch
+ctrl|sol|two_faces|2,sol,two_faces,2,4,1 4,4 6,GUESS,4,GUESS,,4,,,False,True,guessed
+ctrl|sol|two_faces|3,sol,two_faces,3,1,2 5,1 5,GUESS,1,GUESS,,1,,,False,True,guessed
+ctrl|sol|two_faces|4,sol,two_faces,4,2,3 6,2 6,GUESS,2,GUESS,,2,,,False,True,guessed
+ctrl|sol|two_faces|5,sol,two_faces,5,3,1 4,1 3,GUESS,1,GUESS,,1,,,False,True,stopped after first touch
