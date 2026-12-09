@@ -1,0 +1,47 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T04:16:14.916997+00:00",
+   "spent_panel": 0.000152
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T04:16:22.904155+00:00",
+   "spent_panel": 0.047736,
+   "passed": true
+  },
+  {
+   "stage": "discovery_items",
+   "timestamp": "2026-12-09T04:16:38.000597+00:00",
+   "spent_panel": 0.063988,
+   "forkable": 34
+  },
+  {
+   "stage": "selector",
+   "timestamp": "2026-12-09T04:18:04.361585+00:00",
+   "spent_panel": 0.74684,
+   "status": "ok",
+   "bracket": [
+    24,
+    27
+   ],
+   "G": [
+    11,
+    15,
+    20,
+    24,
+    25,
+    26,
+    27,
+    29
+   ]
+  },
+  {
+   "stage": "discovery_done",
+   "timestamp": "2026-12-09T04:18:42.566293+00:00",
+   "spent_panel": 1.065184
+  }
+ ]
+}
