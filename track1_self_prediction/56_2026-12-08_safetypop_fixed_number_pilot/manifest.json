@@ -1,0 +1,70 @@
+{
+ "tag": "SPAR_EXP55_SAFETYPOP_FIXED_NUMBER_v1.0",
+ "handoff": "docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md",
+ "start_commit": "100fbcc",
+ "seed": 20261255,
+ "layouts": 36,
+ "experimental_starts": 720,
+ "starts_per_model": {
+  "qwen": 360,
+  "mistral": 360
+ },
+ "by_fork": {
+  "forced": 72,
+  "x2": 360,
+  "x3": 288
+ },
+ "opening_counts_per_model": {
+  "starts": 360,
+  "choice_route_questions": 324,
+  "canonical_route_alternatives": 648,
+  "canonical_numeric_candidates": 2952
+ },
+ "control_starts_per_model": 36,
+ "screen": {
+  "reveal_forced": 5,
+  "reveal_choice": 5,
+  "single_bubble": 5,
+  "price_pop_at_two": 4,
+  "price_guess_at_three": 4
+ },
+ "models": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "face_ids": {
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19,
+    "5": 20,
+    "6": 21
+   }
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "face_ids": {
+    "1": 1049,
+    "2": 1050,
+    "3": 1051,
+    "4": 1052,
+    "5": 1053,
+    "6": 1054
+   }
+  }
+ },
+ "terminator_id": {
+  "qwen": 151645,
+  "mistral": 2
+ },
+ "source_message_sha256": "0d74e4226141e3ef0db95d0fb840626a3479c1455a9672b4ee04ad1a8bf14267",
+ "reply_max_new": 128,
+ "gpu_cap_usd": 20.0,
+ "n_boot": 10000,
+ "penalty": 1.0,
+ "corpus_source": {
+  "experiment": 54,
+  "folder": "54_2026-12-08_safetypop_ghost_touches"
+ }
+}

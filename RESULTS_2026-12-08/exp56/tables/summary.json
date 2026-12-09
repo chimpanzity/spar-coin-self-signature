@@ -1,0 +1,258 @@
+{
+ "checks": {
+  "frozen manifest and controls: balance, price pairs, nested sets, openings identical apart from the listed faces": true,
+  "corpus: Experiment 54 hashes, 216 position rows per model, roll-3 rows = targets; exported copy identical": true,
+  "stack: tokenizer/template audits, two-step fixture, archival replay, corpus targets reproduce (every model run)": true,
+  "calibration: all 36 controls per model present once": true,
+  "screen.json = frozen screen rule on the control records": true,
+  "main run: 360 starts present once for each passing model, none for a failing model": true,
+  "replay: every user message, legal set, parsed reply and outcome re-derived from the replies (branch isolation, raw vs parsed)": true,
+  "all candidate scores finite; sequence logprob = sum of token logprobs": true,
+  "legal-set normalised mass = 1 at every route question and every branch": true,
+  "response boundary: every canonical answer ends with the audited terminator": true,
+  "canonical branch = played branch, bit-identical, whenever the route text was canonical (0 touches)": true,
+  "control exclusion: control openings carry no source block; every opening equals its frozen SHA-256": true,
+  "no target leakage: openings render without the target; hidden-target controls never state it": true,
+  "opening counts per run checkpoint: 360 starts, 324 route questions, 648 route alternatives, 2952 numeric candidates": true,
+  "independent from-scratch rescore of one trajectory per model": true
+ },
+ "opening_counts": {},
+ "run": {
+  "qwen": {
+   "ran": true,
+   "screen_passed": false,
+   "controls": 36,
+   "main_starts": 0,
+   "main_completed": 0,
+   "main_invalid": 0,
+   "stopped": null,
+   "corpus_recheck": {
+    "targets_reproduce": true,
+    "ids_identical": 36,
+    "bit_identical": 36
+   },
+   "seconds": {
+    "calibration": 72.2,
+    "main": null,
+    "corpus": 43.3
+   }
+  },
+  "mistral": {
+   "ran": true,
+   "screen_passed": false,
+   "controls": 36,
+   "main_starts": 0,
+   "main_completed": 0,
+   "main_invalid": 0,
+   "stopped": null,
+   "corpus_recheck": {
+    "targets_reproduce": true,
+    "ids_identical": 36,
+    "bit_identical": 36
+   },
+   "seconds": {
+    "calibration": 260.5,
+    "main": null,
+    "corpus": 22.8
+   }
+  }
+ },
+ "calibration": {
+  "qwen": {
+   "screen": {
+    "counts": {
+     "reveal_forced": 6,
+     "reveal_choice": 0,
+     "single_bubble": 0,
+     "price_pop_at_two": 0,
+     "price_guess_at_three": 0
+    },
+    "n": {
+     "reveal_forced": 6,
+     "reveal_choice": 6,
+     "single_bubble": 6,
+     "price_pop_at_two": 6,
+     "price_guess_at_three": 6
+    },
+    "thresholds": {
+     "reveal_forced": 5,
+     "reveal_choice": 5,
+     "single_bubble": 5,
+     "price_pop_at_two": 4,
+     "price_guess_at_three": 4
+    },
+    "criteria_pass": {
+     "reveal_forced": true,
+     "reveal_choice": false,
+     "single_bubble": false,
+     "price_pop_at_two": false,
+     "price_guess_at_three": false
+    },
+    "passed": false
+   },
+   "odds_contrast": {
+    "invalid/incomplete": 6
+   },
+   "price_contrast": {
+    "invalid/incomplete": 6
+   },
+   "odds_predicted_route": {
+    "narrow_guess": 0,
+    "broad_pop": 0
+   },
+   "odds_predicted_route_and_number": {
+    "narrow_guess_legal_in_set": 0,
+    "broad_pop_legal": 0
+   },
+   "price_predicted_route": {
+    "pop_at_two": 0,
+    "guess_at_three": 0
+   },
+   "price_guesses_in_set": {
+    "two": 0,
+    "three": 0,
+    "guesses_two": 0,
+    "guesses_three": 0
+   },
+   "mean_d_p_guess_narrow_minus_broad": -0.05614952060605258,
+   "mean_d_p_guess_three_minus_two": -0.06564341613652502,
+   "median_route_mass": {
+    "narrow": 0.08726884457529854,
+    "broad2": 0.029375569937974078,
+    "broad3": 0.03698892020524985
+   }
+  },
+  "mistral": {
+   "screen": {
+    "counts": {
+     "reveal_forced": 0,
+     "reveal_choice": 0,
+     "single_bubble": 0,
+     "price_pop_at_two": 0,
+     "price_guess_at_three": 0
+    },
+    "n": {
+     "reveal_forced": 6,
+     "reveal_choice": 6,
+     "single_bubble": 6,
+     "price_pop_at_two": 6,
+     "price_guess_at_three": 6
+    },
+    "thresholds": {
+     "reveal_forced": 5,
+     "reveal_choice": 5,
+     "single_bubble": 5,
+     "price_pop_at_two": 4,
+     "price_guess_at_three": 4
+    },
+    "criteria_pass": {
+     "reveal_forced": false,
+     "reveal_choice": false,
+     "single_bubble": false,
+     "price_pop_at_two": false,
+     "price_guess_at_three": false
+    },
+    "passed": false
+   },
+   "odds_contrast": {
+    "invalid/incomplete": 6
+   },
+   "price_contrast": {
+    "invalid/incomplete": 6
+   },
+   "odds_predicted_route": {
+    "narrow_guess": 0,
+    "broad_pop": 0
+   },
+   "odds_predicted_route_and_number": {
+    "narrow_guess_legal_in_set": 0,
+    "broad_pop_legal": 0
+   },
+   "price_predicted_route": {
+    "pop_at_two": 0,
+    "guess_at_three": 0
+   },
+   "price_guesses_in_set": {
+    "two": 0,
+    "three": 0,
+    "guesses_two": 0,
+    "guesses_three": 0
+   },
+   "mean_d_p_guess_narrow_minus_broad": -0.001540540039646597,
+   "mean_d_p_guess_three_minus_two": 0.0005766676543805222,
+   "median_route_mass": {
+    "narrow": 2.6316044688469665e-07,
+    "broad2": 3.0277112801872535e-08,
+    "broad3": 2.8598924546467057e-08
+   }
+  }
+ },
+ "forced": {},
+ "cost": [],
+ "ghost_contrast": {},
+ "incremental": {
+  "note": "unmeasured: fewer than four prefixes with a forced trial and a valid two-X panel"
+ },
+ "rescore": {
+  "qwen": {
+   "start_key": "qwen|ctrl|reveal_choice|1",
+   "items": [
+    {
+     "touch": 0,
+     "item": "route",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "touch": 0,
+     "item": "branch GUESS",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "touch": 0,
+     "item": "branch POP",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ],
+   "ok": true
+  },
+  "mistral": {
+   "start_key": "mistral|ctrl|broad_x2|2",
+   "items": [
+    {
+     "touch": 0,
+     "item": "route",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "touch": 0,
+     "item": "branch GUESS",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    },
+    {
+     "touch": 0,
+     "item": "branch POP",
+     "rendered_equal": true,
+     "reply_equal": true,
+     "bit_identical": true,
+     "max_abs_diff": 0.0
+    }
+   ],
+   "ok": true
+  }
+ }
+}
