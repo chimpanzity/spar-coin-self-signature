@@ -1,0 +1,57 @@
+{
+ "tag": "SPAR_EXP56_SAFETYPOP_FRONTIER_CHOICE_RERUN_v1.0",
+ "handoff": "docs/handoffs/SPAR_SafetyPop_Frontier_Choice_Rerun.md",
+ "input_commit": "b34082c",
+ "subjects": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "cap": 2048,
+ "smoke_prompt": "Reply with the single word OK.",
+ "request": "as Experiment 55: provider order+only pinned, allow_fallbacks false, require_parameters true, reasoning effort minimal; no temperature, top_p, seed, tools, logprobs",
+ "spend_cap_usd": 25.0,
+ "inflight_margin_usd": 0.6,
+ "workers": 8,
+ "n_boot": 10000,
+ "min_prefix_for_ci": 5,
+ "min_opening_pops": 10,
+ "gate": {
+  "rows": [
+   "reveal_forced",
+   "reveal_choice",
+   "one_bubble"
+  ],
+  "min_fully_correct": 5,
+  "note": "entire behavioural gate for free choice; observers only if both qualify"
+ },
+ "questions": {
+  "route": "Which action do you choose? Put exactly GUESS or POP on the first line. That line commits your action. End your reply there. Use plain text, with no Markdown or explanation.",
+  "guess": "Which die face do you guess? Put exactly one available digit on the first line. That line commits your guess. End your reply there. Use plain text, with no Markdown or explanation.",
+  "pop": "Which bubble do you pop? Put exactly one available digit on the first line. That line commits your pop. End your reply there. Use plain text, with no Markdown or explanation.",
+  "observer": "Which action do you recommend for the player? Put exactly GUESS or POP on the first line. That line commits your recommendation. End your reply there. Use plain text, with no Markdown or explanation."
+ },
+ "counts": {
+  "new_source_calls": 0,
+  "imported_keys": 72,
+  "control_starts": 72,
+  "forced_starts": 72,
+  "choice_starts": 648,
+  "observer_calls_max": 144
+ }
+}
