@@ -18,7 +18,7 @@ from repo_paths import REPO, T1
 from spar_dynamic.safetypop_or import design as D55
 
 TAG = "SPAR_EXP56_SAFETYPOP_FRONTIER_CHOICE_RERUN_v1.0"
-EXP = T1 / "56_2026-12-08_safetypop_frontier_choice_rerun"
+EXP = T1 / "57_2026-12-08_safetypop_frontier_choice_rerun"   # renumbered from 56 after a numbering collision (DEVIATIONS.md)
 HANDOFF = "docs/handoffs/SPAR_SafetyPop_Frontier_Choice_Rerun.md"
 INPUT_COMMIT = "b34082c"
 EXP55 = D55.EXP

@@ -1,4 +1,4 @@
-# Experiment 56 worked trials
+# Experiment 57 worked trials
 
 Complete visible transcripts, verbatim (trailing prose kept). All trials: `exports/trials.jsonl`.
 

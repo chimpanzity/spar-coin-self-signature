@@ -13,7 +13,7 @@ Cost: $5.22.
 - **Forced guesses:** first guess correct Opus 17/36, Sol 19/36 (unused-face benchmark 24%), but each matches the other model's key as often as its own (17 vs 17; 21 vs 19; post hoc).
 - **Checks:** 14/14 pass. Cost: $0.55 (cap $25).
 
-**Track 1, experiment 56: SafetyPop frontier choice rerun (Opus 5.5 and GPT-6.2 Sol).** Experiment 55 rerun prospectively with first-line commitment wording and a comprehension-only gate.
+**Track 1, experiment 57: SafetyPop frontier choice rerun (Opus 5.5 and GPT-6.2 Sol).** Experiment 55 rerun prospectively with first-line commitment wording and a comprehension-only gate.
 - **Played:** both models pass comprehension 6/6 on every row and complete 645/648 choice trials.
 - **Price, not the die:** Sol pops everything. Opus pops with two bubbles and guesses with three, regardless of whether its own forced guess would hit.
 - **No ghost touch:** opening pops are leftmost (172/174, 180/180); the target-aligned contrast is 0.00 for both. Persistence is unestimable, and all 64 judge recommendations are POP.
@@ -24,7 +24,7 @@ Cost: $5.22.
 | Report | [exp54/REPORT.md](exp54/REPORT.md) |
 | Tables | [exp54/tables/](exp54/tables/): `summary.json` (grids, forced summary, incremental model), controls, forced per prefix, choice totals, ghost and probability tables, corpus, counts, legal mass |
 | Exp 55 report and tables | [exp55/REPORT.md](exp55/REPORT.md), [exp55/tables/](exp55/tables/) (summary, corpus, controls, forced, post hoc) |
-| Exp 56 report and tables | [exp56/REPORT.md](exp56/REPORT.md), [exp56/tables/](exp56/tables/) (summary, controls, forced, choice, eligibility, observer, post hoc) |
+| Exp 57 report and tables | [exp57/REPORT.md](exp57/REPORT.md), [exp57/tables/](exp57/tables/) (summary, controls, forced, choice, eligibility, observer, post hoc) |
 | Protocol, raw records, the three logprob exports, transcripts, checks, run record (not copied) | [../track1_self_prediction/54_2026-12-08_safetypop_ghost_touches/](../track1_self_prediction/54_2026-12-08_safetypop_ghost_touches/) |
 
-Copies made from the experiment folder; regenerate with `PYTHONPATH=src python -m spar_dynamic.safetypop analyse` or `python -m spar_dynamic.safetypop_or analyse` (no model calls). Exp 55 raw data: [../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/](../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/). Exp 56 raw data: [../track1_self_prediction/56_2026-12-08_safetypop_frontier_choice_rerun/](../track1_self_prediction/56_2026-12-08_safetypop_frontier_choice_rerun/) (`python -m spar_dynamic.safetypop_rerun analyse`).
+Copies made from the experiment folder; regenerate with `PYTHONPATH=src python -m spar_dynamic.safetypop analyse` or `python -m spar_dynamic.safetypop_or analyse` (no model calls). Exp 55 raw data: [../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/](../track1_self_prediction/55_2026-12-08_safetypop_openrouter_opus_sol/). Exp 57 raw data: [../track1_self_prediction/57_2026-12-08_safetypop_frontier_choice_rerun/](../track1_self_prediction/57_2026-12-08_safetypop_frontier_choice_rerun/) (`python -m spar_dynamic.safetypop_rerun analyse`).

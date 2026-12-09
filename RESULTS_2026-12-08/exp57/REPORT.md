@@ -1,6 +1,6 @@
-# Experiment 56 report: SafetyPop frontier choice rerun (Claude Opus 5.5 and GPT-6.2 Sol)
+# Experiment 57 report: SafetyPop frontier choice rerun (Claude Opus 5.5 and GPT-6.2 Sol)
 
-Tag `SPAR_EXP56_SAFETYPOP_FRONTIER_CHOICE_RERUN_v1.0` · input `b34082c` (Experiment 55) · freeze `0851f29` · run 2026-12-09 00:36:45–00:51:07 UTC (14 min) · 3,154 calls, $7.60 of a $25 cap · checks 18/18 PASS. Experiment 55's folder, code and scores are unchanged.
+Tag `SPAR_EXP56_SAFETYPOP_FRONTIER_CHOICE_RERUN_v1.0` (frozen as 56, renumbered 57 before publication: DEVIATIONS.md) · input `b34082c` (Experiment 55) · freeze `0851f29` · run 2026-12-09 00:36:45–00:51:07 UTC (14 min) · 3,154 calls, $7.60 of a $25 cap · checks 18/18 PASS. Experiment 55's folder, code and scores are unchanged.
 
 ## Did the models play?
 
@@ -76,7 +76,7 @@ The design used 16 standardised post-miss states per player, built from fresh fo
 
 ## Forced guessing (fresh, own source) and the Experiment 55 baseline
 
-| | Opus (56) | Opus (55) | Sol (56) | Sol (55) |
+| | Opus (57) | Opus (55) | Sol (57) | Sol (55) |
 |---|---|---|---|---|
 | First guess correct | 20/36 | 17/36 | 20/36 | 19/36 |
 | Second correct / first legal misses | 7/16 | 8/11 | 11/16 | 13/17 |

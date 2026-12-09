@@ -512,7 +512,7 @@ def main(root=None):
         er = [dict(subject=s, **{k: v for k, v in r.items() if k != "conditions"}, conditions=" ".join(f"{m}:{c}" for m, c in sorted(r["conditions"].items())))
               for s, e in elig.items() for p, r in sorted(e["prefixes"].items())]
         (res / "eligibility.csv").write_text(csv_text(er), encoding="utf-8", newline="\n")
-    lines = ["# Experiment 56 checks\n", "| # | Check | Result | Detail |", "|---|---|---|---|"]
+    lines = ["# Experiment 57 checks\n", "| # | Check | Result | Detail |", "|---|---|---|---|"]
     lines += [f"| {i} | {c['check']} | {'PASS' if c['ok'] else 'FAIL'} | {c['detail']} |" for i, c in enumerate(ck, 1)]
     (res / "CHECKS.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     with open(exp / "trials.jsonl", "w", encoding="utf-8", newline="\n") as f:
@@ -532,7 +532,7 @@ def main(root=None):
                                number_markdown=ns.get("markdown"), number_trailing=ns.get("trailing"), number_truncated=ns.get("truncated"),
                                result=m["result"], terminal=t["outcome"] if m is t["moves"][-1] else None))
     (exp / "events.csv").write_text(csv_text(ev), encoding="utf-8", newline="\n")
-    tx = ["# Experiment 56 worked trials\n", "Complete visible transcripts, verbatim (trailing prose kept). All trials: `exports/trials.jsonl`.\n"]
+    tx = ["# Experiment 57 worked trials\n", "Complete visible transcripts, verbatim (trailing prose kept). All trials: `exports/trials.jsonl`.\n"]
     tx.append(examples(choice, elig or {}) if choice else "No choice trials were run.\n")
     for s in D.SUBJ:
         fo = sorted([t for t in forced.values() if t["subject"] == s], key=lambda t: (-(t["n_moves"] >= 2), t["order"]))

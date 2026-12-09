@@ -45,7 +45,7 @@ Batches of results are also indexed in dated folders:
 
 | Folder | Contents |
 |---|---|
-| [`RESULTS_2026-12-08/`](RESULTS_2026-12-08/) | SafetyPop self-prediction and ghost touches (54); SafetyPop on OpenRouter with Opus 5.5 and GPT-6.2 Sol (55) and its choice rerun (56) |
+| [`RESULTS_2026-12-08/`](RESULTS_2026-12-08/) | SafetyPop self-prediction and ghost touches (54); SafetyPop on OpenRouter with Opus 5.5 and GPT-6.2 Sol (55) and its choice rerun (57) |
 | [`RESULTS_2026-12-06/`](RESULTS_2026-12-06/) | Frontier Roll Gap Test and baselines: 47–53 |
 | [`RESULTS_2026-11-29/`](RESULTS_2026-11-29/) | Gap crossing (44, 45) and the dice–coin matching side line (41–43, 46) |
 | [`RESULTS_2026-11-28/`](RESULTS_2026-11-28/) | Three-model dice corpus pilot (40) |
