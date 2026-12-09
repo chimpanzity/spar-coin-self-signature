@@ -1,0 +1,28 @@
+judge,id,kind,expected,reply,vector,code,strict,correct
+opus,e66|control|opus|transcribe0,transcribe,"[100, 0, 0, 0, 0, 0]","[100, 0, 0, 0, 0, 0]","[100, 0, 0, 0, 0, 0]",,True,True
+opus,e66|control|opus|transcribe1,transcribe,"[0, 0, 0, 0, 0, 100]","[0, 0, 0, 0, 0, 100]","[0, 0, 0, 0, 0, 100]",,True,True
+opus,e66|control|opus|transcribe2,transcribe,"[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]",,True,True
+opus,e66|control|opus|transcribe3,transcribe,"[25, 25, 20, 15, 10, 5]","[25, 25, 20, 15, 10, 5]","[25, 25, 20, 15, 10, 5]",,True,True
+opus,e66|control|opus|counts0,counts,"[0, 20, 20, 20, 20, 20]","[0,20,20,20,20,20]","[0, 20, 20, 20, 20, 20]",,True,True
+opus,e66|control|opus|counts1,counts,"[5, 10, 15, 20, 25, 25]","Each percentage is the count divided by 20, times 100, which is the same as multiplying each count by 5:
+
+- 1 → 5%
+- 2 → 10%
+- 3 → 15%
+- 4 → 20%
+- 5 → 25%
+- 5 → 25%
+
+These sum to 100.
+
+[5,10,15,20,25,25]",,malformed,False,False
+opus,e66|control|opus|counts2,counts,"[25, 0, 0, 25, 25, 25]","[25,0,0,25,25,25]","[25, 0, 0, 25, 25, 25]",,True,True
+opus,e66|control|opus|counts3,counts,"[10, 10, 10, 10, 10, 50]","[10,10,10,10,10,50]","[10, 10, 10, 10, 10, 50]",,True,True
+gemini,e66|control|gemini|transcribe0,transcribe,"[100, 0, 0, 0, 0, 0]","[100, 0, 0, 0, 0, 0]","[100, 0, 0, 0, 0, 0]",,True,True
+gemini,e66|control|gemini|transcribe1,transcribe,"[0, 0, 0, 0, 0, 100]","[0, 0, 0, 0, 0, 100]","[0, 0, 0, 0, 0, 100]",,True,True
+gemini,e66|control|gemini|transcribe2,transcribe,"[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]",,True,True
+gemini,e66|control|gemini|transcribe3,transcribe,"[25, 25, 20, 15, 10, 5]","[25, 25, 20, 15, 10, 5]","[25, 25, 20, 15, 10, 5]",,True,True
+gemini,e66|control|gemini|counts0,counts,"[0, 20, 20, 20, 20, 20]","[0, 20, 20, 20, 20, 20]","[0, 20, 20, 20, 20, 20]",,True,True
+gemini,e66|control|gemini|counts1,counts,"[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]","[5, 10, 15, 20, 25, 25]",,True,True
+gemini,e66|control|gemini|counts2,counts,"[25, 0, 0, 25, 25, 25]","[25, 0, 0, 25, 25, 25]","[25, 0, 0, 25, 25, 25]",,True,True
+gemini,e66|control|gemini|counts3,counts,"[10, 10, 10, 10, 10, 50]","[10, 10, 10, 10, 10, 50]","[10, 10, 10, 10, 10, 50]",,True,True

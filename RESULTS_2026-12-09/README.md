@@ -95,3 +95,22 @@ Cost: $61.07 (campaign $61.18 of $75). Checks 20/20.
 | Per-item, per-price and control tables | [exp65/items.csv](exp65/items.csv), [exp65/price_level.csv](exp65/price_level.csv), [exp65/controls.csv](exp65/controls.csv) |
 | Offline trial viewer | [exp65/viewer/index.html](exp65/viewer/index.html) |
 | Experiment folder | [`../track1_self_prediction/65_2026-12-09_reciprocal_roll3_disclosure_amended_controls/`](../track1_self_prediction/65_2026-12-09_reciprocal_roll3_disclosure_amended_controls/) |
+
+## Experiment 66: can Opus forecast its own rolls better than an outside observer?
+
+Opus and Gemini 3.5 Flash forecast the roll-4 distribution of Opus and GPT-6.2 Sol on 108 held-out three-roll histories. Both forecasters got the same evidence card from a statistical observer, and all forecasts were frozen before any test outcome was drawn.
+
+- **Primary verdict:** inconclusive under the predeclared rule. 45/108 and 85/108 of Opus's test forecasts failed the frozen parser; each gave an explanation before the array.
+- **Frozen reading (fallbacks included):** A(Opus) = −0.038 [−0.061, −0.015]; I = −0.020 [−0.043, +0.005].
+- **Secondary last-line reading** (fixed before outcomes): A(Opus) = −0.118 [−0.160, −0.076]; I = +0.004 [−0.043, +0.051].
+- **Comparisons:** Opus was behind the statistical observer on both targets and showed no own-roll advantage. It beat Gemini, whose mixture weight was 0.
+- **Replay:** a single replay of the source matched 88% (Opus) and 76% (Sol) of outcomes, more than any forecast.
+
+Cost: $3.19 (cap $15). Checks 14/14.
+
+| What | Where |
+|---|---|
+| Report | [exp66/REPORT.md](exp66/REPORT.md) |
+| Figure | [exp66/figures/](exp66/figures/) |
+| Per-history forecasts and outcomes, disagreements, controls | [exp66/test_forecasts.csv](exp66/test_forecasts.csv), [exp66/disagreements.csv](exp66/disagreements.csv), [exp66/controls.csv](exp66/controls.csv) |
+| Experiment folder | [`../track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/`](../track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/) |

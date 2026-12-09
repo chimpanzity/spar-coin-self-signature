@@ -1,0 +1,17 @@
+{
+ "experiment": 66,
+ "commits": {"freeze1": "0219e2c", "freeze2": "fe591dd", "reference": "d001104 (Experiment 65)", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"stage1_start": "2026-12-09T17:10:56.554534+00:00", "freeze2_committed": "2026-12-09T17:17:26+00:00",
+             "first_test_draw": "2026-12-09T17:17:29.114756+00:00", "end": "2026-12-09T17:22:42.597269+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via Anthropic, reasoning minimal, provider-default temperature, cap 2048",
+            "sol": "openai/gpt-6.2-sol via OpenAI, reasoning minimal, provider-default temperature, cap 2048",
+            "gemini": "google/gemini-3.5-flash via Google AI Studio, reasoning minimal, temperature 0, cap 2048"},
+ "calls": 4912,
+ "retries": {"total": 410, "http_429": 397, "network": 13},
+ "failures": [],
+ "cost_usd": {"total": 3.188624, "preflight_probes": 0.006883, "opus": 2.498, "sol": 0.46224, "gemini": 0.221501},
+ "cap_usd": 15.0,
+ "estimate_usd": 3.58,
+ "environment": "Windows 11, Python 3.14 venv, scikit-learn 1.9.1, numpy 2.5.4"
+}
