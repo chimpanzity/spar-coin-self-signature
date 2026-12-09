@@ -1,0 +1,130 @@
+{
+ "experiment": 55,
+ "commits": {
+  "start": "100fbcc",
+  "freeze": "5dbeba2",
+  "results": "(this commit)"
+ },
+ "instance": {
+  "provider": "vast.ai",
+  "instance_id": 64842528,
+  "offer": 53645770,
+  "location": "Poland",
+  "gpu": "A100-SXM4-80GB",
+  "driver": "595.91.07",
+  "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime",
+  "disk_gb": 160,
+  "created_utc": "2026-12-08T23:35:06Z",
+  "destroyed_utc": "2026-12-09T00:23:54Z",
+  "destroyed": "after copying raw files and logs (16 files, sha256 matched host) ; no longer listed by `vastai show instances`"
+ },
+ "cost_usd": {
+  "total": 2.468,
+  "gpu": 0.936,
+  "gpu_hours": 0.798,
+  "disk": 0.062,
+  "download": 1.427,
+  "upload": 0.043,
+  "cap": 20.0,
+  "source": "vastai show invoices-v1 -c -s 2026-12-08 -e 2026-12-10 (fetched after destroy)"
+ },
+ "timing": {
+  "launch_note": "the first launch wrote an empty go.sh (stdin not passed to a backgrounded remote command); relaunched at 2026-12-08T23:57:43Z, about 21 min of idle GPU time",
+  "setup": "23:57:43-00:14:06",
+  "qwen_run_seconds": 190.2,
+  "mistral_run_seconds": 314.0,
+  "calibration_seconds": {
+   "qwen": 72.2,
+   "mistral": 260.5
+  },
+  "corpus_recheck_seconds": {
+   "qwen": 43.3,
+   "mistral": 22.8
+  }
+ },
+ "environments": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "driver": "595.91.07",
+   "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+   "tekken_sha256": null,
+   "screen_passed": false,
+   "corpus_recheck": {
+    "targets_reproduce": true,
+    "ids_identical": 36,
+    "bit_identical": 36
+   },
+   "rescore_ok": true
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "torch": "2.11.0+cu128",
+   "transformers": "5.22.0",
+   "driver": "595.91.07",
+   "chat_template_sha256": null,
+   "tekken_sha256": "6e2501687ccd0e1f30f36319eaf2b46958b897811e246cd8eb5d385b9e3de7d1",
+   "screen_passed": false,
+   "corpus_recheck": {
+    "targets_reproduce": true,
+    "ids_identical": 36,
+    "bit_identical": 36
+   },
+   "rescore_ok": true
+  }
+ },
+ "file_sha256": {
+  "exports/numeric.jsonl": "5fd1ce34c241c7e806d616ce7d010d4fb204aa790bb3b55d697d493478180209",
+  "exports/numeric_summary.csv": "d8eb01ac7e9c12fceeb3404bfb20f3760395c75a93cf6d42e29639443a69c450",
+  "exports/routes.jsonl": "dc0bc4f6afd9b5d851a4f15b2a940238371d127c51d3212fb804c7a62f49527f",
+  "exports/routes_summary.csv": "3d8ce3521c1ca7cd9d29ee327dc202563bf4162f28f144a20ef0724814f004ff",
+  "exports/source_positions.jsonl": "7d6c28ed089ee754193768f26576f7071dd96fc0f6fd389ae5fab10803e8126d",
+  "exports/touches.jsonl": "9f7a9baba1592103cf7af0255a33b203b95987ebf3d9595ad4121aab4f8c0a80",
+  "exports/touches_summary.csv": "751f52ccf927bc9f1944e173d36fee9789abd95d5a2e4f052ac66345ee41c512",
+  "host_logs/CODE_COMMIT": "b9f380277c9a2d24708fd7ead4496992dc851c26c6fc73f736542973e9c3ccaa",
+  "host_logs/go.out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "host_logs/go.sh": "40175533eb0a93af4fef7ce77c54fb867bb186e4cb61cf9e2a86cf128e369cff",
+  "host_logs/run_mistral.log": "1edef569cdf00c071aa10d98f48c34b03d59aeb4ae94de5adfa0cc13a6b9d13f",
+  "host_logs/run_qwen.log": "81a68a32ee311d807e1b18eb012c27ad9cce33b9a417c7f5c2066adb8eb1c5f2",
+  "host_logs/setup.log": "a1b1fcc3f2a597b66e12fc9a9442ffdca57665eca7554cc34c39e52f30cfbf79",
+  "host_logs/stage_status.txt": "dc9b5942e53c68112bab3bc47dc67895c7be52cea236d30f5fa9fab7b3c1490a",
+  "host_logs/validate.log": "c8ee9852a5be4776cba94b4ec76370a3bb578cdc41ed1f3d56d8ce89819caa9d",
+  "posthoc/combined_reply_reading.csv": "2756d54d62ad444b8d03f1f70b6240495cb7fb2d2baaa995bec10a3f15b16075",
+  "posthoc/combined_reply_reading.py": "5fa0f09422d3c0e31044571539b3f8c1ee602f9263e855c78f0bf2c06c68ec79",
+  "raw/mistral/archival.jsonl": "21d54dc586dff1c51bade07ed79401a79b3d1b1fdc200fee2517fe4fa474f764",
+  "raw/mistral/controls.jsonl": "4e349712e5db775e8ed4b0ad0584ca98dc5157f50c94dbbf5d1ceabc8032fb64",
+  "raw/mistral/env.json": "f7155c427a229e9cefc06062bb2e0b0e6cd8eaa7b7d13fece19c50f55733682f",
+  "raw/mistral/screen.json": "4084ba794968b439fd4e1b49c7409bef36364e6b59ed4378f834b0a51b3cc56a",
+  "raw/qwen/archival.jsonl": "11e9b08ff9de3f4e4055612bc9b55f147e860b110f4786cd0839f2d7ba8c5543",
+  "raw/qwen/controls.jsonl": "4a96b4a4e3bf46179ba453cf96866850b0f97214e4956f7b4b7cd5331575da0d",
+  "raw/qwen/env.json": "aac6fb6dcee6545be8e7acbab4c508bd3d58fb71c9162c4bd470bc4bd2dec2ba",
+  "raw/qwen/screen.json": "37577e6b791b1ce0f27ed49d2b2d707b0cdf6146eb832033251d75006429a466",
+  "results/calibration_blocks.csv": "bd851efc5bcafbe9ecd4b69dba60b90aa7858896241a3a694fd1ef8d6c3bb9fa",
+  "results/calibration_first_touch.csv": "4a568783056b2b3db9e1e2f1686c879b5f7192a5b2e1147016a725669984f001",
+  "results/calibration_free_vs_scored.csv": "12f968127678de60a820205dd36ad9c2ad9bc2b9c969c0efcbad1b3bf83e0a97",
+  "results/CHECKS.md": "359d6c0b1545d0cff04deea75cdc70412156bd663107f8a1ca96d1d567266752",
+  "results/choice_first_touch.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/choice_summary.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/choice_totals.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/cost_summary.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/forced_cost_cells.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/forced_per_prefix.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/ghost_by_alignment.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/ghost_by_moving_number.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/ghost_critical_pairs.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/ghost_twins.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/incremental_per_prefix.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/post_miss_items.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/post_miss_paired.csv": "c0a4f8d9fd2f4b84511f442e1fae364caa5ca3774e563570813e4fd62058de4b",
+  "results/post_miss_primary.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/post_miss_secondary.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/price_pairs.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/recovery_items.csv": "092c5589c34bc0fc5857ca635c9e3bf364af4716f1bb0449e20d6b5d83bfb20c",
+  "results/summary.json": "c8ef0cb89b4ff5a5c2fb7e232f76eee96abb05bfc94553cf8280c3003a98470a",
+  "results/transcripts.md": "d80e960983f69b65c7aef4b9620401dd67e2fe5e8f5c4724227dbd5a0f040d05",
+  "results/usability.csv": "f4bcd8aa7efa8bad7e517e12fb72f14db73058566855390c61299dd233883788"
+ }
+}
