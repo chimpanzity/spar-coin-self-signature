@@ -1,0 +1,57 @@
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T05:37:48.626959+00:00",
+   "spent_total": 0.000228,
+   "routes": {
+    "opus": true,
+    "sol": true
+   }
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T05:37:55.593709+00:00",
+   "spent_total": 0.055048,
+   "passed": {
+    "opus": true,
+    "sol": true
+   }
+  },
+  {
+   "stage": "discovery_items",
+   "timestamp": "2026-12-09T05:38:10.905570+00:00",
+   "spent_total": 0.138204,
+   "forkable": {
+    "opus": 34,
+    "sol": 36
+   }
+  },
+  {
+   "stage": "selector",
+   "timestamp": "2026-12-09T05:41:38.684732+00:00",
+   "spent_total": 2.468332,
+   "G": [
+    11,
+    15,
+    20,
+    24,
+    25,
+    26,
+    27,
+    29
+   ],
+   "cells": {
+    "judge=opus|player=opus": "bracketed",
+    "judge=opus|player=sol": "bracketed",
+    "judge=sol|player=opus": "bracketed",
+    "judge=sol|player=sol": "bracketed"
+   }
+  },
+  {
+   "stage": "discovery_done",
+   "timestamp": "2026-12-09T05:41:38.693702+00:00",
+   "spent_total": 2.468332
+  }
+ ]
+}
