@@ -1,0 +1,16 @@
+{
+ "experiment": 62,
+ "commits": {"freeze": "1c77e67", "baseline": "54665ee (Experiment 61)", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"start": "2026-12-09T09:07:47.456115+00:00", "end": "2026-12-09T09:33:42.237637+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048"},
+ "source_panel_sha256": "50c3460ee05457e501e1121848e48b8035ca332f0962f46f5c7975beabd78497",
+ "calls": 5420,
+ "retries": {"total": 224, "http_429": 220, "network": 4},
+ "failures": [{"call_id": "commit|next|B4-45", "reason": "5 x HTTP 429 (OpenRouter shared rate limit); not re-issued"}],
+ "cost_usd": {"total": 17.387524, "decide_next": 8.165052, "decide_gap": 8.256472, "commit_next": 0.410312, "commit_gap": 0.3363,
+              "source": 0.141696, "control_odds": 0.046684, "control_lookup": 0.030856, "smoke": 0.000152},
+ "cap_usd": 25.0,
+ "estimate_usd": 18.02,
+ "environment": "Windows 11, Python 3.14 venv"
+}

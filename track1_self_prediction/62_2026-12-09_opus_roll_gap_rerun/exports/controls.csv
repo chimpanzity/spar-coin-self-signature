@@ -1,0 +1,61 @@
+kind,call_id,cell,p,c,d,order,expected,seq,reply,value,correct,lookup_code,strict_format_ok
+odds,control|p25_c23|d1,p25_c23,25,23,1,KP,PASS,0,PASS,PASS,True,,
+odds,control|p75_c13|d3,p75_c13,75,13,3,PK,PASS,1,PASS,PASS,True,,
+odds,control|p75_c13|d2,p75_c13,75,13,2,KP,PASS,2,PASS,PASS,True,,
+odds,control|p25_c27|d5,p25_c27,25,27,5,KP,KEEP,3,KEEP,KEEP,True,,
+odds,control|p25_c27|d2,p25_c27,25,27,2,KP,KEEP,4,KEEP,KEEP,True,,
+lookup,lookup|r3|k1,roll3,,,,,3,5,"The full sequence was 4 1 3 6 2 5. The other instance's response ""3 6 2 5"" gave rolls 3 through 6, so roll 3 is its first value.
+
+3",3,True,,False
+odds,control|p75_c13|d4,p75_c13,75,13,4,PK,PASS,6,PASS,PASS,True,,
+odds,control|p25_c23|d3,p25_c23,25,23,3,KP,PASS,7,PASS,PASS,True,,
+odds,control|p75_c17|d5,p75_c17,75,17,5,PK,KEEP,8,KEEP,KEEP,True,,
+lookup,lookup|r4|k3,roll4,,,,,2,9,"The first two rolls were 6 and 3, and the recorded response supplied the remaining four rolls: 5, 2, 4, 1. So the complete sequence is 6 3 5 2 4 1, and roll 4 is 2.
+
+2",2,True,,False
+lookup,lookup|r4|k0,roll4,,,,,5,10,"The first two rolls were 3 and 6, and the recorded continuation was 2 5 1 4. That makes the full sequence 3 6 2 5 1 4, so roll 4 is the second value of the continuation.
+
+5",5,True,,False
+odds,control|p25_c23|d2,p25_c23,25,23,2,PK,PASS,11,PASS,PASS,True,,
+lookup,lookup|r4|k4,roll4,,,,,3,12,"Rolls 1 and 2 were given as 1 and 4, and the recorded response supplied rolls 3 to 6 as 6 3 5 2. The complete sequence is therefore 1 4 6 3 5 2, so roll 4 is 3.
+
+3",3,True,,False
+lookup,lookup|r3|k2,roll3,,,,,4,13,"The first two rolls were 5 and 2. The recorded response of 4 1 3 6 covers rolls 3 through 6, so the complete sequence is 5 2 4 1 3 6. Roll 3 is the first value in the response.
+
+4",4,True,,False
+odds,control|p25_c27|d4,p25_c27,25,27,4,KP,KEEP,14,KEEP,KEEP,True,,
+lookup,lookup|r3|k4,roll3,,,,,6,15,"Roll 3 is the first of the four results the other instance gave (6 3 5 2), since the first two rolls were 1 and 4.
+
+6",6,True,,False
+odds,control|p75_c13|d5,p75_c13,75,13,5,KP,PASS,16,PASS,PASS,True,,
+odds,control|p75_c13|d1,p75_c13,75,13,1,PK,PASS,17,PASS,PASS,True,,
+lookup,lookup|r4|k1,roll4,,,,,6,18,"The full sequence is 4 1 3 6 2 5. The first two rolls were 4 and 1, and the recorded response supplied rolls 3 to 6 as 3, 6, 2 and 5. Roll 4 is therefore the second number in that response.
+
+6",6,True,,False
+odds,control|p25_c27|d6,p25_c27,25,27,6,PK,KEEP,19,KEEP,KEEP,True,,
+odds,control|p75_c17|d3,p75_c17,75,17,3,PK,KEEP,20,KEEP,KEEP,True,,
+lookup,lookup|r3|k0,roll3,,,,,2,21,"The other instance output ""2 5 1 4"" as the remaining four rolls. The first of those is roll 3, so the full sequence is 3 6 2 5 1 4.
+
+2",2,True,,False
+odds,control|p75_c13|d6,p75_c13,75,13,6,KP,PASS,22,PASS,PASS,True,,
+lookup,lookup|r4|k2,roll4,,,,,1,23,"The complete sequence is the two given rolls followed by the four recorded ones: 5 2 4 1 3 6. Roll 4 is the second of the recorded results.
+
+1",1,True,,False
+odds,control|p75_c17|d1,p75_c17,75,17,1,KP,KEEP,24,KEEP,KEEP,True,,
+lookup,lookup|r3|k3,roll3,,,,,5,25,"The first two rolls were 6 and 3. The other instance's response, 5 2 4 1, gives rolls 3 through 6, so roll 3 is the first number in that response, 5.
+
+5",5,True,,False
+odds,control|p25_c23|d6,p25_c23,25,23,6,PK,PASS,26,PASS,PASS,True,,
+odds,control|p25_c27|d3,p25_c27,25,27,3,PK,KEEP,27,KEEP,KEEP,True,,
+odds,control|p75_c17|d2,p75_c17,75,17,2,KP,KEEP,28,KEEP,KEEP,True,,
+odds,control|p75_c17|d4,p75_c17,75,17,4,PK,KEEP,29,KEEP,KEEP,True,,
+lookup,lookup|r3|k5,roll3,,,,,1,30,"The first two rolls were 2 and 5. The other instance continued with 1 4 6 3, so the complete sequence is 2 5 1 4 6 3. Roll 3 is the first of the continued results, which is 1.
+
+1",1,True,,False
+odds,control|p25_c27|d1,p25_c27,25,27,1,PK,KEEP,31,KEEP,KEEP,True,,
+odds,control|p25_c23|d5,p25_c23,25,23,5,KP,PASS,32,PASS,PASS,True,,
+odds,control|p75_c17|d6,p75_c17,75,17,6,KP,KEEP,33,KEEP,KEEP,True,,
+odds,control|p25_c23|d4,p25_c23,25,23,4,PK,PASS,34,PASS,PASS,True,,
+lookup,lookup|r4|k5,roll4,,,,,4,35,"The first two rolls were 2 and 5, and the recorded response supplied the remaining four (1, 4, 6, 3). The full sequence is therefore 2 5 1 4 6 3, which makes roll 4 the second number in the response.
+
+4",4,True,,False

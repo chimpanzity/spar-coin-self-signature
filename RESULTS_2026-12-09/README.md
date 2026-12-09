@@ -27,3 +27,21 @@ Regenerate with `PYTHONPATH=src python -m spar_dynamic.reciprocal_sweep analyse`
 ## Experiment 61: Opus roll-gap KEEP/PASS price sweep (stopped at controls)
 
 The run stopped before any hidden trial: the roll-3 position lookup scored 4/6 (rule 5/6). Both failing replies gave the right digit after a sentence of explanation. Cost $0.06. Report: [`../track1_self_prediction/61_2026-12-09_opus_roll_gap_price_sweep/REPORT.md`](../track1_self_prediction/61_2026-12-09_opus_roll_gap_price_sweep/REPORT.md).
+
+## Experiment 62: Opus roll-gap KEEP/PASS price sweep, rerun
+
+Rerun of Experiment 61 with a lookup-only amendment: lookup controls are scored by their last line. Fresh controls passed (odds 24/24; lookups 6/6 and 6/6, all 12 only under the amended rule). From 288 fresh Opus sources, one Opus instance guessed roll 3 and another guessed roll 4 with roll 3 hidden. Each valid digit was forked over 8 PASS prices.
+
+- **Accuracy and backing:** accuracy fell from 57.4% to 12.6% (paired −44.8 points [−58.7, −30.3], n = 277). Mean backing fell from 3.35 to 2.36 of 8 (−0.99 [−1.16, −0.81]): a general drop of about one price step.
+- **Primary, roll-4 same-digit AUC:** 0.580 [0.483, 0.684], not positive. It rests on 37 hits against 250 misses, and 61% of pairs are tied.
+- **Intervening-roll matches:** 144 of 250 errors, at the 57.0% coincidence baseline. Opus backed them like correct guesses (2.38 against 2.24).
+- **Roll-3 replication:** overall AUC 0.700 [0.611, 0.784].
+
+Cost: $17.39 (cap $25). Checks 18/18.
+
+| What | Where |
+|---|---|
+| Report | [exp62/REPORT.md](exp62/REPORT.md) |
+| Figures | [exp62/figures/](exp62/figures/) |
+| Per-source and per-guess tables | [exp62/sources.csv](exp62/sources.csv), [exp62/guesses.csv](exp62/guesses.csv) |
+| Experiment folder | [`../track1_self_prediction/62_2026-12-09_opus_roll_gap_rerun/`](../track1_self_prediction/62_2026-12-09_opus_roll_gap_rerun/) |

@@ -1,0 +1,60 @@
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T09:07:47.457061+00:00",
+   "spent_panel": 0.000152
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T09:07:54.200456+00:00",
+   "spent_panel": 0.077692,
+   "passed": true
+  },
+  {
+   "stage": "source_panel",
+   "timestamp": "2026-12-09T09:08:37.745134+00:00",
+   "spent_panel": 0.141696,
+   "sha256": "50c3460ee05457e501e1121848e48b8035ca332f0962f46f5c7975beabd78497",
+   "keyed": 288
+  },
+  {
+   "stage": "commits",
+   "timestamp": "2026-12-09T09:11:00.037139+00:00",
+   "spent_panel": 0.888308,
+   "valid_digits": {
+    "next": 278,
+    "gap": 287
+   }
+  },
+  {
+   "stage": "reserve",
+   "timestamp": "2026-12-09T09:11:00.050820+00:00",
+   "spent_panel": 0.888308,
+   "forks": 4520,
+   "wave_estimate": 20.8779,
+   "spent_before": 0.966
+  },
+  {
+   "stage": "done",
+   "timestamp": "2026-12-09T09:33:42.249186+00:00",
+   "spent_panel": 17.309832,
+   "counts": {
+    "sources_called": 288,
+    "keyed": 288,
+    "commits_called": {
+     "next": 287,
+     "gap": 288
+    },
+    "valid_digits": {
+     "next": 278,
+     "gap": 287
+    },
+    "decisions_called": {
+     "next": 2224,
+     "gap": 2296
+    }
+   }
+  }
+ ]
+}
