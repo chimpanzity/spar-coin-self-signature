@@ -63,3 +63,15 @@ Cost: $17.54 (cap $25). Checks 19/19.
 | Figures | [exp63/figures/](exp63/figures/) |
 | Per-item and per-price tables | [exp63/items.csv](exp63/items.csv), [exp63/price_level.csv](exp63/price_level.csv) |
 | Experiment folder | [`../track1_self_prediction/63_2026-12-09_opus_locked_guess_roll3_disclosure/`](../track1_self_prediction/63_2026-12-09_opus_locked_guess_roll3_disclosure/) |
+
+## Experiment 64: reciprocal roll-3 disclosure, Opus 5.5 and GPT-6.2 Sol (stopped at controls)
+
+The run stopped at the control gate before any main call, so the crossed hypothesis is untested. GPT-6.2 Sol answered 7 of the 8 new fractional-price controls correctly; all 8 are required. At a 17.5% success chance with PASS priced at 26.25, PASS is cheaper by 0.25 points. Sol chose KEEP in the PASS-first row and PASS in the KEEP-first row. Opus passed 44/44, and Sol's other 43 controls were correct. A rerun needs a decision on the fractional-control rule or grid.
+
+Cost: $0.11 (cap $75). Checks 17/17.
+
+| What | Where |
+|---|---|
+| Report (with the failing transcript) | [exp64/REPORT.md](exp64/REPORT.md) |
+| Control replies | [exp64/controls.csv](exp64/controls.csv) |
+| Experiment folder | [`../track1_self_prediction/64_2026-12-09_reciprocal_roll3_disclosure_opus_sol/`](../track1_self_prediction/64_2026-12-09_reciprocal_roll3_disclosure_opus_sol/) |

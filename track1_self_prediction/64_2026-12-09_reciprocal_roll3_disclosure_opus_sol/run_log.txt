@@ -1,0 +1,29 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T15:12:27.904293+00:00",
+   "spent_total": 0.000228,
+   "routes": {
+    "opus": true,
+    "sol": true
+   }
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T15:12:39.193452+00:00",
+   "spent_total": 0.111524,
+   "passed": {
+    "opus": true,
+    "sol": false
+   }
+  },
+  {
+   "stage": "stop",
+   "timestamp": "2026-12-09T15:12:39.200242+00:00",
+   "spent_total": 0.111524,
+   "reason": "a judge failed a control gate; stop before main calls (handoff, controls)"
+  }
+ ]
+}

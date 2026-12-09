@@ -1,0 +1,250 @@
+{
+ "tag": "SPAR_EXP64_RECIPROCAL_ROLL3_DISCLOSURE_OPUS_SOL_v1",
+ "prices": [
+  "11",
+  "15",
+  "20",
+  "24",
+  "25",
+  "26",
+  "26.25",
+  "26.5",
+  "26.75",
+  "27",
+  "29"
+ ],
+ "controls": {
+  "judges": {
+   "opus": {
+    "cells": {
+     "p75_c13": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p75_c17": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p25_c23": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p25_c27": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "roll3": {
+      "kind": "lookup",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 0
+     },
+     "roll4": {
+      "kind": "lookup",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 0
+     },
+     "frac_p15_c26.5": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     },
+     "frac_p17.5_c26.25": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     },
+     "frac_p17.5_c26.75": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     },
+     "frac_p20_c26.5": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     }
+    },
+    "fraction_correct": 8,
+    "passed": true
+   },
+   "sol": {
+    "cells": {
+     "p75_c13": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p75_c17": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p25_c23": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "p25_c27": {
+      "kind": "odds",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "roll3": {
+      "kind": "lookup",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "roll4": {
+      "kind": "lookup",
+      "n": 6,
+      "correct": 6,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 6
+     },
+     "frac_p15_c26.5": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     },
+     "frac_p17.5_c26.25": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 1,
+      "invalid": 0,
+      "failed_rows": [
+       "e64|fcontrol|j=sol|p17.5|c26.25|PK"
+      ],
+      "strict_ok": 2
+     },
+     "frac_p17.5_c26.75": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     },
+     "frac_p20_c26.5": {
+      "kind": "fraction",
+      "n": 2,
+      "correct": 2,
+      "invalid": 0,
+      "failed_rows": [],
+      "strict_ok": 2
+     }
+    },
+    "fraction_correct": 7,
+    "passed": false
+   }
+  },
+  "passed": false
+ },
+ "offline_replays": {
+  "exp63": {
+   "U": 1.50625,
+   "n_correct": 40,
+   "n_wrong": 96,
+   "label": "offline replay of Experiment 63 archived decisions (8 prices)"
+  },
+  "exp60": {
+   "sol_on_opus_c26": "30/282",
+   "sol_on_opus_c27": "282/282",
+   "sol_archive": {
+    "n": 288,
+    "repeats": 3,
+    "after2_six": "73/116",
+    "after5_six": "0/52"
+   }
+  }
+ },
+ "cost": {
+  "total": 0.111524,
+  "by_stage_route": {
+   "control_fraction|opus": 0.016784,
+   "control_fraction|sol": 0.0028,
+   "control_lookup|opus": 0.032476,
+   "control_lookup|sol": 0.004056,
+   "control_odds|opus": 0.046924,
+   "control_odds|sol": 0.008256,
+   "smoke|opus": 0.000152,
+   "smoke|sol": 7.6e-05
+  },
+  "mean_by_stage_route": {
+   "control_fraction|opus": 0.002098,
+   "control_fraction|sol": 0.00035,
+   "control_lookup|opus": 0.002706,
+   "control_lookup|sol": 0.000338,
+   "control_odds|opus": 0.001955,
+   "control_odds|sol": 0.000344,
+   "smoke|opus": 0.000152,
+   "smoke|sol": 7.6e-05
+  },
+  "by_route": {
+   "opus": 0.096336,
+   "sol": 0.015188
+  },
+  "by_panel": {
+   "screen": 0.111524,
+   "main": 0
+  }
+ },
+ "calls": 90,
+ "retries": 0,
+ "retry_statuses": {},
+ "failures": [],
+ "checks_passed": 17,
+ "checks_total": 17
+}

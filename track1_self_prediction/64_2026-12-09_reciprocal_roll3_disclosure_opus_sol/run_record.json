@@ -1,0 +1,16 @@
+{
+ "experiment": 64,
+ "commits": {"freeze": "a2767bc", "references": {"exp60": "75833d3", "exp63": "48dec1f"}, "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 14 threads)",
+ "run_utc": {"start": "2026-12-09T15:12:27.904293+00:00", "end": "2026-12-09T15:12:39.200242+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048",
+            "sol": "openai/gpt-6.2-sol via openai, reasoning effort minimal, cap 2048"},
+ "outcome": "stopped at control gate: Sol fractional controls 7/8 (e64|fcontrol|j=sol|p17.5|c26.25|PK replied KEEP, expected PASS)",
+ "calls": 90,
+ "retries": 0,
+ "failures": [],
+ "cost_usd": {"total": 0.111524, "opus": 0.096336, "sol": 0.015188},
+ "cap_usd": 75.0,
+ "estimate_usd": 55.79,
+ "environment": "Windows 11, Python 3.14 venv"
+}
