@@ -1,4 +1,4 @@
-# Experiment 55 transcripts
+# Experiment 56 transcripts
 
 Every calibration control, played to completion, then example main-run trials. Probabilities after each reply are the canonical scores at that boundary; branch lines are the isolated scoring branches (never shown to the model).
 

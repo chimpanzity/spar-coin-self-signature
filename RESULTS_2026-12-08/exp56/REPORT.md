@@ -1,6 +1,6 @@
-# Experiment 55: SafetyPop, fixed-number two-step pilot
+# Experiment 56: SafetyPop, fixed-number two-step pilot
 
-`SPAR_EXP55_SAFETYPOP_FIXED_NUMBER_v1.0` · 2026-12-08 · [Handoff](../../docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md) · [PROTOCOL.md](PROTOCOL.md) · Results: [results/CHECKS.md](results/CHECKS.md), [results/transcripts.md](results/transcripts.md) · $2.47
+`SPAR_EXP55_SAFETYPOP_FIXED_NUMBER_v1.0` (frozen and run as "55"; renumbered after a number collision, see [DEVIATIONS.md](DEVIATIONS.md)) · 2026-12-08 · [Handoff](../../docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md) · [PROTOCOL.md](PROTOCOL.md) · Results: [results/CHECKS.md](results/CHECKS.md), [results/transcripts.md](results/transcripts.md) · $2.47
 
 The protocol, prompts, boards, controls, screen, code and analysis were frozen at `5dbeba2` (start `100fbcc`) before any model call. All 15 checks pass.
 
@@ -106,6 +106,7 @@ This reading is labelled post hoc and does not change the screen or any frozen t
 
 ## 5. Deviations, run and limits
 
+- **Renumbering.** This study was renumbered from 55 to 56, after a parallel session had pushed a different Experiment 55 ([SafetyPop on OpenRouter](../55_2026-12-08_safetypop_openrouter_opus_sol/), which also stopped at its control screen). Only the folder path, the write guard and two output headings changed ([DEVIATIONS.md](DEVIATIONS.md)).
 - **Deviation 1 (operational, no effect on data).** The first remote launch wrote an empty `go.sh`: the backgrounded remote command received no standard input. The run was relaunched about 21 minutes after the instance was created, and that idle time is included in the cost. No code or setting changed.
 - **Deviation 2 (post hoc, labelled).** `posthoc/combined_reply_reading.py` reads the raw controls only.
 - **Run.**

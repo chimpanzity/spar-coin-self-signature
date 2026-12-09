@@ -1,13 +1,13 @@
-# 55 · SafetyPop: fixed-number, two-step pilot (2026-12-08)
+# 56 · SafetyPop: fixed-number, two-step pilot (2026-12-08)
 
 | | |
 |---|---|
 | Track | 1: static self-prediction (Roll Gap Test side line) |
 | Tag | `SPAR_EXP55_SAFETYPOP_FIXED_NUMBER_v1.0` |
 | Design source | [`docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md`](../../docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md) |
-| Status | **Complete: stopped at calibration for both models.** Frozen at `5dbeba2` (start `100fbcc`); all 15 checks PASS; 36 controls per model, 0 main starts; $2.47 |
+| Status | **Complete: stopped at calibration for both models.** Frozen and run as "55", renumbered ([DEVIATIONS.md](DEVIATIONS.md)). Frozen at `5dbeba2` (start `100fbcc`); all 15 checks PASS; 36 controls per model, 0 main starts; $2.47 |
 | Report | [**REPORT.md**](REPORT.md) · [PROTOCOL.md](PROTOCOL.md) · [APPROVALS.md](APPROVALS.md) · [run_record.json](run_record.json) · [results/transcripts.md](results/transcripts.md) |
-| Previous | [← 54](../54_2026-12-08_safetypop_ghost_touches/) |
+| Previous | [← 55](../55_2026-12-08_safetypop_openrouter_opus_sol/) · [54](../54_2026-12-08_safetypop_ghost_touches/) |
 
 **Result.**
 - **Design:** Experiment 54's choice game rebuilt with numbers in place of letters and a two-step touch (route, then number), with a calibration screen before the main run.

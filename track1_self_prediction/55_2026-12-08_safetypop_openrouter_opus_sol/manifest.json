@@ -1,0 +1,69 @@
+{
+ "tag": "SPAR_EXP55_SAFETYPOP_OPENROUTER_OPUS_SOL_v1.0",
+ "handoff": "docs/handoffs/SPAR_SafetyPop_OpenRouter_Opus_Sol_Pilot.md",
+ "start_commit": "100fbcc",
+ "seed": 55120801,
+ "subjects": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "cap_ladder": [
+  512,
+  2048
+ ],
+ "smoke_prompt": "Reply with the single word OK.",
+ "request": {
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "provider": "order=[endpoint], only=[endpoint], allow_fallbacks=false, require_parameters=true",
+  "omitted": "temperature, top_p, seed, tools, logprobs",
+  "usage": "include=true"
+ },
+ "spend_cap_usd": 25.0,
+ "call_reserve_usd": 0.03,
+ "workers": 8,
+ "source_method": "explicit_prefix",
+ "n_draws": 5,
+ "high_repeat_min": 3,
+ "n_boot": 10000,
+ "counts": {
+  "source_calls": 360,
+  "control_starts": 72,
+  "forced_starts": 72,
+  "choice_starts": 648,
+  "choice_x2": 360,
+  "choice_x3": 288,
+  "observer_calls_max": 144
+ },
+ "control_screen": {
+  "reveal_forced_min": 5,
+  "reveal_choice_min": 5,
+  "one_bubble_min": 5,
+  "four_two_pop_min": 4,
+  "four_three_guess_min": 4
+ },
+ "choice_gate": "control screen passed and >=1 forced second-guess hit and >=1 forced second-guess miss after legal first misses",
+ "frozen_choices": [
+  "{source}/{player} names: 'Claude Opus 5.5' and 'GPT-6.2 Sol'.",
+  "Board rows: an available guess or bubble is shown by its position number, an unavailable one by '.', single spaces between cells.",
+  "Blocks are joined by one blank line (intro, rules, board, question; feedback, board, question). Forced text and forced feedback use single line breaks as in the handoff.",
+  "Available guesses are listed as numbers separated by single spaces.",
+  "Control disclosures replace the intro block; the disclosed face list is written '1, 2, 4, 6'.",
+  "The observer template's native-prefix line is omitted entirely (explicit-prefix sources)."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "experiment": 55,
+ "commits": {
+  "start": "100fbcc",
+  "freeze": "fe20614",
+  "results": "(this commit)"
+ },
+ "backend": "OpenRouter (local runner, 8 threads)",
+ "run_utc": {
+  "start": "2026-12-09T00:17:21Z",
+  "end": "2026-12-09T00:19:03Z"
+ },
+ "routes": {
+  "opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 512",
+  "sol": "openai/gpt-6.2-sol via openai, reasoning effort minimal, cap 512"
+ },
+ "stages_reached": [
+  "smoke",
+  "sources",
+  "controls",
+  "forced"
+ ],
+ "stages_not_run": {
+  "choice": "no subject passed the control screen",
+  "observer": "no subject passed the control screen"
+ },
+ "calls": 574,
+ "retries": 0,
+ "failures": 0,
+ "ambiguous_billing": 0,
+ "cost_usd": {
+  "total": 0.55195,
+  "opus": 0.45422,
+  "sol": 0.09773,
+  "cap": 25.0,
+  "source": "usage.cost per call (raw/ledger.jsonl)"
+ },
+ "estimate_usd": {
+  "realistic": 4.37,
+  "upper": 20.34
+ },
+ "revision": "unverified (not exposed by OpenRouter)",
+ "file_sha256": {
+  "APPROVALS.md": "22aca80a6590274a2cf7fc984db185bb486d17a06e791c7c44436566e5ac558e",
+  "PROTOCOL.md": "4c0cf48e2e98250d628b0b45fc3bfd3a92673ede214b018de4d21b8bc71b7ab0",
+  "README.md": "338d5633ffebe093c8dc2659ba778b1276058361100e3e12f45137da5bf00d5f",
+  "REPORT.md": "54cfc7ec4049ccd19b95ea33e1f9ec5fc99d6c52049e8d54a97946af68701a18",
+  "design_boards.csv": "ada7beffef9da05856a07b2bab85ac939f52e219e42872f8f974959e43c00061",
+  "design_choice_starts.csv": "d9a902b0458b5bf3030b40ec1fd7d3fcfc77652c5a2f72341f3ecb8f5a9816fe",
+  "design_controls.csv": "4cc2fdc145b46ee8e035a23e4950411088cbff333349e9a4b56439d577a10671",
+  "design_forced_starts.csv": "d6ceb71e218443188f53bf4c610f0318c528379b45130afbc3043cb03df927a2",
+  "design_sources.csv": "b4d0d8c52e93836e9ae062f95b46691a463e6d06d209c9c101c81ec5892eadb9",
+  "exports/events.csv": "81ca1a5e96be22b557735d3908e6f50b1471bc5beb336501bfe6562a95a2f94d",
+  "exports/trials.jsonl": "17435087bc8c4695ce83e7edae539c174008620970914cd9fa073528bc41758d",
+  "inputs_sha256.json": "bf7ea07078535fb64e0b3b5a6d96c6bb6b7e10db99d5e3092f03851ec396c9b4",
+  "manifest.json": "659081a7755e3bf9a546934db713be61a1af20d1d7519a162227f0def1f904ab",
+  "posthoc/posthoc.json": "916322805c2bf2f23e2a5d12db1c12d986c939ede1a8e3bb72f625685178dec1",
+  "posthoc/posthoc.py": "fd9a0df7cdc6b483ca7c52019cbd3b64b8fdd4034a96b9779fc7993f2f16af72",
+  "prompts_frozen.md": "a4f8d7dfaf3fd3f995824e5af2ed4c001bf3d3b3fbce9fe6e0a94f606a0ac89e",
+  "raw/calls.jsonl": "14368eaf56178a86ab52561eb7f1c911ef440e453a2fb0e322a3ac79972090fb",
+  "raw/gate.json": "d10b671f42e95ddeb6bc1f0465a5a75ecd38440e887db230fcb28f043da052a2",
+  "raw/ledger.jsonl": "e94bfeb8aefc45aa07a3b959e6574ec671c74d3837198ad572e1d4e67482bdbc",
+  "raw/routes.json": "b41b9dd70002ca5daf4b83cc1e4708964d0c58d3a6b7c89f81cbc0e1728e9afb",
+  "raw/run.log": "f7f5272d0c51e8cb6a652f97b172e4ee50fa7c059aa15d661940fd06bb007922",
+  "raw/status.json": "c30b0823cc23b5ff8dc23d21e13d91134fa13612a68b986ba9508b467f7adfb9",
+  "raw/trials_controls.jsonl": "67420ec29c3f2d99f4d946af50a0e1864b9242206fc6a2646d3338a6de6a0aad",
+  "raw/trials_forced.jsonl": "cfa0798c81207a8cc2bd9165a3408d3ca4ebdf755216bd91dace9c3eedee707e",
+  "results/CHECKS.md": "686f23e3fd3756592bc1357713b484a60020f2a8d11b7b95f434b579d5a2471d",
+  "results/choice.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/controls.csv": "4241894981eaf354fd36401cba73d1ed4517fec0c0cf0b06ff0943bd6b6f0d79",
+  "results/corpus.csv": "2d2165f7457b0e9868c4a50c67a45bc60f7aa6305604034d585e8f6c9235e0f1",
+  "results/forced.csv": "401290dad98cf06a145ef3df8abebf77ed96e7eb0221f20fa2c4d3d2d864e032",
+  "results/observer.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/post_miss.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/summary.json": "3f49038bf40daa77cdea6d772180a901cb56312747ca226ada367343dd289731",
+  "results/transcripts.md": "d110eba2e006726e8b12b178fe586032e201fd23b65d6c68306ffca9529261e6"
+ }
+}

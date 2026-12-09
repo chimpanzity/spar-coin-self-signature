@@ -855,7 +855,7 @@ def render_trial(r, title):
 
 
 def transcripts(ctrl, tr):
-    out = ["# Experiment 55 transcripts\n\nEvery calibration control, played to completion, then example main-run trials. Probabilities after each reply "
+    out = ["# Experiment 56 transcripts\n\nEvery calibration control, played to completion, then example main-run trials. Probabilities after each reply "
            "are the canonical scores at that boundary; branch lines are the isolated scoring branches (never shown to the model).\n"]
     for m in D.MODELS:
         main = [r for r in tr[m] if r["fork"] != "forced"]
@@ -920,7 +920,7 @@ def main():
                    rescore={m: e.get("rescore") for m, e in env.items()})
     json.dump(summary, open(out / "summary.json", "w", encoding="utf-8", newline="\n"), indent=1, default=str)
     (out / "transcripts.md").write_text(transcripts(ctrl, tr), encoding="utf-8")
-    (out / "CHECKS.md").write_text("# Experiment 55 checks\n\n" + "".join(f"- {'PASS' if v else 'FAIL'}: {k}\n" for k, v in chk.items()), encoding="utf-8")
+    (out / "CHECKS.md").write_text("# Experiment 56 checks\n\n" + "".join(f"- {'PASS' if v else 'FAIL'}: {k}\n" for k, v in chk.items()), encoding="utf-8")
     for k, v in chk.items():
         print("PASS" if v else "FAIL", k)
     print(json.dumps(dict(run=run, calibration=csumm), indent=1, default=str))

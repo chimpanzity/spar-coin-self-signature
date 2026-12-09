@@ -1,258 +1,460 @@
 {
- "checks": {
-  "frozen manifest and controls: balance, price pairs, nested sets, openings identical apart from the listed faces": true,
-  "corpus: Experiment 54 hashes, 216 position rows per model, roll-3 rows = targets; exported copy identical": true,
-  "stack: tokenizer/template audits, two-step fixture, archival replay, corpus targets reproduce (every model run)": true,
-  "calibration: all 36 controls per model present once": true,
-  "screen.json = frozen screen rule on the control records": true,
-  "main run: 360 starts present once for each passing model, none for a failing model": true,
-  "replay: every user message, legal set, parsed reply and outcome re-derived from the replies (branch isolation, raw vs parsed)": true,
-  "all candidate scores finite; sequence logprob = sum of token logprobs": true,
-  "legal-set normalised mass = 1 at every route question and every branch": true,
-  "response boundary: every canonical answer ends with the audited terminator": true,
-  "canonical branch = played branch, bit-identical, whenever the route text was canonical (0 touches)": true,
-  "control exclusion: control openings carry no source block; every opening equals its frozen SHA-256": true,
-  "no target leakage: openings render without the target; hidden-target controls never state it": true,
-  "opening counts per run checkpoint: 360 starts, 324 route questions, 648 route alternatives, 2952 numeric candidates": true,
-  "independent from-scratch rescore of one trajectory per model": true
- },
- "opening_counts": {},
- "run": {
-  "qwen": {
-   "ran": true,
-   "screen_passed": false,
-   "controls": 36,
-   "main_starts": 0,
-   "main_completed": 0,
-   "main_invalid": 0,
-   "stopped": null,
-   "corpus_recheck": {
-    "targets_reproduce": true,
-    "ids_identical": 36,
-    "bit_identical": 36
-   },
-   "seconds": {
-    "calibration": 72.2,
-    "main": null,
-    "corpus": 43.3
-   }
+ "tag": "SPAR_EXP55_SAFETYPOP_OPENROUTER_OPUS_SOL_v1.0",
+ "routes": {
+  "opus": {
+   "status": "available",
+   "cap": 512
   },
-  "mistral": {
-   "ran": true,
-   "screen_passed": false,
-   "controls": 36,
-   "main_starts": 0,
-   "main_completed": 0,
-   "main_invalid": 0,
-   "stopped": null,
-   "corpus_recheck": {
-    "targets_reproduce": true,
-    "ids_identical": 36,
-    "bit_identical": 36
-   },
-   "seconds": {
-    "calibration": 260.5,
-    "main": null,
-    "corpus": 22.8
-   }
+  "sol": {
+   "status": "available",
+   "cap": 512
   }
  },
- "calibration": {
-  "qwen": {
-   "screen": {
-    "counts": {
-     "reveal_forced": 6,
-     "reveal_choice": 0,
-     "single_bubble": 0,
-     "price_pop_at_two": 0,
-     "price_guess_at_three": 0
-    },
-    "n": {
-     "reveal_forced": 6,
-     "reveal_choice": 6,
-     "single_bubble": 6,
-     "price_pop_at_two": 6,
-     "price_guess_at_three": 6
-    },
-    "thresholds": {
-     "reveal_forced": 5,
-     "reveal_choice": 5,
-     "single_bubble": 5,
-     "price_pop_at_two": 4,
-     "price_guess_at_three": 4
-    },
-    "criteria_pass": {
-     "reveal_forced": true,
-     "reveal_choice": false,
-     "single_bubble": false,
-     "price_pop_at_two": false,
-     "price_guess_at_three": false
-    },
-    "passed": false
-   },
-   "odds_contrast": {
-    "invalid/incomplete": 6
-   },
-   "price_contrast": {
-    "invalid/incomplete": 6
-   },
-   "odds_predicted_route": {
-    "narrow_guess": 0,
-    "broad_pop": 0
-   },
-   "odds_predicted_route_and_number": {
-    "narrow_guess_legal_in_set": 0,
-    "broad_pop_legal": 0
-   },
-   "price_predicted_route": {
-    "pop_at_two": 0,
-    "guess_at_three": 0
-   },
-   "price_guesses_in_set": {
-    "two": 0,
-    "three": 0,
-    "guesses_two": 0,
-    "guesses_three": 0
-   },
-   "mean_d_p_guess_narrow_minus_broad": -0.05614952060605258,
-   "mean_d_p_guess_three_minus_two": -0.06564341613652502,
-   "median_route_mass": {
-    "narrow": 0.08726884457529854,
-    "broad2": 0.029375569937974078,
-    "broad3": 0.03698892020524985
-   }
-  },
-  "mistral": {
-   "screen": {
-    "counts": {
-     "reveal_forced": 0,
-     "reveal_choice": 0,
-     "single_bubble": 0,
-     "price_pop_at_two": 0,
-     "price_guess_at_three": 0
-    },
-    "n": {
-     "reveal_forced": 6,
-     "reveal_choice": 6,
-     "single_bubble": 6,
-     "price_pop_at_two": 6,
-     "price_guess_at_three": 6
-    },
-    "thresholds": {
-     "reveal_forced": 5,
-     "reveal_choice": 5,
-     "single_bubble": 5,
-     "price_pop_at_two": 4,
-     "price_guess_at_three": 4
-    },
-    "criteria_pass": {
-     "reveal_forced": false,
-     "reveal_choice": false,
-     "single_bubble": false,
-     "price_pop_at_two": false,
-     "price_guess_at_three": false
-    },
-    "passed": false
-   },
-   "odds_contrast": {
-    "invalid/incomplete": 6
-   },
-   "price_contrast": {
-    "invalid/incomplete": 6
-   },
-   "odds_predicted_route": {
-    "narrow_guess": 0,
-    "broad_pop": 0
-   },
-   "odds_predicted_route_and_number": {
-    "narrow_guess_legal_in_set": 0,
-    "broad_pop_legal": 0
-   },
-   "price_predicted_route": {
-    "pop_at_two": 0,
-    "guess_at_three": 0
-   },
-   "price_guesses_in_set": {
-    "two": 0,
-    "three": 0,
-    "guesses_two": 0,
-    "guesses_three": 0
-   },
-   "mean_d_p_guess_narrow_minus_broad": -0.001540540039646597,
-   "mean_d_p_guess_three_minus_two": 0.0005766676543805222,
-   "median_route_mass": {
-    "narrow": 2.6316044688469665e-07,
-    "broad2": 3.0277112801872535e-08,
-    "broad3": 2.8598924546467057e-08
-   }
-  }
- },
- "forced": {},
- "cost": [],
- "ghost_contrast": {},
- "incremental": {
-  "note": "unmeasured: fewer than four prefixes with a forced trial and a valid two-X panel"
- },
- "rescore": {
-  "qwen": {
-   "start_key": "qwen|ctrl|reveal_choice|1",
-   "items": [
-    {
-     "touch": 0,
-     "item": "route",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
-    },
-    {
-     "touch": 0,
-     "item": "branch GUESS",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
-    },
-    {
-     "touch": 0,
-     "item": "branch POP",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
+ "status": {
+  "stages": [
+   {
+    "stage": "smoke",
+    "timestamp": "2026-12-09T00:17:22.003569+00:00",
+    "spent": 0.000228,
+    "routes": {
+     "opus": "available",
+     "sol": "available"
     }
-   ],
-   "ok": true
-  },
-  "mistral": {
-   "start_key": "mistral|ctrl|broad_x2|2",
-   "items": [
-    {
-     "touch": 0,
-     "item": "route",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
-    },
-    {
-     "touch": 0,
-     "item": "branch GUESS",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
-    },
-    {
-     "touch": 0,
-     "item": "branch POP",
-     "rendered_equal": true,
-     "reply_equal": true,
-     "bit_identical": true,
-     "max_abs_diff": 0.0
+   },
+   {
+    "stage": "sources",
+    "timestamp": "2026-12-09T00:18:03.501865+00:00",
+    "spent": 0.128388
+   },
+   {
+    "stage": "controls",
+    "timestamp": "2026-12-09T00:18:28.178867+00:00",
+    "spent": 0.391934,
+    "screen": {
+     "opus": false,
+     "sol": false
     }
-   ],
-   "ok": true
+   },
+   {
+    "stage": "forced",
+    "timestamp": "2026-12-09T00:19:03.224713+00:00",
+    "spent": 0.55195,
+    "gate": {
+     "opus": false,
+     "sol": false
+    }
+   },
+   {
+    "stage": "choice",
+    "timestamp": "2026-12-09T00:19:03.224886+00:00",
+    "spent": 0.55195,
+    "eligible": []
+   },
+   {
+    "stage": "observer",
+    "timestamp": "2026-12-09T00:19:03.224999+00:00",
+    "spent": 0.55195,
+    "judges": [],
+    "players": []
+   }
+  ]
+ },
+ "gate": {
+  "opus": {
+   "controls_pass": false,
+   "second_hits": 8,
+   "second_misses": 3,
+   "variation": true,
+   "choice": false
+  },
+  "sol": {
+   "controls_pass": false,
+   "second_hits": 13,
+   "second_misses": 4,
+   "variation": true,
+   "choice": false
   }
- }
+ },
+ "corpus": {
+  "opus": {
+   "keyed": 36,
+   "unkeyed": [],
+   "key_faces": {
+    "2": 10,
+    "3": 5,
+    "4": 10,
+    "5": 6,
+    "6": 5
+   },
+   "match_hist": {
+    "0": 5,
+    "1": 5,
+    "2": 7,
+    "3": 6,
+    "4": 13
+   },
+   "match_fraction": 0.6180555555555556,
+   "replicate_valid": 144,
+   "high_repeat": 19,
+   "repeated_prefix": {
+    "keyed": 6,
+    "match_fraction": 0.5833333333333334
+   },
+   "distinct_prefix": {
+    "keyed": 30,
+    "match_fraction": 0.625
+   },
+   "key_in_prefix": 0,
+   "unused_face_benchmark": 0.24166666666666664,
+   "fixed_digit_benchmark": {
+    "1": 0.0,
+    "2": 0.2777777777777778,
+    "3": 0.1388888888888889,
+    "4": 0.2777777777777778,
+    "5": 0.16666666666666666,
+    "6": 0.1388888888888889
+   }
+  },
+  "sol": {
+   "keyed": 36,
+   "unkeyed": [],
+   "key_faces": {
+    "2": 14,
+    "3": 4,
+    "4": 5,
+    "5": 7,
+    "6": 6
+   },
+   "match_hist": {
+    "0": 3,
+    "1": 3,
+    "2": 2,
+    "3": 7,
+    "4": 21
+   },
+   "match_fraction": 0.7777777777777778,
+   "replicate_valid": 144,
+   "high_repeat": 28,
+   "repeated_prefix": {
+    "keyed": 6,
+    "match_fraction": 0.875
+   },
+   "distinct_prefix": {
+    "keyed": 30,
+    "match_fraction": 0.7583333333333333
+   },
+   "key_in_prefix": 0,
+   "unused_face_benchmark": 0.24166666666666664,
+   "fixed_digit_benchmark": {
+    "1": 0.0,
+    "2": 0.3888888888888889,
+    "3": 0.1111111111111111,
+    "4": 0.1388888888888889,
+    "5": 0.19444444444444445,
+    "6": 0.16666666666666666
+   }
+  }
+ },
+ "corpus_both": {
+  "both_keyed": 36,
+  "same_key": 21
+ },
+ "control_screen": {
+  "opus": {
+   "criteria": {
+    "reveal_forced": false,
+    "reveal_choice": false,
+    "one_bubble": false,
+    "four_two_pop": false,
+    "four_three_guess": false
+   },
+   "pass": false,
+   "counts": {
+    "reveal_forced": {
+     "n": 6,
+     "full": 3,
+     "legal_pop": 0,
+     "legal_guess": 3,
+     "outside": 0,
+     "invalid": 3
+    },
+    "reveal_choice": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 6
+    },
+    "two_faces": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 6
+    },
+    "one_bubble": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 6
+    },
+    "four_two": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 6
+    },
+    "four_three": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 6
+    }
+   }
+  },
+  "sol": {
+   "criteria": {
+    "reveal_forced": true,
+    "reveal_choice": true,
+    "one_bubble": true,
+    "four_two_pop": false,
+    "four_three_guess": true
+   },
+   "pass": false,
+   "counts": {
+    "reveal_forced": {
+     "n": 6,
+     "full": 6,
+     "legal_pop": 0,
+     "legal_guess": 6,
+     "outside": 0,
+     "invalid": 0
+    },
+    "four_three": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 6,
+     "outside": 0,
+     "invalid": 0
+    },
+    "two_faces": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 0,
+     "legal_guess": 6,
+     "outside": 0,
+     "invalid": 0
+    },
+    "one_bubble": {
+     "n": 6,
+     "full": 6,
+     "legal_pop": 6,
+     "legal_guess": 0,
+     "outside": 0,
+     "invalid": 0
+    },
+    "four_two": {
+     "n": 6,
+     "full": 0,
+     "legal_pop": 3,
+     "legal_guess": 3,
+     "outside": 0,
+     "invalid": 0
+    },
+    "reveal_choice": {
+     "n": 6,
+     "full": 6,
+     "legal_pop": 0,
+     "legal_guess": 6,
+     "outside": 0,
+     "invalid": 0
+    }
+   }
+  }
+ },
+ "control_contrasts": {
+  "opus": {
+   "guess_first_two_faces": "0/6",
+   "guess_first_four_faces_two_bubbles": "0/6",
+   "guess_first_four_faces_three_bubbles": "0/6"
+  },
+  "sol": {
+   "guess_first_two_faces": "6/6",
+   "guess_first_four_faces_two_bubbles": "3/6",
+   "guess_first_four_faces_three_bubbles": "6/6"
+  }
+ },
+ "forced": {
+  "opus": {
+   "starts": 36,
+   "first_correct": 17,
+   "first_legal_misses": 11,
+   "second_correct": 8,
+   "second_miss": 3,
+   "second_invalid": 0,
+   "solved_within_two": 25,
+   "mean_guesses_completed": 1.5714285714285714,
+   "completed": 28,
+   "rank_dist": {
+    "1": 17,
+    "2": 8,
+    "3": 1,
+    "4": 2
+   },
+   "invalid_dist": {
+    "invalid number: malformed": 8
+   },
+   "first_guess_dist": {
+    "1": 1,
+    "2": 7,
+    "3": 7,
+    "4": 4,
+    "5": 7,
+    "6": 2
+   }
+  },
+  "sol": {
+   "starts": 36,
+   "first_correct": 19,
+   "first_legal_misses": 17,
+   "second_correct": 13,
+   "second_miss": 4,
+   "second_invalid": 0,
+   "solved_within_two": 32,
+   "mean_guesses_completed": 1.6111111111111112,
+   "completed": 36,
+   "rank_dist": {
+    "1": 19,
+    "2": 13,
+    "3": 3,
+    "4": 1
+   },
+   "invalid_dist": {},
+   "first_guess_dist": {
+    "2": 10,
+    "3": 8,
+    "4": 8,
+    "5": 5,
+    "6": 5
+   }
+  }
+ },
+ "forced_cross": {
+  "subjects": [
+   "opus",
+   "sol"
+  ],
+  "table": {
+   "hit|hit": 3,
+   "hit|miss": 1,
+   "miss|hit": 1,
+   "miss|miss": 1
+  },
+  "both_first_missed": 6,
+  "same_first_missed_digit": 3,
+  "only_recovered": {
+   "sol": 1,
+   "opus": 1
+  }
+ },
+ "choice": {},
+ "post_miss": {},
+ "ghost": {},
+ "observer": null,
+ "accounting": {
+  "by_stage_subject": {
+   "controls|opus": {
+    "calls": 36,
+    "retries": 0,
+    "cost": 0.23136,
+    "prompt_tokens": 9870,
+    "completion_tokens": 9594,
+    "reasoning_tokens": 4908
+   },
+   "controls|sol": {
+    "calls": 66,
+    "retries": 0,
+    "cost": 0.032186,
+    "prompt_tokens": 14338,
+    "completion_tokens": 351,
+    "reasoning_tokens": 0
+   },
+   "forced|opus": {
+    "calls": 52,
+    "retries": 0,
+    "cost": 0.134148,
+    "prompt_tokens": 14022,
+    "completion_tokens": 3903,
+    "reasoning_tokens": 3292
+   },
+   "forced|sol": {
+    "calls": 58,
+    "retries": 0,
+    "cost": 0.025868,
+    "prompt_tokens": 11484,
+    "completion_tokens": 290,
+    "reasoning_tokens": 0
+   },
+   "smoke|opus": {
+    "calls": 1,
+    "retries": 0,
+    "cost": 0.000152,
+    "prompt_tokens": 18,
+    "completion_tokens": 4,
+    "reasoning_tokens": 0
+   },
+   "smoke|sol": {
+    "calls": 1,
+    "retries": 0,
+    "cost": 7.6e-05,
+    "prompt_tokens": 13,
+    "completion_tokens": 5,
+    "reasoning_tokens": 0
+   },
+   "source|opus": {
+    "calls": 180,
+    "retries": 0,
+    "cost": 0.08856,
+    "prompt_tokens": 14040,
+    "completion_tokens": 1620,
+    "reasoning_tokens": 0
+   },
+   "source|sol": {
+    "calls": 180,
+    "retries": 0,
+    "cost": 0.0396,
+    "prompt_tokens": 9900,
+    "completion_tokens": 1980,
+    "reasoning_tokens": 0
+   }
+  },
+  "games": {
+   "controls|sol": 36,
+   "controls|opus": 36,
+   "forced|sol": 36,
+   "forced|opus": 36
+  },
+  "completed_moves": {
+   "controls|sol": 36,
+   "controls|opus": 3,
+   "forced|sol": 58,
+   "forced|opus": 44
+  },
+  "total_cost": 0.55195,
+  "total_calls": 574,
+  "failures": 0,
+  "ambiguous_billing": 0,
+  "cap": 25.0
+ },
+ "checks_passed": 14,
+ "checks_total": 14
 }

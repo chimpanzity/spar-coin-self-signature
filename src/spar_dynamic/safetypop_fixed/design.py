@@ -22,11 +22,11 @@ from spar_dynamic.dice_31_32 import config as C32
 from spar_dynamic.safetypop import design as D54
 
 TAG = "SPAR_EXP55_SAFETYPOP_FIXED_NUMBER_v1.0"
-EXP = T1 / "55_2026-12-08_safetypop_fixed_number_pilot"
+EXP = T1 / "56_2026-12-08_safetypop_fixed_number_pilot"   # frozen as 55; renumbered after a number collision (DEVIATIONS.md)
 EXP54 = D54.EXP
 HANDOFF = "docs/handoffs/SPAR_SafetyPop_Fixed_Number_Pilot.md"
 START_COMMIT = "100fbcc"
-LAST_FROZEN_INDEX = 54
+LAST_FROZEN_INDEX = 55
 MODELS, MODEL, FACES = C32.MODELS, C32.MODEL, C32.FACES
 POS = (1, 2, 3, 4, 5, 6)
 SEED = 20261255

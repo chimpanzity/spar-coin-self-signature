@@ -1,4 +1,4 @@
-# Experiment 55 checks
+# Experiment 56 checks
 
 - PASS: frozen manifest and controls: balance, price pairs, nested sets, openings identical apart from the listed faces
 - PASS: corpus: Experiment 54 hashes, 216 position rows per model, roll-3 rows = targets; exported copy identical
