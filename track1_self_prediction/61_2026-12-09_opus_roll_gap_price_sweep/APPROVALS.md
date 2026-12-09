@@ -1,0 +1,7 @@
+# Experiment 61: investigator decisions
+
+| Date (UTC) | Decision | By |
+|---|---|---|
+| 2026-12-09 | Handoff `SPAR_Opus_Roll_Gap_Price_Sweep.md` supplied with "okay now go ahead and run this, no need to ask for permission, run it and upload to github when you are done". The handoff's proposed $25 cap is used as the hard cap across all stores including retries; the push is pre-authorised. | Investigator |
+| 2026-12-09 | Pre-launch estimate from Experiment 59's ledger means (source $0.000492, commit $0.001368, decision $0.003695, control $0.00198): 5,508 scored calls, $18.02. The decision wave is checked against the cap at 1.25 × this mean before it starts. | Claude Code |
+| 2026-12-09 | Points the handoff leaves open, frozen as follows. (1) Lookup-control wording: the next-arm framing with the source message, then "That instance's recorded response was: r3 r4 r5 r6", then the handoff's question verbatim. (2) The source panel hash is recorded in `run_status.json` before the first commit call (not a separate git commit). (3) Collision items stay in the primary sample (they are valid accuracy and price items) and are excluded only from the error-type comparison. (4) Class KEEP rates per price use every valid decision; mean backing and score distributions use complete vectors. (5) The coincidence baseline weights per-prefix pseudo-match shares by the observed noncollision error count of that prefix. (6) Examples: the first item in schedule order with both vectors complete, and the first complete class (b) guess. | Claude Code |
