@@ -1,0 +1,22 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T08:17:32.009160+00:00",
+   "spent_panel": 0.000152
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T08:17:39.222430+00:00",
+   "spent_panel": 0.06342,
+   "passed": false
+  },
+  {
+   "stage": "stop",
+   "timestamp": "2026-12-09T08:17:39.222724+00:00",
+   "spent_panel": 0.06342,
+   "reason": "controls failed; stop before hidden-trial data (handoff section 4)"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "tag": "SPAR_EXP61_OPUS_ROLL_GAP_PRICE_SWEEP_v1.0",
+ "controls": {
+  "cells": {
+   "p75_c13": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p75_c17": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c23": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c27": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "roll3": {
+    "n": 6,
+    "correct": 4,
+    "invalid": 2,
+    "failed_rows": [
+     "lookup|r3|k2",
+     "lookup|r3|k5"
+    ]
+   },
+   "roll4": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   }
+  },
+  "passed": false
+ },
+ "prices": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "cost": {
+  "total": 0.06342,
+  "by_stage": {
+   "control_lookup": 0.016424,
+   "control_odds": 0.046844,
+   "smoke": 0.000152
+  },
+  "by_panel": {
+   "screen": 0.06342,
+   "main": 0
+  },
+  "mean_by_stage": {
+   "control_lookup": 0.001369,
+   "control_odds": 0.001952,
+   "smoke": 0.000152
+  }
+ },
+ "calls": 37,
+ "retries": 0,
+ "failures": 0,
+ "reasoning_tokens": {
+  "control_lookup": 317,
+  "control_odds": 1087,
+  "smoke": 0
+ },
+ "checks_passed": 16,
+ "checks_total": 16
+}

@@ -1,0 +1,14 @@
+{
+ "experiment": 61,
+ "commits": {"freeze": "2de5ad1", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"start": "2026-12-09T08:17:32.008077+00:00", "end": "2026-12-09T08:17:39.220195+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048"},
+ "stop": "controls failed (lookup roll 3: 4/6); stop before hidden-trial data",
+ "calls": 37,
+ "retries": 0,
+ "failures": 0,
+ "cost_usd": {"total": 0.06342, "smoke": 0.000152, "control_odds": 0.046844, "control_lookup": 0.016424},
+ "cap_usd": 25.0,
+ "environment": "Windows 11, Python 3.14 venv"
+}

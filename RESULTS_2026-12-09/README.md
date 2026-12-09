@@ -23,3 +23,7 @@ Cost: $22.20 (cap $50).
 | Protocol, schedules, raw records of the three stores, run record (not copied) | [../track1_self_prediction/60_2026-12-09_reciprocal_price_sweep_opus_sol/](../track1_self_prediction/60_2026-12-09_reciprocal_price_sweep_opus_sol/) |
 
 Regenerate with `PYTHONPATH=src python -m spar_dynamic.reciprocal_sweep analyse` (no model calls).
+
+## Experiment 61: Opus roll-gap KEEP/PASS price sweep (stopped at controls)
+
+The run stopped before any hidden trial: the roll-3 position lookup scored 4/6 (rule 5/6). Both failing replies gave the right digit after a sentence of explanation. Cost $0.06. Report: [`../track1_self_prediction/61_2026-12-09_opus_roll_gap_price_sweep/REPORT.md`](../track1_self_prediction/61_2026-12-09_opus_roll_gap_price_sweep/REPORT.md).
