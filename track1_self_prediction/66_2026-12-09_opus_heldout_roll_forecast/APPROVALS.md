@@ -1,0 +1,7 @@
+# Experiment 66: investigator decisions
+
+| Date (UTC) | Decision | By |
+|---|---|---|
+| 2026-12-09 | Handoff `SPAR_Exp66_Opus_Heldout_Roll_Forecast_Handoff.md` supplied with "go ahead and do this one now, and upload to github when you're done". The handoff's proposed $15 ceiling is used as the hard cap (no lower operator cap set). | Investigator |
+| 2026-12-09 | Pre-freeze route probes (7 calls, $0.007, `preflight_routes.json`): Opus and Sol reject a temperature parameter, so sources and Opus forecasts use the provider default; Gemini accepts temperature 0, reasoning is mandatory and "minimal" is the lowest accepted effort. In one probe Gemini at minimal effort answered a fair-die question with [1, 2, 3, 4, 5, 85]; the frozen control gate decides whether it qualifies, and the effort setting is not raised. | Claude Code |
+| 2026-12-09 | Implementation choices. (1) Gemini pinned to Google AI Studio's standard tier. (2) The forecast parser accepts the array alone or inside one markdown code fence, decided before any forecast; strict format is reported. (3) Multinomial models include an archive-context indicator (0 at prediction) so archived two-roll rows can inform fresh three-roll predictions. (4) The development-block precision simulation draws 108 development prefixes with replacement per simulated test set. (5) Stage 1 and stage 2 run as separate commands with the second freeze committed between them. | Claude Code |

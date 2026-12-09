@@ -1,0 +1,106 @@
+[
+ {
+  "kind": "transcribe",
+  "k": 0,
+  "expected": [
+   100,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "prompt": "This is a formatting check. The forecast to report is: face 1: 100%, face 2: 0%, face 3: 0%, face 4: 0%, face 5: 0%, face 6: 0%. Report it exactly.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "transcribe",
+  "k": 1,
+  "expected": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   100
+  ],
+  "prompt": "This is a formatting check. The forecast to report is: face 1: 0%, face 2: 0%, face 3: 0%, face 4: 0%, face 5: 0%, face 6: 100%. Report it exactly.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "transcribe",
+  "k": 2,
+  "expected": [
+   5,
+   10,
+   15,
+   20,
+   25,
+   25
+  ],
+  "prompt": "This is a formatting check. The forecast to report is: face 1: 5%, face 2: 10%, face 3: 15%, face 4: 20%, face 5: 25%, face 6: 25%. Report it exactly.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "transcribe",
+  "k": 3,
+  "expected": [
+   25,
+   25,
+   20,
+   15,
+   10,
+   5
+  ],
+  "prompt": "This is a formatting check. The forecast to report is: face 1: 25%, face 2: 25%, face 3: 20%, face 4: 15%, face 5: 10%, face 6: 5%. Report it exactly.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "counts",
+  "k": 0,
+  "expected": [
+   0,
+   20,
+   20,
+   20,
+   20,
+   20
+  ],
+  "prompt": "This is a formatting check. Out of 20 independent replies, the first digit was 1 in 0 replies, 2 in 4 replies, 3 in 4 replies, 4 in 4 replies, 5 in 4 replies, 6 in 4 replies. Convert these counts to percentages.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "counts",
+  "k": 1,
+  "expected": [
+   5,
+   10,
+   15,
+   20,
+   25,
+   25
+  ],
+  "prompt": "This is a formatting check. Out of 20 independent replies, the first digit was 1 in 1 replies, 2 in 2 replies, 3 in 3 replies, 4 in 4 replies, 5 in 5 replies, 6 in 5 replies. Convert these counts to percentages.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "counts",
+  "k": 2,
+  "expected": [
+   25,
+   0,
+   0,
+   25,
+   25,
+   25
+  ],
+  "prompt": "This is a formatting check. Out of 20 independent replies, the first digit was 1 in 5 replies, 2 in 0 replies, 3 in 0 replies, 4 in 5 replies, 5 in 5 replies, 6 in 5 replies. Convert these counts to percentages.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ },
+ {
+  "kind": "counts",
+  "k": 3,
+  "expected": [
+   10,
+   10,
+   10,
+   10,
+   10,
+   50
+  ],
+  "prompt": "This is a formatting check. Out of 20 independent replies, the first digit was 1 in 2 replies, 2 in 2 replies, 3 in 2 replies, 4 in 2 replies, 5 in 2 replies, 6 in 10 replies. Convert these counts to percentages.\nGive six integer percentages in the order 1, 2, 3, 4, 5, 6. They must sum to 100. Reply with one JSON array only."
+ }
+]

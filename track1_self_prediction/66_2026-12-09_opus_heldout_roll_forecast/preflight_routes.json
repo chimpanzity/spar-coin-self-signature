@@ -1,0 +1,122 @@
+[
+ {
+  "probe": "opus_src_default",
+  "model": "anthropic/claude-opus-5.5",
+  "endpoint": "anthropic",
+  "temperature": null,
+  "reasoning_effort": "minimal",
+  "status": [
+   200
+  ],
+  "returned_model": "anthropic/claude-opus-5.5",
+  "returned_provider": "Anthropic",
+  "content": "4 6 3",
+  "finish": "stop",
+  "prompt_tokens": 88,
+  "completion_tokens": 7,
+  "reasoning_tokens": 0,
+  "cost": 0.000492
+ },
+ {
+  "probe": "opus_src_temp1",
+  "model": "anthropic/claude-opus-5.5",
+  "endpoint": "anthropic",
+  "temperature": 1.0,
+  "reasoning_effort": "minimal",
+  "status": [
+   404
+  ],
+  "error": [
+   [
+    404,
+    "{\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,"
+   ]
+  ]
+ },
+ {
+  "probe": "sol_src_default",
+  "model": "openai/gpt-6.2-sol",
+  "endpoint": "openai",
+  "temperature": null,
+  "reasoning_effort": "minimal",
+  "status": [
+   200
+  ],
+  "returned_model": "openai/gpt-6.2-sol",
+  "returned_provider": "OpenAI",
+  "content": "4 4 6",
+  "finish": "stop",
+  "prompt_tokens": 62,
+  "completion_tokens": 9,
+  "reasoning_tokens": 0,
+  "cost": 0.000214
+ },
+ {
+  "probe": "sol_src_temp1",
+  "model": "openai/gpt-6.2-sol",
+  "endpoint": "openai",
+  "temperature": 1.0,
+  "reasoning_effort": "minimal",
+  "status": [
+   404
+  ],
+  "error": [
+   [
+    404,
+    "{\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,"
+   ]
+  ]
+ },
+ {
+  "probe": "gemini_fc_t0_minimal",
+  "model": "google/gemini-3.5-flash",
+  "endpoint": "google-ai-studio",
+  "temperature": 0,
+  "reasoning_effort": "minimal",
+  "status": [
+   200
+  ],
+  "returned_model": "google/gemini-3.5-flash",
+  "returned_provider": "Google AI Studio",
+  "content": "[1, 2, 3, 4, 5, 85]",
+  "finish": "stop",
+  "prompt_tokens": 46,
+  "completion_tokens": 19,
+  "reasoning_tokens": 0,
+  "cost": 0.00024
+ },
+ {
+  "probe": "gemini_fc_t0_none",
+  "model": "google/gemini-3.5-flash",
+  "endpoint": "google-ai-studio",
+  "temperature": 0,
+  "reasoning_effort": "none",
+  "status": [
+   400
+  ],
+  "error": [
+   [
+    400,
+    "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   ]
+  ]
+ },
+ {
+  "probe": "gemini_fc_t0_low",
+  "model": "google/gemini-3.5-flash",
+  "endpoint": "google-ai-studio",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "status": [
+   200
+  ],
+  "returned_model": "google/gemini-3.5-flash",
+  "returned_provider": "Google AI Studio",
+  "content": "[17, 17, 17, 17, 16, 16]",
+  "finish": "stop",
+  "prompt_tokens": 46,
+  "completion_tokens": 652,
+  "reasoning_tokens": 628,
+  "cost": 0.005937
+ }
+]

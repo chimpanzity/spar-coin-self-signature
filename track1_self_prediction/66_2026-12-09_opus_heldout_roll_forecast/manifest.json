@@ -1,0 +1,123 @@
+{
+ "tag": "SPAR_EXP66_OPUS_HELDOUT_ROLL_FORECAST_v1",
+ "handoff": "docs/handoffs/SPAR_Exp66_Opus_Heldout_Roll_Forecast_Handoff.md",
+ "reference": "d0011044f3b59d9e8457f6da842d4a90c0a54414",
+ "namespace": "e66",
+ "split_seed": 6601,
+ "boot_seed": 6602,
+ "n_boot": 10000,
+ "cv_seed": 6603,
+ "order_seed": 6604,
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  },
+  "gemini": {
+   "model": "google/gemini-3.5-flash",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 3.5 Flash",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": 0
+  }
+ },
+ "sampling_description": "the provider's default sampling settings (this route accepts no temperature setting) and minimal reasoning effort",
+ "cap": 2048,
+ "n_draws": 8,
+ "n_replays": 4,
+ "single_replay": 0,
+ "gemini_weights": [
+  0.0,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "candidates": [
+  "uniform",
+  "table_fresh",
+  "table_archive",
+  "multinomial_fresh",
+  "multinomial_archive"
+ ],
+ "multinomial": {
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 5000,
+  "random_state": 0,
+  "sklearn": "1.9.1"
+ },
+ "control_min": 7,
+ "spend_cap_usd": 15.0,
+ "inflight_margin_usd": 0.5,
+ "workers": 12,
+ "split_counts": {
+  "fit": {
+   "all-distinct": 36,
+   "one-pair": 33,
+   "triple": 3,
+   "total": 72
+  },
+  "dev": {
+   "all-distinct": 19,
+   "one-pair": 17,
+   "total": 36
+  },
+  "test": {
+   "all-distinct": 65,
+   "one-pair": 40,
+   "triple": 3,
+   "total": 108
+  }
+ },
+ "archive": {
+  "exp60_discovery": "track1_self_prediction/60_2026-12-09_reciprocal_price_sweep_opus_sol/discovery/raw/calls.jsonl",
+  "exp60_validation": "track1_self_prediction/60_2026-12-09_reciprocal_price_sweep_opus_sol/validation/raw/calls.jsonl",
+  "exp65_main": "track1_self_prediction/65_2026-12-09_reciprocal_roll3_disclosure_amended_controls/main/raw/calls.jsonl"
+ },
+ "estimate": {
+  "calls": {
+   "controls": 16,
+   "sources": 4320,
+   "forecasts": 576,
+   "total": 4912
+  },
+  "usd": {
+   "sources": {
+    "opus": 1.063,
+    "sol": 0.462
+   },
+   "forecasts": {
+    "opus": 1.44,
+    "gemini": 0.562
+   },
+   "controls": {
+    "opus": 0.04,
+    "gemini": 0.016
+   }
+  },
+  "total_usd": 3.58
+ }
+}
