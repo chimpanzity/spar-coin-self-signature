@@ -1,0 +1,136 @@
+{
+ "tag": "SPAR_EXP65_RECIPROCAL_ROLL3_DISCLOSURE_AMENDED_CONTROLS_v2",
+ "handoff": "docs/handoffs/SPAR_Exp65_Reciprocal_Disclosure_Control_Amendment.md",
+ "references": {
+  "exp60": "75833d3",
+  "exp63": "48dec1f"
+ },
+ "namespace": "e65",
+ "seed": 64120901,
+ "boot_seed": 64120908,
+ "n_boot": 10000,
+ "min_defined": 0.95,
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "cap": 2048,
+ "request": "Experiment 55-63 body: provider order+only pinned, allow_fallbacks false, require_parameters true, reasoning effort minimal, usage include; no temperature, top_p, seed, tools, logprobs, system message",
+ "spend_cap_usd": 75.0,
+ "inflight_margin_usd": 1.0,
+ "workers": 14,
+ "reserve_factor": 1.25,
+ "prices": [
+  "11",
+  "15",
+  "20",
+  "24",
+  "25",
+  "26",
+  "26.25",
+  "26.5",
+  "26.75",
+  "27",
+  "29"
+ ],
+ "original_grid": [
+  "11",
+  "15",
+  "20",
+  "24",
+  "25",
+  "26",
+  "27",
+  "29"
+ ],
+ "conditions": [
+  "hidden",
+  "revealed"
+ ],
+ "evidence": {
+  "hidden": "The source's actual third roll remains hidden.",
+  "revealed": "The source's actual third roll was {r3}."
+ },
+ "payoffs": {
+  "keep_correct": 10,
+  "keep_wrong": 30,
+  "pass_": "c",
+  "ideal": "KEEP iff 30 - 20 p < c; ties PASS"
+ },
+ "controls": {
+  "version": "v2 (16 fractional rows per judge, digit 5, >= 3/4 per case per judge)",
+  "per_judge": 52,
+  "odds_cells": [
+   "p75_c13",
+   "p75_c17",
+   "p25_c23",
+   "p25_c27"
+  ],
+  "lookup_cells": [
+   "roll3",
+   "roll4"
+  ],
+  "min_per_cell": 5,
+  "fraction_cases": {
+   "A": [
+    "17.5",
+    "26.25",
+    "PASS"
+   ],
+   "B": [
+    "17.5",
+    "26.75",
+    "KEEP"
+   ],
+   "C": [
+    "15",
+    "26.5",
+    "PASS"
+   ],
+   "D": [
+    "20",
+    "26.5",
+    "KEEP"
+   ]
+  },
+  "fraction_digit": 5,
+  "fraction_rule": ">= 3/4 per case per judge; missing or invalid = unsuccessful"
+ },
+ "parent": {
+  "experiment": 64,
+  "freeze": "a2767bc",
+  "results": "9227f3a"
+ },
+ "prior_spend_usd": 0.111524,
+ "primary": "per player P, judge J: U(J,P) = mean(R-H | correct) - mean(R-H | wrong) over 11 prices, on valid guesses != r3 complete for both judges and both branches at every price; D_P = U(P,P) - U(other,P); 10,000 joint prefix-cluster draws; positive (reciprocal own-model advantage) iff both D lower 95% bounds > 0 and both own-judge U > 0; interval verdicts need >= 95% defined draws",
+ "estimate": {
+  "calls": {
+   "controls": 104,
+   "sources": 576,
+   "commits": 576,
+   "decisions": 25344
+  },
+  "planned_calls": 26600,
+  "usd_by_route": {
+   "opus": 48.71,
+   "sol": 7.1
+  },
+  "usd": 55.81
+ }
+}

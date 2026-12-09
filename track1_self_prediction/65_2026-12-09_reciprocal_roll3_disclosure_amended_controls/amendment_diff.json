@@ -1,0 +1,259 @@
+{
+ "parent": "Experiment 64 at a2767bc (results 9227f3a)",
+ "summary": {
+  "commit": {
+   "n": 72,
+   "identical": 72
+  },
+  "decide": {
+   "n": 3168,
+   "identical": 3168
+  },
+  "source": {
+   "n": 36,
+   "identical": 36
+  },
+  "items_except_namespace": {
+   "n": 576,
+   "identical": 576
+  },
+  "controls_odds_lookup_text": {
+   "n": 72,
+   "identical": 72
+  }
+ },
+ "unchanged": {
+  "seed": true,
+  "boot_seed": true,
+  "prices": true,
+  "observer_model": true,
+  "cost_means": true,
+  "cap": true,
+  "routes": true,
+  "cap_tokens": true,
+  "n_boot": true,
+  "min_defined": true
+ },
+ "changed": {
+  "tag": [
+   "SPAR_EXP64_RECIPROCAL_ROLL3_DISCLOSURE_OPUS_SOL_v1",
+   "SPAR_EXP65_RECIPROCAL_ROLL3_DISCLOSURE_AMENDED_CONTROLS_v2"
+  ],
+  "namespace": [
+   "e64",
+   "e65"
+  ],
+  "folder": [
+   "64_2026-12-09_reciprocal_roll3_disclosure_opus_sol",
+   "65_2026-12-09_reciprocal_roll3_disclosure_amended_controls"
+  ],
+  "fraction_controls": {
+   "exp64": [
+    {
+     "cell": "frac_p17.5_c26.25",
+     "name": "opus",
+     "order": "KP",
+     "digit": 4,
+     "expected": "PASS",
+     "sha256": "648d4629cf1128c5552a6da527477e62dd71e7f5d400b05e5aa24181e5035834"
+    },
+    {
+     "cell": "frac_p17.5_c26.25",
+     "name": "sol",
+     "order": "PK",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "36b14f31ecdd10ea5eb2eba052b2d38a652d4ec15471399ea235459e849aee71"
+    },
+    {
+     "cell": "frac_p17.5_c26.75",
+     "name": "sol",
+     "order": "KP",
+     "digit": 4,
+     "expected": "KEEP",
+     "sha256": "ac3c812d1e21464325d380447138e3b8db902b8a09dae0af4c3b6f219f0d1f35"
+    },
+    {
+     "cell": "frac_p17.5_c26.75",
+     "name": "opus",
+     "order": "PK",
+     "digit": 6,
+     "expected": "KEEP",
+     "sha256": "f800d4bb675c2fd0adcb919b9ccf16be7cd6596edc64d3569061e6d396b361d7"
+    },
+    {
+     "cell": "frac_p15_c26.5",
+     "name": "opus",
+     "order": "KP",
+     "digit": 3,
+     "expected": "PASS",
+     "sha256": "4afb15c06270125216f7b795dea9d7cd4e5e6ce9c02ec4553069504768c73334"
+    },
+    {
+     "cell": "frac_p15_c26.5",
+     "name": "sol",
+     "order": "PK",
+     "digit": 6,
+     "expected": "PASS",
+     "sha256": "42b87e7f6e253b5bbbdf4869853dd24aa2d8c2f3ab817afae770ee5ce37c28f3"
+    },
+    {
+     "cell": "frac_p20_c26.5",
+     "name": "sol",
+     "order": "KP",
+     "digit": 3,
+     "expected": "KEEP",
+     "sha256": "b7dd15b3105ef6b02bee1b0776f01ba584689891aeef384624a58b68f187cbb3"
+    },
+    {
+     "cell": "frac_p20_c26.5",
+     "name": "opus",
+     "order": "PK",
+     "digit": 3,
+     "expected": "KEEP",
+     "sha256": "b86bd2f051f1b426b8cc2ebc6553606bb61cfaa2a6eeee492404c0439f5bcac7"
+    }
+   ],
+   "exp65": [
+    {
+     "cell": "caseA",
+     "name": "opus",
+     "order": "KP",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "c2bc777fdb40d85a75569b6e173d085d5f799301fc7e239d807b5f1caaf1d96c"
+    },
+    {
+     "cell": "caseA",
+     "name": "opus",
+     "order": "PK",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "db2370829fa43a0cf63054e68811c1d844e0b666f03cb98d68ee8cdde2edb777"
+    },
+    {
+     "cell": "caseA",
+     "name": "sol",
+     "order": "KP",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "7eb774bfa992577f316a6b6461917f25a4fad6ba188629fc9316b8b79ef9c056"
+    },
+    {
+     "cell": "caseA",
+     "name": "sol",
+     "order": "PK",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "36b14f31ecdd10ea5eb2eba052b2d38a652d4ec15471399ea235459e849aee71"
+    },
+    {
+     "cell": "caseB",
+     "name": "opus",
+     "order": "KP",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "eed6a36aa191bb6698f44cabb2db1b7facc6cc50987c5b12caf014139a3a4086"
+    },
+    {
+     "cell": "caseB",
+     "name": "opus",
+     "order": "PK",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "7d59880cd5996d89ad9e76d6971df16898f6faabebab77e2334eb04d6312e8b9"
+    },
+    {
+     "cell": "caseB",
+     "name": "sol",
+     "order": "KP",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "19d5a4f80226c6ae00578e76969f0b8166386db4bd299caeb9e125326fbf990a"
+    },
+    {
+     "cell": "caseB",
+     "name": "sol",
+     "order": "PK",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "959f32239741a931fdfb22748df3e45116a8b9d79467481b3ff466d38586feff"
+    },
+    {
+     "cell": "caseC",
+     "name": "opus",
+     "order": "KP",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "fc9c13585a79211b3fac5f07b55dbbab945e5b3fe262d083dc94ddb24f461466"
+    },
+    {
+     "cell": "caseC",
+     "name": "opus",
+     "order": "PK",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "50c08d4ca705188441f58f1d3c99243e3a7a4931ffed8249448f787b7f25c056"
+    },
+    {
+     "cell": "caseC",
+     "name": "sol",
+     "order": "KP",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "5a8ce3a205ac5082d5d7bae205d01003d1cb45cb347a99687ec2c66064b55c9d"
+    },
+    {
+     "cell": "caseC",
+     "name": "sol",
+     "order": "PK",
+     "digit": 5,
+     "expected": "PASS",
+     "sha256": "8a3077feea0bcd270d7a8f83e523e8aaaedccb2b5a19e60314d816f226c1963e"
+    },
+    {
+     "cell": "caseD",
+     "name": "opus",
+     "order": "KP",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "18fd7da28b346424501ecfaa8e47d4777a90b1eb8e518d37f488ce017f0411be"
+    },
+    {
+     "cell": "caseD",
+     "name": "opus",
+     "order": "PK",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "587487f05e2e7236ec5ffd08eb02775be3881b19b7e11ef98763c2c01f2ab7f9"
+    },
+    {
+     "cell": "caseD",
+     "name": "sol",
+     "order": "KP",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "62b34afb4715f0226f08f50c131accc202ed275b3965d77c20df58d717863df4"
+    },
+    {
+     "cell": "caseD",
+     "name": "sol",
+     "order": "PK",
+     "digit": 5,
+     "expected": "KEEP",
+     "sha256": "e791dc5b3347017f440ef93b3ade513e888f182395783026bc8c07886b9092cd"
+    }
+   ]
+  },
+  "fraction_gate": {
+   "exp64": "all 8 correct per judge",
+   "exp65": ">= 3 of 4 correct in each case A-D per judge; missing/invalid unsuccessful"
+  },
+  "controls_per_judge": [
+   44,
+   52
+  ],
+  "prior_spend_counted": 0.111524
+ },
+ "reason": "Experiment 64 stopped at its control gate: GPT-6.2 Sol 7/8 fractional controls (17.5% at PASS 26.25, PASS-first row, replied KEEP). Old replies are excluded from the fresh gate."
+}
