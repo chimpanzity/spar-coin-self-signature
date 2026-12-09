@@ -1,0 +1,7 @@
+# Experiment 63: investigator decisions
+
+| Date (UTC) | Decision | By |
+|---|---|---|
+| 2026-12-09 | Handoff `SPAR_Opus_Locked_Guess_Roll3_Disclosure.md` supplied with "run this one and upload to github when you are done". The handoff's proposed $25 ceiling is the hard cap across all stores including retries; running and the push are pre-authorised. | Investigator |
+| 2026-12-09 | Estimate $17.13 for 5,220 scored calls at Experiment 62's per-call means; Anthropic endpoint price checked the same day and unchanged. | Claude Code |
+| 2026-12-09 | Implementation choices the handoff leaves open. (1) Isolated package `src/spar_dynamic/roll3_disclosure/`; Experiment 62's design, runner (lookup rule, gate, smoke) and parsers are imported, not copied. (2) New seed 63120901 for the item schedule, order balance and execution shuffles; bootstrap seed 63120908; call ids prefixed `e63|`, controls keep Experiment 62's ids after the prefix. (3) The decision message is the handoff's three-line head followed by Experiment 59's payoff lines and question; PK items swap the two payoff lines and the two labels in the question, as in Experiments 58-62. (4) "Changed digit" = an otherwise unparsed decision reply consisting of one die face (optionally bold or with a trailing period); "ambiguous decision" = both labels appear. (5) Realized cost is the mean over the eight prices of each branch's cost, and savings = hidden minus revealed (positive = disclosure saved points). (6) Decision forks of both branches and all prices are shuffled into one wave. | Claude Code |
