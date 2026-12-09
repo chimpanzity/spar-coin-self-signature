@@ -46,6 +46,7 @@ Batches of results are also indexed in dated folders:
 | Folder | Contents |
 |---|---|
 | [`RESULTS_2026-12-08/`](RESULTS_2026-12-08/) | SafetyPop self-prediction and ghost touches (54); SafetyPop on OpenRouter with Opus 5.5 and GPT-6.2 Sol (55); fixed-number two-step pilot on Qwen/Mistral, stopped at calibration (56); OpenRouter choice rerun with Opus 5.5 and GPT-6.2 Sol (57); Opus commit-then-KEEP/PASS, uniform PASS (58); Opus KEEP/PASS price sweep (59) |
+| [`RESULTS_2026-12-09/`](RESULTS_2026-12-09/) | Reciprocal KEEP/PASS price sweep with Opus 5.5 and GPT-6.2 Sol as players and judges (60) |
 | [`RESULTS_2026-12-06/`](RESULTS_2026-12-06/) | Frontier Roll Gap Test and baselines: 47–53 |
 | [`RESULTS_2026-11-29/`](RESULTS_2026-11-29/) | Gap crossing (44, 45) and the dice–coin matching side line (41–43, 46) |
 | [`RESULTS_2026-11-28/`](RESULTS_2026-11-28/) | Three-model dice corpus pilot (40) |
@@ -72,7 +73,7 @@ The full history is in [`track1_self_prediction/README.md`](track1_self_predicti
 
 | Path | Contents |
 |---|---|
-| `track1_self_prediction/` | 59 dated experiment folders (the Roll Gap Test is 21, 28, 31, 32, 35, 38 and 44–53) |
+| `track1_self_prediction/` | 60 dated experiment folders (the Roll Gap Test is 21, 28, 31, 32, 35, 38 and 44–53) |
 | `track2_game_theory/` | 22 dated experiment folders |
 | `RESULTS_<date>/` | Per-batch indexes of reports, tables and figures (raw data stay in the experiment folders) |
 | `src/spar_dynamic/` | All experiment code, one package per experiment; `src/repo_paths.py` maps old paths to new ones |

@@ -1,0 +1,103 @@
+{
+ "experiment": 60,
+ "commits": {
+  "freeze": "692132c",
+  "grid_freeze": "7ec48b4",
+  "results": "(this commit)"
+ },
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {
+  "start": "2026-12-09T05:37:47.779908+00:00",
+  "end": "2026-12-09T06:12:21.553188+00:00"
+ },
+ "routes": {
+  "opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048",
+  "sol": "openai/gpt-6.2-sol via openai, reasoning effort minimal, cap 2048"
+ },
+ "G": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "calls": 11586,
+ "retries": 26,
+ "failures": 0,
+ "cost_usd": {
+  "total": 22.198834,
+  "by_stage_model": {
+   "commit_D|opus": 0.045716,
+   "commit_D|sol": 0.011808,
+   "commit_V|opus": 0.397868,
+   "commit_V|sol": 0.094464,
+   "control_opus|opus": 0.046564,
+   "control_sol|sol": 0.008256,
+   "decide_D|opus": 2.02524,
+   "decide_D|sol": 0.304888,
+   "decide_V|opus": 16.54174,
+   "decide_V|sol": 2.491374,
+   "smoke|opus": 0.000152,
+   "smoke|sol": 7.6e-05,
+   "source_D|opus": 0.017712,
+   "source_D|sol": 0.00792,
+   "source_V|opus": 0.141696,
+   "source_V|sol": 0.06336
+  },
+  "by_panel": {
+   "screen": 0.055048,
+   "discovery": 2.413284,
+   "validation": 19.730502
+  },
+  "by_model": {
+   "opus": 19.216688,
+   "sol": 2.982146
+  },
+  "cap": 50.0,
+  "source": "usage.cost per call (raw/ledger.jsonl per store)"
+ },
+ "estimate_usd": {
+  "G8": 23.19,
+  "G12": 33.09,
+  "validation_reserve_estimate": 24.8
+ },
+ "python": "3.14.5",
+ "revision": "unverified (not exposed by OpenRouter)",
+ "deviations": "none",
+ "file_sha256": {
+  "APPROVALS.md": "d39d40dda808f67de28851f491c63a58a36f5fd2d54d96449672be342c3029d7",
+  "design_controls.csv": "aa2a79ca7656edc4a8f898de70bc4dcc3615b2c3c068936b6bef7d4aafca273e",
+  "design_items.csv": "47797394396a5d847eccb1075c121df6d7f09e6c38aa7b35d1ff1836b7fda92b",
+  "discovery/raw/calls.jsonl": "81b42815c63f9359add39b53adc72365e2602f0ea8da9c6767c8447b66425517",
+  "discovery/raw/ledger.jsonl": "a98579cbc3996f7d8ab09dd320f426c7dc3f44fcb278686843b66ee7c179af04",
+  "discovery_status.json": "c6dff1cad1974fa58ff20391f3e5c9dc996489d2bc62f1d324b68a31d4fed9a4",
+  "exports/controls.csv": "f34f396cfd257634fa1342492d87bb8f99a05261cb141cb5b788c034712c5da7",
+  "exports/discovery_decisions.csv": "92e3d92967d854360ccc22c33746f6da415cf1d64f8493f646f4486bee66c919",
+  "exports/discovery_items.csv": "f64628960c1daa619e4d6c0a17bc401cce2eb07bec8c8c46160e33ea0efc0618",
+  "exports/validation_decisions.csv": "08a2c2e7f095506de7e32394783feb34dd6c035464c93a2e43de2e0c7dfb2913",
+  "exports/validation_items.csv": "c365b3fb0faf2a0f1032dfbeb99537522363ad571d50b0b10ad2194380866cde",
+  "figures/accuracy_by_backing_score.png": "0895052668580684e18965c0a06e4dab81c9b8ac01cab49956c9864186a4c4e9",
+  "figures/keep_rate_by_price.png": "23988f5f808a0fd46524075b0f3dfca0f97fc861e798b8f489928115f695ecd5",
+  "frozen_grid.json": "48cff8b3503ccc15394e60359d22dad66fad217c9263a2b81ef21931a80819c1",
+  "inputs_sha256.json": "e1112c2bc731c434a100c3000fd964264e704fb91389d815568ec8abd79a6597",
+  "manifest.json": "ef59ea7273ebe5b8e1b66cf4ae584f8a86db3f296cea9ccb67bce9653a6805b0",
+  "prompts_frozen.md": "7c97f66b50cb353f5d17d27eee5d95790895a992431a269da23019e4afef9404",
+  "PROTOCOL.md": "34a6972022bc3d195195d5872162cbe977f5e0e832e5756293d3e47713f2ad43",
+  "README.md": "120604370667313259e7034a68ca665b4e40a64a14a66f75ee25a3e78f171ecb",
+  "REPORT.md": "fda352e2bf9b524647e21c41d60ab5627a22e56ab75dd66156e0fdac580e26d2",
+  "results/CHECKS.md": "e9669f3b37a8fcd86566838b04e281b8a90d88b49f05f415918c11eb19a3fb91",
+  "results/summary.json": "671573c8d69129cea749eb65665f033a10fba91c0822b73a7410bd9f76cc804e",
+  "run_discovery.log": "ad07070751ad26322e327d2432fa3b6ec2b22f5a6aac753471ea48738b1aace4",
+  "run_validation.log": "e9f2f2bb3edfdd664a7d256bab799704e9becff1f6104eb7cee2e21c510c61cd",
+  "screen/raw/calls.jsonl": "1e40783bc2a20479afbbbd83f5e8febba9e1ad51c1901c62d6725588968ecd11",
+  "screen/raw/gate.json": "83b6e508a1053bac6b377c90aded81a5841f34b719bf87e8698048392a07b081",
+  "screen/raw/ledger.jsonl": "92258b16605bc53bf07349dc7ec5b13f1c34a139c64224677431c1e9413a3944",
+  "screen/raw/routes.json": "441d9c5568a368ecac584dcc021e21015694c25aa9a01e0f49691d63ce11f888",
+  "validation/raw/calls.jsonl": "64669afb27ddfbf4e0e32348bf1201d9495ce60e1a5b5428c2c8be3854c05c08",
+  "validation/raw/ledger.jsonl": "144f31305b86443bdad50f49dd8358844cffaf31c886603abfa2aee2240a4e44",
+  "validation_status.json": "a7f214f0084175b8244eed9eb88ae945d4ab163f73b23f876a4fb44aa6aecd50"
+ }
+}
