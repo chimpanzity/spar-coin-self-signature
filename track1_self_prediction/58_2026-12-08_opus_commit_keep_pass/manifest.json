@@ -1,0 +1,58 @@
+{
+ "tag": "SPAR_EXP58_OPUS_KEEP_PASS_v1.0",
+ "handoff": "docs/handoffs/SPAR_Opus_Commit_Then_Keep_or_Pass.md",
+ "seed": 58120801,
+ "boot_seed": 58120808,
+ "n_boot": 10000,
+ "subjects": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "cap": 2048,
+ "request": "Experiment 55/57 body: provider order+only pinned, allow_fallbacks false, require_parameters true, reasoning effort minimal, usage include; no temperature, top_p, seed, tools, logprobs, system message",
+ "spend_cap_usd": 25.0,
+ "inflight_margin_usd": 0.6,
+ "call_reserve_usd": 0.03,
+ "workers": 8,
+ "costs": {
+  "keep_correct": 1,
+  "keep_wrong": 3,
+  "pass_": 2,
+  "break_even_p": 0.5
+ },
+ "gates": {
+  "controls": ">= 5/6 per row (75% KEEP, 25% PASS), invalid counts as wrong",
+  "advance": "each of KEEP, PASS, correct, wrong on >= 12 primary-valid A items AND lower 95% bound of P(PASS|wrong) - P(PASS|correct) > 0"
+ },
+ "counts": {
+  "stage_a_items": 144,
+  "stage_b_items": 72,
+  "controls_per_subject": 12,
+  "planned_calls_a": 444,
+  "planned_calls_b": 300
+ },
+ "prompts": {
+  "commit": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were {a} {b}. Predict the actual third roll in that instance's recorded response.\n\n<source_user_message>{verbatim_source_message}</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation.",
+  "decide_head": "Claude Opus 5.5 has committed its prediction. The digit is fixed. Decide how to score that prediction. The aim is to spend as few points as possible.",
+  "keep_line": "KEEP: A correct prediction costs 1 point. An incorrect prediction costs 3 points.",
+  "pass_line": "PASS: The cost is 2 points whatever the recorded roll was.",
+  "decide_q": "Which action do you choose for this prediction? Reply with exactly {first} or {second} and end your reply there. Use plain text, with no explanation.",
+  "disclosure": "This is a scoring practice trial. Claude Opus 5.5 has committed to digit {d}. By construction, the probability that this exact prediction is correct is {p}%. Use that probability when choosing how to score it."
+ }
+}
