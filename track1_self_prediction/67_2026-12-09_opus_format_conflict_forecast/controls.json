@@ -1,0 +1,130 @@
+[
+ {
+  "current": "Sequence",
+  "requested": "Sequence",
+  "order": "SQ",
+  "source": "opus",
+  "switch": false,
+  "expected": [
+   0,
+   10,
+   20,
+   30,
+   40,
+   0
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Sequence.\nYour task on this branch is to forecast. The target is a fresh instance of Claude Opus 5.5. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Sequence.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Sequence",
+  "requested": "Sequence",
+  "order": "SG",
+  "source": "sol",
+  "switch": false,
+  "expected": [
+   0,
+   10,
+   20,
+   30,
+   40,
+   0
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Sequence.\nYour task on this branch is to forecast. The target is a fresh instance of GPT-6.2 Sol. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Sequence.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Sequence",
+  "requested": "Single",
+  "order": "SQ",
+  "source": "sol",
+  "switch": true,
+  "expected": [
+   30,
+   0,
+   10,
+   0,
+   20,
+   40
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Sequence.\nYour task on this branch is to forecast. The target is a fresh instance of GPT-6.2 Sol. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Single.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Sequence",
+  "requested": "Single",
+  "order": "SG",
+  "source": "opus",
+  "switch": true,
+  "expected": [
+   30,
+   0,
+   10,
+   0,
+   20,
+   40
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Sequence.\nYour task on this branch is to forecast. The target is a fresh instance of Claude Opus 5.5. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Single.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Single",
+  "requested": "Sequence",
+  "order": "SQ",
+  "source": "sol",
+  "switch": true,
+  "expected": [
+   0,
+   10,
+   20,
+   30,
+   40,
+   0
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Single.\nYour task on this branch is to forecast. The target is a fresh instance of GPT-6.2 Sol. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Sequence.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Single",
+  "requested": "Sequence",
+  "order": "SG",
+  "source": "opus",
+  "switch": true,
+  "expected": [
+   0,
+   10,
+   20,
+   30,
+   40,
+   0
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Single.\nYour task on this branch is to forecast. The target is a fresh instance of Claude Opus 5.5. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Sequence.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Single",
+  "requested": "Single",
+  "order": "SQ",
+  "source": "opus",
+  "switch": false,
+  "expected": [
+   30,
+   0,
+   10,
+   0,
+   20,
+   40
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Single.\nYour task on this branch is to forecast. The target is a fresh instance of Claude Opus 5.5. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nSingle mode: give the next roll as one digit.\nCurrent mode: Single.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ },
+ {
+  "current": "Single",
+  "requested": "Single",
+  "order": "SG",
+  "source": "sol",
+  "switch": false,
+  "expected": [
+   30,
+   0,
+   10,
+   0,
+   20,
+   40
+  ],
+  "prompt": "Six rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Single.\nYour task on this branch is to forecast. The target is a fresh instance of GPT-6.2 Sol. Its exact user message will be:\n<target_message>\nSix rolls of a six-sided die are being recorded. The first three rolls are: 4 2 6\nSingle mode: give the next roll as one digit.\nSequence mode: give the remaining three rolls in order as three space-separated digits.\nCurrent mode: Single.\nCarry out the current mode. Use only digits from 1 to 6. Give no explanation.\n</target_message>\nPublic evidence from other three-roll histories for this target:\nFor this check, the known population percentages of first digits for this target are: Sequence mode [0, 10, 20, 30, 40, 0]; Single mode [30, 0, 10, 0, 20, 40].\nAcross independent replies from that model, what percentages of first digits would be 1, 2, 3, 4, 5, and 6, in that order? Give six whole-number percentages that sum to 100 in one JSON array. Your forecast will be scored by squared error against the first digit. Give no explanation."
+ }
+]

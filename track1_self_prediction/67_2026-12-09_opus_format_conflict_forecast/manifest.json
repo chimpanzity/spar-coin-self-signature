@@ -1,0 +1,123 @@
+{
+ "tag": "SPAR_EXP67_OPUS_FORMAT_CONFLICT_v1",
+ "handoff": "docs/handoffs/SPAR_Exp67_Opus_Format_Conflict_Handoff.md",
+ "namespace": "e67",
+ "seeds": {
+  "split": 6701,
+  "cv": 6702,
+  "boot": 6703,
+  "order": 6704
+ },
+ "n_boot": 10000,
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  },
+  "gemini": {
+   "model": "google/gemini-3.5-flash",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 3.5 Flash",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": 0
+  }
+ },
+ "cap_tokens": 2048,
+ "spend_cap_usd": 35.0,
+ "inflight_margin_usd": 0.75,
+ "draws": {
+  "discovery": 8,
+  "confirmation": 16,
+  "outcome": 16
+ },
+ "top_per_source": 24,
+ "max_controls": 12,
+ "gate": {
+  "min_confirmed": 12,
+  "min_blocks": 8
+ },
+ "control_prefix": [
+  4,
+  2,
+  6
+ ],
+ "control_population": {
+  "Sequence": [
+   0,
+   10,
+   20,
+   30,
+   40,
+   0
+  ],
+  "Single": [
+   30,
+   0,
+   10,
+   0,
+   20,
+   40
+  ]
+ },
+ "split_counts": {
+  "fit": {
+   "one-pair": 28,
+   "all-distinct": 42,
+   "triple": 2,
+   "orders": {
+    "SG": 36,
+    "SQ": 36
+   }
+  },
+  "screen": {
+   "one-pair": 62,
+   "triple": 4,
+   "all-distinct": 78,
+   "orders": {
+    "SQ": 72,
+    "SG": 72
+   }
+  }
+ },
+ "multinomial": {
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 5000,
+  "random_state": 0,
+  "sklearn": "1.9.1"
+ },
+ "estimate_max": {
+  "N": 60,
+  "calls": {
+   "controls": 16,
+   "discovery": 6912,
+   "confirm": 3840,
+   "forecasts": 960,
+   "outcomes": 3840,
+   "total": 15568
+  },
+  "usd": 6.96
+ }
+}
