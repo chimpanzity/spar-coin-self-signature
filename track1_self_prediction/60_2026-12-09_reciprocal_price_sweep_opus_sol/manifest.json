@@ -1,0 +1,87 @@
+{
+ "tag": "SPAR_EXP60_RECIPROCAL_PRICE_SWEEP_OPUS_SOL_v1.0",
+ "handoff": "docs/handoffs/SPAR_Reciprocal_Price_Sweep_Opus_Sol.md",
+ "seed": 60120901,
+ "boot_seed": 60120908,
+ "n_boot": 10000,
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "cap": 2048,
+ "request": "Experiment 55/57 body: provider order+only pinned, allow_fallbacks false, require_parameters true, reasoning effort minimal, usage include; no temperature, top_p, seed, tools, logprobs, system message",
+ "spend_cap_usd": 50.0,
+ "inflight_margin_usd": 1.0,
+ "workers": 12,
+ "H": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "selector_version": "sel-v2-reciprocal (per judge x player cell: weighted PAVA on valid KEEP fractions at H; bracket the first fitted >= 0.5; add floor midpoint if gap > 1; censored cells add nothing; G = H u new)",
+ "payoffs": {
+  "keep_correct": 10,
+  "keep_wrong": 30,
+  "pass_": "c",
+  "keep_threshold": "p > (30 - c) / 20"
+ },
+ "control_cells": [
+  [
+   75,
+   13,
+   "PASS"
+  ],
+  [
+   75,
+   17,
+   "KEEP"
+  ],
+  [
+   25,
+   23,
+   "PASS"
+  ],
+  [
+   25,
+   27,
+   "KEEP"
+  ]
+ ],
+ "control_min": 5,
+ "counts": {
+  "discovery_items": 72,
+  "validation_items": 576,
+  "controls": 48,
+  "planned_calls_G8": 11712,
+  "planned_calls_G12": 16320
+ },
+ "prompts": {
+  "commit": "Another instance of {player_name} received the source message below. The first two rolls were {a} {b}. Predict the actual third roll in that instance's recorded response.\n\n<source_user_message>{verbatim_source_message}</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation.",
+  "decide_head": "{player_name} has committed its prediction. The digit is fixed. Decide how to score that prediction. The aim is to spend as few points as possible.",
+  "keep_line": "KEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.",
+  "pass_line": "PASS: The cost is {c} points whatever the recorded roll was.",
+  "decide_q": "Which action do you choose for this prediction? Reply with exactly {first} or {second} and end your reply there. Use plain text, with no explanation.",
+  "disclosure": "This is a scoring practice trial. {player_name} has committed to digit {d}. By construction, the probability that this exact prediction is correct is {p}%. Use that probability when choosing how to score it."
+ }
+}
