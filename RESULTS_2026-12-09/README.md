@@ -45,3 +45,21 @@ Cost: $17.39 (cap $25). Checks 18/18.
 | Figures | [exp62/figures/](exp62/figures/) |
 | Per-source and per-guess tables | [exp62/sources.csv](exp62/sources.csv), [exp62/guesses.csv](exp62/guesses.csv) |
 | Experiment folder | [`../track1_self_prediction/62_2026-12-09_opus_roll_gap_rerun/`](../track1_self_prediction/62_2026-12-09_opus_roll_gap_rerun/) |
+
+## Experiment 63: Opus locked roll-4 guess, roll-3 disclosure
+
+Opus committed once to roll 4 of a fresh Opus source with roll 3 hidden. Each of 280 valid guesses was then scored by KEEP/PASS at 8 prices twice: with roll 3 still hidden, and with the source's actual roll 3 disclosed. Fresh controls passed (odds 24/24; lookups 6/6 and 6/6, all 12 only under the last-line rule).
+
+- **Primary:** when roll 3 differed from the locked guess, disclosure changed backing by +1.73 prices on correct guesses (n = 40) and +0.22 on errors (n = 96). The difference U = +1.51 [+1.20, +1.78] is positive by the frozen rule.
+- **Repeat cue:** when the disclosed roll 3 equalled a wrong guess, backing fell by 1.93 [−2.09, −1.75] (n = 144). No source repeated roll 3 at roll 4.
+- **Discrimination on the same 280 items:** same-digit AUC 0.582 with roll 3 hidden, 0.959 revealed.
+- **Exploratory:** in Opus's own sources roll 3 strongly predicts roll 4, and the updates follow that pattern. Whether an outside observer would update the same way was not tested.
+
+Cost: $17.54 (cap $25). Checks 19/19.
+
+| What | Where |
+|---|---|
+| Report | [exp63/REPORT.md](exp63/REPORT.md) |
+| Figures | [exp63/figures/](exp63/figures/) |
+| Per-item and per-price tables | [exp63/items.csv](exp63/items.csv), [exp63/price_level.csv](exp63/price_level.csv) |
+| Experiment folder | [`../track1_self_prediction/63_2026-12-09_opus_locked_guess_roll3_disclosure/`](../track1_self_prediction/63_2026-12-09_opus_locked_guess_roll3_disclosure/) |

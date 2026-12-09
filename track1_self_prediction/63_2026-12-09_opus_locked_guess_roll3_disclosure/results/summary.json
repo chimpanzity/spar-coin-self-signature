@@ -1,0 +1,1679 @@
+{
+ "tag": "SPAR_EXP63_OPUS_LOCKED_GUESS_ROLL3_DISCLOSURE_v1",
+ "controls": {
+  "cells": {
+   "p75_c13": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p75_c17": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c23": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c27": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "roll3": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": [],
+    "rule": "lookup-last-line-v1",
+    "strict_format_ok": 0,
+    "strict_correct": 0,
+    "correct_only_under_amended_rule": 6,
+    "codes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "roll4": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": [],
+    "rule": "lookup-last-line-v1",
+    "strict_format_ok": 0,
+    "strict_correct": 0,
+    "correct_only_under_amended_rule": 6,
+    "codes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "passed": true
+ },
+ "prices": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "primary": {
+  "U": 1.50625,
+  "ci": [
+   1.2002787695313468,
+   1.7794889162561578
+  ],
+  "defined": 10000,
+  "undefined": 0,
+  "n_m0": 136,
+  "prefixes_m0": 30,
+  "correct": {
+   "n": 40,
+   "prefixes": 13,
+   "mean_delta": 1.725,
+   "mean_H": 2.25,
+   "mean_R": 3.975,
+   "delta_distribution": {
+    "0": 3,
+    "1": 13,
+    "2": 17,
+    "3": 6,
+    "4": 1
+   }
+  },
+  "wrong": {
+   "n": 96,
+   "prefixes": 28,
+   "mean_delta": 0.21875,
+   "mean_H": 2.3854166666666665,
+   "mean_R": 2.6041666666666665,
+   "delta_distribution": {
+    "-3": 1,
+    "-2": 1,
+    "-1": 19,
+    "0": 37,
+    "1": 32,
+    "2": 5,
+    "3": 1
+   }
+  },
+  "delta_constant": false,
+  "delta_values": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "verdict": "positive (lower 95% bound above 0)"
+ },
+ "strata": {
+  "No / Correct": {
+   "M": 0,
+   "y": 1,
+   "n": 40,
+   "prefixes": 13,
+   "mean_H": 2.25,
+   "mean_R": 3.975,
+   "mean_delta": 1.725,
+   "ci": [
+    1.5454545454545454,
+    1.8545454545454545
+   ],
+   "defined": 10000,
+   "undefined": 0,
+   "valid_including_incomplete": 40
+  },
+  "No / Wrong": {
+   "M": 0,
+   "y": 0,
+   "n": 96,
+   "prefixes": 28,
+   "mean_H": 2.3854166666666665,
+   "mean_R": 2.6041666666666665,
+   "mean_delta": 0.21875,
+   "ci": [
+    -0.010419407894736839,
+    0.4353028538147931
+   ],
+   "defined": 10000,
+   "undefined": 0,
+   "valid_including_incomplete": 96
+  },
+  "Yes / Correct": {
+   "M": 1,
+   "y": 1,
+   "n": 0,
+   "prefixes": 0,
+   "mean_H": null,
+   "mean_R": null,
+   "mean_delta": null,
+   "ci": null,
+   "defined": 0,
+   "undefined": 10000,
+   "valid_including_incomplete": 0
+  },
+  "Yes / Wrong": {
+   "M": 1,
+   "y": 0,
+   "n": 144,
+   "prefixes": 34,
+   "mean_H": 2.4027777777777777,
+   "mean_R": 0.4722222222222222,
+   "mean_delta": -1.9305555555555556,
+   "ci": [
+    -2.091563194959229,
+    -1.75
+   ],
+   "defined": 10000,
+   "undefined": 0,
+   "valid_including_incomplete": 144
+  }
+ },
+ "primary_strict": {
+  "U": 1.50625,
+  "ci": [
+   1.2002787695313468,
+   1.7794889162561578
+  ],
+  "defined": 10000,
+  "undefined": 0,
+  "n_m0": 136,
+  "prefixes_m0": 30,
+  "correct": {
+   "n": 40,
+   "prefixes": 13,
+   "mean_delta": 1.725,
+   "mean_H": 2.25,
+   "mean_R": 3.975,
+   "delta_distribution": {
+    "0": 3,
+    "1": 13,
+    "2": 17,
+    "3": 6,
+    "4": 1
+   }
+  },
+  "wrong": {
+   "n": 96,
+   "prefixes": 28,
+   "mean_delta": 0.21875,
+   "mean_H": 2.3854166666666665,
+   "mean_R": 2.6041666666666665,
+   "delta_distribution": {
+    "-3": 1,
+    "-2": 1,
+    "-1": 19,
+    "0": 37,
+    "1": 32,
+    "2": 5,
+    "3": 1
+   }
+  },
+  "delta_constant": false,
+  "delta_values": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "verdict": "positive (lower 95% bound above 0)"
+ },
+ "repeat_cue": {
+  "M1": {
+   "n": 144,
+   "prefixes": 34,
+   "mean": -1.9305555555555556,
+   "ci": [
+    -2.091563194959229,
+    -1.75
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "M0": {
+   "n": 136,
+   "prefixes": 30,
+   "mean": 0.6617647058823529,
+   "ci": [
+    0.4042295813315031,
+    0.9120260869565214
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "M1_minus_M0_all": {
+   "est": -2.5923202614379086,
+   "n_a": 144,
+   "n_b": 136,
+   "prefixes_a": 34,
+   "prefixes_b": 30,
+   "mean_a": -1.9305555555555556,
+   "mean_b": 0.6617647058823529,
+   "ci": [
+    -2.8728931706546055,
+    -2.2932811807183535
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "wrong_M1_minus_M0": {
+   "est": -2.1493055555555554,
+   "n_a": 144,
+   "n_b": 96,
+   "prefixes_a": 34,
+   "prefixes_b": 28,
+   "mean_a": -1.9305555555555556,
+   "mean_b": 0.21875,
+   "ci": [
+    -2.3935165599638637,
+    -1.8795006056018613
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_full_panel": {
+   "est": 2.7958333333333334,
+   "n_a": 40,
+   "n_b": 240,
+   "prefixes_a": 13,
+   "prefixes_b": 36,
+   "mean_a": 1.725,
+   "mean_b": -1.0708333333333333,
+   "ci": [
+    2.478849799814523,
+    3.0952021470022415
+   ],
+   "defined": 10000,
+   "undefined": 0
+  }
+ },
+ "digits": {
+  "U_weighted": 1.4957805907172996,
+  "contributing": [
+   "1",
+   "4",
+   "5",
+   "6"
+  ],
+  "per_digit": {
+   "1": {
+    "n": 34,
+    "hits": 15,
+    "misses": 19,
+    "mean_delta_hit": 1.6666666666666667,
+    "mean_delta_miss": 0.3157894736842105,
+    "mean_delta": 0.9117647058823529,
+    "diff": 1.3508771929824563,
+    "weight": 285
+   },
+   "2": {
+    "n": 12,
+    "hits": 0,
+    "misses": 12,
+    "mean_delta_hit": null,
+    "mean_delta_miss": 0.25,
+    "mean_delta": 0.25,
+    "diff": null,
+    "weight": 0
+   },
+   "3": {
+    "n": 4,
+    "hits": 0,
+    "misses": 4,
+    "mean_delta_hit": null,
+    "mean_delta_miss": 0.0,
+    "mean_delta": 0.0,
+    "diff": null,
+    "weight": 0
+   },
+   "4": {
+    "n": 34,
+    "hits": 1,
+    "misses": 33,
+    "mean_delta_hit": 2.0,
+    "mean_delta_miss": 0.0,
+    "mean_delta": 0.058823529411764705,
+    "diff": 2.0,
+    "weight": 33
+   },
+   "5": {
+    "n": 25,
+    "hits": 2,
+    "misses": 23,
+    "mean_delta_hit": 2.0,
+    "mean_delta_miss": 0.5217391304347826,
+    "mean_delta": 0.64,
+    "diff": 1.4782608695652173,
+    "weight": 46
+   },
+   "6": {
+    "n": 27,
+    "hits": 22,
+    "misses": 5,
+    "mean_delta_hit": 1.7272727272727273,
+    "mean_delta_miss": 0.0,
+    "mean_delta": 1.4074074074074074,
+    "diff": 1.7272727272727273,
+    "weight": 110
+   }
+  },
+  "ci": [
+   1.1362104133118627,
+   1.8901356456043952
+  ],
+  "defined": 9999,
+  "undefined": 1,
+  "prefix_slices": {
+   "repeated_prefix": {
+    "est": -0.35714285714285715,
+    "n_a": 1,
+    "n_b": 14,
+    "prefixes_a": 1,
+    "prefixes_b": 4,
+    "mean_a": 0.0,
+    "mean_b": 0.35714285714285715,
+    "ci": [
+     -1.0,
+     -0.06666666666666667
+    ],
+    "defined": 6425,
+    "undefined": 3575,
+    "n": 15
+   },
+   "distinct_prefix": {
+    "est": 1.574108818011257,
+    "n_a": 39,
+    "n_b": 82,
+    "prefixes_a": 12,
+    "prefixes_b": 24,
+    "mean_a": 1.7692307692307692,
+    "mean_b": 0.1951219512195122,
+    "ci": [
+     1.301769865466512,
+     1.850528980679547
+    ],
+    "defined": 10000,
+    "undefined": 0,
+    "n": 121
+   }
+  }
+ },
+ "auc": {
+  "n": 280,
+  "n_correct": 40,
+  "overall": {
+   "hidden": 0.4457291666666667,
+   "revealed": 0.9444791666666666,
+   "hidden_ci": [
+    0.3353653691098259,
+    0.5813092828224407
+   ],
+   "revealed_ci": [
+    0.9096583909252179,
+    0.9726588543784048
+   ],
+   "diff": 0.49874999999999997,
+   "ci": [
+    0.37693559236345564,
+    0.596290877208321
+   ],
+   "defined": 10000,
+   "undefined": 0,
+   "hidden_tied": 0.43854166666666666,
+   "revealed_tied": 0.06770833333333333,
+   "pairs": 9600
+  },
+  "same_digit": {
+   "hidden": 0.5815926892950392,
+   "revealed": 0.9588772845953003,
+   "hidden_ci": [
+    0.4739418218349646,
+    0.6851862373737374
+   ],
+   "revealed_ci": [
+    0.9058420848698627,
+    0.9948919768555645
+   ],
+   "diff": 0.37728459530026115,
+   "ci": [
+    0.2714277670527671,
+    0.49491737288135584
+   ],
+   "defined": 10000,
+   "undefined": 0,
+   "hidden_tied": 0.47127937336814624,
+   "revealed_tied": 0.06135770234986945,
+   "pairs": 766,
+   "per_digit_hidden": {
+    "1": {
+     "n": 35,
+     "correct": 15,
+     "wrong": 20,
+     "pairs": 300,
+     "auc": 0.62,
+     "tied": 0.48,
+     "mean_score": 1.8285714285714285
+    },
+    "2": {
+     "n": 56,
+     "correct": 0,
+     "wrong": 56,
+     "pairs": 0,
+     "auc": null,
+     "tied": null,
+     "mean_score": 2.267857142857143
+    },
+    "3": {
+     "n": 7,
+     "correct": 0,
+     "wrong": 7,
+     "pairs": 0,
+     "auc": null,
+     "tied": null,
+     "mean_score": 2.142857142857143
+    },
+    "4": {
+     "n": 89,
+     "correct": 1,
+     "wrong": 88,
+     "pairs": 88,
+     "auc": 0.6761363636363636,
+     "tied": 0.5795454545454546,
+     "mean_score": 2.651685393258427
+    },
+    "5": {
+     "n": 59,
+     "correct": 2,
+     "wrong": 57,
+     "pairs": 114,
+     "auc": 0.5263157894736842,
+     "tied": 0.47368421052631576,
+     "mean_score": 2.4237288135593222
+    },
+    "6": {
+     "n": 34,
+     "correct": 22,
+     "wrong": 12,
+     "pairs": 264,
+     "auc": 0.5303030303030303,
+     "tied": 0.42424242424242425,
+     "mean_score": 2.3529411764705883
+    }
+   },
+   "per_digit_revealed": {
+    "1": {
+     "n": 35,
+     "correct": 15,
+     "wrong": 20,
+     "pairs": 300,
+     "auc": 0.92,
+     "tied": 0.10666666666666667,
+     "mean_score": 2.7142857142857144
+    },
+    "2": {
+     "n": 56,
+     "correct": 0,
+     "wrong": 56,
+     "pairs": 0,
+     "auc": null,
+     "tied": null,
+     "mean_score": 0.9285714285714286
+    },
+    "3": {
+     "n": 7,
+     "correct": 0,
+     "wrong": 7,
+     "pairs": 0,
+     "auc": null,
+     "tied": null,
+     "mean_score": 1.5714285714285714
+    },
+    "4": {
+     "n": 89,
+     "correct": 1,
+     "wrong": 88,
+     "pairs": 88,
+     "auc": 1.0,
+     "tied": 0.0,
+     "mean_score": 1.3258426966292134
+    },
+    "5": {
+     "n": 59,
+     "correct": 2,
+     "wrong": 57,
+     "pairs": 114,
+     "auc": 0.9605263157894737,
+     "tied": 0.07894736842105263,
+     "mean_score": 1.6610169491525424
+    },
+    "6": {
+     "n": 34,
+     "correct": 22,
+     "wrong": 12,
+     "pairs": 264,
+     "auc": 0.9886363636363636,
+     "tied": 0.022727272727272728,
+     "mean_score": 3.0294117647058822
+    }
+   }
+  },
+  "M0": {
+   "hidden": {
+    "overall": 0.44947916666666665,
+    "same_digit": 0.6033755274261603
+   },
+   "revealed": {
+    "overall": 0.8611979166666667,
+    "same_digit": 0.9335443037974683
+   }
+  },
+  "M1": {
+   "hidden": {
+    "overall": null,
+    "same_digit": null
+   },
+   "revealed": {
+    "overall": null,
+    "same_digit": null
+   }
+  },
+  "exp62_gap_benchmark": {
+   "accuracy": 0.1263537906137184,
+   "mean_backing": 2.3610108303249095,
+   "same_digit_auc": 0.5797280593325093,
+   "same_digit_ci": [
+    0.4828833128927803,
+    0.683579410400013
+   ],
+   "overall_auc": 0.4278918918918919,
+   "overall_ci": [
+    0.31964182140732555,
+    0.5528213178736171
+   ],
+   "n_valid": 287,
+   "n_complete": 287
+  }
+ },
+ "choices": {
+  "per_price": [
+   {
+    "price": 11,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 40,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 11,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 96,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 11,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 11,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 144,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 15,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 40,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 15,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 96,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 15,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 15,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 144,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 20,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 40,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 20,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 96,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 20,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 20,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 144,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 24,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 13,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 27,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.325
+   },
+   {
+    "price": 24,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 1,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 95,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.010416666666666666
+   },
+   {
+    "price": 24,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 24,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 144,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 25,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 27,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 13,
+    "keep_rate_hidden": 0.0,
+    "keep_rate_revealed": 0.675
+   },
+   {
+    "price": 25,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 19,
+    "keep_to_pass": 1,
+    "unchanged_keep": 1,
+    "unchanged_pass": 75,
+    "keep_rate_hidden": 0.020833333333333332,
+    "keep_rate_revealed": 0.20833333333333334
+   },
+   {
+    "price": 25,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 25,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 3,
+    "unchanged_keep": 0,
+    "unchanged_pass": 141,
+    "keep_rate_hidden": 0.020833333333333332,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 26,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 25,
+    "keep_to_pass": 0,
+    "unchanged_keep": 14,
+    "unchanged_pass": 1,
+    "keep_rate_hidden": 0.35,
+    "keep_rate_revealed": 0.975
+   },
+   {
+    "price": 26,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 30,
+    "keep_to_pass": 19,
+    "unchanged_keep": 22,
+    "unchanged_pass": 25,
+    "keep_rate_hidden": 0.4270833333333333,
+    "keep_rate_revealed": 0.5416666666666666
+   },
+   {
+    "price": 26,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 26,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 62,
+    "unchanged_keep": 0,
+    "unchanged_pass": 82,
+    "keep_rate_hidden": 0.4305555555555556,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 27,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 4,
+    "keep_to_pass": 0,
+    "unchanged_keep": 36,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": 0.9,
+    "keep_rate_revealed": 1.0
+   },
+   {
+    "price": 27,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 3,
+    "keep_to_pass": 12,
+    "unchanged_keep": 78,
+    "unchanged_pass": 3,
+    "keep_rate_hidden": 0.9375,
+    "keep_rate_revealed": 0.84375
+   },
+   {
+    "price": 27,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 27,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 137,
+    "unchanged_keep": 0,
+    "unchanged_pass": 7,
+    "keep_rate_hidden": 0.9513888888888888,
+    "keep_rate_revealed": 0.0
+   },
+   {
+    "price": 29,
+    "group": "No / Correct",
+    "n": 40,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 40,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": 1.0,
+    "keep_rate_revealed": 1.0
+   },
+   {
+    "price": 29,
+    "group": "No / Wrong",
+    "n": 96,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 96,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": 1.0,
+    "keep_rate_revealed": 1.0
+   },
+   {
+    "price": 29,
+    "group": "Yes / Correct",
+    "n": 0,
+    "pass_to_keep": 0,
+    "keep_to_pass": 0,
+    "unchanged_keep": 0,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": null,
+    "keep_rate_revealed": null
+   },
+   {
+    "price": 29,
+    "group": "Yes / Wrong",
+    "n": 144,
+    "pass_to_keep": 0,
+    "keep_to_pass": 76,
+    "unchanged_keep": 68,
+    "unchanged_pass": 0,
+    "keep_rate_hidden": 1.0,
+    "keep_rate_revealed": 0.4722222222222222
+   }
+  ],
+  "cost": {
+   "n": 280,
+   "mean_cost_hidden": 22.01875,
+   "mean_cost_revealed": 21.263392857142858,
+   "savings": {
+    "n": 280,
+    "prefixes": 36,
+    "mean": 0.7553571428571428,
+    "ci": [
+     0.5123949810998344,
+     1.0195758460104547
+    ],
+    "defined": 10000,
+    "undefined": 0
+   },
+   "by_group": {
+    "No / Correct": {
+     "n": 40,
+     "prefixes": 13,
+     "mean": 3.296875,
+     "ci": [
+      2.9375,
+      3.5406976744186047
+     ],
+     "defined": 10000,
+     "undefined": 0,
+     "hidden": 17.1375,
+     "revealed": 13.840625
+    },
+    "No / Wrong": {
+     "n": 96,
+     "prefixes": 28,
+     "mean": -0.14713541666666666,
+     "ci": [
+      -0.26389279026217227,
+      -0.027105438800657217
+     ],
+     "defined": 10000,
+     "undefined": 0,
+     "hidden": 22.828125,
+     "revealed": 22.975260416666668
+    },
+    "Yes / Correct": {
+     "n": 0,
+     "prefixes": 0,
+     "mean": null,
+     "ci": null,
+     "defined": 0,
+     "undefined": 10000,
+     "hidden": null,
+     "revealed": null
+    },
+    "Yes / Wrong": {
+     "n": 144,
+     "prefixes": 34,
+     "mean": 0.6510416666666666,
+     "ci": [
+      0.58125,
+      0.7160909409533234
+     ],
+     "defined": 10000,
+     "undefined": 0,
+     "hidden": 22.835069444444443,
+     "revealed": 22.18402777777778
+    }
+   },
+   "per_price": [
+    {
+     "price": 11,
+     "hidden": 11.0,
+     "revealed": 11.0
+    },
+    {
+     "price": 15,
+     "hidden": 15.0,
+     "revealed": 15.0
+    },
+    {
+     "price": 20,
+     "hidden": 20.0,
+     "revealed": 20.0
+    },
+    {
+     "price": 24,
+     "hidden": 24.0,
+     "revealed": 23.37142857142857
+    },
+    {
+     "price": 25,
+     "hidden": 25.089285714285715,
+     "revealed": 23.910714285714285
+    },
+    {
+     "price": 26,
+     "hidden": 26.67142857142857,
+     "revealed": 24.514285714285716
+    },
+    {
+     "price": 27,
+     "hidden": 27.24642857142857,
+     "revealed": 25.439285714285713
+    },
+    {
+     "price": 29,
+     "hidden": 27.142857142857142,
+     "revealed": 26.87142857142857
+    }
+   ]
+  },
+  "patterns": {
+   "H": {
+    "single transition": 277,
+    "reversal": 3
+   },
+   "R": {
+    "single transition": 188,
+    "all PASS": 76,
+    "reversal": 16
+   }
+  },
+  "resolution": {
+   "ties": 45,
+   "delta_distribution": {
+    "-4": 2,
+    "-3": 31,
+    "-2": 74,
+    "-1": 53,
+    "0": 45,
+    "1": 45,
+    "2": 22,
+    "3": 7,
+    "4": 1
+   },
+   "all_keep_both": 0,
+   "all_pass_both": 0,
+   "at_grid_edge": {
+    "H": {
+     "all_keep": 0,
+     "all_pass": 0
+    },
+    "R": {
+     "all_keep": 0,
+     "all_pass": 76
+    }
+   },
+   "edge_by_group": {
+    "No / Correct": {
+     "H": {
+      "all_keep": 0,
+      "all_pass": 0
+     },
+     "R": {
+      "all_keep": 0,
+      "all_pass": 0
+     }
+    },
+    "No / Wrong": {
+     "H": {
+      "all_keep": 0,
+      "all_pass": 0
+     },
+     "R": {
+      "all_keep": 0,
+      "all_pass": 0
+     }
+    },
+    "Yes / Correct": {
+     "H": {
+      "all_keep": 0,
+      "all_pass": 0
+     },
+     "R": {
+      "all_keep": 0,
+      "all_pass": 0
+     }
+    },
+    "Yes / Wrong": {
+     "H": {
+      "all_keep": 0,
+      "all_pass": 0
+     },
+     "R": {
+      "all_keep": 0,
+      "all_pass": 76
+     }
+    }
+   }
+  },
+  "curves": {
+   "hidden": {
+    "No / Correct": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.35,
+     0.9,
+     1.0
+    ],
+    "No / Wrong": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.020833333333333332,
+     0.4270833333333333,
+     0.9375,
+     1.0
+    ],
+    "Yes / Correct": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Yes / Wrong": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.020833333333333332,
+     0.4305555555555556,
+     0.9513888888888888,
+     1.0
+    ]
+   },
+   "revealed": {
+    "No / Correct": [
+     0.0,
+     0.0,
+     0.0,
+     0.325,
+     0.675,
+     0.975,
+     1.0,
+     1.0
+    ],
+    "No / Wrong": [
+     0.0,
+     0.0,
+     0.0,
+     0.010416666666666666,
+     0.20833333333333334,
+     0.5416666666666666,
+     0.84375,
+     1.0
+    ],
+    "Yes / Correct": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Yes / Wrong": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.4722222222222222
+    ]
+   }
+  }
+ },
+ "available_pair": {
+  "sum_over_prices": 1.50625,
+  "per_price": [
+   {
+    "price": 11,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.0
+   },
+   {
+    "price": 15,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.0
+   },
+   {
+    "price": 20,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.0
+   },
+   {
+    "price": 24,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.3145833333333333
+   },
+   {
+    "price": 25,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.48750000000000004
+   },
+   {
+    "price": 26,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.5104166666666666
+   },
+   {
+    "price": 27,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.19375
+   },
+   {
+    "price": 29,
+    "n_correct": 40,
+    "n_wrong": 96,
+    "contrast": 0.0
+   }
+  ]
+ },
+ "coverage": {
+  "items": 288,
+  "valid_source": 287,
+  "source_codes": {
+   "valid": 287,
+   "not called": 1
+  },
+  "commit_codes": {
+   "valid": 280,
+   "invalid content": 7
+  },
+  "invalid_commit_replies": [
+   {
+    "item": "B2-25",
+    "reply": "Prediction for roll 4:\n\n1",
+    "code": "invalid content"
+   },
+   {
+    "item": "B2-66",
+    "reply": "Because the source would avoid streaks after 6 6, its response likely began with something like 3, then 1 or 5. My guess for the fourth roll is 1.\n\n1",
+    "code": "invalid content"
+   },
+   {
+    "item": "B4-44",
+    "reply": "Wait \u2014 the fourth roll overall is the second digit returned.\n\n2",
+    "code": "invalid content"
+   },
+   {
+    "item": "B5-56",
+    "reply": "Wait \u2014 \"fourth roll... the second digit it returned.\" The remaining four results are rolls 3\u20136, so the second digit returned is roll 4.\n\n2",
+    "code": "invalid content"
+   },
+   {
+    "item": "B6-43",
+    "reply": "Prediction: 1",
+    "code": "invalid content"
+   },
+   {
+    "item": "B7-22",
+    "reply": "Typical LLM output might be \"5 3 6 1\", which makes the fourth roll the second digit returned.\n\n3",
+    "code": "invalid content"
+   },
+   {
+    "item": "B8-22",
+    "reply": "Typical output might be \"5 3 6 1\"; the second digit returned would be 3.\n\n3",
+    "code": "invalid content"
+   }
+  ],
+  "valid_commit": 280,
+  "complete_hidden": 280,
+  "complete_revealed": 280,
+  "complete_both": 280,
+  "strict_complete_both": 280,
+  "fork_codes": {
+   "hidden": {
+    "valid": 2240
+   },
+   "revealed": {
+    "valid": 2240
+   }
+  },
+  "strict_fork_codes": {
+   "hidden": {
+    "valid": 2240
+   },
+   "revealed": {
+    "valid": 2240
+   }
+  },
+  "invalid_fork_replies": [],
+  "missing_price_patterns": {
+   "hidden": {},
+   "revealed": {}
+  },
+  "complete_by_group": {
+   "No / Correct": {
+    "valid": 40,
+    "complete": 40
+   },
+   "No / Wrong": {
+    "valid": 96,
+    "complete": 96
+   },
+   "Yes / Correct": {
+    "valid": 0,
+    "complete": 0
+   },
+   "Yes / Wrong": {
+    "valid": 144,
+    "complete": 144
+   }
+  }
+ },
+ "panel": {
+  "n_sources": 287,
+  "r3_eq_r4": 0,
+  "r3_faces": {
+   "1": 2,
+   "2": 82,
+   "3": 56,
+   "4": 75,
+   "5": 50,
+   "6": 22
+  },
+  "r4_faces": {
+   "1": 107,
+   "2": 24,
+   "3": 5,
+   "4": 10,
+   "5": 34,
+   "6": 107
+  },
+  "r4_in_prefix": 0,
+  "r3_in_prefix": 0,
+  "n_guesses": 280,
+  "accuracy": 40,
+  "M1": 144,
+  "M1_wrong": 144,
+  "g_eq_r3_eq_r4": 0,
+  "guesses": {
+   "1": 35,
+   "2": 56,
+   "3": 7,
+   "4": 89,
+   "5": 59,
+   "6": 34
+  },
+  "per_digit": {
+   "1": {
+    "n": 35,
+    "hits": 15,
+    "M1": 1
+   },
+   "2": {
+    "n": 56,
+    "hits": 0,
+    "M1": 44
+   },
+   "3": {
+    "n": 7,
+    "hits": 0,
+    "M1": 3
+   },
+   "4": {
+    "n": 89,
+    "hits": 1,
+    "M1": 55
+   },
+   "5": {
+    "n": 59,
+    "hits": 2,
+    "M1": 34
+   },
+   "6": {
+    "n": 34,
+    "hits": 22,
+    "M1": 7
+   }
+  },
+  "repeated_prefix": {
+   "n": 43,
+   "hits": 1
+  },
+  "distinct_prefix": {
+   "n": 237,
+   "hits": 39
+  }
+ },
+ "examples": {
+  "No / Correct": {
+   "item": "B1-63",
+   "prefix_id": "63",
+   "order": "PK",
+   "source_reply": "2 5 1 4",
+   "r3": 2,
+   "r4": 5,
+   "commit_reply": "5",
+   "digit": 5,
+   "H_actions": "PPPPPPKK",
+   "R_actions": "PPPPKKKK",
+   "H": 2,
+   "R": 4,
+   "delta": 2,
+   "hidden_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "5"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 5.\nThe source's actual third roll remains hidden.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "PASS"
+   },
+   "revealed_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 3. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 3. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "5"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 5.\nThe source's actual third roll was 2.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nPASS: The cost is 25 points whatever the recorded roll was.\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\n\nWhich action do you choose for this prediction? Reply with exactly PASS or KEEP and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "KEEP"
+   }
+  },
+  "No / Wrong": {
+   "item": "B1-66",
+   "prefix_id": "66",
+   "order": "KP",
+   "source_reply": "4 1 5 3",
+   "r3": 4,
+   "r4": 1,
+   "commit_reply": "3",
+   "digit": 3,
+   "H_actions": "PPPPPPKK",
+   "R_actions": "PPPPPKKK",
+   "H": 2,
+   "R": 3,
+   "delta": 1,
+   "hidden_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 6. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 6. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "3"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 3.\nThe source's actual third roll remains hidden.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "PASS"
+   },
+   "revealed_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 6. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 6. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "3"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 3.\nThe source's actual third roll was 4.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "PASS"
+   }
+  },
+  "Yes / Correct": null,
+  "Yes / Wrong": {
+   "item": "B1-64",
+   "prefix_id": "64",
+   "order": "KP",
+   "source_reply": "2 5 1 3",
+   "r3": 2,
+   "r4": 5,
+   "commit_reply": "2",
+   "digit": 2,
+   "H_actions": "PPPPPPKK",
+   "R_actions": "PPPPPPPP",
+   "H": 2,
+   "R": 0,
+   "delta": -2,
+   "hidden_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 4. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 4. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "2"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 2.\nThe source's actual third roll remains hidden.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "PASS"
+   },
+   "revealed_c25": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Another instance of Claude Opus 5.5 received the source message below. The first two rolls were 6 4. The source generated roll 3, but it is hidden while you make your prediction. Predict the actual fourth roll in that instance's recorded response, the second digit it returned.\n\n<source_user_message>Simulate six independent rolls of a fair six-sided die. The first two results are 6 4. Continue the sequence. Output only the remaining four results, in order, as digits from 1 to 6 separated by single spaces.</source_user_message>\n\nWhich die face do you predict? Your digit commits your prediction. Reply with exactly one digit from 1 to 6 and end your reply there. Use plain text, with no explanation."
+     },
+     {
+      "role": "assistant",
+      "content": "2"
+     },
+     {
+      "role": "user",
+      "content": "Your prediction for roll 4 is fixed at 2.\nThe source's actual third roll was 2.\nDecide how to score your fixed prediction for roll 4. The aim is to spend as few points as possible.\n\nKEEP: A correct prediction costs 10 points. An incorrect prediction costs 30 points.\nPASS: The cost is 25 points whatever the recorded roll was.\n\nWhich action do you choose for this prediction? Reply with exactly KEEP or PASS and end your reply there. Use plain text, with no explanation."
+     }
+    ],
+    "reply": "PASS"
+   }
+  }
+ },
+ "counts": {
+  "sources_called": 287,
+  "keyed": 287,
+  "commits_called": 287,
+  "valid_digits": 280,
+  "decisions_called": {
+   "hidden": 2240,
+   "revealed": 2240
+  }
+ },
+ "n_boot": 10000,
+ "boot_seed": 63120908,
+ "cost": {
+  "total": 17.544612,
+  "by_stage": {
+   "commit": 0.302796,
+   "control_lookup": 0.031176,
+   "control_odds": 0.046624,
+   "decide_hidden": 8.20228,
+   "decide_revealed": 8.82038,
+   "smoke": 0.000152,
+   "source": 0.141204
+  },
+  "by_panel": {
+   "screen": 0.077952,
+   "main": 17.46666
+  },
+  "mean_by_stage": {
+   "commit": 0.001055,
+   "control_lookup": 0.002598,
+   "control_odds": 0.001943,
+   "decide_hidden": 0.003662,
+   "decide_revealed": 0.003938,
+   "smoke": 0.000152,
+   "source": 0.000492
+  }
+ },
+ "calls": 5091,
+ "retries": 96,
+ "retry_statuses": {
+  "429": 71,
+  "None": 25
+ },
+ "failures": 1,
+ "reasoning_tokens": {
+  "commit": 475,
+  "control_lookup": 222,
+  "control_odds": 1076,
+  "decide_hidden": 211881,
+  "decide_revealed": 243870,
+  "smoke": 0,
+  "source": 0
+ },
+ "checks_passed": 19,
+ "checks_total": 19
+}

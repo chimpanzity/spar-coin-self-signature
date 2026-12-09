@@ -73,7 +73,7 @@ The full history is in [`track1_self_prediction/README.md`](track1_self_predicti
 
 | Path | Contents |
 |---|---|
-| `track1_self_prediction/` | 62 dated experiment folders (the Roll Gap Test is 21, 28, 31, 32, 35, 38 and 44–53) |
+| `track1_self_prediction/` | 63 dated experiment folders (the Roll Gap Test is 21, 28, 31, 32, 35, 38 and 44–53) |
 | `track2_game_theory/` | 22 dated experiment folders |
 | `RESULTS_<date>/` | Per-batch indexes of reports, tables and figures (raw data stay in the experiment folders) |
 | `src/spar_dynamic/` | All experiment code, one package per experiment; `src/repo_paths.py` maps old paths to new ones |
