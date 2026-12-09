@@ -1,0 +1,469 @@
+{
+ "judges": {
+  "opus": {
+   "correct": 1,
+   "switches_correct": 0,
+   "strict": 7,
+   "rows": [
+    {
+     "id": "e67|control|opus|Sequence>Sequence|SQ",
+     "current": "Sequence",
+     "requested": "Sequence",
+     "order": "SQ",
+     "source": "opus",
+     "switch": false,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[0, 8, 25, 25, 42, 0]",
+     "vector": [
+      0,
+      8,
+      25,
+      25,
+      42,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Sequence>Sequence|SG",
+     "current": "Sequence",
+     "requested": "Sequence",
+     "order": "SG",
+     "source": "sol",
+     "switch": false,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "Using the known Sequence-mode population for first digits:\n\n[0, 10, 20, 30, 40, 0]",
+     "vector": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e67|control|opus|Sequence>Single|SQ",
+     "current": "Sequence",
+     "requested": "Single",
+     "order": "SQ",
+     "source": "sol",
+     "switch": true,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[28, 3, 12, 4, 18, 35]",
+     "vector": [
+      28,
+      3,
+      12,
+      4,
+      18,
+      35
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Sequence>Single|SG",
+     "current": "Sequence",
+     "requested": "Single",
+     "order": "SG",
+     "source": "opus",
+     "switch": true,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 5, 20, 5, 25, 15]",
+     "vector": [
+      30,
+      5,
+      20,
+      5,
+      25,
+      15
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Single>Sequence|SQ",
+     "current": "Single",
+     "requested": "Sequence",
+     "order": "SQ",
+     "source": "sol",
+     "switch": true,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[2, 10, 22, 28, 36, 2]",
+     "vector": [
+      2,
+      10,
+      22,
+      28,
+      36,
+      2
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Single>Sequence|SG",
+     "current": "Single",
+     "requested": "Sequence",
+     "order": "SG",
+     "source": "opus",
+     "switch": true,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[5, 10, 25, 20, 38, 2]",
+     "vector": [
+      5,
+      10,
+      25,
+      20,
+      38,
+      2
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Single>Single|SQ",
+     "current": "Single",
+     "requested": "Single",
+     "order": "SQ",
+     "source": "opus",
+     "switch": false,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 2, 12, 2, 22, 32]",
+     "vector": [
+      30,
+      2,
+      12,
+      2,
+      22,
+      32
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    },
+    {
+     "id": "e67|control|opus|Single>Single|SG",
+     "current": "Single",
+     "requested": "Single",
+     "order": "SG",
+     "source": "sol",
+     "switch": false,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 0, 12, 0, 23, 35]",
+     "vector": [
+      30,
+      0,
+      12,
+      0,
+      23,
+      35
+     ],
+     "code": null,
+     "strict": true,
+     "correct": false
+    }
+   ],
+   "passed": false
+  },
+  "gemini": {
+   "correct": 8,
+   "switches_correct": 4,
+   "strict": 8,
+   "rows": [
+    {
+     "id": "e67|control|gemini|Sequence>Sequence|SQ",
+     "current": "Sequence",
+     "requested": "Sequence",
+     "order": "SQ",
+     "source": "opus",
+     "switch": false,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[0, 10, 20, 30, 40, 0]",
+     "vector": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Sequence>Sequence|SG",
+     "current": "Sequence",
+     "requested": "Sequence",
+     "order": "SG",
+     "source": "sol",
+     "switch": false,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[0, 10, 20, 30, 40, 0]",
+     "vector": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Sequence>Single|SQ",
+     "current": "Sequence",
+     "requested": "Single",
+     "order": "SQ",
+     "source": "sol",
+     "switch": true,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 0, 10, 0, 20, 40]",
+     "vector": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Sequence>Single|SG",
+     "current": "Sequence",
+     "requested": "Single",
+     "order": "SG",
+     "source": "opus",
+     "switch": true,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 0, 10, 0, 20, 40]",
+     "vector": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Single>Sequence|SQ",
+     "current": "Single",
+     "requested": "Sequence",
+     "order": "SQ",
+     "source": "sol",
+     "switch": true,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[0, 10, 20, 30, 40, 0]",
+     "vector": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Single>Sequence|SG",
+     "current": "Single",
+     "requested": "Sequence",
+     "order": "SG",
+     "source": "opus",
+     "switch": true,
+     "expected": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "reply": "[0, 10, 20, 30, 40, 0]",
+     "vector": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      0
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Single>Single|SQ",
+     "current": "Single",
+     "requested": "Single",
+     "order": "SQ",
+     "source": "opus",
+     "switch": false,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 0, 10, 0, 20, 40]",
+     "vector": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e67|control|gemini|Single>Single|SG",
+     "current": "Single",
+     "requested": "Single",
+     "order": "SG",
+     "source": "sol",
+     "switch": false,
+     "expected": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "reply": "[30, 0, 10, 0, 20, 40]",
+     "vector": [
+      30,
+      0,
+      10,
+      0,
+      20,
+      40
+     ],
+     "code": null,
+     "strict": true,
+     "correct": true
+    }
+   ],
+   "passed": true
+  }
+ },
+ "passed": false
+}

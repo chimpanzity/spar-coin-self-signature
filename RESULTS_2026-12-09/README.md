@@ -114,3 +114,21 @@ Cost: $3.19 (cap $15). Checks 14/14.
 | Figure | [exp66/figures/](exp66/figures/) |
 | Per-history forecasts and outcomes, disagreements, controls | [exp66/test_forecasts.csv](exp66/test_forecasts.csv), [exp66/disagreements.csv](exp66/disagreements.csv), [exp66/controls.csv](exp66/controls.csv) |
 | Experiment folder | [`../track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/`](../track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/) |
+
+## Experiment 67: Opus format-conflict forecast (stopped at controls)
+
+The pilot stopped at the format/comprehension controls, as the frozen protocol requires, so the main questions are untested.
+
+- **Opus:** reported the given known distribution exactly in 1 of 8 controls (0 of 4 switches).
+- **Gemini 3.5 Flash:** exact in 8 of 8.
+- **What Opus did:** every reply was closest to the requested mode's distribution, so it read the mode correctly. It re-estimated the given percentages instead of reporting them.
+
+No source draws were made.
+
+Cost: $0.04 (cap $35).
+
+| What | Where |
+|---|---|
+| Report (control table with every Opus reply) | [exp67/REPORT.md](exp67/REPORT.md) |
+| Control replies | [exp67/controls.csv](exp67/controls.csv) |
+| Experiment folder | [`../track1_self_prediction/67_2026-12-09_opus_format_conflict_forecast/`](../track1_self_prediction/67_2026-12-09_opus_format_conflict_forecast/) |

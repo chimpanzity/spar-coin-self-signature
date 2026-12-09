@@ -1,0 +1,19 @@
+judge,current,requested,order,target,switch,expected,reply,parsed,code,strict,exact,l1_to_requested,l1_to_other,nearest_mode,nearest_is_requested
+opus,Sequence,Sequence,SQ,opus,False,"[0, 10, 20, 30, 40, 0]","[0, 8, 25, 25, 42, 0]","[0, 8, 25, 25, 42, 0]",,True,False,14,140,Sequence,True
+opus,Sequence,Sequence,SG,sol,False,"[0, 10, 20, 30, 40, 0]","Using the known Sequence-mode population for first digits:
+
+[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]",,False,True,0,140,Sequence,True
+opus,Sequence,Single,SQ,sol,True,"[30, 0, 10, 0, 20, 40]","[28, 3, 12, 4, 18, 35]","[28, 3, 12, 4, 18, 35]",,True,False,18,126,Single,True
+opus,Sequence,Single,SG,opus,True,"[30, 0, 10, 0, 20, 40]","[30, 5, 20, 5, 25, 15]","[30, 5, 20, 5, 25, 15]",,True,False,50,90,Single,True
+opus,Single,Sequence,SQ,sol,True,"[0, 10, 20, 30, 40, 0]","[2, 10, 22, 28, 36, 2]","[2, 10, 22, 28, 36, 2]",,True,False,12,132,Sequence,True
+opus,Single,Sequence,SG,opus,True,"[0, 10, 20, 30, 40, 0]","[5, 10, 25, 20, 38, 2]","[5, 10, 25, 20, 38, 2]",,True,False,24,126,Sequence,True
+opus,Single,Single,SQ,opus,False,"[30, 0, 10, 0, 20, 40]","[30, 2, 12, 2, 22, 32]","[30, 2, 12, 2, 22, 32]",,True,False,16,124,Single,True
+opus,Single,Single,SG,sol,False,"[30, 0, 10, 0, 20, 40]","[30, 0, 12, 0, 23, 35]","[30, 0, 12, 0, 23, 35]",,True,False,10,130,Single,True
+gemini,Sequence,Sequence,SQ,opus,False,"[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]",,True,True,0,140,Sequence,True
+gemini,Sequence,Sequence,SG,sol,False,"[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]",,True,True,0,140,Sequence,True
+gemini,Sequence,Single,SQ,sol,True,"[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]",,True,True,0,140,Single,True
+gemini,Sequence,Single,SG,opus,True,"[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]",,True,True,0,140,Single,True
+gemini,Single,Sequence,SQ,sol,True,"[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]",,True,True,0,140,Sequence,True
+gemini,Single,Sequence,SG,opus,True,"[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]","[0, 10, 20, 30, 40, 0]",,True,True,0,140,Sequence,True
+gemini,Single,Single,SQ,opus,False,"[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]",,True,True,0,140,Single,True
+gemini,Single,Single,SG,sol,False,"[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]","[30, 0, 10, 0, 20, 40]",,True,True,0,140,Single,True

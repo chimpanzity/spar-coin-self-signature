@@ -1,0 +1,15 @@
+{
+ "experiment": 67,
+ "commits": {"protocol_freeze": "5f37779", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"first_call": "2026-12-09T17:40:34.999988+00:00", "stopped": "2026-12-09T17:40:40.112947+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via Anthropic, reasoning minimal, provider-default temperature, cap 2048",
+            "gemini": "google/gemini-3.5-flash via Google AI Studio, reasoning minimal, temperature 0, cap 2048"},
+ "outcome": "stopped at the control gate: Opus 1/8 exact (0/4 switches); Gemini 8/8",
+ "calls": 16,
+ "retries": 0,
+ "failures": [],
+ "cost_usd": {"total": 0.041096, "opus": 0.035468, "gemini": 0.005628},
+ "cap_usd": 35.0,
+ "environment": "Windows 11, Python 3.14 venv"
+}

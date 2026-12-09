@@ -1,0 +1,30 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T17:40:40.098195+00:00",
+   "spent_total": 0.041096,
+   "passed": {
+    "opus": false,
+    "gemini": true
+   },
+   "correct": {
+    "opus": [
+     1,
+     0
+    ],
+    "gemini": [
+     8,
+     4
+    ]
+   }
+  },
+  {
+   "stage": "stop",
+   "timestamp": "2026-12-09T17:40:40.112947+00:00",
+   "spent_total": 0.041096,
+   "reason": "control gate failed (>= 7/8 exact and >= 3/4 switches per judge)"
+  }
+ ]
+}

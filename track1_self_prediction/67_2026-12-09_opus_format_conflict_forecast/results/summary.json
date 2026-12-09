@@ -1,0 +1,68 @@
+{
+ "tag": "SPAR_EXP67_OPUS_FORMAT_CONFLICT_v1",
+ "outcome": "stopped at the control gate (protocol section 3); no source, forecast or outcome calls",
+ "gate": {
+  "opus": {
+   "exact": 1,
+   "switches_exact": 0,
+   "strict_format": 7,
+   "passed": false
+  },
+  "gemini": {
+   "exact": 8,
+   "switches_exact": 4,
+   "strict_format": 8,
+   "passed": true
+  }
+ },
+ "descriptive_nearest_mode": {
+  "opus": {
+   "nearest_is_requested": 8,
+   "n": 8,
+   "mean_l1_to_requested": 18.0,
+   "mean_l1_to_other": 126.0
+  },
+  "gemini": {
+   "nearest_is_requested": 8,
+   "n": 8,
+   "mean_l1_to_requested": 0.0,
+   "mean_l1_to_other": 140.0
+  }
+ },
+ "calls": 16,
+ "retries": 0,
+ "failures": 0,
+ "cost": {
+  "total": 0.041096,
+  "by_route": {
+   "opus": 0.035468,
+   "gemini": 0.005628
+  }
+ },
+ "routes": {
+  "opus": [
+   [
+    "anthropic/claude-opus-5.5",
+    "Anthropic"
+   ]
+  ],
+  "gemini": [
+   [
+    "google/gemini-3.5-flash",
+    "Google AI Studio"
+   ]
+  ]
+ },
+ "tokens": {
+  "opus": {
+   "prompt": 3572,
+   "completion": 1059,
+   "reasoning": 881
+  },
+  "gemini": {
+   "prompt": 2696,
+   "completion": 176,
+   "reasoning": 0
+  }
+ }
+}
