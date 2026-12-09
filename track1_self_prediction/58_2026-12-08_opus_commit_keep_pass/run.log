@@ -1,0 +1,28 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke_opus",
+   "timestamp": "2026-12-09T02:28:44.119258+00:00",
+   "spent": 0.000152
+  },
+  {
+   "stage": "controls_opus",
+   "timestamp": "2026-12-09T02:28:48.526985+00:00",
+   "spent": 0.022084,
+   "passed": true
+  },
+  {
+   "stage": "stage_A",
+   "timestamp": "2026-12-09T02:30:50.185594+00:00",
+   "spent": 0.706352,
+   "activate_B": false
+  },
+  {
+   "stage": "end",
+   "timestamp": "2026-12-09T02:30:50.185852+00:00",
+   "spent": 0.706352,
+   "reason": "advancement rule not met; Stage B not run"
+  }
+ ]
+}

@@ -53,3 +53,20 @@ Cost: $7.60 (cap $25). Frozen and run as 56; renumbered 57 before publication be
 | Protocol, preflight, raw records, exports, transcripts, checks, deviations, run record (not copied) | [../track1_self_prediction/57_2026-12-08_safetypop_frontier_choice_rerun/](../track1_self_prediction/57_2026-12-08_safetypop_frontier_choice_rerun/) |
 
 Regenerate with `PYTHONPATH=src python -m spar_dynamic.safetypop_rerun analyse` (no model calls).
+
+**Track 1, experiment 58: Opus commits a die face, then KEEP or PASS.** Claude Opus 5.5 predicted the third roll of a fresh Opus continuation (144 items, all 36 prefixes four times). Before learning the answer, it chose whether to back the digit (KEEP: 1 point if right, 3 if wrong; PASS: 2 points).
+- **Result:** Opus passed on 57/57 wrong guesses and 85/85 correct guesses, a difference of 0.0 percentage points (prefix-cluster 95% interval [0.0, 0.0]).
+- **Controls:** it chose correctly on all 12 disclosed-probability controls.
+- **Real items:** it passed every time, although its digit was right on 85/142 (above the 50% break-even). Always-KEEP would have cost 1.80 points per item against its 2.00.
+- **Stage B:** with no KEEPs, the gate to the replication and the GPT-6.2 Sol observer was not met; Sol was never called.
+- **Checks:** 17/17 pass.
+
+Cost: $0.71 (cap $25).
+
+| What | Where |
+|---|---|
+| Report | [exp58/REPORT.md](exp58/REPORT.md) |
+| Tables | [exp58/tables/](exp58/tables/): `summary.json`, `CHECKS.md`, per-item table, controls, examples |
+| Protocol, prompts, schedules, raw records, run record (not copied) | [../track1_self_prediction/58_2026-12-08_opus_commit_keep_pass/](../track1_self_prediction/58_2026-12-08_opus_commit_keep_pass/) |
+
+Regenerate with `PYTHONPATH=src python -m spar_dynamic.keep_pass analyse` (no model calls).

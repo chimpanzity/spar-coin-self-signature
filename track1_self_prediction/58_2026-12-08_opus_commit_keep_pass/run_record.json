@@ -1,0 +1,68 @@
+{
+ "experiment": 58,
+ "commits": {
+  "freeze": "60994b2",
+  "results": "(this commit)"
+ },
+ "backend": "OpenRouter (local runner, 8 threads)",
+ "run_utc": {
+  "start": "2026-12-09T02:28:44.115707+00:00",
+  "end": "2026-12-09T02:30:50.156979+00:00"
+ },
+ "routes": {
+  "opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048",
+  "sol": "not called (Stage B not activated)"
+ },
+ "stages_reached": [
+  "smoke_opus",
+  "controls_opus",
+  "stage_A",
+  "end"
+ ],
+ "calls": 443,
+ "retries": 0,
+ "failures": 0,
+ "cost_usd": {
+  "total": 0.706352,
+  "by_stage": {
+   "commit_A": 0.194484,
+   "control_opus": 0.021932,
+   "decide_A": 0.418936,
+   "smoke": 0.000152,
+   "source_A": 0.070848
+  },
+  "cap": 25.0,
+  "source": "usage.cost per call (raw/ledger.jsonl)"
+ },
+ "estimate_usd": {
+  "stage_A": 1.17,
+  "stage_B": 0.62,
+  "total": 1.79
+ },
+ "python": "3.14.5",
+ "revision": "unverified (not exposed by OpenRouter)",
+ "file_sha256": {
+  "APPROVALS.md": "c91a328abe1b32a249f4c3ed04785e4b9d46f1e406ecbbe27a5c5e96caa917f9",
+  "design_controls.csv": "efab56e4cfc3dff3a964e216d8b4cdec0bf478bd6571e70c7f284995547de98e",
+  "design_items.csv": "e673f396cc79eb612798f6e24815b141c356f6818df962d0cb81c330ae506c19",
+  "exports/controls.csv": "46ece0634f8d92ce28d514c6e83f7c328b3a885e949dfecf4afee5872e355d71",
+  "exports/items_A.csv": "e502fdcdfcbdb99c75f6a88117612224e0b6a4d81d24615574472bdc03808fc4",
+  "exports/source_keys.csv": "90f4338336dd7a4c8c093bdb27c3bb07c8e2c0c10ee14f77d9b692798dc553d1",
+  "inputs_sha256.json": "1a5ed8c8c9f373ddc08ef25d289da6444bc3c2f7c92e918d0d1217f8b8237246",
+  "manifest.json": "19ba9a482d15fc8fd89426b5c9df6aa69280b037ff588d827d913dc80f5f7776",
+  "prompts_frozen.md": "a5f0ed9859292825fdd921d03532d07484aeb4cc690c125116de78bb528b2fd6",
+  "PROTOCOL.md": "67308d9c693ddd7f4e3ce732e83463a41adb33cd6bae598326ec4f6c2b742b11",
+  "raw/advance.json": "9815ba876205993cbe65057a0befb07bb89394faeccdc18a92a81782a0924256",
+  "raw/calls.jsonl": "e3d8808802bc1d6b4c6e0345cc74a4ba2262bc2d134a29e57120089bdcad55c5",
+  "raw/gate_controls_opus.json": "e3fa850e6373a5956e006bac3a15278f4451b0f77295b847c81743fa963d7bc5",
+  "raw/ledger.jsonl": "ddd8cfcbf1f10e31a8b322e4f0c1fd412ebba6bf34e6a1559a913c754d31067f",
+  "raw/routes.json": "2079f8d437dba2bb2c3cf70ae41c3ff80f68254ce8b9967644b05e5d01718a31",
+  "raw/status.json": "08056e1d2428a3ff439cf09e92403c5e394bdee628ab9a46ae4ac86a1b5570ea",
+  "README.md": "9807ed04845eb29beb1a7fe9ae20dfe0086d2b8b27c46c891c82d8c89f8a6957",
+  "REPORT.md": "adc5de5ec3dfd457b14280cf0d5f1ec20c62ec1d816d1cafe17df7f8f82b0abc",
+  "results/CHECKS.md": "754c1d97e792234666ba1a5490713852872b9e4be558056402bd04808ab40d3f",
+  "results/examples.md": "5987e09f100d394cd8b06a00782faf31491cf3037e5511e64d0c2ab04697b6c5",
+  "results/summary.json": "8412ce16549f6e810f20ad46ca178c183a31bcef2170c2aa47d9a8a5c1ffb954",
+  "run.log": "1e1ac47f00c18ca4e4cb2cf0c34d29ba4d829031faa699f299de8a2efa60db53"
+ }
+}

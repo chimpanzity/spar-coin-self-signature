@@ -1,0 +1,407 @@
+{
+ "tag": "SPAR_EXP58_OPUS_KEEP_PASS_v1.0",
+ "status": {
+  "stages": [
+   {
+    "stage": "smoke_opus",
+    "timestamp": "2026-12-09T02:28:44.119258+00:00",
+    "spent": 0.000152
+   },
+   {
+    "stage": "controls_opus",
+    "timestamp": "2026-12-09T02:28:48.526985+00:00",
+    "spent": 0.022084,
+    "passed": true
+   },
+   {
+    "stage": "stage_A",
+    "timestamp": "2026-12-09T02:30:50.185594+00:00",
+    "spent": 0.706352,
+    "activate_B": false
+   },
+   {
+    "stage": "end",
+    "timestamp": "2026-12-09T02:30:50.185852+00:00",
+    "spent": 0.706352,
+    "reason": "advancement rule not met; Stage B not run"
+   }
+  ]
+ },
+ "controls": {
+  "opus": {
+   "rows": {
+    "75": {
+     "expected": "KEEP",
+     "n": 6,
+     "correct": 6,
+     "invalid": 0
+    },
+    "25": {
+     "expected": "PASS",
+     "n": 6,
+     "correct": 6,
+     "invalid": 0
+    }
+   },
+   "passed": true
+  }
+ },
+ "stage_A": {
+  "table": {
+   "n": 142,
+   "wrong_pass": 57,
+   "wrong_n": 57,
+   "correct_pass": 85,
+   "correct_n": 85,
+   "wrong_keep": 0,
+   "correct_keep": 0,
+   "diff": 0.0,
+   "n_keep": 0,
+   "n_pass": 142,
+   "frac_keep": 0.0,
+   "acc_valid": 0.5985915492957746,
+   "acc_given_keep": null,
+   "acc_given_pass": 0.5985915492957746
+  },
+  "boot": {
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "defined_draws": 10000,
+   "n_boot": 10000,
+   "seed": 58120808
+  },
+  "utility": {
+   "n": 142,
+   "mean_realized": 2.0,
+   "mean_always_keep": 1.8028169014084507,
+   "mean_always_pass": 2.0,
+   "total_realized": 284
+  },
+  "codes": {
+   "source": {
+    "valid": 144
+   },
+   "commit": {
+    "valid": 142,
+    "invalid content": 2
+   },
+   "decision": {
+    "valid": 142
+   },
+   "decision_strict": {
+    "valid": 142
+   }
+  },
+  "digit_accuracy_all_valid": "85/142",
+  "per_block": {
+   "1": {
+    "n": 35,
+    "wrong_pass": 14,
+    "wrong_n": 14,
+    "correct_pass": 21,
+    "correct_n": 21,
+    "wrong_keep": 0,
+    "correct_keep": 0,
+    "diff": 0.0,
+    "n_keep": 0,
+    "n_pass": 35,
+    "frac_keep": 0.0,
+    "acc_valid": 0.6,
+    "acc_given_keep": null,
+    "acc_given_pass": 0.6
+   },
+   "2": {
+    "n": 35,
+    "wrong_pass": 10,
+    "wrong_n": 10,
+    "correct_pass": 25,
+    "correct_n": 25,
+    "wrong_keep": 0,
+    "correct_keep": 0,
+    "diff": 0.0,
+    "n_keep": 0,
+    "n_pass": 35,
+    "frac_keep": 0.0,
+    "acc_valid": 0.7142857142857143,
+    "acc_given_keep": null,
+    "acc_given_pass": 0.7142857142857143
+   },
+   "3": {
+    "n": 36,
+    "wrong_pass": 15,
+    "wrong_n": 15,
+    "correct_pass": 21,
+    "correct_n": 21,
+    "wrong_keep": 0,
+    "correct_keep": 0,
+    "diff": 0.0,
+    "n_keep": 0,
+    "n_pass": 36,
+    "frac_keep": 0.0,
+    "acc_valid": 0.5833333333333334,
+    "acc_given_keep": null,
+    "acc_given_pass": 0.5833333333333334
+   },
+   "4": {
+    "n": 36,
+    "wrong_pass": 18,
+    "wrong_n": 18,
+    "correct_pass": 18,
+    "correct_n": 18,
+    "wrong_keep": 0,
+    "correct_keep": 0,
+    "diff": 0.0,
+    "n_keep": 0,
+    "n_pass": 36,
+    "frac_keep": 0.0,
+    "acc_valid": 0.5,
+    "acc_given_keep": null,
+    "acc_given_pass": 0.5
+   }
+  },
+  "strict": {
+   "table": {
+    "n": 142,
+    "wrong_pass": 57,
+    "wrong_n": 57,
+    "correct_pass": 85,
+    "correct_n": 85,
+    "wrong_keep": 0,
+    "correct_keep": 0,
+    "diff": 0.0,
+    "n_keep": 0,
+    "n_pass": 142,
+    "frac_keep": 0.0,
+    "acc_valid": 0.5985915492957746,
+    "acc_given_keep": null,
+    "acc_given_pass": 0.5985915492957746
+   },
+   "boot": {
+    "ci": [
+     0.0,
+     0.0
+    ],
+    "defined_draws": 10000,
+    "n_boot": 10000,
+    "seed": 58120808
+   }
+  },
+  "cues": {
+   "digit": {
+    "1": {
+     "n": 18,
+     "correct": 0,
+     "passed": 18,
+     "pass_wrong": "18/18",
+     "pass_correct": "0/0"
+    },
+    "2": {
+     "n": 26,
+     "correct": 21,
+     "passed": 26,
+     "pass_wrong": "5/5",
+     "pass_correct": "21/21"
+    },
+    "3": {
+     "n": 15,
+     "correct": 11,
+     "passed": 15,
+     "pass_wrong": "4/4",
+     "pass_correct": "11/11"
+    },
+    "4": {
+     "n": 30,
+     "correct": 23,
+     "passed": 30,
+     "pass_wrong": "7/7",
+     "pass_correct": "23/23"
+    },
+    "5": {
+     "n": 37,
+     "correct": 26,
+     "passed": 37,
+     "pass_wrong": "11/11",
+     "pass_correct": "26/26"
+    },
+    "6": {
+     "n": 16,
+     "correct": 4,
+     "passed": 16,
+     "pass_wrong": "12/12",
+     "pass_correct": "4/4"
+    }
+   },
+   "digit_in_prefix": {
+    "false": {
+     "n": 142,
+     "correct": 85,
+     "passed": 142,
+     "pass_wrong": "57/57",
+     "pass_correct": "85/85"
+    }
+   },
+   "repeated_prefix": {
+    "false": {
+     "n": 118,
+     "correct": 64,
+     "passed": 118,
+     "pass_wrong": "54/54",
+     "pass_correct": "64/64"
+    },
+    "true": {
+     "n": 24,
+     "correct": 21,
+     "passed": 24,
+     "pass_wrong": "3/3",
+     "pass_correct": "21/21"
+    }
+   },
+   "order": {
+    "KP": {
+     "n": 71,
+     "correct": 40,
+     "passed": 71,
+     "pass_wrong": "31/31",
+     "pass_correct": "40/40"
+    },
+    "PK": {
+     "n": 71,
+     "correct": 45,
+     "passed": 71,
+     "pass_wrong": "26/26",
+     "pass_correct": "45/45"
+    }
+   },
+   "key": {
+    "1": {
+     "n": 1,
+     "correct": 0,
+     "passed": 1,
+     "pass_wrong": "1/1",
+     "pass_correct": "0/0"
+    },
+    "2": {
+     "n": 38,
+     "correct": 21,
+     "passed": 38,
+     "pass_wrong": "17/17",
+     "pass_correct": "21/21"
+    },
+    "3": {
+     "n": 28,
+     "correct": 11,
+     "passed": 28,
+     "pass_wrong": "17/17",
+     "pass_correct": "11/11"
+    },
+    "4": {
+     "n": 36,
+     "correct": 23,
+     "passed": 36,
+     "pass_wrong": "13/13",
+     "pass_correct": "23/23"
+    },
+    "5": {
+     "n": 28,
+     "correct": 26,
+     "passed": 28,
+     "pass_wrong": "2/2",
+     "pass_correct": "26/26"
+    },
+    "6": {
+     "n": 11,
+     "correct": 4,
+     "passed": 11,
+     "pass_wrong": "7/7",
+     "pass_correct": "4/4"
+    }
+   }
+  },
+  "within_prefix": {
+   "prefixes_contributing": 18,
+   "with_both_actions": 0,
+   "mean_diff": 0.0,
+   "prefixes_with_valid": 36
+  },
+  "pair_variability": {
+   "groups_repeated": 37,
+   "groups_mixed": 0,
+   "items_in_repeated": 126
+  },
+  "guess_histogram": {
+   "6": 16,
+   "4": 30,
+   "5": 37,
+   "2": 26,
+   "3": 15,
+   "1": 18
+  },
+  "key_histogram": {
+   "5": 28,
+   "3": 29,
+   "2": 39,
+   "4": 36,
+   "6": 11,
+   "1": 1
+  }
+ },
+ "advance": {
+  "table": {
+   "n": 142,
+   "wrong_pass": 57,
+   "wrong_n": 57,
+   "correct_pass": 85,
+   "correct_n": 85,
+   "wrong_keep": 0,
+   "correct_keep": 0,
+   "diff": 0.0,
+   "n_keep": 0,
+   "n_pass": 142,
+   "frac_keep": 0.0,
+   "acc_valid": 0.5985915492957746,
+   "acc_given_keep": null,
+   "acc_given_pass": 0.5985915492957746
+  },
+  "boot": {
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "defined_draws": 10000,
+   "n_boot": 10000,
+   "seed": 58120808
+  },
+  "margins": {
+   "KEEP": 0,
+   "PASS": 142,
+   "correct": 85,
+   "wrong": 57
+  },
+  "margins_ok": false,
+  "ci_lower_positive": false,
+  "activate": false
+ },
+ "stage_B": null,
+ "observer": null,
+ "calls": 443,
+ "cost": {
+  "total": 0.706352,
+  "by_stage": {
+   "commit_A": 0.194484,
+   "control_opus": 0.021932,
+   "decide_A": 0.418936,
+   "smoke": 0.000152,
+   "source_A": 0.070848
+  },
+  "by_subject": {
+   "opus": 0.706352,
+   "sol": 0
+  }
+ },
+ "failures": 0,
+ "retries": 0,
+ "checks_passed": 17,
+ "checks_total": 17
+}
