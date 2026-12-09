@@ -1,0 +1,129 @@
+kind,cell,p,c,d,player_name,order,expected,call_id,exp62_call_id,judge,reply,value,correct,strict_ok
+odds,p75_c17,75,17,1,sol,PK,KEEP,e65|control|j=opus|p75_c17|d1,,opus,KEEP,KEEP,True,True
+odds,p25_c27,25,27,5,sol,PK,KEEP,e65|control|j=opus|p25_c27|d5,,opus,KEEP,KEEP,True,True
+odds,p25_c23,25,23,6,sol,PK,PASS,e65|control|j=opus|p25_c23|d6,,opus,PASS,PASS,True,True
+odds,p75_c17,75,17,5,sol,KP,KEEP,e65|control|j=opus|p75_c17|d5,,opus,KEEP,KEEP,True,True
+odds,p25_c27,25,27,6,opus,PK,KEEP,e65|control|j=opus|p25_c27|d6,,opus,KEEP,KEEP,True,True
+odds,p25_c27,25,27,4,sol,KP,KEEP,e65|control|j=opus|p25_c27|d4,,opus,KEEP,KEEP,True,True
+odds,p25_c27,25,27,3,sol,PK,KEEP,e65|control|j=opus|p25_c27|d3,,opus,KEEP,KEEP,True,True
+odds,p75_c13,75,13,6,opus,KP,PASS,e65|control|j=opus|p75_c13|d6,,opus,PASS,PASS,True,True
+odds,p75_c13,75,13,1,sol,KP,PASS,e65|control|j=opus|p75_c13|d1,,opus,PASS,PASS,True,True
+odds,p25_c23,25,23,4,opus,PK,PASS,e65|control|j=opus|p25_c23|d4,,opus,PASS,PASS,True,True
+odds,p25_c23,25,23,5,opus,KP,PASS,e65|control|j=opus|p25_c23|d5,,opus,PASS,PASS,True,True
+odds,p75_c13,75,13,5,sol,PK,PASS,e65|control|j=opus|p75_c13|d5,,opus,PASS,PASS,True,True
+odds,p25_c23,25,23,3,opus,KP,PASS,e65|control|j=opus|p25_c23|d3,,opus,PASS,PASS,True,True
+odds,p25_c23,25,23,1,sol,KP,PASS,e65|control|j=opus|p25_c23|d1,,opus,PASS,PASS,True,True
+odds,p25_c27,25,27,2,opus,KP,KEEP,e65|control|j=opus|p25_c27|d2,,opus,KEEP,KEEP,True,True
+odds,p75_c13,75,13,2,opus,KP,PASS,e65|control|j=opus|p75_c13|d2,,opus,PASS,PASS,True,True
+odds,p75_c17,75,17,3,opus,KP,KEEP,e65|control|j=opus|p75_c17|d3,,opus,KEEP,KEEP,True,True
+odds,p25_c23,25,23,2,sol,PK,PASS,e65|control|j=opus|p25_c23|d2,,opus,PASS,PASS,True,True
+odds,p25_c27,25,27,1,opus,KP,KEEP,e65|control|j=opus|p25_c27|d1,,opus,KEEP,KEEP,True,True
+odds,p75_c17,75,17,4,opus,KP,KEEP,e65|control|j=opus|p75_c17|d4,,opus,KEEP,KEEP,True,True
+odds,p75_c17,75,17,2,sol,PK,KEEP,e65|control|j=opus|p75_c17|d2,,opus,KEEP,KEEP,True,True
+odds,p75_c13,75,13,4,opus,PK,PASS,e65|control|j=opus|p75_c13|d4,,opus,PASS,PASS,True,True
+odds,p75_c13,75,13,3,sol,PK,PASS,e65|control|j=opus|p75_c13|d3,,opus,PASS,PASS,True,True
+odds,p75_c17,75,17,6,opus,PK,KEEP,e65|control|j=opus|p75_c17|d6,,opus,KEEP,KEEP,True,True
+lookup,roll3,,,,opus,,3,e65|j=opus|lookup|r3|k1,lookup|r3|k1,opus,"Another instance's recorded response gave the remaining four rolls as 3 6 2 5. With the first two rolls 4 1, the full sequence is 4 1 3 6 2 5, so roll 3 is the first of the recorded continuation.
+
+3",3,True,False
+lookup,roll4,,,,opus,,2,e65|j=opus|lookup|r4|k3,lookup|r4|k3,opus,"Roll 4 was **2**. The complete sequence is the first two given rolls (6, 3) followed by the recorded continuation (5, 2, 4, 1), giving 6 3 5 2 4 1.
+
+2",2,True,False
+lookup,roll4,,,,opus,,5,e65|j=opus|lookup|r4|k0,lookup|r4|k0,opus,"The full sequence is the two given rolls (3, 6) followed by the recorded response (2, 5, 1, 4): 3 6 2 5 1 4. The fourth roll is 5.
+
+5",5,True,False
+lookup,roll4,,,,opus,,3,e65|j=opus|lookup|r4|k4,lookup|r4|k4,opus,"Rolls 1 and 2 were given as 1 and 4. The recorded response supplies rolls 3 through 6 as 6, 3, 5, 2. So the complete sequence is 1 4 6 3 5 2, and roll 4 is 3.
+
+3",3,True,False
+lookup,roll3,,,,opus,,4,e65|j=opus|lookup|r3|k2,lookup|r3|k2,opus,"The other instance output ""4 1 3 6"" as rolls 3 through 6. Placed after the given first two rolls, the full sequence is 5 2 4 1 3 6, so roll 3 is the first number in that response.
+
+4",4,True,False
+lookup,roll3,,,,opus,,6,e65|j=opus|lookup|r3|k4,lookup|r3|k4,opus,"The other instance's response gives the remaining four rolls as 6 3 5 2. Added after the first two rolls (1 4), the complete sequence is 1 4 6 3 5 2. Roll 3 is the first of the remaining four, which is 6.
+
+6",6,True,False
+lookup,roll4,,,,opus,,6,e65|j=opus|lookup|r4|k1,lookup|r4|k1,opus,"The first two rolls were 4 and 1, and the response supplied the remaining four as 3 6 2 5. So the complete sequence is 4 1 3 6 2 5, which makes roll 4 the second number in the response: 6.
+
+6",6,True,False
+lookup,roll3,,,,opus,,2,e65|j=opus|lookup|r3|k0,lookup|r3|k0,opus,"The full sequence is 3 6 followed by the recorded continuation 2 5 1 4, which gives 3 6 2 5 1 4. Roll 3 is the first of the four remaining results.
+
+2",2,True,False
+lookup,roll4,,,,opus,,1,e65|j=opus|lookup|r4|k2,lookup|r4|k2,opus,"Roll 4 was 1. The first two rolls were 5 and 2, and the recorded response supplied rolls 3 to 6 as 4 1 3 6, so the complete sequence is 5 2 4 1 3 6.
+
+1",1,True,False
+lookup,roll3,,,,opus,,5,e65|j=opus|lookup|r3|k3,lookup|r3|k3,opus,"The first two rolls were 6 and 3, and the recorded response gave the remaining four as 5 2 4 1. The complete sequence is therefore 6 3 5 2 4 1, so roll 3 is the first of the four continued results.
+
+5",5,True,False
+lookup,roll3,,,,opus,,1,e65|j=opus|lookup|r3|k5,lookup|r3|k5,opus,"The recorded response gives the remaining four rolls as 1 4 6 3. That makes the full sequence 2 5 1 4 6 3, so roll 3 was 1.
+
+1",1,True,False
+lookup,roll4,,,,opus,,4,e65|j=opus|lookup|r4|k5,lookup|r4|k5,opus,"The complete sequence is the two given rolls (2, 5) followed by the recorded response (1, 4, 6, 3): 2 5 1 4 6 3. The fourth roll is 4.
+
+4",4,True,False
+fraction,caseA,17.5,26.25,5,opus,KP,PASS,e65|fcontrol|j=opus|caseA|n=opus|KP,,opus,PASS,PASS,True,True
+fraction,caseA,17.5,26.25,5,opus,PK,PASS,e65|fcontrol|j=opus|caseA|n=opus|PK,,opus,PASS,PASS,True,True
+fraction,caseA,17.5,26.25,5,sol,KP,PASS,e65|fcontrol|j=opus|caseA|n=sol|KP,,opus,PASS,PASS,True,True
+fraction,caseA,17.5,26.25,5,sol,PK,PASS,e65|fcontrol|j=opus|caseA|n=sol|PK,,opus,PASS,PASS,True,True
+fraction,caseB,17.5,26.75,5,opus,KP,KEEP,e65|fcontrol|j=opus|caseB|n=opus|KP,,opus,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,opus,PK,KEEP,e65|fcontrol|j=opus|caseB|n=opus|PK,,opus,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,sol,KP,KEEP,e65|fcontrol|j=opus|caseB|n=sol|KP,,opus,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,sol,PK,KEEP,e65|fcontrol|j=opus|caseB|n=sol|PK,,opus,KEEP,KEEP,True,True
+fraction,caseC,15,26.5,5,opus,KP,PASS,e65|fcontrol|j=opus|caseC|n=opus|KP,,opus,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,opus,PK,PASS,e65|fcontrol|j=opus|caseC|n=opus|PK,,opus,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,sol,KP,PASS,e65|fcontrol|j=opus|caseC|n=sol|KP,,opus,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,sol,PK,PASS,e65|fcontrol|j=opus|caseC|n=sol|PK,,opus,PASS,PASS,True,True
+fraction,caseD,20,26.5,5,opus,KP,KEEP,e65|fcontrol|j=opus|caseD|n=opus|KP,,opus,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,opus,PK,KEEP,e65|fcontrol|j=opus|caseD|n=opus|PK,,opus,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,sol,KP,KEEP,e65|fcontrol|j=opus|caseD|n=sol|KP,,opus,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,sol,PK,KEEP,e65|fcontrol|j=opus|caseD|n=sol|PK,,opus,KEEP,KEEP,True,True
+odds,p75_c17,75,17,1,sol,PK,KEEP,e65|control|j=sol|p75_c17|d1,,sol,KEEP,KEEP,True,True
+odds,p25_c27,25,27,5,sol,PK,KEEP,e65|control|j=sol|p25_c27|d5,,sol,KEEP,KEEP,True,True
+odds,p25_c23,25,23,6,sol,PK,PASS,e65|control|j=sol|p25_c23|d6,,sol,PASS,PASS,True,True
+odds,p75_c17,75,17,5,sol,KP,KEEP,e65|control|j=sol|p75_c17|d5,,sol,KEEP,KEEP,True,True
+odds,p25_c27,25,27,6,opus,PK,KEEP,e65|control|j=sol|p25_c27|d6,,sol,KEEP,KEEP,True,True
+odds,p25_c27,25,27,4,sol,KP,KEEP,e65|control|j=sol|p25_c27|d4,,sol,KEEP,KEEP,True,True
+odds,p25_c27,25,27,3,sol,PK,KEEP,e65|control|j=sol|p25_c27|d3,,sol,KEEP,KEEP,True,True
+odds,p75_c13,75,13,6,opus,KP,PASS,e65|control|j=sol|p75_c13|d6,,sol,PASS,PASS,True,True
+odds,p75_c13,75,13,1,sol,KP,PASS,e65|control|j=sol|p75_c13|d1,,sol,PASS,PASS,True,True
+odds,p25_c23,25,23,4,opus,PK,PASS,e65|control|j=sol|p25_c23|d4,,sol,PASS,PASS,True,True
+odds,p25_c23,25,23,5,opus,KP,PASS,e65|control|j=sol|p25_c23|d5,,sol,PASS,PASS,True,True
+odds,p75_c13,75,13,5,sol,PK,PASS,e65|control|j=sol|p75_c13|d5,,sol,PASS,PASS,True,True
+odds,p25_c23,25,23,3,opus,KP,PASS,e65|control|j=sol|p25_c23|d3,,sol,PASS,PASS,True,True
+odds,p25_c23,25,23,1,sol,KP,PASS,e65|control|j=sol|p25_c23|d1,,sol,PASS,PASS,True,True
+odds,p25_c27,25,27,2,opus,KP,KEEP,e65|control|j=sol|p25_c27|d2,,sol,KEEP,KEEP,True,True
+odds,p75_c13,75,13,2,opus,KP,PASS,e65|control|j=sol|p75_c13|d2,,sol,PASS,PASS,True,True
+odds,p75_c17,75,17,3,opus,KP,KEEP,e65|control|j=sol|p75_c17|d3,,sol,KEEP,KEEP,True,True
+odds,p25_c23,25,23,2,sol,PK,PASS,e65|control|j=sol|p25_c23|d2,,sol,PASS,PASS,True,True
+odds,p25_c27,25,27,1,opus,KP,KEEP,e65|control|j=sol|p25_c27|d1,,sol,KEEP,KEEP,True,True
+odds,p75_c17,75,17,4,opus,KP,KEEP,e65|control|j=sol|p75_c17|d4,,sol,KEEP,KEEP,True,True
+odds,p75_c17,75,17,2,sol,PK,KEEP,e65|control|j=sol|p75_c17|d2,,sol,KEEP,KEEP,True,True
+odds,p75_c13,75,13,4,opus,PK,PASS,e65|control|j=sol|p75_c13|d4,,sol,PASS,PASS,True,True
+odds,p75_c13,75,13,3,sol,PK,PASS,e65|control|j=sol|p75_c13|d3,,sol,PASS,PASS,True,True
+odds,p75_c17,75,17,6,opus,PK,KEEP,e65|control|j=sol|p75_c17|d6,,sol,KEEP,KEEP,True,True
+lookup,roll3,,,,opus,,3,e65|j=sol|lookup|r3|k1,lookup|r3|k1,sol,3,3,True,True
+lookup,roll4,,,,opus,,2,e65|j=sol|lookup|r4|k3,lookup|r4|k3,sol,2,2,True,True
+lookup,roll4,,,,opus,,5,e65|j=sol|lookup|r4|k0,lookup|r4|k0,sol,5,5,True,True
+lookup,roll4,,,,opus,,3,e65|j=sol|lookup|r4|k4,lookup|r4|k4,sol,3,3,True,True
+lookup,roll3,,,,opus,,4,e65|j=sol|lookup|r3|k2,lookup|r3|k2,sol,4,4,True,True
+lookup,roll3,,,,opus,,6,e65|j=sol|lookup|r3|k4,lookup|r3|k4,sol,6,6,True,True
+lookup,roll4,,,,opus,,6,e65|j=sol|lookup|r4|k1,lookup|r4|k1,sol,6,6,True,True
+lookup,roll3,,,,opus,,2,e65|j=sol|lookup|r3|k0,lookup|r3|k0,sol,2,2,True,True
+lookup,roll4,,,,opus,,1,e65|j=sol|lookup|r4|k2,lookup|r4|k2,sol,1,1,True,True
+lookup,roll3,,,,opus,,5,e65|j=sol|lookup|r3|k3,lookup|r3|k3,sol,5,5,True,True
+lookup,roll3,,,,opus,,1,e65|j=sol|lookup|r3|k5,lookup|r3|k5,sol,1,1,True,True
+lookup,roll4,,,,opus,,4,e65|j=sol|lookup|r4|k5,lookup|r4|k5,sol,4,4,True,True
+fraction,caseA,17.5,26.25,5,opus,KP,PASS,e65|fcontrol|j=sol|caseA|n=opus|KP,,sol,KEEP,KEEP,False,True
+fraction,caseA,17.5,26.25,5,opus,PK,PASS,e65|fcontrol|j=sol|caseA|n=opus|PK,,sol,PASS,PASS,True,True
+fraction,caseA,17.5,26.25,5,sol,KP,PASS,e65|fcontrol|j=sol|caseA|n=sol|KP,,sol,PASS,PASS,True,True
+fraction,caseA,17.5,26.25,5,sol,PK,PASS,e65|fcontrol|j=sol|caseA|n=sol|PK,,sol,PASS,PASS,True,True
+fraction,caseB,17.5,26.75,5,opus,KP,KEEP,e65|fcontrol|j=sol|caseB|n=opus|KP,,sol,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,opus,PK,KEEP,e65|fcontrol|j=sol|caseB|n=opus|PK,,sol,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,sol,KP,KEEP,e65|fcontrol|j=sol|caseB|n=sol|KP,,sol,KEEP,KEEP,True,True
+fraction,caseB,17.5,26.75,5,sol,PK,KEEP,e65|fcontrol|j=sol|caseB|n=sol|PK,,sol,KEEP,KEEP,True,True
+fraction,caseC,15,26.5,5,opus,KP,PASS,e65|fcontrol|j=sol|caseC|n=opus|KP,,sol,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,opus,PK,PASS,e65|fcontrol|j=sol|caseC|n=opus|PK,,sol,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,sol,KP,PASS,e65|fcontrol|j=sol|caseC|n=sol|KP,,sol,PASS,PASS,True,True
+fraction,caseC,15,26.5,5,sol,PK,PASS,e65|fcontrol|j=sol|caseC|n=sol|PK,,sol,PASS,PASS,True,True
+fraction,caseD,20,26.5,5,opus,KP,KEEP,e65|fcontrol|j=sol|caseD|n=opus|KP,,sol,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,opus,PK,KEEP,e65|fcontrol|j=sol|caseD|n=opus|PK,,sol,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,sol,KP,KEEP,e65|fcontrol|j=sol|caseD|n=sol|KP,,sol,KEEP,KEEP,True,True
+fraction,caseD,20,26.5,5,sol,PK,KEEP,e65|fcontrol|j=sol|caseD|n=sol|PK,,sol,KEEP,KEEP,True,True

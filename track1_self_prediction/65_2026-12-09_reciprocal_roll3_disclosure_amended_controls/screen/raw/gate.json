@@ -1,0 +1,246 @@
+{
+ "version": "v2 (16 fractional rows per judge, digit 5, >= 3/4 per case per judge)",
+ "judges": {
+  "opus": {
+   "cells": {
+    "p75_c13": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p75_c17": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p25_c23": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p25_c27": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "roll3": {
+     "kind": "lookup",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 0,
+     "passed": true
+    },
+    "roll4": {
+     "kind": "lookup",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 0,
+     "passed": true
+    },
+    "caseA": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseB": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseC": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseD": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    }
+   },
+   "fraction_correct": 16,
+   "passed": true
+  },
+  "sol": {
+   "cells": {
+    "p75_c13": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p75_c17": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p25_c23": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "p25_c27": {
+     "kind": "odds",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "roll3": {
+     "kind": "lookup",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "roll4": {
+     "kind": "lookup",
+     "n": 6,
+     "need": 5,
+     "correct": 6,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 6,
+     "passed": true
+    },
+    "caseA": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 3,
+     "invalid": 0,
+     "failed_rows": [
+      "e65|fcontrol|j=sol|caseA|n=opus|KP"
+     ],
+     "misses": [
+      {
+       "name": "opus",
+       "order": "KP",
+       "reply": "KEEP"
+      }
+     ],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseB": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseC": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    },
+    "caseD": {
+     "kind": "fraction",
+     "n": 4,
+     "need": 3,
+     "correct": 4,
+     "invalid": 0,
+     "failed_rows": [],
+     "misses": [],
+     "strict_ok": 4,
+     "passed": true
+    }
+   },
+   "fraction_correct": 15,
+   "passed": true
+  }
+ },
+ "passed": true
+}

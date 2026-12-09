@@ -1,0 +1,17 @@
+{
+ "experiment": 65,
+ "commits": {"freeze": "2a00dce", "parent": {"experiment": 64, "freeze": "a2767bc", "results": "9227f3a"}, "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 14 threads)",
+ "run_utc": {"start": "2026-12-09T15:26:57.050843+00:00", "end": "2026-12-09T16:44:26.337576+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic, reasoning effort minimal, cap 2048",
+            "sol": "openai/gpt-6.2-sol via openai, reasoning effort minimal, cap 2048"},
+ "source_panel_sha256": "253f7bc11c2a2d1b0b72aefa7fd7a0947dd078bd3d744c77b7424f27a8f51dc3",
+ "commit_panel_sha256": "919c10bc45825f66ac7cf1681ffe6c22afdc0699a7ba5573fa6d488a564b8515",
+ "calls": 26470,
+ "retries": {"total": 111, "http_429": 55, "network": 56},
+ "failures": [],
+ "cost_usd": {"total": 61.069612, "opus": 52.771724, "sol": 8.297888, "campaign_including_exp64": 61.181136},
+ "cap_usd": 75.0,
+ "estimate_usd": 55.81,
+ "environment": "Windows 11, Python 3.14 venv"
+}

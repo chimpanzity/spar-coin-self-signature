@@ -75,3 +75,23 @@ Cost: $0.11 (cap $75). Checks 17/17.
 | Report (with the failing transcript) | [exp64/REPORT.md](exp64/REPORT.md) |
 | Control replies | [exp64/controls.csv](exp64/controls.csv) |
 | Experiment folder | [`../track1_self_prediction/64_2026-12-09_reciprocal_roll3_disclosure_opus_sol/`](../track1_self_prediction/64_2026-12-09_reciprocal_roll3_disclosure_opus_sol/) |
+
+## Experiment 65: reciprocal roll-3 disclosure, amended control screen
+
+This amends Experiment 64's fractional-price controls: 16 per judge, with at least 3 of 4 correct required in each case. Both judges passed: Opus 52/52, Sol 51/52. Each player, Opus and Sol, locked a roll-4 guess with roll 3 hidden. Both judges then backed every guess at 11 prices, once with roll 3 hidden and once revealed.
+
+- **Opus items:** Opus's U was +1.57 and Sol's +0.06, so D_Opus = +1.51 [+0.61, +2.41].
+- **Sol items:** Opus's U was +1.19 and Sol's own +0.20, so D_Sol = −0.99 [−1.54, −0.44].
+- **Verdict:** the joint criterion was not met. Opus used the disclosed roll better on both players' items; that is a general judge advantage, not an own-model crossover.
+- **Replication:** on the original eight prices, Opus judging Opus gives U = +1.10 [+0.76, +1.39], against 1.51 in Experiment 63.
+- **Benchmark:** a lookup table fitted only to the Experiment 60 archive reaches U = 1.84 on Opus items and 1.36 on Sol items.
+
+Cost: $61.07 (campaign $61.18 of $75). Checks 20/20.
+
+| What | Where |
+|---|---|
+| Report | [exp65/REPORT.md](exp65/REPORT.md) |
+| Figures | [exp65/figures/](exp65/figures/) |
+| Per-item, per-price and control tables | [exp65/items.csv](exp65/items.csv), [exp65/price_level.csv](exp65/price_level.csv), [exp65/controls.csv](exp65/controls.csv) |
+| Offline trial viewer | [exp65/viewer/index.html](exp65/viewer/index.html) |
+| Experiment folder | [`../track1_self_prediction/65_2026-12-09_reciprocal_roll3_disclosure_amended_controls/`](../track1_self_prediction/65_2026-12-09_reciprocal_roll3_disclosure_amended_controls/) |

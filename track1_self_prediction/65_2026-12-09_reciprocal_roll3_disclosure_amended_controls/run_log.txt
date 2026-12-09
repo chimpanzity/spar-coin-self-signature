@@ -1,0 +1,79 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-09T15:26:57.050843+00:00",
+   "spent_total": 0.000228,
+   "routes": {
+    "opus": true,
+    "sol": true
+   }
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-09T15:27:10.112888+00:00",
+   "spent_total": 0.130688,
+   "passed": {
+    "opus": true,
+    "sol": true
+   }
+  },
+  {
+   "stage": "source_panel",
+   "timestamp": "2026-12-09T15:28:28.771135+00:00",
+   "spent_total": 0.335744,
+   "sha256": "253f7bc11c2a2d1b0b72aefa7fd7a0947dd078bd3d744c77b7424f27a8f51dc3",
+   "keyed": {
+    "opus": 288,
+    "sol": 288
+   }
+  },
+  {
+   "stage": "commit_panel",
+   "timestamp": "2026-12-09T15:29:24.540070+00:00",
+   "spent_total": 0.75052,
+   "sha256": "919c10bc45825f66ac7cf1681ffe6c22afdc0699a7ba5573fa6d488a564b8515",
+   "valid_digits": {
+    "opus": 285,
+    "sol": 288
+   }
+  },
+  {
+   "stage": "reserve",
+   "timestamp": "2026-12-09T15:29:24.612791+00:00",
+   "spent_total": 0.75052,
+   "forks": 25212,
+   "wave_estimate": 68.4877
+  },
+  {
+   "stage": "done",
+   "timestamp": "2026-12-09T16:44:26.337576+00:00",
+   "spent_total": 61.069612,
+   "counts": {
+    "sources_called": {
+     "opus": 288,
+     "sol": 288
+    },
+    "keyed": {
+     "opus": 288,
+     "sol": 288
+    },
+    "commits_called": {
+     "opus": 288,
+     "sol": 288
+    },
+    "valid_digits": {
+     "opus": 285,
+     "sol": 288
+    },
+    "decisions_called": {
+     "opus|opus": 6270,
+     "opus|sol": 6336,
+     "sol|opus": 6270,
+     "sol|sol": 6336
+    }
+   }
+  }
+ ]
+}
