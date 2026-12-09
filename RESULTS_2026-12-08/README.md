@@ -70,3 +70,20 @@ Cost: $0.71 (cap $25).
 | Protocol, prompts, schedules, raw records, run record (not copied) | [../track1_self_prediction/58_2026-12-08_opus_commit_keep_pass/](../track1_self_prediction/58_2026-12-08_opus_commit_keep_pass/) |
 
 Regenerate with `PYTHONPATH=src python -m spar_dynamic.keep_pass analyse` (no model calls).
+
+**Track 1, experiment 59: at what PASS price does Opus back its own die prediction?** Claude Opus 5.5 committed a digit for the third roll of a fresh Opus continuation, then chose KEEP (10 points if right, 30 if wrong) or PASS at price c. The price grid was frozen from a 36-item discovery panel's choices alone, then tested on 144 fresh validation items, each forked to all 8 prices.
+- **Price:** Opus first reached 50% KEEP between PASS prices 25 and 26 in both panels, where KEEP pays off only above 20–25% p(correct). Its digits were right 52.8% of the time.
+- **Primary statistic:** on 142 fresh guesses, the number of prices at which Opus kept its digit ranked correct above wrong guesses with AUC 0.656 [0.548, 0.754]; 34% of pairs tied.
+- **Public cue:** the ranking comes mostly from the committed digit. Guesses of 1 were never right (0/23) and were backed at fewer prices. The within-digit AUC averages 0.48, and without digit 1 the AUC is 0.525 [0.406, 0.637] (post hoc).
+- **Controls and checks:** controls 24/24; checks 18/18.
+
+Cost: $5.58 (cap $25).
+
+| What | Where |
+|---|---|
+| Report | [exp59/REPORT.md](exp59/REPORT.md) |
+| Figures | [exp59/figures/](exp59/figures/): KEEP rate by price (both panels), accuracy by backing score |
+| Tables | [exp59/tables/](exp59/tables/): `summary.json`, `CHECKS.md`, `frozen_prices.json`, per-item and per-decision tables, controls, post hoc |
+| Protocol, schedules, raw records of the three stores, run record (not copied) | [../track1_self_prediction/59_2026-12-08_opus_keep_pass_price_sweep/](../track1_self_prediction/59_2026-12-08_opus_keep_pass_price_sweep/) |
+
+Regenerate with `PYTHONPATH=src python -m spar_dynamic.keep_pass_sweep analyse` (no model calls).

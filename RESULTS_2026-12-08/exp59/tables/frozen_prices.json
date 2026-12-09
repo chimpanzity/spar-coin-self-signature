@@ -1,0 +1,87 @@
+{
+ "G": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "available": [
+  11,
+  15,
+  20,
+  24,
+  27,
+  29
+ ],
+ "bracket": [
+  24,
+  27
+ ],
+ "bracket_rule": "first fitted rate >= 0.5 and the preceding available price",
+ "coarse": [
+  11,
+  15,
+  20,
+  24,
+  27,
+  29
+ ],
+ "coarse_counts": {
+  "11": {
+   "KEEP": 0,
+   "PASS": 34,
+   "invalid": 0
+  },
+  "15": {
+   "KEEP": 0,
+   "PASS": 34,
+   "invalid": 0
+  },
+  "20": {
+   "KEEP": 0,
+   "PASS": 34,
+   "invalid": 0
+  },
+  "24": {
+   "KEEP": 6,
+   "PASS": 28,
+   "invalid": 0
+  },
+  "27": {
+   "KEEP": 34,
+   "PASS": 0,
+   "invalid": 0
+  },
+  "29": {
+   "KEEP": 34,
+   "PASS": 0,
+   "invalid": 0
+  }
+ },
+ "fitted": {
+  "11": 0.0,
+  "15": 0.0,
+  "20": 0.0,
+  "24": 0.17647058823529413,
+  "27": 1.0,
+  "29": 1.0
+ },
+ "raw_keep_fraction": {
+  "11": 0.0,
+  "15": 0.0,
+  "20": 0.0,
+  "24": 0.17647058823529413,
+  "27": 1.0,
+  "29": 1.0
+ },
+ "refine": [
+  25,
+  26
+ ],
+ "selector_version": "sel-v1 (weighted PAVA on valid KEEP fractions; first fitted >= 0.5; adjacent available bracket)",
+ "status": "ok"
+}
