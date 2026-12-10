@@ -1,0 +1,10 @@
+{
+ "checked_utc": "2026-12-09",
+ "source": "OpenRouter public models endpoint (no key sent)",
+ "prices_per_token_usd": {
+  "anthropic/claude-opus-5.5": {"prompt": 0.000004, "completion": 0.00002},
+  "openai/gpt-6.2-sol": {"prompt": 0.000002, "completion": 0.00001}
+ },
+ "note": "Routes, request body and temperature handling are Experiment 66's (its preflight_routes.json: both routes reject a temperature parameter). No paid probe was made for Experiment 68.",
+ "calls": []
+}

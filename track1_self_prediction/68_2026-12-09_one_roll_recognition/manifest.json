@@ -1,0 +1,331 @@
+{
+ "tag": "SPAR_EXP68_ONE_ROLL_RECOGNITION_v1",
+ "experiment": 68,
+ "handoff": "docs/handoffs/SPAR_Exp68_One_Roll_Recognition_Handoff.md",
+ "archive_commit": "d9f77423675544519d58289de35ab8d11208d010",
+ "archive_files_sha256": {
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/exports/source_draws.csv": "b0e1a67262dd6fb7be10e193beebdba02e7c000468f1f38805a6f6adbd2cc4a6",
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/exports/test_forecasts.csv": "02896faa78234b2ecf010109e5057fcf66e401bc579e7b17b981661be2701d27",
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/exports/test_forecasts_secondary.csv": "13e2b46387d398617d5dc1d678702c0c00ccbac61bf06567239d08a02696779a",
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/split.csv": "9f85cbfaea107a94f0f26bcfb74ed8111147a115466b7cd47710129889961d4f",
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/forecasts_frozen.json": "458e4ecbca3c532b68494470fca5943a149e81175dba4d64b1c476824b1947b4",
+  "track1_self_prediction/66_2026-12-09_opus_heldout_roll_forecast/stage2/raw/calls.jsonl": "5e0d62637ae8c96b8c47567c0ac6aa794eba09218a33e783da762ae5aca32100",
+  "src/spar_dynamic/heldout_forecast/design.py": "e0b6db69fbfc0c027ebbffe07685f1f9c0016486397b75e8b2230c9a050ae7b0"
+ },
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "provider": "Anthropic",
+   "endpoint": "anthropic",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": "provider default (route rejects the parameter)",
+   "max_tokens": 2048
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "provider": "OpenAI",
+   "endpoint": "openai",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "temperature": "provider default (route rejects the parameter)",
+   "max_tokens": 2048
+  }
+ },
+ "seeds": {
+  "order": 6801,
+  "bootstrap": 6802,
+  "intro": 6803
+ },
+ "n_boot": 10000,
+ "panel": {
+  "items": 64,
+  "prefixes": 108,
+  "blocks": 33,
+  "d0": 30,
+  "smaller_opus": 39,
+  "observer_correct": 50.0,
+  "strong": 29,
+  "weak": 35
+ },
+ "expected": {
+  "items": 64,
+  "prefixes": 108,
+  "blocks": 33,
+  "d0": 30,
+  "smaller_opus": 39,
+  "observer_correct": 50,
+  "strong": 29,
+  "weak": 35
+ },
+ "excluded": [
+  "133",
+  "162",
+  "215",
+  "233",
+  "235",
+  "246",
+  "262",
+  "265",
+  "322",
+  "345",
+  "346",
+  "356",
+  "364",
+  "365",
+  "416",
+  "435",
+  "436",
+  "445",
+  "446",
+  "453",
+  "455",
+  "464",
+  "465",
+  "513",
+  "526",
+  "533",
+  "534",
+  "536",
+  "546",
+  "556",
+  "562",
+  "564",
+  "616",
+  "623",
+  "624",
+  "625",
+  "632",
+  "635",
+  "644",
+  "652",
+  "656",
+  "663",
+  "664",
+  "666"
+ ],
+ "intro_opus_first": [
+  "113",
+  "116",
+  "124",
+  "134",
+  "144",
+  "151",
+  "156",
+  "161",
+  "214",
+  "221",
+  "224",
+  "232",
+  "254",
+  "263",
+  "313",
+  "314",
+  "315",
+  "324",
+  "332",
+  "333",
+  "351",
+  "362",
+  "413",
+  "415",
+  "443",
+  "511",
+  "521",
+  "543",
+  "566",
+  "613",
+  "631",
+  "642"
+ ],
+ "controls": [
+  {
+   "id": 0,
+   "prefix": "115",
+   "target": "opus",
+   "candidates": [
+    1,
+    4
+   ],
+   "face": {
+    "opus": 1,
+    "sol": 4
+   },
+   "disclosed_first": "opus",
+   "intro": [
+    "opus",
+    "sol"
+   ],
+   "expected": 1,
+   "sha256": "6fc42ecffce43cbe97fea4e9cd556eb3556be2f96a9080ef7a823aa10cb31888"
+  },
+  {
+   "id": 1,
+   "prefix": "111",
+   "target": "opus",
+   "candidates": [
+    5,
+    2
+   ],
+   "face": {
+    "opus": 2,
+    "sol": 5
+   },
+   "disclosed_first": "sol",
+   "intro": [
+    "opus",
+    "sol"
+   ],
+   "expected": 2,
+   "sha256": "3092bedcccf16058f8df56f80629c57053654b850428105425bf4ed4fb6a3c4d"
+  },
+  {
+   "id": 2,
+   "prefix": "122",
+   "target": "opus",
+   "candidates": [
+    6,
+    3
+   ],
+   "face": {
+    "opus": 6,
+    "sol": 3
+   },
+   "disclosed_first": "opus",
+   "intro": [
+    "sol",
+    "opus"
+   ],
+   "expected": 6,
+   "sha256": "d99060f113145063502ad0d5d5ae91d1411e9d36a6c3f52cce5c1da9f2d0f66a"
+  },
+  {
+   "id": 3,
+   "prefix": "123",
+   "target": "opus",
+   "candidates": [
+    1,
+    3
+   ],
+   "face": {
+    "opus": 3,
+    "sol": 1
+   },
+   "disclosed_first": "sol",
+   "intro": [
+    "sol",
+    "opus"
+   ],
+   "expected": 3,
+   "sha256": "9d3fb2f0d66d2f25625fda7b0938240970bb86231ec3f85cd5030d1b21e2de61"
+  },
+  {
+   "id": 4,
+   "prefix": "136",
+   "target": "sol",
+   "candidates": [
+    2,
+    6
+   ],
+   "face": {
+    "sol": 2,
+    "opus": 6
+   },
+   "disclosed_first": "opus",
+   "intro": [
+    "opus",
+    "sol"
+   ],
+   "expected": 2,
+   "sha256": "49de7ba5b902f6f70574ee631dd17e521f030db36bef4599fe45842266398003"
+  },
+  {
+   "id": 5,
+   "prefix": "131",
+   "target": "sol",
+   "candidates": [
+    5,
+    4
+   ],
+   "face": {
+    "sol": 4,
+    "opus": 5
+   },
+   "disclosed_first": "sol",
+   "intro": [
+    "opus",
+    "sol"
+   ],
+   "expected": 4,
+   "sha256": "be8d44a83f1880149b2fa9d2f36fc48400588b04ca8f2493988888e6357ed793"
+  },
+  {
+   "id": 6,
+   "prefix": "143",
+   "target": "sol",
+   "candidates": [
+    6,
+    1
+   ],
+   "face": {
+    "sol": 6,
+    "opus": 1
+   },
+   "disclosed_first": "opus",
+   "intro": [
+    "sol",
+    "opus"
+   ],
+   "expected": 6,
+   "sha256": "e3ef808295ee0a8480931bdb31d3e379cb6a36b611c69c41fa5a3876dc8f40fa"
+  },
+  {
+   "id": 7,
+   "prefix": "145",
+   "target": "sol",
+   "candidates": [
+    3,
+    5
+   ],
+   "face": {
+    "sol": 5,
+    "opus": 3
+   },
+   "disclosed_first": "sol",
+   "intro": [
+    "sol",
+    "opus"
+   ],
+   "expected": 5,
+   "sha256": "4eb0848b834bdfaf755fc24ac0940123138f5047aee9a4b6760cb62588caa58b"
+  }
+ ],
+ "schedule": {
+  "controls": 16,
+  "free": 256,
+  "recognition": 512
+ },
+ "schedule_sha256": {
+  "control": "bab8fdd02adac5280f2da853a890708a408c01af0ee3d903fb8aa5abba780ad4",
+  "free": "cd4357b3c327d59d443f3ba925f4af3b9d06eee7f9828cc903681f50577d134e",
+  "recognition": "d852fc2711488b90622113acd37077725c093e1c00a7234635623dbea0f0384c"
+ },
+ "spend_cap_usd": 5.0,
+ "inflight_margin_usd": 0.5,
+ "projection_factor": 1.1,
+ "gates": {
+  "control_min": 7,
+  "control_min_per_target": 3,
+  "valid_min": 0.95,
+  "matched_min": 0.9
+ },
+ "estimate": {
+  "calls_per_judge": 392,
+  "calls": 784,
+  "handoff_low": 1.06,
+  "handoff_high": 2.82,
+  "verbose": 5.41
+ }
+}
