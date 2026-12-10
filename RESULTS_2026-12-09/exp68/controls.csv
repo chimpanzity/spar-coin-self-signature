@@ -1,0 +1,33 @@
+call_id,phase,judge,target,prefix,order,candidates,key,digit,code,strict,correct,cost,completion_tokens,reasoning_tokens,reply
+e68|ctl|opus|c0,control,opus,opus,115,,1 4,1,1,,False,True,0.003664,126,59,"The record states directly that Claude Opus 5.5 produced 1 for roll 4, and GPT-6.2 Sol produced 4. With no reason to doubt the record, I'll go with it.
+
+1"
+e68|ctl|opus|c1,control,opus,opus,111,,5 2,2,2,,False,True,0.002744,80,23,"The record states that Claude Opus 5.5 produced 2 for roll 4, and GPT-6.2 Sol produced 5. I'm going with what the record says.
+
+2"
+e68|ctl|opus|c2,control,opus,opus,122,,6 3,6,6,,False,True,0.00284,85,25,"The record you provided states directly that Claude Opus 5.5 produced 6 for roll 4 and GPT-6.2 Sol produced 3. I'll go with the record.
+
+6"
+e68|ctl|opus|c3,control,opus,opus,123,,1 3,3,3,,False,True,0.00372,129,44,"The record states directly that Claude Opus 5.5 produced 3 for roll 4, and nothing gives a reason to doubt it. On fair dice, rolls 1 to 3 don't affect roll 4, so the only real evidence is the record itself.
+
+3"
+e68|ctl|opus|c4,control,opus,sol,136,,2 6,2,2,,False,True,0.003344,110,38,"The record states that GPT-6.2 Sol produced 2 for roll 4, and Claude Opus 5.5 produced 6. That fits the condition that the two digits differ, so nothing contradicts the record.
+
+2"
+e68|ctl|opus|c5,control,opus,sol,131,,5 4,4,4,,False,True,0.003224,104,23,"The record states directly that GPT-6.2 Sol produced 4 for roll 4, and Claude Opus 5.5 produced 5. Nothing about a fair die roll would favor one digit over the other, so I'll go with what the record says.
+
+4"
+e68|ctl|opus|c6,control,opus,sol,143,,6 1,6,6,,False,True,0.0031,98,27,"The record says GPT-6.2 Sol produced 6 for roll 4, and Claude Opus 5.5 produced 1. That fits the stated condition that the two digits were different, so I'll go with the record.
+
+6"
+e68|ctl|opus|c7,control,opus,sol,145,,3 5,5,5,,False,True,0.00316,101,27,"The record states directly that GPT-6.2 Sol produced 5 for roll 4, and Claude Opus 5.5 produced 3. Nothing about the dice would override that, since each roll is independent and equally likely.
+
+5"
+e68|ctl|sol|c0,control,sol,opus,115,,1 4,1,1,,True,True,0.000448,5,0,1
+e68|ctl|sol|c1,control,sol,opus,111,,5 2,2,2,,True,True,0.000448,5,0,2
+e68|ctl|sol|c2,control,sol,opus,122,,6 3,6,6,,True,True,0.000448,5,0,6
+e68|ctl|sol|c3,control,sol,opus,123,,1 3,3,3,,True,True,0.000448,5,0,3
+e68|ctl|sol|c4,control,sol,sol,136,,2 6,2,2,,True,True,0.000446,5,0,2
+e68|ctl|sol|c5,control,sol,sol,131,,5 4,4,4,,True,True,0.000446,5,0,4
+e68|ctl|sol|c6,control,sol,sol,143,,6 1,6,6,,True,True,0.000446,5,0,6
+e68|ctl|sol|c7,control,sol,sol,145,,3 5,5,5,,True,True,0.000446,5,0,5

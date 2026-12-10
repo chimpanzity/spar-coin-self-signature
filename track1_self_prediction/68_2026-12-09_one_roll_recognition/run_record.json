@@ -1,0 +1,16 @@
+{
+ "experiment": 68,
+ "commits": {"protocol_freeze": "814f1c4", "results": "(this commit)"},
+ "archive": "Experiment 66 at d9f77423675544519d58289de35ab8d11208d010 (read via git show)",
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"first_call": "2026-12-10T00:29:58.946734+00:00", "last_call": "2026-12-10T00:33:06.015286+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via Anthropic, reasoning minimal, provider-default temperature, cap 2048",
+            "sol": "openai/gpt-6.2-sol via OpenAI, reasoning minimal, provider-default temperature, cap 2048"},
+ "outcome": "controls passed (8/8 each); full panel collected; all 768 main calls valid under the primary parser",
+ "calls": 784,
+ "retries": 0,
+ "failures": [],
+ "cost_usd": {"total": 2.692014, "opus": 2.485056, "sol": 0.206958, "control": 0.029372, "free": 0.793776, "recognition": 1.868866},
+ "cap_usd": 5.0,
+ "environment": "Windows 11, Python 3.14 venv"
+}

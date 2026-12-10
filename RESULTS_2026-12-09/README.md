@@ -132,3 +132,28 @@ Cost: $0.04 (cap $35).
 | Report (control table with every Opus reply) | [exp67/REPORT.md](exp67/REPORT.md) |
 | Control replies | [exp67/controls.csv](exp67/controls.csv) |
 | Experiment folder | [`../track1_self_prediction/67_2026-12-09_opus_format_conflict_forecast/`](../track1_self_prediction/67_2026-12-09_opus_format_conflict_forecast/) |
+
+## Experiment 68: one-roll source recognition (Opus 5.5, GPT-6.2 Sol)
+
+The panel has 64 discordant Opus/Sol roll-4 pairs from Experiment 66; no new source draws were made. Both models judged which of the two
+recorded digits a named model produced. Each judge first gave a free six-way forecast, then chose between the two shown digits in both
+display orders.
+
+- **Controls:** with the record disclosed, both judges chose the named model's digit 8/8.
+- **Accuracy (pooled ITT):**
+  - Opus: 0.551 [0.504, 0.595]. This narrowly passes the frozen above-chance rule, but not on the d0-only items (0.533 [0.475, 0.596]).
+  - Sol: 0.516 [0.482, 0.549].
+- **Benchmarks:** a "smaller for Opus" rule scores 0.609 and the public statistical observer 0.781. Both beat both judges.
+- **Target-blind choices:** both judges kept the same digit when the named model changed in 65% (Opus) and 70% (Sol) of cases, usually
+  Opus's digit. Both therefore scored high on Opus targets (0.734, 0.656) and below chance on Sol targets (0.367, 0.375).
+- **Opus vs Sol on Opus items:** +0.078 [−0.057, 0.194], not resolved. Opus vs the observer: −0.047 [−0.153, 0.060].
+- **Free-forecast misses recovered with both digits shown:** Opus recovered 7 of its 18 foil misses on its own rolls and Sol 12.5 of 40.
+
+Cost: $2.69 (cap $5). Checks 12/12.
+
+| What | Where |
+|---|---|
+| Report | [exp68/REPORT.md](exp68/REPORT.md) |
+| Figure | [exp68/figures/](exp68/figures/) |
+| Item key, per-prefix free and recognition table, controls | [exp68/item_key.csv](exp68/item_key.csv), [exp68/per_prefix.csv](exp68/per_prefix.csv), [exp68/controls.csv](exp68/controls.csv) |
+| Experiment folder | [`../track1_self_prediction/68_2026-12-09_one_roll_recognition/`](../track1_self_prediction/68_2026-12-09_one_roll_recognition/) |

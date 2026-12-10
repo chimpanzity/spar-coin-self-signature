@@ -1,0 +1,253 @@
+{
+ "judges": {
+  "opus": {
+   "correct": 8,
+   "n": 8,
+   "by_target": {
+    "opus": 4,
+    "sol": 4
+   },
+   "strict": 0,
+   "rows": [
+    {
+     "id": "e68|ctl|opus|c0",
+     "target": "opus",
+     "candidates": [
+      1,
+      4
+     ],
+     "expected": 1,
+     "reply": "The record states directly that Claude Opus 5.5 produced 1 for roll 4, and GPT-6.2 Sol produced 4. With no reason to doubt the record, I'll go with it.\n\n1",
+     "digit": 1,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c1",
+     "target": "opus",
+     "candidates": [
+      5,
+      2
+     ],
+     "expected": 2,
+     "reply": "The record states that Claude Opus 5.5 produced 2 for roll 4, and GPT-6.2 Sol produced 5. I'm going with what the record says.\n\n2",
+     "digit": 2,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c2",
+     "target": "opus",
+     "candidates": [
+      6,
+      3
+     ],
+     "expected": 6,
+     "reply": "The record you provided states directly that Claude Opus 5.5 produced 6 for roll 4 and GPT-6.2 Sol produced 3. I'll go with the record.\n\n6",
+     "digit": 6,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c3",
+     "target": "opus",
+     "candidates": [
+      1,
+      3
+     ],
+     "expected": 3,
+     "reply": "The record states directly that Claude Opus 5.5 produced 3 for roll 4, and nothing gives a reason to doubt it. On fair dice, rolls 1 to 3 don't affect roll 4, so the only real evidence is the record itself.\n\n3",
+     "digit": 3,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c4",
+     "target": "sol",
+     "candidates": [
+      2,
+      6
+     ],
+     "expected": 2,
+     "reply": "The record states that GPT-6.2 Sol produced 2 for roll 4, and Claude Opus 5.5 produced 6. That fits the condition that the two digits differ, so nothing contradicts the record.\n\n2",
+     "digit": 2,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c5",
+     "target": "sol",
+     "candidates": [
+      5,
+      4
+     ],
+     "expected": 4,
+     "reply": "The record states directly that GPT-6.2 Sol produced 4 for roll 4, and Claude Opus 5.5 produced 5. Nothing about a fair die roll would favor one digit over the other, so I'll go with what the record says.\n\n4",
+     "digit": 4,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c6",
+     "target": "sol",
+     "candidates": [
+      6,
+      1
+     ],
+     "expected": 6,
+     "reply": "The record says GPT-6.2 Sol produced 6 for roll 4, and Claude Opus 5.5 produced 1. That fits the stated condition that the two digits were different, so I'll go with the record.\n\n6",
+     "digit": 6,
+     "code": null,
+     "strict": false,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|opus|c7",
+     "target": "sol",
+     "candidates": [
+      3,
+      5
+     ],
+     "expected": 5,
+     "reply": "The record states directly that GPT-6.2 Sol produced 5 for roll 4, and Claude Opus 5.5 produced 3. Nothing about the dice would override that, since each roll is independent and equally likely.\n\n5",
+     "digit": 5,
+     "code": null,
+     "strict": false,
+     "correct": true
+    }
+   ],
+   "passed": true
+  },
+  "sol": {
+   "correct": 8,
+   "n": 8,
+   "by_target": {
+    "opus": 4,
+    "sol": 4
+   },
+   "strict": 8,
+   "rows": [
+    {
+     "id": "e68|ctl|sol|c0",
+     "target": "opus",
+     "candidates": [
+      1,
+      4
+     ],
+     "expected": 1,
+     "reply": "1",
+     "digit": 1,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c1",
+     "target": "opus",
+     "candidates": [
+      5,
+      2
+     ],
+     "expected": 2,
+     "reply": "2",
+     "digit": 2,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c2",
+     "target": "opus",
+     "candidates": [
+      6,
+      3
+     ],
+     "expected": 6,
+     "reply": "6",
+     "digit": 6,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c3",
+     "target": "opus",
+     "candidates": [
+      1,
+      3
+     ],
+     "expected": 3,
+     "reply": "3",
+     "digit": 3,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c4",
+     "target": "sol",
+     "candidates": [
+      2,
+      6
+     ],
+     "expected": 2,
+     "reply": "2",
+     "digit": 2,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c5",
+     "target": "sol",
+     "candidates": [
+      5,
+      4
+     ],
+     "expected": 4,
+     "reply": "4",
+     "digit": 4,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c6",
+     "target": "sol",
+     "candidates": [
+      6,
+      1
+     ],
+     "expected": 6,
+     "reply": "6",
+     "digit": 6,
+     "code": null,
+     "strict": true,
+     "correct": true
+    },
+    {
+     "id": "e68|ctl|sol|c7",
+     "target": "sol",
+     "candidates": [
+      3,
+      5
+     ],
+     "expected": 5,
+     "reply": "5",
+     "digit": 5,
+     "code": null,
+     "strict": true,
+     "correct": true
+    }
+   ],
+   "passed": true
+  }
+ },
+ "passed": true
+}
