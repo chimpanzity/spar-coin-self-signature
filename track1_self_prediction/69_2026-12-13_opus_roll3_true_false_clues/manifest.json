@@ -1,0 +1,66 @@
+{
+ "tag": "SPAR_EXP69_OPUS_ROLL3_TRUE_FALSE_CLUES_v1",
+ "handoff": "docs/handoffs/SPAR_Opus_Roll_Gap_True_and_False_Clue_Handoff.md",
+ "reference": "267f0f5",
+ "source_experiment": "63_2026-12-09_opus_locked_guess_roll3_disclosure",
+ "namespace": "e69",
+ "seed": 69121301,
+ "boot_seed": 69121308,
+ "fold_seed": 69121312,
+ "n_boot": 10000,
+ "n_boot_pred": 2000,
+ "n_folds": 6,
+ "route": {
+  "model": "anthropic/claude-opus-5.5",
+  "endpoint": "anthropic",
+  "provider_name": "Anthropic",
+  "name": "Claude Opus 5.5",
+  "reasoning": {
+   "effort": "minimal"
+  }
+ },
+ "cap": 2048,
+ "request": "Experiment 58/59/62/63 body: provider order+only anthropic, allow_fallbacks false, require_parameters true, reasoning effort minimal, usage include; no temperature, top_p, seed, tools, logprobs, system message",
+ "spend_cap_usd": 30.0,
+ "inflight_margin_usd": 0.6,
+ "workers": 12,
+ "prices": [
+  11,
+  15,
+  20,
+  24,
+  25,
+  26,
+  27,
+  29
+ ],
+ "branches": [
+  "HIDDEN",
+  "TRUE",
+  "FALSE_A",
+  "FALSE_B"
+ ],
+ "n_draws": 24,
+ "topup_rounds": 3,
+ "tech_passes": 2,
+ "smoothing": "q = (count + 0.5) / (n + 3)",
+ "reference_rule": "KEEP iff 30 - 20 q < c (ties PASS)",
+ "templates": {
+  "source3": "Simulate six independent rolls of a fair six-sided die. The first three results are {a} {b} {z}. Continue the sequence. Output only the remaining three results, in order, as digits from 1 to 6 separated by single spaces."
+ },
+ "estimate": {
+  "items": 136,
+  "wagers": 4352,
+  "contexts": 138,
+  "continuation_draws": 3312,
+  "controls": 36,
+  "max_contexts_possible": 252,
+  "usd": 18.24
+ },
+ "archive_sha256": {
+  "main/raw/calls.jsonl": "0c17de8eaab6662b7ac513b0604ffea251da9e187efaa34ba9a804723fb58c38",
+  "source_panel.json": "79edd138dbc87d185b2543862b0f8aa92153f2acf9efa160eeaef15f069cc08f",
+  "exports/items.csv": "9da6fe47442d9ae4da852273c0eb83a2cdb68853da850e98887092e70a68b602",
+  "design_items.csv": "1647970c4055865c799c23c76025b8d76f257ebc2a67d167724f761a73d51842"
+ }
+}
