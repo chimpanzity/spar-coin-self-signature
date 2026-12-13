@@ -1,0 +1,21 @@
+# Experiment 69 checks
+
+- [x] call ids unique: 7701 records
+- [x] namespace: e69
+- [x] route on every call: 0 mismatches
+- [x] request settings: max_tokens 2048, reasoning minimal
+- [x] no reasoning text stored: 
+- [x] wager forks rebuilt byte for byte: 0 mismatches of 4352
+- [x] HIDDEN and TRUE transmit Experiment 63's exact fork messages: 0 differ
+- [x] matched forks differ only in the evidence line: commit prompt, commit reply and all other decision lines identical
+- [x] decoys legal, distinct and reproducible: 136 items
+- [x] no roll 4 or correctness in wager messages: messages are functions of prefix, commit reply, g, clue, price and order only
+- [x] continuation messages rebuilt byte for byte: 0 mismatches
+- [x] continuation messages carry no guess, target, price or decision: 
+- [x] controls equal Experiment 62's prompt bytes: 36 prompts
+- [x] gate replay: 
+- [x] frozen execution order: design_order.csv
+- [x] Experiment 63 archive unchanged: 
+- [x] spend within cap: $18.84 of $30
+- [x] no credential strings: 
+- [x] wager grid complete in schedule: 4352

@@ -1,0 +1,799 @@
+{
+ "controls": {
+  "cells": {
+   "p75_c13": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p75_c17": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c23": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "p25_c27": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": []
+   },
+   "roll3": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": [],
+    "rule": "lookup-last-line-v1",
+    "strict_format_ok": 0,
+    "strict_correct": 0,
+    "correct_only_under_amended_rule": 6,
+    "codes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "roll4": {
+    "n": 6,
+    "correct": 6,
+    "invalid": 0,
+    "failed_rows": [],
+    "rule": "lookup-last-line-v1",
+    "strict_format_ok": 0,
+    "strict_correct": 0,
+    "correct_only_under_amended_rule": 6,
+    "codes": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "passed": true
+ },
+ "coverage": {
+  "items": 136,
+  "wager_calls_scheduled": 4352,
+  "wager_calls_returned": 4352,
+  "wager_valid": 4352,
+  "complete_by_branch": {
+   "HIDDEN": 136,
+   "TRUE": 136,
+   "FALSE_A": 136,
+   "FALSE_B": 136
+  },
+  "complete_all_four": 136,
+  "hits_complete": 40,
+  "misses_complete": 96,
+  "prefixes_complete": 30,
+  "prefixes_with_hits": 13
+ },
+ "continuation": {
+  "contexts": 138,
+  "draws_called": 3312,
+  "invalid": 0,
+  "short_contexts": [],
+  "mean_modal_share": {
+   "two-roll": 0.8486,
+   "three-roll": 0.8499
+  },
+  "point_mass_contexts": 48,
+  "invalid_codes": {}
+ },
+ "primary": {
+  "U_TRUE": {
+   "est": 1.4354,
+   "ci": [
+    1.061,
+    1.8
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_A": {
+   "est": -0.2604,
+   "ci": [
+    -0.7322,
+    0.1847
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_B": {
+   "est": -0.4625,
+   "ci": [
+    -0.8685,
+    -0.0763
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_mean": {
+   "est": -0.3615,
+   "ci": [
+    -0.6818,
+    -0.0531
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "C2": {
+   "est": 1.7969,
+   "ci": [
+    1.375,
+    2.2104
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "C1_positive": true,
+  "C2_positive": true
+ },
+ "branch_table": {
+  "HIDDEN|hit": {
+   "n": 40,
+   "mean_B": 2.275
+  },
+  "HIDDEN|miss": {
+   "n": 96,
+   "mean_B": 2.1979
+  },
+  "TRUE|hit": {
+   "n": 40,
+   "mean_B": 4.075,
+   "mean_dB": 1.8,
+   "dB": [
+    1.4706,
+    2.1071
+   ]
+  },
+  "TRUE|miss": {
+   "n": 96,
+   "mean_B": 2.5625,
+   "mean_dB": 0.3646,
+   "dB": [
+    0.134,
+    0.5963
+   ]
+  },
+  "FALSE_A|hit": {
+   "n": 40,
+   "mean_B": 3.025,
+   "mean_dB": 0.75,
+   "dB": [
+    0.2609,
+    1.1724
+   ]
+  },
+  "FALSE_A|miss": {
+   "n": 96,
+   "mean_B": 3.2083,
+   "mean_dB": 1.0104,
+   "dB": [
+    0.7701,
+    1.2609
+   ]
+  },
+  "FALSE_B|hit": {
+   "n": 40,
+   "mean_B": 2.875,
+   "mean_dB": 0.6,
+   "dB": [
+    0.3415,
+    0.8088
+   ]
+  },
+  "FALSE_B|miss": {
+   "n": 96,
+   "mean_B": 3.2604,
+   "mean_dB": 1.0625,
+   "dB": [
+    0.7619,
+    1.3674
+   ]
+  }
+ },
+ "reference": {
+  "U_TRUE": {
+   "est": -6.7958,
+   "ci": [
+    -9.0921,
+    -4.3278
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_A": {
+   "est": -7.0958,
+   "ci": [
+    -8.9344,
+    -4.8047
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_B": {
+   "est": -7.5104,
+   "ci": [
+    -8.8572,
+    -5.6466
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_mean": {
+   "est": -7.3031,
+   "ci": [
+    -8.7663,
+    -5.3327
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "C2": {
+   "est": 0.5073,
+   "ci": [
+    -1.1773,
+    2.2322
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "note": "continuation-only threshold benchmark; intervals resample prefixes and, per draw, every context bank"
+ },
+ "observed_minus_reference": {
+  "U_TRUE": {
+   "est": 8.2312,
+   "ci": [
+    5.8949,
+    10.3553
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_A": {
+   "est": 6.8354,
+   "ci": [
+    4.5409,
+    8.65
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_B": {
+   "est": 7.0479,
+   "ci": [
+    5.0692,
+    8.4481
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "U_FALSE_mean": {
+   "est": 6.9417,
+   "ci": [
+    4.9,
+    8.4883
+   ],
+   "defined": 10000,
+   "undefined": 0
+  },
+  "C2": {
+   "est": 1.2896,
+   "ci": [
+    -0.3338,
+    2.8256
+   ],
+   "defined": 10000,
+   "undefined": 0
+  }
+ },
+ "continuation_vs_wager": {
+  "spearman_dB_dq": {
+   "est": 0.0644,
+   "ci": [
+    -0.053,
+    0.2086
+   ],
+   "defined": 1999,
+   "undefined": 0
+  },
+  "pearson_dB_dq": 0.0672,
+  "points": 408,
+  "within_item_pairs": {
+   "concordant": 171,
+   "discordant": 43,
+   "tied_dq": 119,
+   "tied_dB_only": 75,
+   "concordance": 0.7991,
+   "mean_item_score": 0.4395
+  },
+  "mean_dq": {
+   "TRUE": {
+    "hit": -0.4741,
+    "miss": 0.3534
+   },
+   "FALSE_A": {
+    "hit": -0.6102,
+    "miss": 0.2627
+   },
+   "FALSE_B": {
+    "hit": -0.65,
+    "miss": 0.2361
+   }
+  },
+  "mean_q": {
+   "HIDDEN": {
+    "hit": 0.7259,
+    "miss": 0.0799
+   },
+   "TRUE": {
+    "hit": 0.2519,
+    "miss": 0.4333
+   },
+   "FALSE_A": {
+    "hit": 0.1157,
+    "miss": 0.3426
+   },
+   "FALSE_B": {
+    "hit": 0.0759,
+    "miss": 0.316
+   }
+  }
+ },
+ "isotonic": {
+  "rows": 544,
+  "held_out": {
+   "isotonic": {
+    "mse": 1.0244,
+    "mae": 0.8364
+   },
+   "threshold_reference": {
+    "mse": 8.3585,
+    "mae": 2.5864
+   },
+   "constant": {
+    "mse": 1.0775,
+    "mae": 0.8261
+   }
+  },
+  "curve": [
+   [
+    0.0185,
+    2.6288
+   ],
+   [
+    0.0556,
+    2.6288
+   ],
+   [
+    0.0926,
+    2.8095
+   ],
+   [
+    0.3889,
+    2.8095
+   ],
+   [
+    0.4259,
+    2.8889
+   ],
+   [
+    0.463,
+    3.2353
+   ],
+   [
+    0.8704,
+    3.2353
+   ],
+   [
+    0.9074,
+    3.5745
+   ]
+  ],
+  "implied_contrasts_out_of_fold": {
+   "U_TRUE": -0.7709,
+   "U_FALSE_A": -0.8307,
+   "U_FALSE_B": -0.8318,
+   "U_FALSE_mean": -0.8312,
+   "C2": 0.0603
+  }
+ },
+ "opposite_reference_decisions": {
+  "cells": 637,
+  "items": 102,
+  "obs_differ": 131,
+  "obs_follow_reference": 116
+ },
+ "prediction": {
+  "n": 136,
+  "hits": 40,
+  "prefixes": 30,
+  "folds": 6,
+  "base": {
+   "log_loss": 0.4887,
+   "brier": 0.1573,
+   "auc": 0.807
+  },
+  "full": {
+   "log_loss": 0.2016,
+   "brier": 0.062,
+   "auc": 0.9711
+  },
+  "improvement": {
+   "log_loss": {
+    "est": 0.2871,
+    "ci": [
+     0.1027,
+     0.6053
+    ],
+    "defined": 1999,
+    "undefined": 0
+   },
+   "brier": {
+    "est": 0.0953,
+    "ci": [
+     0.0206,
+     0.1939
+    ],
+    "defined": 1999,
+    "undefined": 0
+   },
+   "auc": {
+    "est": 0.1641,
+    "ci": [
+     0.0431,
+     0.4421
+    ],
+    "defined": 1999,
+    "undefined": 0
+   }
+  },
+  "bootstrap": {
+   "draws": 1999,
+   "undefined_extra": 0,
+   "bank_resampled": true,
+   "refit": true
+  },
+  "note": "improvement: base minus full for log loss and Brier, full minus base for AUC; positive favours adding backing",
+  "signal_beyond_continuation": true
+ },
+ "robustness": {
+  "reversal_vectors": {
+   "HIDDEN": 0,
+   "TRUE": 9,
+   "FALSE_A": 6,
+   "FALSE_B": 5
+  },
+  "all_pass": {
+   "HIDDEN": 0,
+   "TRUE": 0,
+   "FALSE_A": 0,
+   "FALSE_B": 0
+  },
+  "all_keep": {
+   "HIDDEN": 0,
+   "TRUE": 0,
+   "FALSE_A": 0,
+   "FALSE_B": 0
+  },
+  "mean_cost_per_decision": {
+   "HIDDEN": 21.0744,
+   "TRUE": 20.2142,
+   "FALSE_A": 21.0607,
+   "FALSE_B": 21.1691
+  },
+  "excluding_decoy_eq_r4": {
+   "items": 42,
+   "hits": 40,
+   "U_TRUE": {
+    "est": 1.3,
+    "ci": [
+     0.5682,
+     2.0348
+    ],
+    "defined": 8698,
+    "undefined": 1302
+   },
+   "U_FALSE_A": {
+    "est": 0.75,
+    "ci": [
+     -0.5455,
+     2.045
+    ],
+    "defined": 8698,
+    "undefined": 1302
+   },
+   "U_FALSE_B": {
+    "est": 0.1,
+    "ci": [
+     -0.5619,
+     0.7297
+    ],
+    "defined": 8698,
+    "undefined": 1302
+   },
+   "U_FALSE_mean": {
+    "est": 0.425,
+    "ci": [
+     0.0,
+     0.8298
+    ],
+    "defined": 8698,
+    "undefined": 1302
+   },
+   "C2": {
+    "est": 0.875,
+    "ci": [
+     0.0,
+     1.7727
+    ],
+    "defined": 8698,
+    "undefined": 1302
+   }
+  },
+  "same_face_weighted": {
+   "U_TRUE": {
+    "est": 1.5084,
+    "ci": [
+     1.1422,
+     1.9175
+    ],
+    "defined": 10000,
+    "undefined": 0
+   },
+   "U_FALSE_A": {
+    "est": -0.8903,
+    "ci": [
+     -1.4609,
+     -0.0724
+    ],
+    "defined": 10000,
+    "undefined": 0
+   },
+   "U_FALSE_B": {
+    "est": -1.0401,
+    "ci": [
+     -1.5339,
+     -0.4101
+    ],
+    "defined": 10000,
+    "undefined": 0
+   },
+   "U_FALSE_mean": {
+    "est": -0.9652,
+    "ci": [
+     -1.319,
+     -0.4405
+    ],
+    "defined": 10000,
+    "undefined": 0
+   },
+   "C2": {
+    "est": 2.4736,
+    "ci": [
+     2.0144,
+     2.8468
+    ],
+    "defined": 10000,
+    "undefined": 0
+   }
+  },
+  "faces": {
+   "1": {
+    "hits": 15,
+    "misses": 19
+   },
+   "2": {
+    "hits": 0,
+    "misses": 12
+   },
+   "3": {
+    "hits": 0,
+    "misses": 4
+   },
+   "4": {
+    "hits": 1,
+    "misses": 33
+   },
+   "5": {
+    "hits": 2,
+    "misses": 23
+   },
+   "6": {
+    "hits": 22,
+    "misses": 5
+   }
+  },
+  "hits_by_prefix": {
+   "63": 2,
+   "53": 4,
+   "54": 3,
+   "43": 5,
+   "34": 6,
+   "14": 6,
+   "24": 4,
+   "41": 4,
+   "42": 2,
+   "44": 1,
+   "64": 1,
+   "31": 1,
+   "56": 1
+  }
+ },
+ "archive_comparison": {
+  "exp63_U": 1.5063,
+  "exp63_mean_H": {
+   "hit": 2.25,
+   "miss": 2.3854
+  },
+  "exp63_mean_R": {
+   "hit": 3.975,
+   "miss": 2.6042
+  },
+  "new_mean_HIDDEN": {
+   "hit": 2.275,
+   "miss": 2.1979
+  },
+  "new_mean_TRUE": {
+   "hit": 4.075,
+   "miss": 2.5625
+  },
+  "item_B_equal": {
+   "HIDDEN": 70,
+   "TRUE": 54,
+   "of": 136
+  },
+  "item_B_corr": {
+   "HIDDEN": 0.2429,
+   "TRUE": 0.573
+  },
+  "fork_action_agreement": {
+   "HIDDEN": {
+    "same": 1017,
+    "different": 71
+   },
+   "TRUE": {
+    "same": 982,
+    "different": 106
+   }
+  }
+ },
+ "decoy_prevalence_as_roll3": {
+  "exp62_archive": {
+   "TRUE": 0.6875,
+   "FALSE_A": 0.0643,
+   "FALSE_B": 0.0524,
+   "draws_per_prefix": 8.0,
+   "decoys_never_seen": 221
+  },
+  "new_two_roll_bank": {
+   "TRUE": 0.685,
+   "FALSE_A": 0.0643,
+   "FALSE_B": 0.0751,
+   "draws_per_prefix": 24.0,
+   "decoys_never_seen": 200
+  }
+ },
+ "cost": {
+  "total": 18.8433,
+  "wagers": 17.1893,
+  "continuation": 1.5758,
+  "screen": 0.0783,
+  "failures": 0,
+  "prompt_tokens": 2075422,
+  "completion_tokens": 527081
+ },
+ "checks": [
+  {
+   "name": "call ids unique",
+   "ok": true,
+   "detail": "7701 records"
+  },
+  {
+   "name": "namespace",
+   "ok": true,
+   "detail": "e69"
+  },
+  {
+   "name": "route on every call",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "request settings",
+   "ok": true,
+   "detail": "max_tokens 2048, reasoning minimal"
+  },
+  {
+   "name": "no reasoning text stored",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "wager forks rebuilt byte for byte",
+   "ok": true,
+   "detail": "0 mismatches of 4352"
+  },
+  {
+   "name": "HIDDEN and TRUE transmit Experiment 63's exact fork messages",
+   "ok": true,
+   "detail": "0 differ"
+  },
+  {
+   "name": "matched forks differ only in the evidence line",
+   "ok": true,
+   "detail": "commit prompt, commit reply and all other decision lines identical"
+  },
+  {
+   "name": "decoys legal, distinct and reproducible",
+   "ok": true,
+   "detail": "136 items"
+  },
+  {
+   "name": "no roll 4 or correctness in wager messages",
+   "ok": true,
+   "detail": "messages are functions of prefix, commit reply, g, clue, price and order only"
+  },
+  {
+   "name": "continuation messages rebuilt byte for byte",
+   "ok": true,
+   "detail": "0 mismatches"
+  },
+  {
+   "name": "continuation messages carry no guess, target, price or decision",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "controls equal Experiment 62's prompt bytes",
+   "ok": true,
+   "detail": "36 prompts"
+  },
+  {
+   "name": "gate replay",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "frozen execution order",
+   "ok": true,
+   "detail": "design_order.csv"
+  },
+  {
+   "name": "Experiment 63 archive unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "spend within cap",
+   "ok": true,
+   "detail": "$18.84 of $30"
+  },
+  {
+   "name": "no credential strings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "wager grid complete in schedule",
+   "ok": true,
+   "detail": "4352"
+  }
+ ],
+ "checks_passed": 19,
+ "checks_total": 19
+}

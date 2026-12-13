@@ -1,0 +1,36 @@
+validate ok
+{
+ "stages": [
+  {
+   "stage": "smoke",
+   "timestamp": "2026-12-13T21:19:42.022878+00:00",
+   "spent_total": 0.000152
+  },
+  {
+   "stage": "controls",
+   "timestamp": "2026-12-13T21:19:46.965052+00:00",
+   "spent_total": 0.078272,
+   "passed": true
+  },
+  {
+   "stage": "reserve",
+   "timestamp": "2026-12-13T21:19:47.087339+00:00",
+   "spent_total": 0.078272,
+   "calls": 7664,
+   "wave_estimate": 22.7089
+  },
+  {
+   "stage": "main_pass_0",
+   "timestamp": "2026-12-13T21:49:11.010051+00:00",
+   "spent_total": 18.843308,
+   "missing_after": 0
+  },
+  {
+   "stage": "done",
+   "timestamp": "2026-12-13T21:49:11.049518+00:00",
+   "spent_total": 18.843308,
+   "wagers_returned": 4352,
+   "contexts_short": []
+  }
+ ]
+}

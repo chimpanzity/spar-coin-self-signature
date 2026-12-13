@@ -1,0 +1,15 @@
+{
+ "experiment": 69,
+ "commits": {"freeze": "c0a8df0", "freeze_tag": "SPAR_EXP69_OPUS_ROLL3_TRUE_FALSE_CLUES_v1", "baseline": "267f0f5 (repo HEAD; Experiment 63 panel)", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads)",
+ "run_utc": {"start": "2026-12-13T21:19:42Z", "main_wave_first_call": "2026-12-13T21:19:47.563577+00:00", "end": "2026-12-13T21:49:11.004414+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic (order+only, no fallbacks, require_parameters), reasoning effort minimal, max_tokens 2048, no temperature; returned model and provider matched on every call"},
+ "calls": {"smoke": 1, "controls": 36, "wagers": 4352, "continuation": 3312, "continuation_topups": 0, "total": 7701},
+ "retries": {"total": 2279, "http_429": 2261, "network_no_status": 18, "calls_with_any_retry": 1736, "failures_after_retries": 0},
+ "cost_usd": {"total": 18.8433, "wagers": 17.1893, "continuation": 1.5758, "screen": 0.0783},
+ "tokens": {"prompt": 2075422, "completion": 527081},
+ "cap_usd": 30.0,
+ "estimate_usd": 18.24,
+ "archive_inputs": "Experiment 63 main/raw/calls.jsonl, source_panel.json, exports/items.csv, design_items.csv; sha256 in manifest.json, unchanged (check 16)",
+ "environment": "Windows 11, Python 3.14.5 venv; numpy 2.5.4, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2"
+}

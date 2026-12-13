@@ -43,7 +43,7 @@ def make(exp, S, rows):
     ax.set_ylabel("U = mean ΔB (hits) − mean ΔB (misses)\nprices out of 8", color=INK)
     ax.set_title("Clue-driven change in backing, hits minus misses (95% prefix-bootstrap intervals)", color=INK, fontsize=10, loc="left")
     _style(ax)
-    ax.legend(frameon=False, loc="upper right", labelcolor=INK)
+    ax.legend(frameon=False, loc="center", bbox_to_anchor=(0.45, 0.55), labelcolor=INK)
     fig.tight_layout()
     fig.savefig(fd / "fig1_U_true_false.png")
     plt.close(fig)
