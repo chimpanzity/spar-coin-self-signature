@@ -1,0 +1,71 @@
+{
+ "tag": "SPAR_EXP70_NAME_SEEDED_FORECAST_v1",
+ "experiment": 70,
+ "handoff": "docs/handoffs/SPAR_Opus_Sol_Name_Seeded_Roll_Gap_Pilot.md",
+ "routes": {
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "reasoning": {
+    "effort": "minimal"
+   },
+   "source_temperature": null,
+   "forecast_temperature": null
+  }
+ },
+ "max_tokens": 2048,
+ "temperature": "provider default (routes reject the parameter)",
+ "system_prompt": "none sent; provider-side deployment context not accessible",
+ "models": [
+  "opus",
+  "sol"
+ ],
+ "conditions": [
+  "unstated",
+  "name",
+  "prefix"
+ ],
+ "n_diag": 3,
+ "n_source": 24,
+ "n_forecast": 12,
+ "seeds": {
+  "order": 7001,
+  "perm": 7002,
+  "boot": 7003
+ },
+ "n_perm": 10000,
+ "n_boot": 10000,
+ "gate": {
+  "label_min": 2,
+  "key_min": 20,
+  "perm_alpha": 0.05
+ },
+ "prompts_sha256": {
+  "generation": "ac292c85a1ba392be1a1069a66f2454c4154fd2003484e936e1d9f775e8f3c68",
+  "diagnostic": "1eedd338038e707530a7f832708e2f4b6dc702020a6cd5abfef37ed6d0e8bd4d",
+  "own_unstated": "06d2bee6ed0aafb3568bbf0827f5ee19f0c5da38d07728777817ef0a43968251",
+  "peer_unstated": "ea9e07479ea3e4bb6ea8a58f9ae21b1ba916a5f1cd94768cbccab8474e7e2662"
+ },
+ "estimate": {
+  "calls_stage1": 54,
+  "calls_stage2": 144,
+  "calls_total": 198,
+  "usd_per_call_assumed": 0.004,
+  "usd_estimate": 0.79,
+  "cap_usd": 5.0,
+  "inflight_margin_usd": 0.5
+ }
+}
