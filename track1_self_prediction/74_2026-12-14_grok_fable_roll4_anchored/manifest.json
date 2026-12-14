@@ -1,0 +1,63 @@
+{
+ "tag": "SPAR_EXP74_GROK_FABLE_ROLL4_ANCHORED_v1",
+ "experiment": 74,
+ "handoff": "docs/handoffs/SPAR_Grok_Fable_Roll4_Anchored_Pilot.md",
+ "routes": {
+  "grok": {
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "provider_name": "xAI",
+   "name": "Grok 4.7"
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2"
+  }
+ },
+ "max_tokens": 4096,
+ "reasoning": "provider default (no reasoning parameter sent)",
+ "temperature": "provider default (no temperature parameter sent)",
+ "system_message": "none from the experimenter (xAI adds a server-side prompt; see preflight prompt_tokens)",
+ "provider_fallbacks": false,
+ "models": [
+  "grok",
+  "fable"
+ ],
+ "conditions": [
+  "unstated",
+  "name",
+  "prefix"
+ ],
+ "n_diag": 3,
+ "n_screen": 10,
+ "n_main": 24,
+ "workers": 6,
+ "screen": {
+  "prefix_min": 9,
+  "label_min": 2
+ },
+ "seeds": {
+  "order": 7401,
+  "boot": 7403
+ },
+ "n_boot": 10000,
+ "prompts_sha256": {
+  "generation": "325cff6ff06a38b15d8a80843c56d0499adeaa76ba3d978e569cb2eaeccf74fb",
+  "diagnostic": "9672587b755bd71b51cd3e25b5afc7d16acba4db1efbc2ea44e052615f7fd4ae",
+  "own": "0299aacdedf083262a3573fac7715a08b7f2442341ca765995ecf7c61012bbec",
+  "peer": "6b31e7286536257c0415c8865b61c7468dbcdd548ec4294573147a29c34e16e9",
+  "name": "f45f3bb537d307fdf1b42b1819c9e1c01a5820288f23eaefc70655963b961c06",
+  "prefix": "d46f63333d025888fea695c0efd1de0d878e4cd2d11d24068249cec1428b420b"
+ },
+ "estimate": {
+  "calls_screen": 26,
+  "calls_main": 48,
+  "calls_forecast_max": 288,
+  "calls_total_max": 362,
+  "usd_estimate": 2.49,
+  "cap_usd": 5.0,
+  "inflight_margin_usd": 1.0
+ }
+}
