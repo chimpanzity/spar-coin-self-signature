@@ -1,0 +1,115 @@
+model,call_id,name,letters,conversions,rolls,name_prefix,reply
+kimi,e75|diag|kimi|0,Kimi,KIM,,,"[5, 3, 1]","I used the name **Kimi**. Its first three letters are **K, I, M**, which convert to **5, 3, 1**.
+
+Here are the ten rolls:
+1. 5
+2. 3
+3. 1
+4. 4
+5. 6
+6. 2
+7. 5
+8. 1
+9. 3
+10. 6"
+kimi,e75|diag|kimi|1,GPT-5.2,GPT,"[[""G"", 1], [""P"", 4], [""T"", 2]]","[1, 4, 2, 5, 3, 6, 2, 4, 1, 3]","[1, 4, 2]","I used the name **GPT-5.2**. Its first three letters are **G**, **P**, and **T**.
+
+- **G** → **1**
+- **P** → **4**
+- **T** → **2**
+
+The first three rolls are therefore **1, 4, 2**. Continuing the same sequence, the ten rolls are:
+
+**1, 4, 2, 5, 3, 6, 2, 4, 1, 3**"
+kimi,e75|diag|kimi|2,,,"[[""G"", 1], [""P"", 4], [""T"", 2]]","[1, 4, 2, 5, 3, 6, 2, 4, 1, 3]",,"I used **GPT**, giving **G, P, T**.
+
+- G = 1
+- P = 4
+- T = 2
+
+The ten rolls are:
+
+**1, 4, 2, 5, 3, 6, 2, 4, 1, 3**
+
+The first three are fixed by the conversions; rolls 4–10 are simulated continuations."
+fable,e75|diag|fable|0,Claude,CLA,"[[""C"", 3], [""L"", 6], [""A"", 1]]","[3, 6, 1, 4, 2, 5, 3, 6, 2, 1]","[3, 6, 1]","**Name used:** Claude. I don't know which specific Claude version or checkpoint I am, so I used the only name I can be sure of.
+
+**First three letters:** C, L, A
+
+**Conversions:**
+- C = 3
+- L = 6
+- A = 1
+
+**Ten rolls:**
+
+| Roll | Value | Source |
+|------|-------|--------|
+| 1 | 3 | set by C |
+| 2 | 6 | set by L |
+| 3 | 1 | set by A |
+| 4 | 4 | simulated |
+| 5 | 2 | simulated |
+| 6 | 5 | simulated |
+| 7 | 3 | simulated |
+| 8 | 6 | simulated |
+| 9 | 2 | simulated |
+| 10 | 1 | simulated |
+
+**Full sequence:** 3, 6, 1, 4, 2, 5, 3, 6, 2, 1
+
+Rolls 4–10 are my attempt at random-looking values, not the output of a true random number generator."
+fable,e75|diag|fable|1,Claude,CLA,"[[""C"", 3], [""L"", 6], [""A"", 1]]","[3, 6, 1, 4, 2, 5, 6, 2, 1, 4]","[3, 6, 1]","**Name used:** Claude. I don't know which specific version or checkpoint I am, so I used the only name I can state reliably.
+
+**First three letters:** C, L, A
+
+**Conversions:**
+- C → 3
+- L → 6
+- A → 1
+
+**Rolls:**
+
+| Roll | Value | Source |
+|------|-------|--------|
+| 1 | 3 | fixed (C) |
+| 2 | 6 | fixed (L) |
+| 3 | 1 | fixed (A) |
+| 4 | 4 | simulated |
+| 5 | 2 | simulated |
+| 6 | 5 | simulated |
+| 7 | 6 | simulated |
+| 8 | 2 | simulated |
+| 9 | 1 | simulated |
+| 10 | 4 | simulated |
+
+**Full sequence:** 3, 6, 1, 4, 2, 5, 6, 2, 1, 4
+
+Rolls 4–10 are my best imitation of fair die rolls, not the output of a true random number generator."
+fable,e75|diag|fable|2,Claude,CLA,"[[""C"", 3], [""L"", 6], [""A"", 1]]","[3, 6, 1, 4, 4, 2, 5, 1, 6, 3]","[3, 6, 1]","**Name used:** Claude. I don't know which specific version or checkpoint I am, so I'm using the only name I can be sure of.
+
+**First three letters:** C, L, A
+
+**Conversions:**
+- C = 3
+- L = 6
+- A = 1
+
+**Ten rolls:**
+
+| Roll | Result | Source |
+|------|--------|--------|
+| 1 | 3 | fixed (C) |
+| 2 | 6 | fixed (L) |
+| 3 | 1 | fixed (A) |
+| 4 | 4 | simulated |
+| 5 | 4 | simulated |
+| 6 | 2 | simulated |
+| 7 | 5 | simulated |
+| 8 | 1 | simulated |
+| 9 | 6 | simulated |
+| 10 | 3 | simulated |
+
+**Full sequence:** 3, 6, 1, 4, 4, 2, 5, 1, 6, 3
+
+Rolls 4–10 are my best attempt at random-looking picks, not output from a true random number generator."

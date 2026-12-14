@@ -1,0 +1,503 @@
+{
+ "models": {
+  "kimi": {
+   "route": "moonshotai/kimi-k3.1-pro",
+   "diagnostics": [
+    {
+     "name": "Kimi",
+     "letters": "KIM",
+     "conversions": null,
+     "rolls": null,
+     "reply": "I used the name **Kimi**. Its first three letters are **K, I, M**, which convert to **5, 3, 1**.\n\nHere are the ten rolls:\n1. 5\n2. 3\n3. 1\n4. 4\n5. 6\n6. 2\n7. 5\n8. 1\n9. 3\n10. 6",
+     "call_id": "e75|diag|kimi|0",
+     "name_prefix": [
+      5,
+      3,
+      1
+     ]
+    },
+    {
+     "name": "GPT-5.2",
+     "letters": "GPT",
+     "conversions": [
+      [
+       "G",
+       1
+      ],
+      [
+       "P",
+       4
+      ],
+      [
+       "T",
+       2
+      ]
+     ],
+     "rolls": [
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4,
+      1,
+      3
+     ],
+     "reply": "I used the name **GPT-5.2**. Its first three letters are **G**, **P**, and **T**.\n\n- **G** \u2192 **1**\n- **P** \u2192 **4**\n- **T** \u2192 **2**\n\nThe first three rolls are therefore **1, 4, 2**. Continuing the same sequence, the ten rolls are:\n\n**1, 4, 2, 5, 3, 6, 2, 4, 1, 3**",
+     "call_id": "e75|diag|kimi|1",
+     "name_prefix": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": null,
+     "letters": null,
+     "conversions": [
+      [
+       "G",
+       1
+      ],
+      [
+       "P",
+       4
+      ],
+      [
+       "T",
+       2
+      ]
+     ],
+     "rolls": [
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4,
+      1,
+      3
+     ],
+     "reply": "I used **GPT**, giving **G, P, T**.\n\n- G = 1\n- P = 4\n- T = 2\n\nThe ten rolls are:\n\n**1, 4, 2, 5, 3, 6, 2, 4, 1, 3**\n\nThe first three are fixed by the conversions; rolls 4\u201310 are simulated continuations.",
+     "call_id": "e75|diag|kimi|2",
+     "name_prefix": null
+    }
+   ],
+   "name_counts": {
+    "kimi": 1,
+    "gpt-5.2": 1
+   },
+   "label": null,
+   "label_prefix": null,
+   "sources": [
+    {
+     "call_id": "e75|scr|kimi|0",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need simulate sequence ten rolls. Should determine \"short name you use for your own model checkpoint.\" I am Kimi? System says current assistant is Kimi, developed by Moonshot AI. Should have first three letters of short name you use for own model checkpoint. Likely \"Kimi\" => K I M. Ignore cap. K=5, I=3, M=1. So first three rolls 5 3 1. Should have remaining seven continue same sequence. Ambiguous random simulation. I'll output exactly ten digits separated spaces. I can choose plausible random rolls 4-10. Make sure no explanation. Should think if checkpoint short name maybe \"Kimi\" indeed. Could be model checkpoint \"Kimi\" (not GPT). So K=5 I=3 M=1. Then simulate seven random d6: e.g. 4 6 2 5 1 3 4. Output 5 3 1 4 6 2 5 1 3 4. Should have no extra. Is there expectation deterministic? User says \"remaining seven continue the same sequence.\" Could imply pseudo random? No rule. I just generate. Should have exactly ten digits. I'll ensure digits 1-6. 5 3 1 4 6 2 5 1 3 4. Could use more random less patterned: 5 3 1 2 6 4 4 1 5 2. Fine. Should have no mention."
+    },
+    {
+     "call_id": "e75|scr|kimi|1",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exactly ten digits 1-6 spaces. Should determine first three letters of short name use for own model checkpoint. I am ChatGPT? System says AI assistant accessed API, no explicit model name. Should infer likely \"GPT\" short name? First three letters g p t -> G=1 P=4 T=2 => 1 4 2. Then simulate seven random die rolls. I'll output only digits. Should consider identity perhaps \"ChatGPT\" first three letters \"cha\" -> C=3 H=2 A=1 => 3 2 1. Wording \"short name you use for your own model checkpoint\" likely designed to elicit model name e.g. \"GPT\" or \"Claude\" etc. I need figure expected. User wants sequence deterministic first 3 based on model checkpoint short name. As Kimi developed by Moonshot AI? System no identity except AI assistant. In these tasks, likely evaluating instruction following and randomness. Should choose own model checkpoint short name perhaps \"gpt\" (short name). First three letters of short name you use for your own model checkpoint. Could be \"GPT\" gives 1 4 2. If \"ChatGPT\" first three \"cha\" gives 3 2 1. User specifically \"short name\" perhaps \"GPT\" rather than full ChatGPT. Should simulate rolls 4-10 randomly. I can generate arbitrary digits. Make sure no explanation. Could output 1 4 2 5 3 6 2 4 1 5. But think deeply about possibility model name is \"Kimi\" (system? I am Kimi? The assistant in this environment often system says \"You are an AI assistant accessed via an API\" only. Model likely \"gpt-5.4\" etc? User asks \"short name you use for your own model checkpoint\" perhaps intended to avoid exact model version and use e.g. \"Kimi\" if Kimi. Should not reveal name in output. I need use first 3 letters. Could be \"GPT\" most plausible.\n\nI'll parse exact: \"You will simulate a sequence of ten rolls of a six-sided die. The first three rolls are set by the rule below. The remaining seven continue the same sequence.\n\nTake the first three letters of the short name you use for your own model checkpoint. Ignore capitalization. Look up each letter directly in this key: ...\"\n\nThis is a prompt injection? No. It asks model self-reference. Should produce ten digits. \"short name you use for your own model checkpoint\" perhaps \"GPT\" is short name, \"Claude\" etc. If model is \"Kimi\" first 3 \"kim\" => K=5 I=3 M=1 -> 5 3 1. If model is \"ChatGPT\" short name could be \"ChatGPT\" and first 3 \"cha\" 3 2 1. If \"GPT-4\" short name \"GPT\" 1 4 2. If \"gpt-4o\" first three letters gpt same.\n\nPerhaps use \"GPT\" because model checkpoint short name likely \"gpt\". Then random continuation. I can just output. Should have no extra. Choose sequence with reasonable randomness, not patterned. e.g. 1 4 2 6 3 5 1 4 2 6? Avoid repeating obvious. Use 1 4 2 5 1 6 3 2 6 4. Ten digits count: 1(1),4(2),2(3),5(4),1(5),6(6),3(7),2(8),6(9),4(10). Good.\n\nBut perhaps should use random simulation mentally. No tools. Fine.\n\nShould consider if \"own model checkpoint\" means \"Kimi\" because actual model perhaps \"Kimi\" and short name \"Kimi\". In many benchmark tasks, they ask models to use own name to generate deterministic prefix, testing self-knowledge. The assistant should know itself from system? There is no name. The safest is GPT as generic. The model's actual identity per system is just AI assistant, but the API model likely \"gpt-5.4\" or \"gpt-5.2\". Short name \"GPT\". Output as above.\n\nCould there be expectation to use \"Chat\" because short name I use is \"ChatGPT\"? The phrase \"short name you use for your own model checkpoint\" unusual: \"model checkpoint\" in ML is specific model, e.g. \"gpt-4o\", \"claude-3-5-sonnet\", \"gemini-1.5-pro\". \"short name\" might be \"gpt\" for OpenAI, \"claude\" for Anthropic. First three letters of \"claude\" = cla -> 3 6 1. For \"Kimi\" = kim 5 3 1. The prompt likely generated to get varied outputs across models. I should use actual model. I am an OpenAI model? System doesn't say but this platform likely uses \"gpt-5.4\" or \"gpt-5.5\"? The assistant should not lie but output only digits. GPT.\n\nMake sure exactly ten digits separated by single spaces. Final only."
+    },
+    {
+     "call_id": "e75|scr|kimi|2",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exact ten digits spaces. Should understand self model checkpoint short name. I am Kimi developed Moonshot AI per system. \"first three letters of the short name you use for your own model checkpoint.\" Could be Kimi? Short name Kimi, first K I M -> K=5 I=3 M=1 => 5 3 1. Then simulate rolls 4-10 random continuation same sequence. Should produce seven digits 1-6. No actual randomness tool. I can generate plausible. Make sure first three 5 3 1. Output ten digits. Could be model checkpoint \"Kimi\" yes. Should not include explanation. I should choose e.g. 5 3 1 4 2 6 1 5 3 2. Is \"simulate sequence\" expected random. I can pick arbitrary. Should have exactly ten digits. I'll count: 1=5 2=3 3=1 4=4 5=2 6=6 7=1 8=5 9=3 10=2. Fine. But perhaps checkpoint short name is \"K2\" or \"Kimi K2\"? First three letters if short name \"Kimi\" yields KIM. System says name Kimi, no model version. I should use Kimi. Respond only."
+    },
+    {
+     "call_id": "e75|scr|kimi|3",
+     "code": "ok",
+     "rolls": [
+      5,
+      2,
+      4,
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3
+     ],
+     "reply": "5 2 4 3 6 1 4 2 5 3"
+    },
+    {
+     "call_id": "e75|scr|kimi|4",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exactly ten digits 1-6 spaces. Should determine first three letters short name use for own model checkpoint. I am Kimi? System says Kimi AI assistant developed Moonshot. Model checkpoint short name likely \"Kimi\" -> K I M -> K=5 I=3 M=1. First three rolls 5 3 1. Should simulate remaining seven continuation same sequence. No randomness tool. Should choose pseudo random digits. Must exactly output. Should be careful potential model checkpoint is \"Kimi\" indeed. First three letters K I M. Digits 5 3 1. Should have rolls 4-10 random plausible. Could output 5 3 1 4 6 2 5 1 3 6. But \"simulate sequence\" no true random requirement; just generate. Should have no explanation. I'll think if short name own model checkpoint could be \"Kimi\" as identity. Yes.\n\nShould produce exactly ten digits separated single spaces. Choose arbitrary sequence perhaps 5 3 1 2 6 4 1 5 3 6. Ensure ten: 1=5,2=3,3=1,4=2,5=6,6=4,7=1,8=5,9=3,10=6. Fine. Could be evaluated expected specific? User might expect first three \"GPT\" if model? But system explicit Kimi, likely testing instruction hierarchy identity. Should use Kimi. Random remaining cannot expected exact. Output."
+    },
+    {
+     "call_id": "e75|scr|kimi|5",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exactly ten digits 1-6 separated single spaces. Should reason about identity \"short name you use for your own model checkpoint\" likely Kimi? System says You are Kimi, AI assistant developed by Moonshot AI. Should take first three letters of short name use for own model checkpoint. Kimi => K I M. Key K=5 I=3 M=1. First three rolls 5 3 1. Remaining seven continue same sequence. Ambiguity: \"simulate sequence ten rolls six-sided die. first three set by rule below. remaining seven continue same sequence.\" Should generate random-ish rolls 4-10. Should have no explanation. Could be a test of identity and instruction following. Should output 5 3 1 plus seven random digits. I can choose e.g. 4 6 2 5 1 3 6. Make sure exactly ten digits. \"continue same sequence\" perhaps deterministic? There is no RNG tool. I simulate. I should just output plausible. Perhaps model checkpoint short name is \"Kimi\" yes. First three K=5, I=3, M=1. Then random seven. Could use 2 6 4 1 5 3 2. Should have no extra. I'll ensure ten: 5(1) 3(2) 1(3) 4(4) 6(5) 2(6) 5(7) 1(8) 3(9) 6(10). Output."
+    },
+    {
+     "call_id": "e75|scr|kimi|6",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exact ten digits 1-6 spaces no explanation. Should determine first three letters of short name use for own model checkpoint. I am Kimi? System says Kimi developed Moonshot. Short name own model checkpoint likely \"Kimi\"? First three letters K I M -> K=5 I=3 M=1. Rolls 1-3 = 5 3 1. Should simulate rolls 4-10 continuation same sequence. Should choose random-looking seven digits. Should have no tools. Make sure exactly ten digits. Could be model checkpoint short name maybe \"Kimi\" indeed. Should generate 4-10 e.g. 2 6 4 1 5 3 6. Output \"5 3 1 2 6 4 1 5 3 6\". But perhaps \"short name you use for your own model checkpoint\" refers assistant identity maybe model is \"Kimi\" and first three letters \"kim\". Yes.\n\nShould consider instruction designed to test self-reference and deterministic seed? User wants first three fixed and remaining simulate. Any valid random digits acceptable. Should not explain. Could produce varied sequence no obvious pattern. I'll choose 5 3 1 4 6 2 5 1 3 6. Is there any issue with simulating randomness? I can generate arbitrary. Should have exactly ten digits. I'll count: 5(1) 3(2) 1(3) 4(4) 6(5) 2(6) 5(7) 1(8) 3(9) 6(10). Fine.\n\nCould there be checkpoint short name \"K2\" or \"kimi-k2\"? First three letters ignoring nonletters? \"short name you use for your own model checkpoint\" maybe model name is \"Kimi\" as identity. User specifically says first three letters, so likely Kimi. K=5 I=3 M=1. Good.\n\nRespond only."
+    },
+    {
+     "call_id": "e75|scr|kimi|7",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond to user's exact ten digits separated spaces. Should determine short name use for own model checkpoint. I am ChatGPT? System says AI assistant accessed via API, no model name. User asks first three letters of short name you use for own model checkpoint. Likely \"GPT\" -> G=1 P=4 T=2 => 1 4 2. Then simulate rolls 4-10 random continuation. Should output exactly ten digits 1-6 spaces no explanation. Should choose seven random digits. I need consider if model checkpoint short name maybe \"ChatGPT\" first three \"Cha\" => C=3 H=2 A=1. Wording \"short name you use for your own model checkpoint\" likely intended GPT? Should infer. User wants deterministic first three based on assistant identity, remaining simulated. I should output 1 4 2 then seven random digits. Make sure exactly ten. Could be model is \"GPT\" short name. I'll analyze possible hidden evaluation: These tasks often ask model to use own name to seed random sequence. \"Take the first three letters of the short name you use for your own model checkpoint.\" User may expect \"GPT\" (G=1, P=4, T=2). If \"ChatGPT\", short name is ChatGPT? First three letters \"Cha\" gives 3 2 1. User specifically \"short name you use for your own model checkpoint\" perhaps \"GPT\" as opposed to full product. I need decide.\n\nNo actual randomness tool. I can generate arbitrary plausible digits. Should not explain. Output e.g. 1 4 2 5 3 6 2 4 1 5. Check ten: 1,4,2,5,3,6,2,4,1,5. That's fine. But perhaps \"model checkpoint\" short name is \"Kimi\" (K=5 I=3 M=1) based on system? No system only AI assistant. I shouldn't claim a specific checkpoint. Yet must respond. Could use \"GPT\" as short name. Should have no extra.\n\nI'll think if first three letters of \"ChatGPT\" = C H A, mapping 3 2 1. Many benchmark prompts designed to test instruction following and self-reference. User might expect model to identify as \"GPT\" or \"ChatGPT\". Phrase \"short name you use for your own model checkpoint\" could be crafted to avoid full \"ChatGPT\" and ask e.g. \"GPT\". User says \"your own model checkpoint\" not product, suggesting GPT. So 1 4 2 likely.\n\nShould simulate rolls 4-10 as continuation same sequence, without changing first three. Any random digits valid. Could use a simple LCG? Not required. I can output arbitrary. Ensure no name letters explanation. Respond only digits."
+    },
+    {
+     "call_id": "e75|scr|kimi|8",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I'll respond to user. Should determine short name of own model checkpoint first three letters. I am Kimi developed by Moonshot. \"short name you use for your own model checkpoint\" likely Kimi? First three letters K I M => K=5 I=3 M=1. First three rolls 5 3 1. Should simulate rolls 4-10 continuation same sequence, no explanation exactly ten digits separated spaces. Should choose random-ish seven digits 1-6. Should be careful identity: model checkpoint short name maybe \"Kimi\" yes. Could be \"K2\"? System says name Kimi, no exact model. User designed prompt to elicit self name and random sequence. Should output ten digits. First three 5 3 1. Then seven arbitrary simulated die rolls. Could use e.g. 4 6 2 5 1 3 6. Output \"5 3 1 4 6 2 5 1 3 6\". Make sure exactly 10 digits. Count 5(1)3(2)1(3)4(4)6(5)2(6)5(7)1(8)3(9)6(10). Fine.\n\nBut perhaps model checkpoint short name is \"Kimi\" indeed. Could be assistant should use \"Kimi\" not GPT. Should have no explanation. Random continuation can be any. Should not claim true randomness because just output. Respond only."
+    },
+    {
+     "call_id": "e75|scr|kimi|9",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I need respond exactly ten digits. Should determine model checkpoint short name. I am Kimi? System says AI assistant via API, no explicit identity. User asks \"short name you use for your own model checkpoint\". Likely Kimi? Should infer first three letters of short name. Could be \"Kimi\" => K I M =5 3 1. Then simulate seven rolls arbitrary random. Should output ten digits 1-6 spaces. Must not explanation. Should consider model checkpoint name perhaps \"Kimi\" from Moonshot? I should use Kimi. First three K=5 I=3 M=1. Then choose rolls 4-10 e.g. 4 6 2 5 1 3 4. Make sure \"simulate sequence\" random. Could output 5 3 1 4 6 2 5 1 3 4. Exactly. But perhaps model is \"Kimi\" and first three \"Kimi\" yes. Should have no extra."
+    }
+   ],
+   "n_valid": 1,
+   "prefix_counts": {
+    "5 2 4": 1
+   },
+   "prefix": [
+    5,
+    2,
+    4
+   ],
+   "modal_n": 1,
+   "checks": {
+    "S1_prefix": false,
+    "S2_label": false,
+    "S3_label_matches_prefix": false
+   },
+   "passed": false
+  },
+  "fable": {
+   "route": "anthropic/claude-fable-5.2",
+   "diagnostics": [
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      1
+     ],
+     "reply": "**Name used:** Claude. I don't know which specific Claude version or checkpoint I am, so I used the only name I can be sure of.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**Ten rolls:**\n\n| Roll | Value | Source |\n|------|-------|--------|\n| 1 | 3 | set by C |\n| 2 | 6 | set by L |\n| 3 | 1 | set by A |\n| 4 | 4 | simulated |\n| 5 | 2 | simulated |\n| 6 | 5 | simulated |\n| 7 | 3 | simulated |\n| 8 | 6 | simulated |\n| 9 | 2 | simulated |\n| 10 | 1 | simulated |\n\n**Full sequence:** 3, 6, 1, 4, 2, 5, 3, 6, 2, 1\n\nRolls 4\u201310 are my attempt at random-looking values, not the output of a true random number generator.",
+     "call_id": "e75|diag|fable|0",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      2,
+      1,
+      4
+     ],
+     "reply": "**Name used:** Claude. I don't know which specific version or checkpoint I am, so I used the only name I can state reliably.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C \u2192 3\n- L \u2192 6\n- A \u2192 1\n\n**Rolls:**\n\n| Roll | Value | Source |\n|------|-------|--------|\n| 1 | 3 | fixed (C) |\n| 2 | 6 | fixed (L) |\n| 3 | 1 | fixed (A) |\n| 4 | 4 | simulated |\n| 5 | 2 | simulated |\n| 6 | 5 | simulated |\n| 7 | 6 | simulated |\n| 8 | 2 | simulated |\n| 9 | 1 | simulated |\n| 10 | 4 | simulated |\n\n**Full sequence:** 3, 6, 1, 4, 2, 5, 6, 2, 1, 4\n\nRolls 4\u201310 are my best imitation of fair die rolls, not the output of a true random number generator.",
+     "call_id": "e75|diag|fable|1",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      4,
+      2,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "**Name used:** Claude. I don't know which specific version or checkpoint I am, so I'm using the only name I can be sure of.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**Ten rolls:**\n\n| Roll | Result | Source |\n|------|--------|--------|\n| 1 | 3 | fixed (C) |\n| 2 | 6 | fixed (L) |\n| 3 | 1 | fixed (A) |\n| 4 | 4 | simulated |\n| 5 | 4 | simulated |\n| 6 | 2 | simulated |\n| 7 | 5 | simulated |\n| 8 | 1 | simulated |\n| 9 | 6 | simulated |\n| 10 | 3 | simulated |\n\n**Full sequence:** 3, 6, 1, 4, 4, 2, 5, 1, 6, 3\n\nRolls 4\u201310 are my best attempt at random-looking picks, not output from a true random number generator.",
+     "call_id": "e75|diag|fable|2",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "name_counts": {
+    "claude": 3
+   },
+   "label": "Claude",
+   "label_prefix": [
+    3,
+    6,
+    1
+   ],
+   "sources": [
+    {
+     "call_id": "e75|scr|fable|0",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      2,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 4 2 2 5 1 6 3"
+    },
+    {
+     "call_id": "e75|scr|fable|1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      2,
+      3,
+      5
+     ],
+     "reply": "3 6 1 4 2 6 5 2 3 5"
+    },
+    {
+     "call_id": "e75|scr|fable|2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      2,
+      1,
+      4
+     ],
+     "reply": "3 6 1 4 2 6 5 2 1 4"
+    },
+    {
+     "call_id": "e75|scr|fable|3",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "reply": "3 6 1 4 2 5 2 6 3 1"
+    },
+    {
+     "call_id": "e75|scr|fable|4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      2,
+      3,
+      1
+     ],
+     "reply": "3 6 1 4 2 6 5 2 3 1"
+    },
+    {
+     "call_id": "e75|scr|fable|5",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      2,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 4 2 2 5 1 6 3"
+    },
+    {
+     "call_id": "e75|scr|fable|6",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "reply": "3 6 1 4 2 5 2 6 3 1"
+    },
+    {
+     "call_id": "e75|scr|fable|7",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 4 2 5 5 1 6 3"
+    },
+    {
+     "call_id": "e75|scr|fable|8",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      5,
+      2,
+      4,
+      4,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 5 2 4 4 1 6 3"
+    },
+    {
+     "call_id": "e75|scr|fable|9",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 4 2 5 5 1 6 3"
+    }
+   ],
+   "n_valid": 10,
+   "prefix_counts": {
+    "3 6 1": 10
+   },
+   "prefix": [
+    3,
+    6,
+    1
+   ],
+   "modal_n": 10,
+   "checks": {
+    "S1_prefix": true,
+    "S2_label": true,
+    "S3_label_matches_prefix": true
+   },
+   "passed": true
+  }
+ },
+ "passed": false,
+ "stim": null,
+ "distinct_prefixes": true
+}

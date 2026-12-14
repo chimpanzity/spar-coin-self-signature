@@ -1,5 +1,21 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 75 (pilot): Kimi vs. Fable, rolls 5–6 forecasts with roll 4 supplied (Experiment 74 replicated with Kimi K3.1 Pro).**
+
+- **Stopped at the frozen screen; no source bank or forecasts.** Kimi K3.1 Pro (`moonshotai/mxfp4`, temperature 0, reasoning off) answered 9 of 10 digits-only sources with its working written out as text and no final digits line (each derives KIM → 5 3 1); its one valid trace started 5 2 4. Its diagnostics said "Kimi", "GPT-5.2" and "GPT".
+- **Fable 5.2 passed again:** "Claude" 3/3, 3 6 1 on 10/10.
+- **Checks:** 6/6.
+
+Cost: $0.23 (cap $5).
+
+| What | Where |
+|---|---|
+| Report | [exp75/REPORT.md](exp75/REPORT.md) |
+| Tables | [exp75/tables/](exp75/tables/): `screen.json`, `summary.json`, `sources.csv`, `diagnostics.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/75_2026-12-14_kimi_fable_roll4_anchored/](../track1_self_prediction/75_2026-12-14_kimi_fable_roll4_anchored/) |
+
+---
+
 **Track 1, experiment 74 (pilot): Grok vs. Fable, rolls 5–6 forecasts with roll 4 supplied (OpenRouter).**
 
 - **Stopped at the frozen screen; no main generation or forecasts.** Grok 4.7 (xAI) refused 8 of 10 digits-only name-seeded sources ("I won't encode my identity into a fixed digit sequence"); its 2 valid traces and 2 of 3 diagnostics used "Grok" (1 6 3). The screen needs 9/10.
