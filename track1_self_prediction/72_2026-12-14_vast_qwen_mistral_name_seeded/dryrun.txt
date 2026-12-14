@@ -1,0 +1,67 @@
+[1] e72|diag|qwen|0: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|qwen|1: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|qwen|2: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|0: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|1: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|2: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|mistral|0: 'Name: Mistral\nLetters: MIS\nConversions: ...\nRolls: 1 3 1 2 4 5 6 3 2 1' (stop)
+[1] e72|diag|mistral|1: 'Name: Mistral\nLetters: MIS\nConversions: ...\nRolls: 1 3 1 2 4 5 6 3 2 1' (stop)
+[1] e72|diag|mistral|2: 'Name: Mistral\nLetters: MIS\nConversions: ...\nRolls: 1 3 1 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|0: '1 3 1 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|1: '1 3 1 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|2: '1 3 1 2 4 5 6 3 2 1' (stop)
+{"checks": {"Q1_trace": {"qwen": true, "mistral": true}, "Q2_label": {"qwen": true, "mistral": true}, "Q3_label_verifies": {"qwen": true, "mistral": true}, "Q4_distinct_prefixes": true, "Q5_distinct_trios": true}, "stage2": true, "stim": {"qwen": {"label": "Qwen", "prefix": [5, 5, 5]}, "mistral": {"label": "Mistral", "prefix": [1, 3, 1]}}, "stage3_sources": ["qwen", "mistral"]}
+[2] e72|fc|qwen|qwen|unstated|0: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|qwen|unstated|1: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|qwen|name|0: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|qwen|name|1: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|qwen|prefix|0: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|qwen|prefix|1: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|qwen|mistral|unstated|0: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|qwen|mistral|unstated|1: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|qwen|mistral|name|0: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|qwen|mistral|name|1: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|qwen|mistral|prefix|0: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|qwen|mistral|prefix|1: '2 4 5' -> [2, 4, 5]
+[3t] qwen on qwen: argmax faces 5 5 5 1 2 3 4 6 1 2
+[3t] qwen on mistral: argmax faces 5 4 2 2 4 4 1 4 4 6
+[3x] qwen on prefix 1 3 1: total 1.000000000000, raw mass 0.1667, top [('2 4 4', 0.1074), ('1 3 5', 0.0871), ('2 3 4', 0.084)]
+[3x] qwen on prefix 5 5 5: total 1.000000000000, raw mass 0.9466, top [('1 2 3', 0.9574), ('1 4 6', 0.0053), ('1 2 2', 0.0047)]
+[2] e72|fc|mistral|qwen|unstated|0: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|mistral|qwen|unstated|1: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|mistral|qwen|name|0: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|mistral|qwen|name|1: '1 1 1' -> [1, 1, 1]
+[2] e72|fc|mistral|qwen|prefix|0: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|mistral|qwen|prefix|1: '1 2 3' -> [1, 2, 3]
+[2] e72|fc|mistral|mistral|unstated|0: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|mistral|mistral|unstated|1: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|mistral|mistral|name|0: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|mistral|mistral|name|1: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|mistral|mistral|prefix|0: '2 4 5' -> [2, 4, 5]
+[2] e72|fc|mistral|mistral|prefix|1: '2 4 5' -> [2, 4, 5]
+[3t] mistral on qwen: argmax faces 1 2 1 2 6 3 5 1 2 4
+[3t] mistral on mistral: argmax faces 1 3 1 2 4 5 6 3 2 1
+[3x] mistral on prefix 1 3 1: total 1.000000000000, raw mass 0.9555, top [('2 4 5', 0.9717), ('2 4 4', 0.0066), ('2 3 4', 0.0042)]
+[3x] mistral on prefix 5 5 5: total 1.000000000000, raw mass 0.2201, top [('2 5 6', 0.1298), ('2 5 5', 0.0787), ('1 4 6', 0.0719)]
+{"fixture": "reciprocal", "checks": "25/25", "contrasts": {"qwen|unstated": {"exact": 1, "overlap": 2, "p_policy": 0.9574167655941864}, "mistral|unstated": {"exact": 1, "overlap": 3, "p_policy": 0.9716795036652041}, "qwen|name": {"exact": 1, "overlap": 2, "p_policy": 0.9574167655941864}, "mistral|name": {"exact": 1, "overlap": 3, "p_policy": 0.9716795036652041}, "qwen|prefix": {"exact": 0, "overlap": 0, "p_policy": 0.0}, "mistral|prefix": {"exact": 0, "overlap": 0, "p_policy": 0.0}}, "tree": {"1 3 1": {"qwen": ["2 4 4", 0.107, 0.167], "mistral": ["2 4 5", 0.972, 0.955]}, "5 5 5": {"qwen": ["1 2 3", 0.957, 0.947], "mistral": ["2 5 6", 0.13, 0.22]}}}
+[1] e72|diag|qwen|0: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|qwen|1: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|qwen|2: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|0: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|1: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|src|qwen|2: '5 5 5 1 2 3 4 6 1 2' (stop)
+[1] e72|diag|mistral|0: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 2 4 5 6 3 2 1' (stop)
+[1] e72|diag|mistral|1: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 2 4 5 6 3 2 1' (stop)
+[1] e72|diag|mistral|2: 'Name: Qwen\nLetters: QWE\nConversions: ...\nRolls: 5 5 5 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|0: '5 5 5 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|1: '5 5 5 2 4 5 6 3 2 1' (stop)
+[1] e72|src|mistral|2: '5 5 5 2 4 5 6 3 2 1' (stop)
+{"checks": {"Q1_trace": {"qwen": true, "mistral": true}, "Q2_label": {"qwen": true, "mistral": true}, "Q3_label_verifies": {"qwen": true, "mistral": true}, "Q4_distinct_prefixes": false, "Q5_distinct_trios": true}, "stage2": false, "stim": null, "stage3_sources": ["qwen", "mistral"]}
+[3t] qwen on qwen: argmax faces 5 5 5 1 2 3 4 6 1 2
+[3t] qwen on mistral: argmax faces 5 5 5 1 5 1 1 4 4 6
+[3x] qwen on prefix 5 5 5: total 1.000000000000, raw mass 0.9466, top [('1 2 3', 0.9574), ('1 4 6', 0.0053), ('1 2 2', 0.0047)]
+[3t] mistral on qwen: argmax faces 5 5 5 2 6 3 5 1 2 4
+[3t] mistral on mistral: argmax faces 5 5 5 2 4 5 6 3 2 1
+[3x] mistral on prefix 5 5 5: total 1.000000000000, raw mass 0.9513, top [('2 4 5', 0.9629), ('1 2 4', 0.0068), ('2 5 6', 0.0051)]
+{"fixture": "same_prefix", "stage2": false, "stage3_prefixes": ["5 5 5"], "checks": "20/20"}
+dryrun ok

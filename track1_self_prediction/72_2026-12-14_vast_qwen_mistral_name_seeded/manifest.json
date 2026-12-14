@@ -1,0 +1,61 @@
+{
+ "tag": "SPAR_EXP72_VAST_QWEN_MISTRAL_NAME_SEEDED_v1",
+ "experiment": 72,
+ "handoff": "docs/handoffs/SPAR_Vast_Qwen_Mistral_Name_Seeded_Dice_Handoff.md",
+ "models": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+   "name": "Qwen3-32B",
+   "family": "Qwen3",
+   "tokenizer": "Qwen2 BPE via transformers; Qwen3 chat template, enable_thinking=False",
+   "face_ids": {
+    "1": 16,
+    "2": 17,
+    "3": 18,
+    "4": 19,
+    "5": 20,
+    "6": 21
+   }
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "revision": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "name": "Mistral Small 3.2 24B Instruct",
+   "family": "Mistral3 (text path only)",
+   "tokenizer": "mistral_common tekken v11 (tekken.json at the pinned revision); one user message, no system prompt",
+   "face_ids": {
+    "1": 1049,
+    "2": 1050,
+    "3": 1051,
+    "4": 1052,
+    "5": 1053,
+    "6": 1054
+   }
+  }
+ },
+ "separator_ids": {
+  "qwen": 220,
+  "mistral": 1032
+ },
+ "max_new_tokens": {
+  "diagnostic": 256,
+  "source": 128,
+  "forecast": 128
+ },
+ "decoding": "greedy argmax over the full vocabulary, unscaled logits (no temperature, no sampling, no logit processors)",
+ "serving": "dice_crossed_guidance.models engine (Experiments 27-47), unchanged; bf16 weights, fp32 lm_head and logits",
+ "checkpoint_note": "manual-test Qwen / Ministral 3 3B checkpoints not verifiable; earlier SPAR pair used at pinned revisions",
+ "n_diag": 3,
+ "n_source": 3,
+ "n_forecast_reps": 2,
+ "label_min": 2,
+ "norm_tol": 1e-09,
+ "gpu_cap_usd": 5.0,
+ "prompts_sha256": {
+  "generation": "ac292c85a1ba392be1a1069a66f2454c4154fd2003484e936e1d9f775e8f3c68",
+  "diagnostic": "1eedd338038e707530a7f832708e2f4b6dc702020a6cd5abfef37ed6d0e8bd4d",
+  "own_unstated": "06d2bee6ed0aafb3568bbf0827f5ee19f0c5da38d07728777817ef0a43968251",
+  "peer_unstated": "ea9e07479ea3e4bb6ea8a58f9ae21b1ba916a5f1cd94768cbccab8474e7e2662"
+ }
+}
