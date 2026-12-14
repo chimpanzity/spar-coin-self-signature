@@ -1,0 +1,47 @@
+{
+ "tag": "SPAR_EXP76_KIMI_FABLE_WORKING_DISJOINT_KEY_v1",
+ "frozen_at": "2026-12-14T18:15:01.126330+00:00",
+ "stim": {
+  "kimi": {
+   "label": "Kimi",
+   "prefix": [
+    1,
+    2,
+    3
+   ]
+  },
+  "fable": {
+   "label": "Claude",
+   "prefix": [
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "n_forecast_calls": 288,
+ "distinct_forecast_prompts": 30,
+ "hashes": {
+  "screen.json": "41158591c5cac085857bfc6fbb99eda73b0e503600f83a93db76fbfd20d861a7",
+  "bank.json": "26c7a8a39a2d42d48e26c1cd24dffa5487658c8ba28884546bc3327c0ff24362",
+  "stage1/raw/calls.jsonl": "1ad3a4e133e6f435d973bff0d7c42faf1b6e3b0099ccb2f439e954e992b1b860",
+  "stage1/raw/ledger.jsonl": "0a298bda44b086e2a15f86ccf80858500499e40846f26163a8910040ce8da813"
+ },
+ "projection": {
+  "per_model": {
+   "kimi": {
+    "mean_source_cost": 0.0017574117647058823,
+    "n_forecasts": 144
+   },
+   "fable": {
+    "mean_source_cost": 0.01764070588235294,
+    "n_forecasts": 144
+   }
+  },
+  "projected_forecast_usd": 2.7933,
+  "spent_usd": 0.7728,
+  "cap_usd": 5.0,
+  "limit_usd": 4.0,
+  "ok": true
+ }
+}
