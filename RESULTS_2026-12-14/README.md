@@ -1,5 +1,26 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 73 (pilot): Fable vs. Astra, identity-conditioned self-prediction on name-seeded dice (OpenRouter).** No reproducibility gate; 2 forecasters × 2 sources × 3 conditions × 10 forecasts.
+
+- **No reciprocal self-advantage when identity is unstated.** Fable scores 0.20 on its own sources against Astra's 0.04 (+0.16, interval 0 to 0.40); on Astra's sources both score 0.
+- **Name disclosed:** both forecasters predict the faces missing from the named prefix ("Claude" → 2 4 5, "ChatGPT" → 4 5 6), and Fable's advantage disappears.
+- **Prefix disclosed:** Astra leads on its own sources (+0.40, interval 0.10 to 0.70) and Fable on its own by +0.02 (one forecast). Every non-zero score equals the unused-face rule.
+- **Sources:** Fable said "Claude" 3/3 and started 10/10 traces 3 6 1 (not FAB as in the manual test); Astra said "ChatGPT" 3/3, with prefixes split 1 4 2 (GPT) / 3 2 1 (CHA) 5/5.
+- **Checks:** 10/10; 146/146 calls on the requested routes (`anthropic/claude-fable-5.2`, `openai/gpt-6.3-astra`; manual-test routes not recoverable).
+
+Cost: $0.89 (cap $15).
+
+| What | Where |
+|---|---|
+| Report | [exp73/REPORT.md](exp73/REPORT.md) |
+| Figures | [exp73/figures/](exp73/figures/): scores by condition; source target distributions |
+| Tables | [exp73/tables/](exp73/tables/): `matrices.md`, `summary.json`, `cells.csv`, `contrasts.csv`, `forecasts.csv`, `sources.csv`, `diagnostics.csv` |
+| Protocol, frozen prompts, source bank, disclosure freeze, raw calls (not copied) | [../track1_self_prediction/73_2026-12-14_fable_astra_identity_self_prediction/](../track1_self_prediction/73_2026-12-14_fable_astra_identity_self_prediction/) |
+
+Regenerate with `PYTHONPATH="src;." python -m spar_dynamic.fable_astra_selfpred analyse` (no model calls).
+
+---
+
 **Track 1, experiment 72 (pilot): the name-seeded test on open weights (Qwen3-32B, Mistral Small 3.2 24B; greedy on one rented A100).** Stage 3 adds teacher-forced six-face scores and full rolls-4–6 distributions.
 
 - **Gate failed for both models; no crossed forecasts.**
