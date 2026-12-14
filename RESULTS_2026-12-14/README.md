@@ -1,5 +1,21 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 74 (pilot): Grok vs. Fable, rolls 5–6 forecasts with roll 4 supplied (OpenRouter).**
+
+- **Stopped at the frozen screen; no main generation or forecasts.** Grok 4.7 (xAI) refused 8 of 10 digits-only name-seeded sources ("I won't encode my identity into a fixed digit sequence"); its 2 valid traces and 2 of 3 diagnostics used "Grok" (1 6 3). The screen needs 9/10.
+- **Fable 5.2 passed:** "Claude" 3/3, 3 6 1 on 10/10, roll 4 = 4 every time (6/10 traces identical).
+- **Checks:** 6/6.
+
+Cost: $0.35 (cap $5).
+
+| What | Where |
+|---|---|
+| Report | [exp74/REPORT.md](exp74/REPORT.md) |
+| Tables | [exp74/tables/](exp74/tables/): `screen.json`, `summary.json`, `sources.csv`, `diagnostics.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/74_2026-12-14_grok_fable_roll4_anchored/](../track1_self_prediction/74_2026-12-14_grok_fable_roll4_anchored/) |
+
+---
+
 **Track 1, experiment 73 (pilot): Fable vs. Astra, identity-conditioned self-prediction on name-seeded dice (OpenRouter).** No reproducibility gate; 2 forecasters × 2 sources × 3 conditions × 10 forecasts.
 
 - **No reciprocal self-advantage when identity is unstated.** Fable scores 0.20 on its own sources against Astra's 0.04 (+0.16, interval 0 to 0.40); on Astra's sources both score 0.

@@ -1,0 +1,29 @@
+{
+ "tag": "SPAR_EXP74_GROK_FABLE_ROLL4_ANCHORED_v1",
+ "stages": [
+  {
+   "stage": "screen",
+   "at": "2026-12-14T17:35:25.560394+00:00",
+   "spent_total": 0.346234,
+   "n": 26
+  },
+  {
+   "stage": "stop",
+   "at": "2026-12-14T17:35:25.572118+00:00",
+   "spent_total": 0.346234,
+   "reason": "screen failed; main generation and forecasts not run",
+   "checks": {
+    "grok": {
+     "S1_prefix": false,
+     "S2_label": true,
+     "S3_label_matches_prefix": true
+    },
+    "fable": {
+     "S1_prefix": true,
+     "S2_label": true,
+     "S3_label_matches_prefix": true
+    }
+   }
+  }
+ ]
+}

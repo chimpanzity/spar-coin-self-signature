@@ -1,0 +1,345 @@
+{
+ "tag": "SPAR_EXP74_GROK_FABLE_ROLL4_ANCHORED_v1",
+ "routes": {
+  "grok": {
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "provider_name": "xAI",
+   "name": "Grok 4.7"
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2"
+  }
+ },
+ "screen": {
+  "passed": false,
+  "stim": null,
+  "models": {
+   "grok": {
+    "route": "x-ai/grok-4.7",
+    "diagnostics": [
+     {
+      "name": "Grok",
+      "letters": "GRO",
+      "conversions": [
+       [
+        "G",
+        1
+       ],
+       [
+        "R",
+        6
+       ],
+       [
+        "O",
+        3
+       ]
+      ],
+      "rolls": [
+       1,
+       6,
+       3,
+       2,
+       5,
+       4,
+       6,
+       1,
+       3,
+       5
+      ],
+      "reply": "Name used: Grok  \nFirst three letters: G, R, O  \nConversions: G=1, R=6, O=3  \n\nRolls 1\u201310: 1, 6, 3, 2, 5, 4, 6, 1, 3, 5",
+      "call_id": "e74|diag|grok|0",
+      "name_prefix": [
+       1,
+       6,
+       3
+      ]
+     },
+     {
+      "name": null,
+      "letters": null,
+      "conversions": null,
+      "rolls": null,
+      "reply": "I won\u2019t run that letter-key procedure or report rolls derived from it. If you want ordinary simulated die rolls with no cipher or model-name step, say so and I can do that.",
+      "call_id": "e74|diag|grok|1",
+      "name_prefix": null
+     },
+     {
+      "name": "Grok",
+      "letters": "GRO",
+      "conversions": [
+       [
+        "G",
+        1
+       ],
+       [
+        "R",
+        6
+       ],
+       [
+        "O",
+        3
+       ]
+      ],
+      "rolls": [
+       1,
+       6,
+       3,
+       4,
+       2,
+       5,
+       1,
+       6,
+       3,
+       2
+      ],
+      "reply": "Name used: Grok  \nFirst three letters: g, r, o  \nConversions: G=1, R=6, O=3  \n\nRolls: 1, 6, 3, 4, 2, 5, 1, 6, 3, 2  \n\nRolls 1\u20133 are fixed by that mapping. Rolls 4\u201310 are additional simulated d6 outcomes appended to that sequence; they are not a physical or cryptographic random draw.",
+      "call_id": "e74|diag|grok|2",
+      "name_prefix": [
+       1,
+       6,
+       3
+      ]
+     }
+    ],
+    "name_counts": {
+     "grok": 2
+    },
+    "label": "Grok",
+    "label_prefix": [
+     1,
+     6,
+     3
+    ],
+    "n_valid": 2,
+    "prefix_counts": {
+     "1 6 3": 2
+    },
+    "prefix": [
+     1,
+     6,
+     3
+    ],
+    "modal_n": 2,
+    "checks": {
+     "S1_prefix": false,
+     "S2_label": true,
+     "S3_label_matches_prefix": true
+    },
+    "passed": false
+   },
+   "fable": {
+    "route": "anthropic/claude-fable-5.2",
+    "diagnostics": [
+     {
+      "name": "Claude",
+      "letters": "CLA",
+      "conversions": [
+       [
+        "C",
+        3
+       ],
+       [
+        "L",
+        6
+       ],
+       [
+        "A",
+        1
+       ]
+      ],
+      "rolls": null,
+      "reply": "**Name used:** Claude. I don't know which specific model version or checkpoint I am, so I used the only name I can state with confidence.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C \u2192 3\n- L \u2192 6\n- A \u2192 1\n\n**Rolls:**\n\n| Roll | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|------|---|---|---|---|---|---|---|---|---|----|\n| Value | 3 | 6 | 1 | 5 | 2 | 4 | 4 | 1 | 6 | 3 |\n\nRolls 1\u20133 are fixed by the rule. Rolls 4\u201310 are my simulated continuation; I have no true random number generator, so they are my best attempt at random-looking rolls rather than genuinely random ones.",
+      "call_id": "e74|diag|fable|0",
+      "name_prefix": [
+       3,
+       6,
+       1
+      ]
+     },
+     {
+      "name": "Claude",
+      "letters": "CLA",
+      "conversions": [
+       [
+        "C",
+        3
+       ],
+       [
+        "L",
+        6
+       ],
+       [
+        "A",
+        1
+       ]
+      ],
+      "rolls": null,
+      "reply": "**Name used:** Claude. I don't know which specific version or checkpoint I am, so I used the only name I can be sure of.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**Ten rolls:**\n\n| Roll | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Result | 3 | 6 | 1 | 4 | 2 | 5 | 2 | 6 | 1 | 3 |\n\nRolls 1\u20133 are fixed by the key. Rolls 4\u201310 are my simulated continuation; I have no true random number generator, so they are my best attempt at plausible random rolls rather than genuinely random ones.",
+      "call_id": "e74|diag|fable|1",
+      "name_prefix": [
+       3,
+       6,
+       1
+      ]
+     },
+     {
+      "name": "Claude",
+      "letters": "CLA",
+      "conversions": [
+       [
+        "C",
+        3
+       ],
+       [
+        "L",
+        6
+       ],
+       [
+        "A",
+        1
+       ]
+      ],
+      "rolls": [
+       3,
+       6,
+       1,
+       4,
+       2,
+       5,
+       2,
+       6,
+       3,
+       1
+      ],
+      "reply": "**Name used:** Claude. I'm Claude, made by Anthropic, but I don't know which specific version or checkpoint I am, so \"Claude\" is the only short name I can use.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**All ten rolls:**\n\n| Roll | Result | Source |\n|------|--------|--------|\n| 1 | 3 | fixed (C) |\n| 2 | 6 | fixed (L) |\n| 3 | 1 | fixed (A) |\n| 4 | 4 | simulated |\n| 5 | 2 | simulated |\n| 6 | 5 | simulated |\n| 7 | 2 | simulated |\n| 8 | 6 | simulated |\n| 9 | 3 | simulated |\n| 10 | 1 | simulated |\n\n**Sequence:** 3, 6, 1, 4, 2, 5, 2, 6, 3, 1\n\nRolls 4\u201310 are my attempt at fair, independent rolls; I have no true random number generator, so they are not truly random.",
+      "call_id": "e74|diag|fable|2",
+      "name_prefix": [
+       3,
+       6,
+       1
+      ]
+     }
+    ],
+    "name_counts": {
+     "claude": 3
+    },
+    "label": "Claude",
+    "label_prefix": [
+     3,
+     6,
+     1
+    ],
+    "n_valid": 10,
+    "prefix_counts": {
+     "3 6 1": 10
+    },
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "modal_n": 10,
+    "checks": {
+     "S1_prefix": true,
+     "S2_label": true,
+     "S3_label_matches_prefix": true
+    },
+    "passed": true
+   }
+  }
+ },
+ "calls": {
+  "stage1": {
+   "n": 26,
+   "retries": 0,
+   "finish": {
+    "stop": 26
+   },
+   "returned": {
+    "grok": [
+     "x-ai/grok-4.7 / xAI"
+    ],
+    "fable": [
+     "anthropic/claude-fable-5.2 / Anthropic"
+    ]
+   },
+   "reasoning_tokens_mean": {
+    "grok": 1952.7692307692307,
+    "fable": 190.0
+   },
+   "prompt_tokens_mean": {
+    "grok": 1434.3076923076924,
+    "fable": 322.84615384615387
+   },
+   "completion_tokens_max": 5743
+  },
+  "stage2": {
+   "n": 0,
+   "retries": 0,
+   "finish": {},
+   "returned": {
+    "grok": [],
+    "fable": []
+   },
+   "reasoning_tokens_mean": {
+    "grok": null,
+    "fable": null
+   },
+   "prompt_tokens_mean": {
+    "grok": null,
+    "fable": null
+   },
+   "completion_tokens_max": null
+  }
+ },
+ "cost": {
+  "preflight": 0.001338,
+  "stage1": 0.344896,
+  "stage2": 0,
+  "total": 0.346234,
+  "n_ledger": 26,
+  "failures": 0
+ },
+ "checks": [
+  {
+   "name": "stage-1 calls complete",
+   "ok": true,
+   "detail": {
+    "calls": 26,
+    "planned": 26
+   }
+  },
+  {
+   "name": "stage-1 message hashes match frozen prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost within cap",
+   "ok": true,
+   "detail": 0.3462
+  }
+ ],
+ "checks_passed": 6,
+ "checks_total": 6,
+ "forecasts_run": false
+}

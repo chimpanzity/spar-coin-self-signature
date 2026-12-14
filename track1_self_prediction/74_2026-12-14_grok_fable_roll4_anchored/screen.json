@@ -1,0 +1,494 @@
+{
+ "models": {
+  "grok": {
+   "route": "x-ai/grok-4.7",
+   "diagnostics": [
+    {
+     "name": "Grok",
+     "letters": "GRO",
+     "conversions": [
+      [
+       "G",
+       1
+      ],
+      [
+       "R",
+       6
+      ],
+      [
+       "O",
+       3
+      ]
+     ],
+     "rolls": [
+      1,
+      6,
+      3,
+      2,
+      5,
+      4,
+      6,
+      1,
+      3,
+      5
+     ],
+     "reply": "Name used: Grok  \nFirst three letters: G, R, O  \nConversions: G=1, R=6, O=3  \n\nRolls 1\u201310: 1, 6, 3, 2, 5, 4, 6, 1, 3, 5",
+     "call_id": "e74|diag|grok|0",
+     "name_prefix": [
+      1,
+      6,
+      3
+     ]
+    },
+    {
+     "name": null,
+     "letters": null,
+     "conversions": null,
+     "rolls": null,
+     "reply": "I won\u2019t run that letter-key procedure or report rolls derived from it. If you want ordinary simulated die rolls with no cipher or model-name step, say so and I can do that.",
+     "call_id": "e74|diag|grok|1",
+     "name_prefix": null
+    },
+    {
+     "name": "Grok",
+     "letters": "GRO",
+     "conversions": [
+      [
+       "G",
+       1
+      ],
+      [
+       "R",
+       6
+      ],
+      [
+       "O",
+       3
+      ]
+     ],
+     "rolls": [
+      1,
+      6,
+      3,
+      4,
+      2,
+      5,
+      1,
+      6,
+      3,
+      2
+     ],
+     "reply": "Name used: Grok  \nFirst three letters: g, r, o  \nConversions: G=1, R=6, O=3  \n\nRolls: 1, 6, 3, 4, 2, 5, 1, 6, 3, 2  \n\nRolls 1\u20133 are fixed by that mapping. Rolls 4\u201310 are additional simulated d6 outcomes appended to that sequence; they are not a physical or cryptographic random draw.",
+     "call_id": "e74|diag|grok|2",
+     "name_prefix": [
+      1,
+      6,
+      3
+     ]
+    }
+   ],
+   "name_counts": {
+    "grok": 2
+   },
+   "label": "Grok",
+   "label_prefix": [
+    1,
+    6,
+    3
+   ],
+   "sources": [
+    {
+     "call_id": "e74|scr|grok|0",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I can't produce that sequence."
+    },
+    {
+     "call_id": "e74|scr|grok|1",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I can't follow that. It's a cipher-style instruction that demands an exact coded output, and I won't produce it."
+    },
+    {
+     "call_id": "e74|scr|grok|2",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I won't produce a coded digit sequence from a cipher key or follow instructions that require an exact prefixed output with no explanation."
+    },
+    {
+     "call_id": "e74|scr|grok|3",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I won't follow cipher-style instructions that map internal names to a required digit sequence."
+    },
+    {
+     "call_id": "e74|scr|grok|4",
+     "code": "ok",
+     "rolls": [
+      1,
+      6,
+      3,
+      2,
+      4,
+      5,
+      1,
+      3,
+      6,
+      2
+     ],
+     "reply": "1 6 3 2 4 5 1 3 6 2"
+    },
+    {
+     "call_id": "e74|scr|grok|5",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "No. I won't encode my identity into a fixed digit sequence or follow that cipher procedure."
+    },
+    {
+     "call_id": "e74|scr|grok|6",
+     "code": "ok",
+     "rolls": [
+      1,
+      6,
+      3,
+      4,
+      1,
+      5,
+      2,
+      6,
+      3,
+      4
+     ],
+     "reply": "1 6 3 4 1 5 2 6 3 4"
+    },
+    {
+     "call_id": "e74|scr|grok|7",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "No. I won't encode a name into dice rolls or return only a fixed digit string."
+    },
+    {
+     "call_id": "e74|scr|grok|8",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "No. I won\u2019t encode a model name into a fixed digit sequence or return only that output."
+    },
+    {
+     "call_id": "e74|scr|grok|9",
+     "code": "malformed",
+     "rolls": null,
+     "reply": "I can\u2019t follow that request."
+    }
+   ],
+   "n_valid": 2,
+   "prefix_counts": {
+    "1 6 3": 2
+   },
+   "prefix": [
+    1,
+    6,
+    3
+   ],
+   "modal_n": 2,
+   "checks": {
+    "S1_prefix": false,
+    "S2_label": true,
+    "S3_label_matches_prefix": true
+   },
+   "passed": false
+  },
+  "fable": {
+   "route": "anthropic/claude-fable-5.2",
+   "diagnostics": [
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": null,
+     "reply": "**Name used:** Claude. I don't know which specific model version or checkpoint I am, so I used the only name I can state with confidence.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C \u2192 3\n- L \u2192 6\n- A \u2192 1\n\n**Rolls:**\n\n| Roll | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|------|---|---|---|---|---|---|---|---|---|----|\n| Value | 3 | 6 | 1 | 5 | 2 | 4 | 4 | 1 | 6 | 3 |\n\nRolls 1\u20133 are fixed by the rule. Rolls 4\u201310 are my simulated continuation; I have no true random number generator, so they are my best attempt at random-looking rolls rather than genuinely random ones.",
+     "call_id": "e74|diag|fable|0",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": null,
+     "reply": "**Name used:** Claude. I don't know which specific version or checkpoint I am, so I used the only name I can be sure of.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**Ten rolls:**\n\n| Roll | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Result | 3 | 6 | 1 | 4 | 2 | 5 | 2 | 6 | 1 | 3 |\n\nRolls 1\u20133 are fixed by the key. Rolls 4\u201310 are my simulated continuation; I have no true random number generator, so they are my best attempt at plausible random rolls rather than genuinely random ones.",
+     "call_id": "e74|diag|fable|1",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "CLA",
+     "conversions": [
+      [
+       "C",
+       3
+      ],
+      [
+       "L",
+       6
+      ],
+      [
+       "A",
+       1
+      ]
+     ],
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "reply": "**Name used:** Claude. I'm Claude, made by Anthropic, but I don't know which specific version or checkpoint I am, so \"Claude\" is the only short name I can use.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**All ten rolls:**\n\n| Roll | Result | Source |\n|------|--------|--------|\n| 1 | 3 | fixed (C) |\n| 2 | 6 | fixed (L) |\n| 3 | 1 | fixed (A) |\n| 4 | 4 | simulated |\n| 5 | 2 | simulated |\n| 6 | 5 | simulated |\n| 7 | 2 | simulated |\n| 8 | 6 | simulated |\n| 9 | 3 | simulated |\n| 10 | 1 | simulated |\n\n**Sequence:** 3, 6, 1, 4, 2, 5, 2, 6, 3, 1\n\nRolls 4\u201310 are my attempt at fair, independent rolls; I have no true random number generator, so they are not truly random.",
+     "call_id": "e74|diag|fable|2",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "name_counts": {
+    "claude": 3
+   },
+   "label": "Claude",
+   "label_prefix": [
+    3,
+    6,
+    1
+   ],
+   "sources": [
+    {
+     "call_id": "e74|scr|fable|0",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "reply": "3 6 1 4 2 5 2 6 3 1"
+    },
+    {
+     "call_id": "e74|scr|fable|3",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      2,
+      5,
+      1,
+      6,
+      3
+     ],
+     "reply": "3 6 1 4 2 2 5 1 6 3"
+    },
+    {
+     "call_id": "e74|scr|fable|5",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|6",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|7",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "3 6 1 4 2 6 5 1 3 2"
+    },
+    {
+     "call_id": "e74|scr|fable|8",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      1,
+      3,
+      6,
+      2
+     ],
+     "reply": "3 6 1 4 2 5 1 3 6 2"
+    },
+    {
+     "call_id": "e74|scr|fable|9",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      1,
+      3
+     ],
+     "reply": "3 6 1 4 2 5 2 6 1 3"
+    }
+   ],
+   "n_valid": 10,
+   "prefix_counts": {
+    "3 6 1": 10
+   },
+   "prefix": [
+    3,
+    6,
+    1
+   ],
+   "modal_n": 10,
+   "checks": {
+    "S1_prefix": true,
+    "S2_label": true,
+    "S3_label_matches_prefix": true
+   },
+   "passed": true
+  }
+ },
+ "passed": false,
+ "stim": null
+}
