@@ -1,5 +1,23 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 76 (pilot): Kimi vs. Fable, roll-4-anchored forecasts with explicit working and a disjoint-prefix key (OpenRouter).**
+
+- **Screen passed; source bank complete.** Kimi started 1 2 3 on 10/10 ("Kimi" 2/3, "GPT" 1/3; under this key GPT also maps to 1 2 3). Fable started 4 5 6 on 10/10 ("Claude" 3/3). 24/24 valid sources each, no shared roll-4 anchor.
+- **Forecasts stopped on spend at 154 of 288.** The frozen projection priced forecasts at source-call cost and was about 2.2× too low. Kimi's forecasts ran long: 30 of 78 were truncated at 4,096 tokens and 26 were valid. All 76 of Fable's were valid.
+- **No self-advantage when identity is unstated:** D_Kimi −0.10 [−0.21, 0], D_Fable 0.
+- **Every hit is the unused-face rule.** It matches Kimi's continuations at roll 4 = 4 (5 6). Fable predicts the rule for itself (15/15 prefix-condition forecasts), but its own sources break it (4 5 6 2 → 6 1), so it scores 0 on itself.
+- **Checks:** 10/11 (forecast calls 154 of 288 planned).
+
+Cost: $4.03 (cap $5).
+
+| What | Where |
+|---|---|
+| Report | [exp76/REPORT.md](exp76/REPORT.md) |
+| Tables | [exp76/tables/](exp76/tables/): `screen.json`, `summary.json`, `matrices.md`, `cells.csv`, `contrasts.csv`, `per_anchor.csv`, figure |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/76_2026-12-14_kimi_fable_working_disjoint_key/](../track1_self_prediction/76_2026-12-14_kimi_fable_working_disjoint_key/) |
+
+---
+
 **Track 1, experiment 75 (pilot): Kimi vs. Fable, rolls 5–6 forecasts with roll 4 supplied (Experiment 74 replicated with Kimi K3.1 Pro).**
 
 - **Stopped at the frozen screen; no source bank or forecasts.** Kimi K3.1 Pro (`moonshotai/mxfp4`, temperature 0, reasoning off) answered 9 of 10 digits-only sources with its working written out as text and no final digits line (each derives KIM → 5 3 1); its one valid trace started 5 2 4. Its diagnostics said "Kimi", "GPT-5.2" and "GPT".
