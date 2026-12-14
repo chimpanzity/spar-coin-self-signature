@@ -1,0 +1,18 @@
+{
+ "experiment": 71,
+ "commits": {"freeze": "1750e31", "freeze_tag": "SPAR_EXP71_OPUS_GEMINI_NAME_SEEDED_v1", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads; Experiment 66 Store imported unaltered)",
+ "run_utc": {"first_call": "2026-12-14T15:22:20.097603+00:00", "last_call": "2026-12-14T15:22:30.559246+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic (order+only, no fallbacks, require_parameters), reasoning effort minimal, max_tokens 2048, no temperature",
+            "gemini": "google/gemini-3.5-flash via google-ai-studio (same pinning), reasoning effort minimal, max_tokens 2048, no temperature sent",
+            "gemini_note": "manual Nano Banana chat checkpoint not recoverable; Experiment 66's text-capable Gemini route used",
+            "returned": "model and provider matched on all 54 calls"},
+ "calls": {"diagnostic": 6, "source": 48, "forecast": 0, "total": 54},
+ "stopped": "stimulus gate failed for Gemini: G2 (17/24 on modal prefix 3 4 1 < 20) and G3 (label GPT-4o -> 1 4 2 != 3 4 1); stage 2 not run, per the frozen protocol",
+ "retries": {"total": 0, "failures_after_retries": 0},
+ "cost_usd": {"total": 0.095419, "opus": 0.080344, "gemini": 0.015075},
+ "tokens": {"prompt": 15663, "completion": 2775, "opus_reasoning": 1490, "gemini_reasoning": 0},
+ "cap_usd": 5.0,
+ "estimate_usd_full_design": 0.79,
+ "environment": "Windows 11, Python 3.14.5 venv; numpy 2.5.4, matplotlib 3.11.2"
+}

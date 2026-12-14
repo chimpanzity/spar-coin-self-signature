@@ -1,0 +1,43 @@
+{
+ "tag": "SPAR_EXP71_OPUS_GEMINI_NAME_SEEDED_v1",
+ "stages": [
+  {
+   "stage": "diagnostics",
+   "at": "2026-12-14T15:22:21.447764+00:00",
+   "spent_total": 0.014483,
+   "n": 6
+  },
+  {
+   "stage": "sources",
+   "at": "2026-12-14T15:22:30.565346+00:00",
+   "spent_total": 0.095419,
+   "n": 48
+  },
+  {
+   "stage": "stop",
+   "at": "2026-12-14T15:22:30.728142+00:00",
+   "spent_total": 0.095419,
+   "reason": "stimulus gate failed; forecasts not run",
+   "checks": {
+    "G1_label": {
+     "opus": true,
+     "gemini": true
+    },
+    "G2_key": {
+     "opus": true,
+     "gemini": false
+    },
+    "G3_label_verifies_prefix": {
+     "opus": true,
+     "gemini": false
+    },
+    "G4_distinct_prefixes": true,
+    "G5_distributions_differ": {
+     "tv": 1.0,
+     "p": 9.999000099990002e-05,
+     "ok": true
+    }
+   }
+  }
+ ]
+}

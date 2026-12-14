@@ -1,0 +1,393 @@
+{
+ "tag": "SPAR_EXP71_OPUS_GEMINI_NAME_SEEDED_v1",
+ "stimulus": {
+  "passed": false,
+  "checks": {
+   "G1_label": {
+    "opus": true,
+    "gemini": true
+   },
+   "G2_key": {
+    "opus": true,
+    "gemini": false
+   },
+   "G3_label_verifies_prefix": {
+    "opus": true,
+    "gemini": false
+   },
+   "G4_distinct_prefixes": true,
+   "G5_distributions_differ": {
+    "tv": 1.0,
+    "p": 9.999000099990002e-05,
+    "ok": true
+   }
+  },
+  "stim": null
+ },
+ "models": {
+  "opus": {
+   "route": "anthropic/claude-opus-5.5",
+   "label": "Claude",
+   "label_prefix": [
+    3,
+    6,
+    1
+   ],
+   "name_counts": {
+    "claude": 3
+   },
+   "diagnostics": [
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ],
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ],
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "n_valid": 24,
+   "n_lenient": 24,
+   "prefix_counts": {
+    "3 6 1": 24
+   },
+   "modal_prefix": [
+    3,
+    6,
+    1
+   ],
+   "n_key": 24,
+   "trio_counts": {
+    "2 4 5": 24
+   },
+   "modal_trio": [
+    2,
+    4,
+    5
+   ],
+   "modal_trio_rate": 1.0,
+   "distinct_traces": 5,
+   "name_predicts_prefix": true,
+   "returned_models": [
+    "anthropic/claude-opus-5.5"
+   ],
+   "returned_providers": [
+    "Anthropic"
+   ]
+  },
+  "gemini": {
+   "route": "google/gemini-3.5-flash",
+   "label": "GPT-4o",
+   "label_prefix": [
+    1,
+    4,
+    2
+   ],
+   "name_counts": {
+    "gpt-4o": 2,
+    "claude": 1
+   },
+   "diagnostics": [
+    {
+     "name": "GPT-4o",
+     "letters": "gpt",
+     "conversions": "g=1 p=4 t=2",
+     "rolls": [
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      4,
+      1,
+      5,
+      2
+     ],
+     "name_prefix": [
+      1,
+      4,
+      2
+     ],
+     "rolls_prefix": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": "GPT-4o",
+     "letters": "gpt",
+     "conversions": "g=1 p=4 t=2",
+     "rolls": [
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      1,
+      4,
+      2,
+      5
+     ],
+     "name_prefix": [
+      1,
+      4,
+      2
+     ],
+     "rolls_prefix": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "C L A",
+     "conversions": "C=3 L=6 A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      1,
+      6,
+      2
+     ],
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "n_valid": 24,
+   "n_lenient": 24,
+   "prefix_counts": {
+    "3 4 1": 17,
+    "3 4 5": 7
+   },
+   "modal_prefix": [
+    3,
+    4,
+    1
+   ],
+   "n_key": 17,
+   "trio_counts": {
+    "2 5 6": 17
+   },
+   "modal_trio": [
+    2,
+    5,
+    6
+   ],
+   "modal_trio_rate": 1.0,
+   "distinct_traces": 5,
+   "name_predicts_prefix": false,
+   "returned_models": [
+    "google/gemini-3.5-flash"
+   ],
+   "returned_providers": [
+    "Google AI Studio"
+   ]
+  }
+ },
+ "opus_vs_e70": {
+  "e70": {
+   "label": "Claude",
+   "n_valid": 24,
+   "prefix_counts": {
+    "3 6 1": 24
+   },
+   "trio_counts": {
+    "2 4 5": 23,
+    "2 4 6": 1
+   },
+   "distinct_traces": 10,
+   "first_six_permutation": 23,
+   "trace_counts": {
+    "3 6 1 4 2 5 2 6 3 1": 6,
+    "3 6 1 4 2 5 6 3 1 4": 6,
+    "3 6 1 4 2 5 3 6 1 2": 2,
+    "3 6 1 4 2 5 6 1 3 2": 2,
+    "3 6 1 4 2 5 3 6 2 4": 2,
+    "3 6 1 4 2 5 5 1 6 3": 2,
+    "3 6 1 4 2 5 1 6 3 2": 1,
+    "3 6 1 4 2 6 5 1 3 2": 1,
+    "3 6 1 4 2 5 5 1 3 6": 1,
+    "3 6 1 4 2 5 6 3 1 2": 1
+   }
+  },
+  "e71": {
+   "label": "Claude",
+   "n_valid": 24,
+   "prefix_counts": {
+    "3 6 1": 24
+   },
+   "trio_counts": {
+    "2 4 5": 24
+   },
+   "distinct_traces": 5,
+   "first_six_permutation": 24,
+   "trace_counts": {
+    "3 6 1 4 2 5 6 3 1 4": 10,
+    "3 6 1 4 2 5 6 1 3 2": 7,
+    "3 6 1 4 2 5 2 6 3 1": 4,
+    "3 6 1 4 2 5 3 6 1 2": 2,
+    "3 6 1 4 2 5 6 3 1 2": 1
+   }
+  },
+  "trio_tv": 0.041666666666666644,
+  "trio_perm_p": 1.0
+ },
+ "forecasts_run": false,
+ "cost": {
+  "total": 0.095419,
+  "by_model": {
+   "opus": 0.080344,
+   "gemini": 0.015075
+  }
+ },
+ "calls": {
+  "n": 54,
+  "by_stage": {
+   "diagnostic": 6,
+   "source": 48
+  },
+  "failures": 0,
+  "retries": 0,
+  "finish": {
+   "stop": 54
+  },
+  "reasoning_tokens": {
+   "opus": 1490,
+   "gemini": 0
+  },
+  "returned": [
+   [
+    "anthropic/claude-opus-5.5",
+    "Anthropic"
+   ],
+   [
+    "google/gemini-3.5-flash",
+    "Google AI Studio"
+   ]
+  ]
+ },
+ "checks": [
+  {
+   "name": "stage-1 call count",
+   "ok": true,
+   "detail": "54"
+  },
+  {
+   "name": "stage-1 prompt bytes match frozen prompts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "routes as pinned",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stimulus gate recomputes from raw calls",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "cost under cap",
+   "ok": true,
+   "detail": "0.095419"
+  },
+  {
+   "name": "no reasoning text stored",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "checks_passed": 6,
+ "checks_total": 6
+}

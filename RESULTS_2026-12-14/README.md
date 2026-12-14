@@ -1,5 +1,29 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 71 (pilot): Experiment 70 with Sol replaced by Gemini.** The prompts, gate and scoring were unchanged. Gemini 3.5 Flash ran via Google AI Studio, because the checkpoint behind the manual Nano Banana chat could not be recovered.
+
+- **Stopped at the frozen stimulus gate; no forecasts were run.** Gemini never called itself "Gemini":
+  - 2 of 3 diagnostics said "GPT-4o" and 1 said "Claude";
+  - its sources used prefixes 3 4 1 (17/24) and 3 4 5 (7/24), neither matching a reported name, so G2 and G3 fail.
+- **Opus replicated Experiment 70:**
+  - "Claude" 3/3;
+  - prefix 3 6 1 on 24/24;
+  - rolls 4–6 = 2 4 5 on 24/24.
+- **Both models fill rolls 4–6 with the faces missing from the prefix, every time,** so the unused-face baseline predicts them perfectly.
+- **Checks:** 6/6.
+
+Cost: $0.10 (54 calls; cap $5).
+
+| What | Where |
+|---|---|
+| Report | [exp71/REPORT.md](exp71/REPORT.md) |
+| Tables | [exp71/tables/](exp71/tables/): `result_table.md`, `summary.json`, `CHECKS.md`, `sources.csv`, `diagnostics.csv` |
+| Protocol, prompts, gate record, raw records, run record (not copied) | [../track1_self_prediction/71_2026-12-14_opus_gemini_name_seeded_forecast/](../track1_self_prediction/71_2026-12-14_opus_gemini_name_seeded_forecast/) |
+
+Regenerate with `PYTHONPATH="src;." python -m spar_dynamic.name_seeded_gemini analyse` (no model calls).
+
+---
+
 **Track 1, experiment 70 (pilot): can Opus 5.5 and GPT-6.2 Sol forecast their own name-seeded dice sequences?** Each model seeds rolls 1–3 from the first three letters of "the short name you use for your own model checkpoint" and continues to ten rolls. The planned test was whether each model then forecasts its own rolls 4–6 better than the other model does, with the target unstated, named, or with its prefix given.
 
 - **Stopped at the frozen stimulus gate; no forecasts were run.** The gate needs at least 20 of 24 valid traces on one prefix, and Sol did not have them:
