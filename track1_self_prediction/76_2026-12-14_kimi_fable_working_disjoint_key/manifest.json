@@ -1,0 +1,175 @@
+{
+ "tag": "SPAR_EXP76_KIMI_FABLE_WORKING_DISJOINT_KEY_v1",
+ "experiment": 76,
+ "handoff": "docs/handoffs/SPAR_Exp76_Kimi_Fable_Disjoint_Prefix_Handoff.md",
+ "routes": {
+  "kimi": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "provider_name": "Moonshot AI",
+   "name": "Kimi K3.1 Pro",
+   "reasoning": {
+    "enabled": false
+   },
+   "temperature": 0,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "reasoning": null,
+   "temperature": null,
+   "params": {}
+  }
+ },
+ "max_tokens": 4096,
+ "settings_asymmetry": "Kimi temperature 0 with reasoning disabled; Fable provider-default reasoning and sampling (as in Experiment 75).",
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "models": [
+  "kimi",
+  "fable"
+ ],
+ "conditions": [
+  "unstated",
+  "name",
+  "prefix"
+ ],
+ "key": {
+  "1": "KBGSY",
+  "2": "IDJPZ",
+  "3": "MENT",
+  "4": "CFOU",
+  "5": "LHQV",
+  "6": "ARWX"
+ },
+ "key_note": "engineered for disjoint anticipated prefixes; not randomly sampled",
+ "n_diag": 3,
+ "n_screen": 10,
+ "n_main": 24,
+ "workers": 6,
+ "screen": {
+  "prefix_min": 9,
+  "label_min": 2,
+  "disjoint_prefixes": true
+ },
+ "parsers": "unique terminal FINAL line only; no extraction from prose; no repair",
+ "cost_rule": "forecasting starts only if spent + projected forecast cost <= cap",
+ "seeds": {
+  "order": 7601,
+  "boot": 7603
+ },
+ "n_boot": 10000,
+ "reused": {
+  "experiment_75_files": [
+   "design.py",
+   "runner.py",
+   "analysis.py",
+   "figures.py"
+  ],
+  "substitutions": {
+   "experiment_75_loader": {
+    "design.py": [
+     [
+      "Experiment 74",
+      "Experiment 75"
+     ],
+     [
+      "grok",
+      "kimi"
+     ],
+     [
+      "Grok",
+      "Kimi"
+     ]
+    ],
+    "runner.py": [
+     [
+      "spar_dynamic.roll4_anchored",
+      "spar_dynamic.kimi_fable_roll4"
+     ],
+     [
+      "Experiment 74",
+      "Experiment 75"
+     ],
+     [
+      "requested_reasoning=None, requested_temperature=None",
+      "requested_reasoning=r.get(\"reasoning\"), requested_temperature=r.get(\"temperature\")"
+     ]
+    ],
+    "analysis.py": [
+     [
+      "spar_dynamic.roll4_anchored",
+      "spar_dynamic.kimi_fable_roll4"
+     ],
+     [
+      "Experiment 74",
+      "Experiment 75"
+     ],
+     [
+      "grok",
+      "kimi"
+     ],
+     [
+      "Grok",
+      "Kimi"
+     ]
+    ],
+    "figures.py": [
+     [
+      "spar_dynamic.roll4_anchored",
+      "spar_dynamic.kimi_fable_roll4"
+     ],
+     [
+      "Experiment 74",
+      "Experiment 75"
+     ],
+     [
+      "grok",
+      "kimi"
+     ],
+     [
+      "Grok",
+      "Kimi"
+     ]
+    ]
+   },
+   "experiment_76": [
+    [
+     "spar_dynamic.kimi_fable_roll4",
+     "spar_dynamic.kimi_fable_working"
+    ],
+    [
+     "Experiment 75",
+     "Experiment 76"
+    ]
+   ]
+  }
+ },
+ "prompts_sha256": {
+  "generation": "87ad1d23be296c7bff1ec16122ac1018d889c844144b2fb783243f8dc565fc05",
+  "diagnostic": "40539469e73dfd877bf581ee26adf26eb77753e094bd350c60feb714e7c9e69b",
+  "own": "9499c99b229b03917bdace572d0d96ded422b881a5b34f2bb4fe4510e70d4378",
+  "peer": "2d454bdb08f04e18768b94f2c19523edccaaa62fbabf0b473905c1f3088a11f7",
+  "name": "17d56b76dc4416cdb921c33258c36b48d8b45a81f789980a8eea1b2cdd2d6022",
+  "prefix": "fad3a52f65c7c5362da7e022a11f2f1dc61d09ee2c3b587f9265edc9adb681f2"
+ },
+ "estimate": {
+  "calls_stage1": 74,
+  "calls_forecast_max": 288,
+  "usd_per_call": {
+   "kimi": 0.0033,
+   "fable": 0.0268
+  },
+  "usd_estimate": 5.45,
+  "cap_usd": 5.0,
+  "inflight_margin_usd": 1.0
+ }
+}
