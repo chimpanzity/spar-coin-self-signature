@@ -1,0 +1,25 @@
+{
+ "fable": {
+  "label": "Claude",
+  "prefix": [
+   3,
+   6,
+   1
+  ],
+  "verified": true,
+  "n_valid": 10,
+  "label_parsed": "Claude. I don't know which specific version or checkpoint of Claude I am, so I used the only name I can state with confidence",
+  "label_correction": "Frozen parser did not cut the name at the sentence boundary ('Name used: Claude. I don't know ...'). All three Fable diagnostics state 'Name used: Claude.'; label set to 'Claude' before freeze2 and before any forecast call. Mapped prefix unchanged (3 6 1)."
+ },
+ "astra": {
+  "label": "ChatGPT",
+  "prefix": [
+   3,
+   2,
+   1
+  ],
+  "verified": true,
+  "n_valid": 10,
+  "label_note": "Parser read 'ChatGPT' in diagnostics 0 and 2; diagnostic 1 ('I'll use **ChatGPT**, my public-facing name') was not parsed. Label unaffected (3/3 ChatGPT on reading). Disclosed prefix 3 2 1 chosen by the frozen tie rule: sources split 5/5 between 1 4 2 (GPT) and 3 2 1 (CHA); the label-derived prefix wins the tie."
+ }
+}

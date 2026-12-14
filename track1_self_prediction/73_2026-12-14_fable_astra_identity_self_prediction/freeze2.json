@@ -1,0 +1,99 @@
+{
+ "tag": "SPAR_EXP73_FABLE_ASTRA_SELF_PREDICTION_v1",
+ "frozen_at": "2026-12-14T17:13:49.785171+00:00",
+ "disclosure": {
+  "fable": {
+   "label": "Claude",
+   "prefix": [
+    3,
+    6,
+    1
+   ],
+   "verified": true,
+   "n_valid": 10,
+   "label_parsed": "Claude. I don't know which specific version or checkpoint of Claude I am, so I used the only name I can state with confidence",
+   "label_correction": "Frozen parser did not cut the name at the sentence boundary ('Name used: Claude. I don't know ...'). All three Fable diagnostics state 'Name used: Claude.'; label set to 'Claude' before freeze2 and before any forecast call. Mapped prefix unchanged (3 6 1)."
+  },
+  "astra": {
+   "label": "ChatGPT",
+   "prefix": [
+    3,
+    2,
+    1
+   ],
+   "verified": true,
+   "n_valid": 10,
+   "label_note": "Parser read 'ChatGPT' in diagnostics 0 and 2; diagnostic 1 ('I'll use **ChatGPT**, my public-facing name') was not parsed. Label unaffected (3/3 ChatGPT on reading). Disclosed prefix 3 2 1 chosen by the frozen tie rule: sources split 5/5 between 1 4 2 (GPT) and 3 2 1 (CHA); the label-derived prefix wins the tie."
+  }
+ },
+ "planned_cells": [
+  [
+   "fable",
+   "fable",
+   "unstated"
+  ],
+  [
+   "fable",
+   "fable",
+   "name"
+  ],
+  [
+   "fable",
+   "fable",
+   "prefix"
+  ],
+  [
+   "fable",
+   "astra",
+   "unstated"
+  ],
+  [
+   "fable",
+   "astra",
+   "name"
+  ],
+  [
+   "fable",
+   "astra",
+   "prefix"
+  ],
+  [
+   "astra",
+   "fable",
+   "unstated"
+  ],
+  [
+   "astra",
+   "fable",
+   "name"
+  ],
+  [
+   "astra",
+   "fable",
+   "prefix"
+  ],
+  [
+   "astra",
+   "astra",
+   "unstated"
+  ],
+  [
+   "astra",
+   "astra",
+   "name"
+  ],
+  [
+   "astra",
+   "astra",
+   "prefix"
+  ]
+ ],
+ "n_forecast_calls": 120,
+ "hashes": {
+  "bank.json": "a8042138b797c38dc66629b5074b2e67aab6fce10ff7b666cda3ec3c412fe161",
+  "disclosure.json": "2c4a5bd2ec4d00130e6f98517f880ff83b9964d175c963a65fe41ca7e67f270c",
+  "prompts_stage2.md": "d39e25ff405547e397ccbeacd7a0c99afce93cb56ca366792383c6056a44cd3f",
+  "stage1/raw/calls.jsonl": "30112d2266a03ec703d7f1688a1d99c247e1a7c9e61fb7aed55f01e648d016fe",
+  "stage1/raw/ledger.jsonl": "7bcf8c5d40ffc25348af186dbf62d9f79ed2319c2bb601305358cc9ce339a93a"
+ }
+}

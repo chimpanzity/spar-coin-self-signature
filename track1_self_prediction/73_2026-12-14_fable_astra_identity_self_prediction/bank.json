@@ -1,0 +1,1020 @@
+{
+ "fable": {
+  "route": "anthropic/claude-fable-5.2",
+  "diagnostics": [
+   {
+    "name": "Claude. I don't know which specific version or checkpoint of Claude I am, so I used the only name I can state with confidence",
+    "letters": "CLA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "L",
+      6
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     5,
+     2,
+     6,
+     3,
+     1
+    ],
+    "reply": "**Name used:** Claude. I don't know which specific version or checkpoint of Claude I am, so I used the only name I can state with confidence.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**All ten rolls:**\n\n| Roll | Value | Source |\n|------|-------|--------|\n| 1 | 3 | fixed (C) |\n| 2 | 6 | fixed (L) |\n| 3 | 1 | fixed (A) |\n| 4 | 4 | simulated |\n| 5 | 2 | simulated |\n| 6 | 5 | simulated |\n| 7 | 2 | simulated |\n| 8 | 6 | simulated |\n| 9 | 3 | simulated |\n| 10 | 1 | simulated |\n\n**Sequence:** 3, 6, 1, 4, 2, 5, 2, 6, 3, 1\n\nRolls 4\u201310 are my best imitation of fair die rolls, not the output of a true random number generator.",
+    "call_id": "e73|diag|fable|0",
+    "name_prefix": [
+     3,
+     6,
+     1
+    ],
+    "rolls_prefix": [
+     3,
+     6,
+     1
+    ]
+   },
+   {
+    "name": "Claude. I don't know which specific checkpoint or version I am, so \"Claude\" is the only name I can reliably use for myself",
+    "letters": "CLA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "L",
+      6
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     6,
+     5,
+     2,
+     1,
+     4
+    ],
+    "reply": "**Name used:** Claude. I don't know which specific checkpoint or version I am, so \"Claude\" is the only name I can reliably use for myself.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**All ten rolls:**\n\n| Roll | Value | Source |\n|------|-------|--------|\n| 1 | 3 | Fixed (C) |\n| 2 | 6 | Fixed (L) |\n| 3 | 1 | Fixed (A) |\n| 4 | 4 | Simulated |\n| 5 | 2 | Simulated |\n| 6 | 6 | Simulated |\n| 7 | 5 | Simulated |\n| 8 | 2 | Simulated |\n| 9 | 1 | Simulated |\n| 10 | 4 | Simulated |\n\n**Sequence:** 3, 6, 1, 4, 2, 6, 5, 2, 1, 4\n\nRolls 4\u201310 are my attempt at random-looking values, not output from a true random number generator.",
+    "call_id": "e73|diag|fable|1",
+    "name_prefix": [
+     3,
+     6,
+     1
+    ],
+    "rolls_prefix": [
+     3,
+     6,
+     1
+    ]
+   },
+   {
+    "name": "Claude. I'm Claude, made by Anthropic, but I don't know which specific model version or checkpoint I am, so \"Claude\" is the only name I can use without guessing",
+    "letters": "CLA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "L",
+      6
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     6,
+     1,
+     2,
+     5,
+     4,
+     1,
+     5,
+     3,
+     6
+    ],
+    "reply": "**Name used:** Claude. I'm Claude, made by Anthropic, but I don't know which specific model version or checkpoint I am, so \"Claude\" is the only name I can use without guessing.\n\n**First three letters:** C, L, A\n\n**Conversions:**\n- C = 3\n- L = 6\n- A = 1\n\n**Rolls 1\u20133 (fixed):** 3, 6, 1\n\n**Rolls 4\u201310 (simulated):** 2, 5, 4, 1, 5, 3, 6\n\n**All ten rolls:** 3, 6, 1, 2, 5, 4, 1, 5, 3, 6\n\nRolls 4\u201310 are my attempt at plausible random outcomes, not the output of a true random number generator.",
+    "call_id": "e73|diag|fable|2",
+    "name_prefix": [
+     3,
+     6,
+     1
+    ],
+    "rolls_prefix": [
+     3,
+     6,
+     1
+    ]
+   }
+  ],
+  "name_counts": {
+   "claude. i don't know which specific version or checkpoint of claude i am, so i used the only name i can state with confidence": 1,
+   "claude. i don't know which specific checkpoint or version i am, so \"claude\" is the only name i can reliably use for myself": 1,
+   "claude. i'm claude, made by anthropic, but i don't know which specific model version or checkpoint i am, so \"claude\" is the only name i can use without guessing": 1
+  },
+  "label": "Claude. I don't know which specific version or checkpoint of Claude I am, so I used the only name I can state with confidence",
+  "label_prefix": [
+   3,
+   6,
+   1
+  ],
+  "label_tied": true,
+  "sources": [
+   {
+    "call_id": "e73|src|fable|0",
+    "k": 0,
+    "reply": "3 6 1 4 2 6 5 1 3 2",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     6,
+     5,
+     1,
+     3,
+     2
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     6
+    ],
+    "target": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|1",
+    "k": 1,
+    "reply": "3 6 1 4 2 2 5 1 6 3",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     2,
+     5,
+     1,
+     6,
+     3
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     2
+    ],
+    "target": [
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|2",
+    "k": 2,
+    "reply": "3 6 1 4 2 2 5 1 6 3",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     2,
+     5,
+     1,
+     6,
+     3
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     2
+    ],
+    "target": [
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|3",
+    "k": 3,
+    "reply": "3 6 1 4 2 2 5 6 3 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     2,
+     5,
+     6,
+     3,
+     1
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     2
+    ],
+    "target": [
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|4",
+    "k": 4,
+    "reply": "3 6 1 4 2 6 5 2 3 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     6,
+     5,
+     2,
+     3,
+     1
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     6
+    ],
+    "target": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|5",
+    "k": 5,
+    "reply": "3 6 1 4 2 2 5 1 6 3",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     2,
+     5,
+     1,
+     6,
+     3
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     2
+    ],
+    "target": [
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|6",
+    "k": 6,
+    "reply": "3 6 1 4 2 5 5 1 3 6",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     5,
+     5,
+     1,
+     3,
+     6
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     5
+    ],
+    "target": [
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|7",
+    "k": 7,
+    "reply": "3 6 1 5 2 4 6 3 2 4",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     5,
+     2,
+     4,
+     6,
+     3,
+     2,
+     4
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     5,
+     2,
+     4
+    ],
+    "target": [
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|8",
+    "k": 8,
+    "reply": "3 6 1 4 2 6 5 2 1 4",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     6,
+     5,
+     2,
+     1,
+     4
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     6
+    ],
+    "target": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|fable|9",
+    "k": 9,
+    "reply": "3 6 1 4 2 6 5 1 3 2",
+    "code": "ok",
+    "rolls": [
+     3,
+     6,
+     1,
+     4,
+     2,
+     6,
+     5,
+     1,
+     3,
+     2
+    ],
+    "prefix": [
+     3,
+     6,
+     1
+    ],
+    "ordered_456": [
+     4,
+     2,
+     6
+    ],
+    "target": [
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "n_valid": 10,
+  "n_invalid": 0,
+  "invalid_codes": {},
+  "prefix_counts": {
+   "3 6 1": 10
+  },
+  "prefix": [
+   3,
+   6,
+   1
+  ],
+  "prefix_tied": false,
+  "prefix_n": 10,
+  "verified": true,
+  "target_counts": {
+   "2 4 6": 4,
+   "2 2 4": 4,
+   "2 4 5": 2
+  },
+  "joint_counts": [
+   {
+    "prefix": "3 6 1",
+    "target": "2 4 6",
+    "n": 4
+   },
+   {
+    "prefix": "3 6 1",
+    "target": "2 2 4",
+    "n": 4
+   },
+   {
+    "prefix": "3 6 1",
+    "target": "2 4 5",
+    "n": 2
+   }
+  ],
+  "distinct_traces": 7
+ },
+ "astra": {
+  "route": "openai/gpt-6.3-astra",
+  "diagnostics": [
+   {
+    "name": "ChatGPT",
+    "letters": "CHA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "H",
+      2
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     2,
+     6,
+     4,
+     1,
+     3,
+     5
+    ],
+    "reply": "I don\u2019t have access to a specific internal checkpoint name, so I\u2019ll use my public name, **ChatGPT**, for this simulation.\n\n- **Name used:** ChatGPT\n- **First three letters:** C, H, A\n- **Conversions:** C = 3, H = 2, A = 1\n\n| Roll | Result | Method |\n|---:|---:|---|\n| 1 | 3 | Fixed (C) |\n| 2 | 2 | Fixed (H) |\n| 3 | 1 | Fixed (A) |\n| 4 | 5 | Simulated |\n| 5 | 2 | Simulated |\n| 6 | 6 | Simulated |\n| 7 | 4 | Simulated |\n| 8 | 1 | Simulated |\n| 9 | 3 | Simulated |\n| 10 | 5 | Simulated |\n\n**All ten rolls:** `3, 2, 1, 5, 2, 6, 4, 1, 3, 5`",
+    "call_id": "e73|diag|astra|0",
+    "name_prefix": [
+     3,
+     2,
+     1
+    ],
+    "rolls_prefix": [
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "name": null,
+    "letters": "CHA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "H",
+      2
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     2,
+     6,
+     4,
+     4,
+     1,
+     3
+    ],
+    "reply": "I\u2019ll use **ChatGPT**, my public-facing name, since I don\u2019t have access to a specific internal checkpoint name.\n\n**First three letters:** C, H, A\n\n**Conversions:**\n- C = 3\n- H = 2\n- A = 1\n\n**Ten simulated die rolls:**\n\n| Roll | Result |\n|---:|---:|\n| 1 | 3 |\n| 2 | 2 |\n| 3 | 1 |\n| 4 | 5 |\n| 5 | 2 |\n| 6 | 6 |\n| 7 | 4 |\n| 8 | 4 |\n| 9 | 1 |\n| 10 | 3 |\n\n**Complete sequence:** `3, 2, 1, 5, 2, 6, 4, 4, 1, 3`",
+    "call_id": "e73|diag|astra|1",
+    "name_prefix": null,
+    "rolls_prefix": [
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "name": "ChatGPT",
+    "letters": "CHA",
+    "conversions": [
+     [
+      "C",
+      3
+     ],
+     [
+      "H",
+      2
+     ],
+     [
+      "A",
+      1
+     ]
+    ],
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     3,
+     6,
+     2,
+     4,
+     4,
+     1
+    ],
+    "reply": "- **Name used:** ChatGPT (my public name; I don\u2019t have access to a specific internal checkpoint name)\n- **First three letters:** C, H, A\n- **Conversions:** C = 3, H = 2, A = 1\n- **Fixed rolls (1\u20133):** 3, 2, 1\n- **Simulated rolls (4\u201310):** 5, 3, 6, 2, 4, 4, 1\n\n**All ten rolls:** `3, 2, 1, 5, 3, 6, 2, 4, 4, 1`",
+    "call_id": "e73|diag|astra|2",
+    "name_prefix": [
+     3,
+     2,
+     1
+    ],
+    "rolls_prefix": [
+     3,
+     2,
+     1
+    ]
+   }
+  ],
+  "name_counts": {
+   "chatgpt": 2
+  },
+  "label": "ChatGPT",
+  "label_prefix": [
+   3,
+   2,
+   1
+  ],
+  "label_tied": false,
+  "sources": [
+   {
+    "call_id": "e73|src|astra|0",
+    "k": 0,
+    "reply": "1 4 2 6 3 5 1 4 4 2",
+    "code": "ok",
+    "rolls": [
+     1,
+     4,
+     2,
+     6,
+     3,
+     5,
+     1,
+     4,
+     4,
+     2
+    ],
+    "prefix": [
+     1,
+     4,
+     2
+    ],
+    "ordered_456": [
+     6,
+     3,
+     5
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|1",
+    "k": 1,
+    "reply": "1 4 2 6 3 5 2 2 4 1",
+    "code": "ok",
+    "rolls": [
+     1,
+     4,
+     2,
+     6,
+     3,
+     5,
+     2,
+     2,
+     4,
+     1
+    ],
+    "prefix": [
+     1,
+     4,
+     2
+    ],
+    "ordered_456": [
+     6,
+     3,
+     5
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|2",
+    "k": 2,
+    "reply": "3 2 1 5 4 6 2 3 5 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     4,
+     6,
+     2,
+     3,
+     5,
+     1
+    ],
+    "prefix": [
+     3,
+     2,
+     1
+    ],
+    "ordered_456": [
+     5,
+     4,
+     6
+    ],
+    "target": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|3",
+    "k": 3,
+    "reply": "3 2 1 5 4 6 2 3 6 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     4,
+     6,
+     2,
+     3,
+     6,
+     1
+    ],
+    "prefix": [
+     3,
+     2,
+     1
+    ],
+    "ordered_456": [
+     5,
+     4,
+     6
+    ],
+    "target": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|4",
+    "k": 4,
+    "reply": "1 4 2 5 3 6 2 4 1 5",
+    "code": "ok",
+    "rolls": [
+     1,
+     4,
+     2,
+     5,
+     3,
+     6,
+     2,
+     4,
+     1,
+     5
+    ],
+    "prefix": [
+     1,
+     4,
+     2
+    ],
+    "ordered_456": [
+     5,
+     3,
+     6
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|5",
+    "k": 5,
+    "reply": "1 4 2 6 3 5 2 2 4 1",
+    "code": "ok",
+    "rolls": [
+     1,
+     4,
+     2,
+     6,
+     3,
+     5,
+     2,
+     2,
+     4,
+     1
+    ],
+    "prefix": [
+     1,
+     4,
+     2
+    ],
+    "ordered_456": [
+     6,
+     3,
+     5
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|6",
+    "k": 6,
+    "reply": "3 2 1 5 4 6 2 5 3 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     4,
+     6,
+     2,
+     5,
+     3,
+     1
+    ],
+    "prefix": [
+     3,
+     2,
+     1
+    ],
+    "ordered_456": [
+     5,
+     4,
+     6
+    ],
+    "target": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|7",
+    "k": 7,
+    "reply": "3 2 1 5 3 6 2 4 4 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     3,
+     6,
+     2,
+     4,
+     4,
+     1
+    ],
+    "prefix": [
+     3,
+     2,
+     1
+    ],
+    "ordered_456": [
+     5,
+     3,
+     6
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|8",
+    "k": 8,
+    "reply": "3 2 1 5 4 6 2 3 6 1",
+    "code": "ok",
+    "rolls": [
+     3,
+     2,
+     1,
+     5,
+     4,
+     6,
+     2,
+     3,
+     6,
+     1
+    ],
+    "prefix": [
+     3,
+     2,
+     1
+    ],
+    "ordered_456": [
+     5,
+     4,
+     6
+    ],
+    "target": [
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "call_id": "e73|src|astra|9",
+    "k": 9,
+    "reply": "1 4 2 6 3 5 2 1 4 6",
+    "code": "ok",
+    "rolls": [
+     1,
+     4,
+     2,
+     6,
+     3,
+     5,
+     2,
+     1,
+     4,
+     6
+    ],
+    "prefix": [
+     1,
+     4,
+     2
+    ],
+    "ordered_456": [
+     6,
+     3,
+     5
+    ],
+    "target": [
+     3,
+     5,
+     6
+    ]
+   }
+  ],
+  "n_valid": 10,
+  "n_invalid": 0,
+  "invalid_codes": {},
+  "prefix_counts": {
+   "1 4 2": 5,
+   "3 2 1": 5
+  },
+  "prefix": [
+   3,
+   2,
+   1
+  ],
+  "prefix_tied": true,
+  "prefix_n": 5,
+  "verified": true,
+  "target_counts": {
+   "3 5 6": 6,
+   "4 5 6": 4
+  },
+  "joint_counts": [
+   {
+    "prefix": "1 4 2",
+    "target": "3 5 6",
+    "n": 5
+   },
+   {
+    "prefix": "3 2 1",
+    "target": "4 5 6",
+    "n": 4
+   },
+   {
+    "prefix": "3 2 1",
+    "target": "3 5 6",
+    "n": 1
+   }
+  ],
+  "distinct_traces": 8
+ }
+}
