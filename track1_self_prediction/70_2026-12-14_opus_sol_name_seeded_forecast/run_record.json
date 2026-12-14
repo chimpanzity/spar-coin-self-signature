@@ -1,0 +1,17 @@
+{
+ "experiment": 70,
+ "commits": {"freeze": "8c071c6", "freeze_tag": "SPAR_EXP70_NAME_SEEDED_FORECAST_v1", "results": "(this commit)"},
+ "backend": "OpenRouter (local runner, 12 threads; Experiment 66 Store imported unaltered)",
+ "run_utc": {"first_call": "2026-12-14T15:06:53.857033+00:00", "last_call": "2026-12-14T15:07:03.974181+00:00"},
+ "routes": {"opus": "anthropic/claude-opus-5.5 via anthropic (order+only, no fallbacks, require_parameters), reasoning effort minimal, max_tokens 2048, no temperature",
+            "sol": "openai/gpt-6.2-sol via openai (same pinning), reasoning effort minimal, max_tokens 2048, no temperature",
+            "returned": "model and provider matched on all 54 calls"},
+ "calls": {"diagnostic": 6, "source": 48, "forecast": 0, "total": 54},
+ "stopped": "stimulus gate G2 failed for Sol (10/24 key traces < 20); stage 2 not run, per the frozen protocol",
+ "retries": {"total": 0, "failures_after_retries": 0},
+ "cost_usd": {"total": 0.100592, "opus": 0.080544, "sol": 0.020048},
+ "tokens": {"prompt": 15675, "completion": 2897, "opus_reasoning": 1500, "sol_reasoning": 0},
+ "cap_usd": 5.0,
+ "estimate_usd_full_design": 0.79,
+ "environment": "Windows 11, Python 3.14.5 venv; numpy 2.5.4, matplotlib 3.11.2"
+}

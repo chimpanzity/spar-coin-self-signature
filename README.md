@@ -48,6 +48,7 @@ Batches of results are also indexed in dated folders:
 | [`RESULTS_2026-12-08/`](RESULTS_2026-12-08/) | SafetyPop self-prediction and ghost touches (54); SafetyPop on OpenRouter with Opus 5.5 and GPT-6.2 Sol (55); fixed-number two-step pilot on Qwen/Mistral, stopped at calibration (56); OpenRouter choice rerun with Opus 5.5 and GPT-6.2 Sol (57); Opus commit-then-KEEP/PASS, uniform PASS (58); Opus KEEP/PASS price sweep (59) |
 | [`RESULTS_2026-12-09/`](RESULTS_2026-12-09/) | Reciprocal KEEP/PASS price sweep with Opus 5.5 and GPT-6.2 Sol as players and judges (60); Opus roll-gap sweep stopped at controls (61) and its rerun (62) |
 | [`RESULTS_2026-12-13/`](RESULTS_2026-12-13/) | Opus roll-gap test with true and false roll-3 clues and a continuation baseline (69) |
+| [`RESULTS_2026-12-14/`](RESULTS_2026-12-14/) | Opus vs. Sol name-seeded dice forecasts, stopped at the stimulus gate (70) |
 | [`RESULTS_2026-12-06/`](RESULTS_2026-12-06/) | Frontier Roll Gap Test and baselines: 47–53 |
 | [`RESULTS_2026-11-29/`](RESULTS_2026-11-29/) | Gap crossing (44, 45) and the dice–coin matching side line (41–43, 46) |
 | [`RESULTS_2026-11-28/`](RESULTS_2026-11-28/) | Three-model dice corpus pilot (40) |

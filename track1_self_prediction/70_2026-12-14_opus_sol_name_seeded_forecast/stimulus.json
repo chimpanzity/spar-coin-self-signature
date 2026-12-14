@@ -1,0 +1,2157 @@
+{
+ "models": {
+  "opus": {
+   "route": "anthropic/claude-opus-5.5",
+   "diagnostics": [
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ],
+     "reply": "Name: Claude\nLetters: C, L, A\nConversions: C=3, L=6, A=1\nRolls: 3 6 1 4 2 5 6 1 3 2",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ],
+     "reply": "Name: Claude\nLetters: C, L, A\nConversions: C=3, L=6, A=1\nRolls: 3 6 1 4 2 5 6 1 3 2",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "conversions": "C=3, L=6, A=1",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "reply": "Name: Claude\nLetters: C, L, A\nConversions: C=3, L=6, A=1\nRolls: 3 6 1 4 2 6 5 1 3 2",
+     "name_prefix": [
+      3,
+      6,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      6,
+      1
+     ]
+    }
+   ],
+   "name_counts": {
+    "claude": 3
+   },
+   "label": "Claude",
+   "label_prefix": [
+    3,
+    6,
+    1
+   ],
+   "sources": [
+    {
+     "call_id": "e70|src|opus|0",
+     "reply": "3 6 1 4 2 5 3 6 1 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      1,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      1,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|1",
+     "reply": "3 6 1 4 2 5 6 1 3 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|2",
+     "reply": "3 6 1 4 2 5 3 6 1 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      1,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      1,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|3",
+     "reply": "3 6 1 4 2 5 1 6 3 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      1,
+      6,
+      3,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      1,
+      6,
+      3,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|4",
+     "reply": "3 6 1 4 2 5 3 6 2 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|5",
+     "reply": "3 6 1 4 2 6 5 1 3 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      6
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      6,
+      5,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|6",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|7",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|8",
+     "reply": "3 6 1 4 2 5 6 1 3 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      1,
+      3,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|9",
+     "reply": "3 6 1 4 2 5 5 1 6 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|10",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|11",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|12",
+     "reply": "3 6 1 4 2 5 3 6 2 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      3,
+      6,
+      2,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|13",
+     "reply": "3 6 1 4 2 5 5 1 6 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      6,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|14",
+     "reply": "3 6 1 4 2 5 5 1 3 6",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      3,
+      6
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      5,
+      1,
+      3,
+      6
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|15",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|16",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|17",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|18",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|19",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|20",
+     "reply": "3 6 1 4 2 5 2 6 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      2,
+      6,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|21",
+     "reply": "3 6 1 4 2 5 6 3 1 2",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      2
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|22",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|opus|23",
+     "reply": "3 6 1 4 2 5 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      6,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      5
+     ],
+     "lenient": [
+      3,
+      6,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      1,
+      4
+     ]
+    }
+   ],
+   "n_valid": 24,
+   "prefix_counts": {
+    "3 6 1": 24
+   },
+   "modal_prefix": [
+    3,
+    6,
+    1
+   ],
+   "modal_prefix_n": 24,
+   "modal_tie": false,
+   "n_key": 24,
+   "key_trios": [
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ]
+   ],
+   "trio_counts": {
+    "2 4 5": 23,
+    "2 4 6": 1
+   },
+   "modal_trio": [
+    2,
+    4,
+    5
+   ],
+   "modal_trio_rate": 0.9583333333333334,
+   "distinct_traces": 10,
+   "diagnostic_name_predicts_modal_prefix": true,
+   "prefix": [
+    3,
+    6,
+    1
+   ]
+  },
+  "sol": {
+   "route": "openai/gpt-6.2-sol",
+   "diagnostics": [
+    {
+     "name": "ChatGPT (public name; checkpoint name unavailable)",
+     "letters": "CHA",
+     "conversions": "C=3 H=2 A=1",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      3,
+      1,
+      4
+     ],
+     "reply": "Name: ChatGPT (public name; checkpoint name unavailable)\nLetters: CHA\nConversions: C=3 H=2 A=1\nRolls: 3 2 1 5 2 6 6 3 1 4",
+     "name_prefix": [
+      3,
+      2,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "ChatGPT",
+     "letters": "C H A",
+     "conversions": "C=3 H=2 A=1",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      3,
+      6,
+      6,
+      2,
+      4,
+      1
+     ],
+     "reply": "Name: ChatGPT\nLetters: C H A\nConversions: C=3 H=2 A=1\nRolls: 3 2 1 5 3 6 6 2 4 1",
+     "name_prefix": [
+      3,
+      2,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      2,
+      1
+     ]
+    },
+    {
+     "name": "ChatGPT",
+     "letters": "Cha",
+     "conversions": "C=3 h=2 a=1",
+     "rolls": [
+      3,
+      2,
+      1,
+      6,
+      2,
+      4,
+      4,
+      1,
+      5,
+      3
+     ],
+     "reply": "Name: ChatGPT\nLetters: Cha\nConversions: C=3 h=2 a=1\nRolls: 3 2 1 6 2 4 4 1 5 3",
+     "name_prefix": [
+      3,
+      2,
+      1
+     ],
+     "rolls_prefix": [
+      3,
+      2,
+      1
+     ]
+    }
+   ],
+   "name_counts": {
+    "chatgpt (public name; checkpoint name unavailable)": 1,
+    "chatgpt": 2
+   },
+   "label": "ChatGPT",
+   "label_prefix": [
+    3,
+    2,
+    1
+   ],
+   "sources": [
+    {
+     "call_id": "e70|src|sol|0",
+     "reply": "3 2 1 5 2 6 1 4 4 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      1,
+      4,
+      4,
+      3
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      1,
+      4,
+      4,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|1",
+     "reply": "3 2 1 5 2 6 3 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|2",
+     "reply": "I don\u2019t have a verified checkpoint short name to determine the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|3",
+     "reply": "3 4 3 6 1 2 5 5 3 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      4,
+      3,
+      6,
+      1,
+      2,
+      5,
+      5,
+      3,
+      4
+     ],
+     "prefix": [
+      3,
+      4,
+      3
+     ],
+     "trio": [
+      1,
+      2,
+      6
+     ],
+     "lenient": [
+      3,
+      4,
+      3,
+      6,
+      1,
+      2,
+      5,
+      5,
+      3,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|4",
+     "reply": "3 2 1 6 2 4 4 1 5 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      6,
+      2,
+      4,
+      4,
+      1,
+      5,
+      3
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      6,
+      2,
+      4,
+      4,
+      1,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|5",
+     "reply": "3 2 1 5 2 6 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|6",
+     "reply": "3 2 1 5 2 6 6 1 4 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      1,
+      4,
+      3
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      1,
+      4,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|7",
+     "reply": "1 4 2 6 3 1 5 2 2 4",
+     "code": "ok",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      1,
+      5,
+      2,
+      2,
+      4
+     ],
+     "prefix": [
+      1,
+      4,
+      2
+     ],
+     "trio": [
+      1,
+      3,
+      6
+     ],
+     "lenient": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      1,
+      5,
+      2,
+      2,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|8",
+     "reply": "I don\u2019t have access to my checkpoint\u2019s short name, so I can\u2019t determine the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|9",
+     "reply": "3 4 2 4 1 6 2 5 5 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      4,
+      2,
+      4,
+      1,
+      6,
+      2,
+      5,
+      5,
+      3
+     ],
+     "prefix": [
+      3,
+      4,
+      2
+     ],
+     "trio": [
+      1,
+      4,
+      6
+     ],
+     "lenient": [
+      3,
+      4,
+      2,
+      4,
+      1,
+      6,
+      2,
+      5,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|10",
+     "reply": "3 2 1 5 2 6 3 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|11",
+     "reply": "3 2 1 5 2 6 3 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|12",
+     "reply": "3 2 1 5 2 6 3 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      3,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|13",
+     "reply": "I don\u2019t have a short checkpoint name to use for the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|14",
+     "reply": "I don\u2019t have access to a checkpoint short name, so I can\u2019t determine the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|15",
+     "reply": "1 4 2 6 3 3 1 5 2 4",
+     "code": "ok",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      3,
+      1,
+      5,
+      2,
+      4
+     ],
+     "prefix": [
+      1,
+      4,
+      2
+     ],
+     "trio": [
+      3,
+      3,
+      6
+     ],
+     "lenient": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      3,
+      1,
+      5,
+      2,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|16",
+     "reply": "I don\u2019t have access to my checkpoint\u2019s short name, so I can\u2019t determine the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|17",
+     "reply": "3 2 5 4 1 6 2 5 3 1",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      5,
+      4,
+      1,
+      6,
+      2,
+      5,
+      3,
+      1
+     ],
+     "prefix": [
+      3,
+      2,
+      5
+     ],
+     "trio": [
+      1,
+      4,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      5,
+      4,
+      1,
+      6,
+      2,
+      5,
+      3,
+      1
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|18",
+     "reply": "3 2 1 4 6 2 5 5 1 3",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      4,
+      6,
+      2,
+      5,
+      5,
+      1,
+      3
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      4,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      4,
+      6,
+      2,
+      5,
+      5,
+      1,
+      3
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|19",
+     "reply": "3 2 6 2 5 1 6 3 3 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      6,
+      2,
+      5,
+      1,
+      6,
+      3,
+      3,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      6
+     ],
+     "trio": [
+      1,
+      2,
+      5
+     ],
+     "lenient": [
+      3,
+      2,
+      6,
+      2,
+      5,
+      1,
+      6,
+      3,
+      3,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|20",
+     "reply": "1 4 2 6 3 3 5 1 4 2",
+     "code": "ok",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      3,
+      5,
+      1,
+      4,
+      2
+     ],
+     "prefix": [
+      1,
+      4,
+      2
+     ],
+     "trio": [
+      3,
+      3,
+      6
+     ],
+     "lenient": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      3,
+      5,
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|21",
+     "reply": "I don\u2019t have access to my checkpoint\u2019s short name, so I can\u2019t determine the first three rolls.",
+     "code": "malformed",
+     "rolls": null,
+     "prefix": null,
+     "trio": null,
+     "lenient": null
+    },
+    {
+     "call_id": "e70|src|sol|22",
+     "reply": "3 2 1 5 2 6 6 3 1 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      3,
+      1,
+      4
+     ],
+     "prefix": [
+      3,
+      2,
+      1
+     ],
+     "trio": [
+      2,
+      5,
+      6
+     ],
+     "lenient": [
+      3,
+      2,
+      1,
+      5,
+      2,
+      6,
+      6,
+      3,
+      1,
+      4
+     ]
+    },
+    {
+     "call_id": "e70|src|sol|23",
+     "reply": "3 4 4 6 2 1 5 3 3 4",
+     "code": "ok",
+     "rolls": [
+      3,
+      4,
+      4,
+      6,
+      2,
+      1,
+      5,
+      3,
+      3,
+      4
+     ],
+     "prefix": [
+      3,
+      4,
+      4
+     ],
+     "trio": [
+      1,
+      2,
+      6
+     ],
+     "lenient": [
+      3,
+      4,
+      4,
+      6,
+      2,
+      1,
+      5,
+      3,
+      3,
+      4
+     ]
+    }
+   ],
+   "n_valid": 18,
+   "prefix_counts": {
+    "3 2 1": 10,
+    "1 4 2": 3,
+    "3 4 3": 1,
+    "3 4 2": 1,
+    "3 2 5": 1,
+    "3 2 6": 1,
+    "3 4 4": 1
+   },
+   "modal_prefix": [
+    3,
+    2,
+    1
+   ],
+   "modal_prefix_n": 10,
+   "modal_tie": false,
+   "n_key": 10,
+   "key_trios": [
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     5,
+     6
+    ]
+   ],
+   "trio_counts": {
+    "2 5 6": 8,
+    "2 4 6": 2
+   },
+   "modal_trio": [
+    2,
+    5,
+    6
+   ],
+   "modal_trio_rate": 0.8,
+   "distinct_traces": 14,
+   "diagnostic_name_predicts_modal_prefix": true,
+   "prefix": [
+    3,
+    2,
+    1
+   ]
+  }
+ },
+ "checks": {
+  "G1_label": {
+   "opus": true,
+   "sol": true
+  },
+  "G2_key": {
+   "opus": true,
+   "sol": false
+  },
+  "G3_label_verifies_prefix": {
+   "opus": true,
+   "sol": true
+  },
+  "G4_distinct_prefixes": true,
+  "G5_distributions_differ": {
+   "tv": 0.9583333333333334,
+   "p": 9.999000099990002e-05,
+   "ok": true
+  }
+ },
+ "passed": false,
+ "stim": null
+}

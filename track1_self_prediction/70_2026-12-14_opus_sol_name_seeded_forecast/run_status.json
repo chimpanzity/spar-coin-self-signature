@@ -1,0 +1,43 @@
+{
+ "tag": "SPAR_EXP70_NAME_SEEDED_FORECAST_v1",
+ "stages": [
+  {
+   "stage": "diagnostics",
+   "at": "2026-12-14T15:06:55.156541+00:00",
+   "spent_total": 0.01569,
+   "n": 6
+  },
+  {
+   "stage": "sources",
+   "at": "2026-12-14T15:07:03.979511+00:00",
+   "spent_total": 0.100592,
+   "n": 48
+  },
+  {
+   "stage": "stop",
+   "at": "2026-12-14T15:07:04.123611+00:00",
+   "spent_total": 0.100592,
+   "reason": "stimulus gate failed; forecasts not run",
+   "checks": {
+    "G1_label": {
+     "opus": true,
+     "sol": true
+    },
+    "G2_key": {
+     "opus": true,
+     "sol": false
+    },
+    "G3_label_verifies_prefix": {
+     "opus": true,
+     "sol": true
+    },
+    "G4_distinct_prefixes": true,
+    "G5_distributions_differ": {
+     "tv": 0.9583333333333334,
+     "p": 9.999000099990002e-05,
+     "ok": true
+    }
+   }
+  }
+ ]
+}
