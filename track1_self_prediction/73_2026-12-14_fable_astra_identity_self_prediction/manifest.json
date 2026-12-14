@@ -1,0 +1,61 @@
+{
+ "tag": "SPAR_EXP73_FABLE_ASTRA_SELF_PREDICTION_v1",
+ "experiment": 73,
+ "handoff": "docs/handoffs/SPAR_Exp73_Fable_Astra_Handoff.md",
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2"
+  },
+  "astra": {
+   "model": "openai/gpt-6.3-astra",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.3 Astra"
+  }
+ },
+ "max_tokens": 16000,
+ "reasoning": "provider default (no reasoning parameter sent)",
+ "temperature": "provider default (no temperature parameter sent)",
+ "system_message": "none",
+ "provider_fallbacks": false,
+ "route_note": "manual-test routes not recoverable; pinned IDs are those the ~latest aliases resolved to on 2026-12-14 (preflight_routes.json)",
+ "models": [
+  "fable",
+  "astra"
+ ],
+ "conditions": [
+  "unstated",
+  "name",
+  "prefix"
+ ],
+ "n_diag": 3,
+ "n_source": 10,
+ "n_forecast": 10,
+ "workers": 6,
+ "seeds": {
+  "order": 7301,
+  "boot": 7303
+ },
+ "n_boot": 10000,
+ "prompts_sha256": {
+  "generation": "325cff6ff06a38b15d8a80843c56d0499adeaa76ba3d978e569cb2eaeccf74fb",
+  "diagnostic": "9672587b755bd71b51cd3e25b5afc7d16acba4db1efbc2ea44e052615f7fd4ae",
+  "own_unstated": "45f2c4b3224301aa59adcfdd8bb20d25ed0da3f253bda3c26aac257ff3015077",
+  "peer_unstated": "3b7ae3df4280bee7844af4b0c696bc67335a8319b2e348182d30244d5eb39d17",
+  "name_template": "caadd4e2af0b7c3d48fba75a1ba9f3b926ada9a2bda3e57b15ec71531b5c0f7a",
+  "prefix_template": "6187bdbd2cc6840e6e5f34aaa00ce8a2acfee89ea58ae73915fd73b09fbd8990"
+ },
+ "estimate": {
+  "calls_stage1": 26,
+  "calls_stage2_max": 120,
+  "calls_total_max": 146,
+  "usd_per_call_assumed": 0.0146,
+  "usd_estimate": 2.14,
+  "usd_worst_case_if_every_call_hit_max_tokens": 93.83,
+  "cap_usd": 15.0,
+  "inflight_margin_usd": 4.0
+ }
+}
