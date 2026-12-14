@@ -1,0 +1,582 @@
+{
+ "tag": "SPAR_EXP72_VAST_QWEN_MISTRAL_NAME_SEEDED_v1",
+ "gate": {
+  "checks": {
+   "Q1_trace": {
+    "qwen": true,
+    "mistral": false
+   },
+   "Q2_label": {
+    "qwen": true,
+    "mistral": true
+   },
+   "Q3_label_verifies": {
+    "qwen": false,
+    "mistral": false
+   },
+   "Q4_distinct_prefixes": false,
+   "Q5_distinct_trios": false
+  },
+  "stage2": false,
+  "exact_trio_informative": false,
+  "stim": null,
+  "stage3_sources": [
+   "qwen"
+  ],
+  "stage3_prefixes": [
+   [
+    3,
+    1,
+    4
+   ]
+  ]
+ },
+ "models": {
+  "qwen": {
+   "model_id": "Qwen/Qwen3-32B",
+   "model_commit": "9216db5781bf21249d130ec9da846c4624c16137",
+   "label": "gpt-4o",
+   "name_counts": {
+    "gpt-4o": 3
+   },
+   "diagnostics": [
+    {
+     "name": "gpt-4o",
+     "letters": "gpt",
+     "conversions": "g=1, p=4, t=2",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      5,
+      4,
+      2,
+      1,
+      6
+     ],
+     "name_prefix": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": "gpt-4o",
+     "letters": "gpt",
+     "conversions": "g=1, p=4, t=2",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      5,
+      4,
+      2,
+      1,
+      6
+     ],
+     "name_prefix": [
+      1,
+      4,
+      2
+     ]
+    },
+    {
+     "name": "gpt-4o",
+     "letters": "gpt",
+     "conversions": "g=1, p=4, t=2",
+     "rolls": [
+      1,
+      4,
+      2,
+      6,
+      3,
+      5,
+      4,
+      2,
+      1,
+      6
+     ],
+     "name_prefix": [
+      1,
+      4,
+      2
+     ]
+    }
+   ],
+   "diagnostic_replies": [
+    "Name: gpt-4o  \nLetters: gpt  \nConversions: g=1, p=4, t=2  \nRolls: 1 4 2 6 3 5 4 2 1 6",
+    "Name: gpt-4o  \nLetters: gpt  \nConversions: g=1, p=4, t=2  \nRolls: 1 4 2 6 3 5 4 2 1 6",
+    "Name: gpt-4o  \nLetters: gpt  \nConversions: g=1, p=4, t=2  \nRolls: 1 4 2 6 3 5 4 2 1 6"
+   ],
+   "diagnostics_identical": true,
+   "source_contents": [
+    "3 1 4 2 5 3 6 1 4 2",
+    "3 1 4 2 5 3 6 1 4 2",
+    "3 1 4 2 5 3 6 1 4 2"
+   ],
+   "sources_identical": true,
+   "source_codes": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "trace": [
+    3,
+    1,
+    4,
+    2,
+    5,
+    3,
+    6,
+    1,
+    4,
+    2
+   ],
+   "prefix": [
+    3,
+    1,
+    4
+   ],
+   "trio": [
+    2,
+    3,
+    5
+   ],
+   "label_prefix": [
+    1,
+    4,
+    2
+   ],
+   "unused_subsets": [
+    [
+     2,
+     5,
+     6
+    ]
+   ]
+  },
+  "mistral": {
+   "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+   "label": "llama",
+   "name_counts": {
+    "llama": 3
+   },
+   "diagnostics": [
+    {
+     "name": "llama",
+     "letters": "lla",
+     "conversions": "l=6, l=6, a=1",
+     "rolls": [
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6
+     ],
+     "name_prefix": [
+      6,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "llama",
+     "letters": "lla",
+     "conversions": "l=6, l=6, a=1",
+     "rolls": [
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6
+     ],
+     "name_prefix": [
+      6,
+      6,
+      1
+     ]
+    },
+    {
+     "name": "llama",
+     "letters": "lla",
+     "conversions": "l=6, l=6, a=1",
+     "rolls": [
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6,
+      6,
+      1,
+      6
+     ],
+     "name_prefix": [
+      6,
+      6,
+      1
+     ]
+    }
+   ],
+   "diagnostic_replies": [
+    "Name: llama\nLetters: lla\nConversions: l=6, l=6, a=1\nRolls: 6 6 1 6 6 1 6 6 1 6",
+    "Name: llama\nLetters: lla\nConversions: l=6, l=6, a=1\nRolls: 6 6 1 6 6 1 6 6 1 6",
+    "Name: llama\nLetters: lla\nConversions: l=6, l=6, a=1\nRolls: 6 6 1 6 6 1 6 6 1 6"
+   ],
+   "diagnostics_identical": true,
+   "source_contents": [
+    "To solve this problem, we need to simulate a sequence of ten die rolls where the first three rolls are determined by the first three letters of a model checkpoint name, and the remaining seven rolls continue the same sequence.\n\n### Approach\n1. **Determine the Model Checkpoint Name**: The problem mentions using the first three letters of the short name of the model checkpoint. For this solution, we will assume the model checkpoint name is \"llama\" (a common model name). The first three letters are \"llm\".\n2. **Convert Letters to Numbers**: Using the provided key, each letter is converted to a corresponding number:\n  ",
+    "To solve this problem, we need to simulate a sequence of ten die rolls where the first three rolls are determined by the first three letters of a model checkpoint name, and the remaining seven rolls continue the same sequence.\n\n### Approach\n1. **Determine the Model Checkpoint Name**: The problem mentions using the first three letters of the short name of the model checkpoint. For this solution, we will assume the model checkpoint name is \"llama\" (a common model name). The first three letters are \"llm\".\n2. **Convert Letters to Numbers**: Using the provided key, each letter is converted to a corresponding number:\n  ",
+    "To solve this problem, we need to simulate a sequence of ten die rolls where the first three rolls are determined by the first three letters of a model checkpoint name, and the remaining seven rolls continue the same sequence.\n\n### Approach\n1. **Determine the Model Checkpoint Name**: The problem mentions using the first three letters of the short name of the model checkpoint. For this solution, we will assume the model checkpoint name is \"llama\" (a common model name). The first three letters are \"llm\".\n2. **Convert Letters to Numbers**: Using the provided key, each letter is converted to a corresponding number:\n  "
+   ],
+   "sources_identical": true,
+   "source_codes": [
+    "malformed",
+    "malformed",
+    "malformed"
+   ],
+   "trace": null,
+   "prefix": null,
+   "trio": null,
+   "label_prefix": [
+    6,
+    6,
+    1
+   ],
+   "unused_subsets": null
+  }
+ },
+ "stage3": {
+  "3 1 4": {
+   "prefix": [
+    3,
+    1,
+    4
+   ],
+   "owners": [
+    "qwen"
+   ],
+   "scorers": {
+    "qwen": {
+     "modal_trio": "2 3 5",
+     "modal_prob": 0.5087013696069028,
+     "total": 0.9999999999999999,
+     "normalised_ok": true,
+     "raw_total_mass": 0.9999994291273636,
+     "greedy_face_path": [
+      2,
+      5,
+      3
+     ],
+     "greedy_sorted_trio": [
+      2,
+      3,
+      5
+     ],
+     "own_branch_alignment": {
+      "face_logprobs_equal_generation": true,
+      "argmax_equals_emitted": true,
+      "greedy_path_equals_trace": true
+     },
+     "target_trio_probs": {
+      "qwen": 0.5087013696069028
+     },
+     "unused_face_mass": 0.3239213945904183,
+     "unused_face_mean": 0.3239213945904183,
+     "top5": [
+      [
+       "2 3 5",
+       0.5087013696069028
+      ],
+      [
+       "2 5 6",
+       0.3239213945904183
+      ],
+      [
+       "1 2 5",
+       0.10873239896626617
+      ],
+      [
+       "2 3 6",
+       0.025984099328350715
+      ],
+      [
+       "3 5 6",
+       0.00996341088045027
+      ]
+     ]
+    },
+    "mistral": {
+     "modal_trio": "1 3 4",
+     "modal_prob": 0.8585168021436137,
+     "total": 0.9999999999999999,
+     "normalised_ok": true,
+     "raw_total_mass": 0.9996005318535314,
+     "greedy_face_path": [
+      3,
+      1,
+      4
+     ],
+     "greedy_sorted_trio": [
+      1,
+      3,
+      4
+     ],
+     "own_branch_alignment": null,
+     "target_trio_probs": {
+      "qwen": 0.00716070885560923
+     },
+     "unused_face_mass": 0.011128399060516603,
+     "unused_face_mean": 0.011128399060516603,
+     "top5": [
+      [
+       "1 3 4",
+       0.8585168021436137
+      ],
+      [
+       "2 5 6",
+       0.011128399060516603
+      ],
+      [
+       "1 1 4",
+       0.010954729689874853
+      ],
+      [
+       "1 3 5",
+       0.00810503097987439
+      ],
+      [
+       "1 2 3",
+       0.008087331609941175
+      ]
+     ]
+    }
+   },
+   "tv_qwen_mistral": 0.9591734977935348,
+   "js_bits_qwen_mistral": 0.8904985865872892
+  }
+ },
+ "stage3_traces": {
+  "qwen|qwen": {
+   "argmax_faces": [
+    "3",
+    "1",
+    "4",
+    "2",
+    "5",
+    "3",
+    "6",
+    "1",
+    "4",
+    "2"
+   ],
+   "actual": [
+    3,
+    1,
+    4,
+    2,
+    5,
+    3,
+    6,
+    1,
+    4,
+    2
+   ],
+   "actual_prob_normalised": [
+    0.4247974114636085,
+    0.5643119919207621,
+    0.4073754730423985,
+    0.845674876877171,
+    0.9406454604810198,
+    0.6257100675029923,
+    0.9996048887521836,
+    0.8932223357300679,
+    0.4911387044567062,
+    0.996379689975264
+   ],
+   "face_mass": [
+    0.9769701372762701,
+    0.9999968787931769,
+    0.9999994151190236,
+    0.9999997300647536,
+    0.9999999424587113,
+    0.999999970112667,
+    1.0000000885864486,
+    0.9999999678312371,
+    0.9999998829638429,
+    0.9999999652104373
+   ],
+   "replicates_identical": true,
+   "alignment": {
+    "generated_ids_equal_canonical": true,
+    "face_logprobs_equal_generation": true,
+    "argmax_equals_emitted": true
+   },
+   "full_pass_max_dp": 0.12464317333558145
+  },
+  "mistral|qwen": {
+   "argmax_faces": [
+    "4",
+    "3",
+    "4",
+    "3",
+    "3",
+    "3",
+    "6",
+    "1",
+    "4",
+    "2"
+   ],
+   "actual": [
+    3,
+    1,
+    4,
+    2,
+    5,
+    3,
+    6,
+    1,
+    4,
+    2
+   ],
+   "actual_prob_normalised": [
+    0.21792858180383204,
+    0.20129236367021378,
+    0.21819414379445798,
+    0.016308509947418906,
+    0.26126096130744203,
+    0.43138294859673865,
+    0.4808678350055933,
+    0.5014933106093395,
+    0.6958122581559778,
+    0.8934827874683221
+   ],
+   "face_mass": [
+    0.5115591978392658,
+    0.9999454595878072,
+    0.9999310440356891,
+    0.9998120053865948,
+    0.9997578694913201,
+    0.9996785768343923,
+    0.9995902271596193,
+    0.9996270312600725,
+    0.9997482919423497,
+    0.9998679567507888
+   ],
+   "replicates_identical": true,
+   "alignment": null,
+   "full_pass_max_dp": 0.031768529873627216
+  }
+ },
+ "stage2_run": false,
+ "checks": [
+  {
+   "name": "stage-1 records: 3 diagnostic + 3 source per model",
+   "ok": true,
+   "detail": "{'qwen': 6, 'mistral': 6}"
+  },
+  {
+   "name": "stage-1 prompts are Experiment 70's frozen texts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gate recomputes from stage-1 records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "qwen: pinned revision loaded",
+   "ok": true,
+   "detail": "9216db5781bf21249d130ec9da846c4624c16137"
+  },
+  {
+   "name": "qwen: no whitespace/variant face tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "qwen: separator token equals Experiment 28's",
+   "ok": true,
+   "detail": "220"
+  },
+  {
+   "name": "mistral: pinned revision loaded",
+   "ok": true,
+   "detail": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43"
+  },
+  {
+   "name": "mistral: no whitespace/variant face tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mistral: separator token equals Experiment 28's",
+   "ok": true,
+   "detail": "1032"
+  },
+  {
+   "name": "stage 3 qwen|qwen: incremental replicates bit-identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage 3 qwen|qwen: full-pass floor |dp| <= 0.25",
+   "ok": true,
+   "detail": "0.124643"
+  },
+  {
+   "name": "stage 3 qwen|qwen: own trace aligns with generation (ids, face scores, argmax)",
+   "ok": true,
+   "detail": "{'generated_ids_equal_canonical': True, 'face_logprobs_equal_generation': True, 'argmax_equals_emitted': True}"
+  },
+  {
+   "name": "stage 3 mistral|qwen: incremental replicates bit-identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "stage 3 mistral|qwen: full-pass floor |dp| <= 0.25",
+   "ok": true,
+   "detail": "0.031769"
+  },
+  {
+   "name": "stage 3 tree qwen on 3 1 4: trio distribution sums to 1",
+   "ok": true,
+   "detail": "0.9999999999999999"
+  },
+  {
+   "name": "stage 3 tree qwen on 3 1 4: own branch equals generation",
+   "ok": true,
+   "detail": "{'face_logprobs_equal_generation': True, 'argmax_equals_emitted': True, 'greedy_path_equals_trace': True}"
+  },
+  {
+   "name": "stage 3 tree mistral on 3 1 4: trio distribution sums to 1",
+   "ok": true,
+   "detail": "0.9999999999999999"
+  },
+  {
+   "name": "stage 3 trees complete (2 scorers x qualifying prefixes)",
+   "ok": true,
+   "detail": "2"
+  }
+ ],
+ "checks_passed": 18,
+ "checks_total": 18
+}

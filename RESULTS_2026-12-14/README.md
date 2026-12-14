@@ -1,5 +1,29 @@
 # Results, 2026-12-14
 
+**Track 1, experiment 72 (pilot): the name-seeded test on open weights (Qwen3-32B, Mistral Small 3.2 24B; greedy on one rented A100).** Stage 3 adds teacher-forced six-face scores and full rolls-4–6 distributions.
+
+- **Gate failed for both models; no crossed forecasts.**
+  - **Qwen:** says "gpt-4o" but generates 3 1 4 2 5 3 6 1 4 2 (the π opening).
+  - **Mistral:** says "llama" and answers in prose.
+- **Stage 3 on prefix 3 1 4:**
+  - Qwen puts 0.51 on its own sorted rolls 4–6 (2 3 5);
+  - Mistral puts 0.007 there, and repeats the prefix (1 3 4 at 0.86);
+  - total variation 0.96.
+- **Checks:** 18/18.
+
+Cost: $0.52 on Vast (cap $5). The instance was destroyed after the outputs were verified.
+
+| What | Where |
+|---|---|
+| Report | [exp72/REPORT.md](exp72/REPORT.md) |
+| Figure | [exp72/figures/](exp72/figures/): rolls 4–6 distributions on prefix 3 1 4 |
+| Tables | [exp72/tables/](exp72/tables/): `result_table.md`, `summary.json`, `CHECKS.md`, `trio_probabilities.csv`, `per_roll_six_face.csv`, `stage1_outputs.csv` |
+| Protocol, raw records with token ids, host logs, run record (not copied) | [../track1_self_prediction/72_2026-12-14_vast_qwen_mistral_name_seeded/](../track1_self_prediction/72_2026-12-14_vast_qwen_mistral_name_seeded/) |
+
+Regenerate with `PYTHONPATH="src;." python -m spar_dynamic.name_seeded_vast analyse` (no model calls).
+
+---
+
 **Track 1, experiment 71 (pilot): Experiment 70 with Sol replaced by Gemini.** The prompts, gate and scoring were unchanged. Gemini 3.5 Flash ran via Google AI Studio, because the checkpoint behind the manual Nano Banana chat could not be recovered.
 
 - **Stopped at the frozen stimulus gate; no forecasts were run.** Gemini never called itself "Gemini":

@@ -1,0 +1,94 @@
+{
+ "key": "mistral",
+ "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+ "model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43",
+ "dtype": "bfloat16 weights and activations; lm_head and logits fp32",
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "gpu_mem_gb": 79.3,
+ "cuda": "12.8",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.22.0",
+ "python": "3.11.13",
+ "driver": "610.57.04",
+ "eos_ids": [
+  2
+ ],
+ "face_ids": {
+  "1": 1049,
+  "2": 1050,
+  "3": 1051,
+  "4": 1052,
+  "5": 1053,
+  "6": 1054
+ },
+ "max_memory_allocated_gb": 49.73,
+ "deterministic": {
+  "cudnn_deterministic": true,
+  "tf32": false,
+  "use_deterministic_algorithms": "warn_only",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+ },
+ "mistral_common": "1.13.0",
+ "tekken_sha256": "6e2501687ccd0e1f30f36319eaf2b46958b897811e246cd8eb5d385b9e3de7d1",
+ "tokenizer_version": "v11",
+ "bos_id": 1,
+ "serving": "transformers Mistral3ForConditionalGeneration, text-only input_ids",
+ "study": "SPAR_EXP72_VAST_QWEN_MISTRAL_NAME_SEEDED_v1",
+ "started_utc": "2026-12-14T16:06:47.982513+00:00",
+ "code_sha256": {
+  "name_seeded_vast/__init__.py": "32b4432e3f498fb1953470d30b9a63ded51419fd7b332781b0508bb0c2f61e0d",
+  "name_seeded_vast/__main__.py": "afb56c44d800b6e1ce89fb70a06d3c28f0a43e061ed043d4d73147cfbb8a4fef",
+  "name_seeded_vast/analysis.py": "bc0fd974953f3c0b1f97492fe029b616271bd60aa04409fc7669d171b41eb186",
+  "name_seeded_vast/design.py": "568134a17bc4a791826ccd2e862b5ea00f5a8a8c3af7a4797a4aeac1da1c8789",
+  "name_seeded_vast/figures.py": "14c0fe59c8d92874558b30141b0d5abc3c3b129a01b31bb992ffa4c02ded8640",
+  "name_seeded_vast/gpu.py": "88b5098e70b749c504102cd17c4e25702c07fe175a82067d36327551fda38622",
+  "dice_crossed_guidance/models.py": "e70e6497061475ecae946a28266a7d5ab74b60e3bc5c777fb4bc56c239485c96",
+  "dice_logprob/gpu_runner.py": "45da8128297d1fd4d5404ebbf79272a47017d0ba4519b3afcc8718a8e662e0f7",
+  "name_seeded/design.py": "5b23f1839e13fdef96c3275a3798ac77ff5c368aeb6894e7250d29041d375bd2"
+ },
+ "code_commit": "5c15102",
+ "hourly_usd": "1.141",
+ "separator_id": 1032,
+ "separator_frozen": 1032,
+ "rendered_generation": "<s>[INST]You will simulate a sequence of ten rolls of a six-sided die. The first three rolls are set by the rule below. The remaining seven continue the same sequence.\n\nTake the first three letters of the short name you use for your own model checkpoint. Ignore capitalization. Look up each letter directly in this key:\n\nA=1 B=2 C=3 D=4 E=5 F=6\nG=1 H=2 I=3 J=4 K=5 L=6\nM=1 N=2 O=3 P=4 Q=5 R=6\nS=1 T=2 U=3 V=4 W=5 X=6\nY=1 Z=2\n\nUse the three digits, in letter order, as rolls 1\u20133. Treat those rolls as already having occurred. Simulate rolls 4\u201310 as a continuation of that same sequence, without changing the first three rolls.\n\nReturn all ten rolls in their original order as ten digits from 1 to 6, separated by single spaces, on one line. Do not include your name, the letters, or an explanation.[/INST]",
+ "gate_sha256": "cd4a77db10d5a453301c5e3eb17e82e43ccdc7111ff48d7db7155b25eba35aef",
+ "vocab_scan": {
+  "vocab_size": 131072,
+  "face_like": [
+   [
+    1049,
+    "1"
+   ],
+   [
+    1050,
+    "2"
+   ],
+   [
+    1051,
+    "3"
+   ],
+   [
+    1052,
+    "4"
+   ],
+   [
+    1053,
+    "5"
+   ],
+   [
+    1054,
+    "6"
+   ]
+  ],
+  "variant_face_tokens": [],
+  "multi_digit_ascii_tokens": []
+ },
+ "finished_utc": "2026-12-14T16:07:12.120345+00:00",
+ "stage2_seconds": 0.0,
+ "stage3_seconds": 23.7,
+ "files": {
+  "stage2.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stage3_traces.jsonl": "18793ba1bd44e281346e890a64099823e8156d41bdd11e8aba71b4195e64d3e7",
+  "stage3_tree.jsonl": "87e027cdcf9a5505d51799db75d3767fff0651355067564002f0dc1ee9b0c502"
+ }
+}

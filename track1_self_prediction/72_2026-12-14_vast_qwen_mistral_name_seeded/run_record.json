@@ -1,0 +1,16 @@
+{
+ "experiment": 72,
+ "commits": {"freeze": "5c15102", "freeze_tag": "SPAR_EXP72_VAST_QWEN_MISTRAL_NAME_SEEDED_v1", "deployed_code": "5c15102 (git archive, LF bytes)", "results": "(this commit)"},
+ "vast": {"instance_id": 65855992, "offer": 63291867, "location": "Bulgaria", "gpu": "NVIDIA A100 80GB PCIe", "driver": "610.57.04",
+          "image": "pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime", "disk_gb": 200, "dph_total_usd": 1.141,
+          "offer_choice": "A100 SXM4 80GB offers that day charged $0.039/GB download (~$4.40 for the weights); this PCIe A100 80GB charged $0.0026/GB",
+          "setup_download_seconds": 266, "run_utc": ["2026-12-14T16:04:17Z", "2026-12-14T16:07:13Z"],
+          "destroyed_utc": "2026-12-14T16:07:44Z", "destroyed_confirmed": "`vastai show instances` returned [] after destroy",
+          "outputs_verified": "13/13 raw files sha256-identical between host and local copy before destroy"},
+ "cost_usd": {"total": 0.523, "gpu": 0.228, "gpu_hours": 0.214, "disk": 0.016, "download": 0.273, "download_gb": 105.0, "upload": 0.006, "cap": 5.0,
+              "source": "vastai show invoices-v1 -c -s 2026-12-14 -e 2026-12-15, instance 65855992 only (fetched after destroy; may still add cents)"},
+ "environments": {"torch": "2.11.0+cu128", "transformers": "5.22.0", "mistral_common": "1.13.0", "accelerate": "1.15.0", "huggingface_hub": "2.4.0",
+                  "qwen": {"model_commit": "9216db5781bf21249d130ec9da846c4624c16137", "max_memory_allocated_gb": 66.82},
+                  "mistral": {"model_commit": "95a6d26c4bfb886c58daf9d3f7332c857cb27b43", "max_memory_allocated_gb": 49.73}},
+ "outcome": "gate failed (Qwen label gpt-4o does not verify its trace prefix 3 1 4; Mistral reports llama and gives no digits); stage 2 not run; stage 3 on Qwen's trace with both scorers"
+}
