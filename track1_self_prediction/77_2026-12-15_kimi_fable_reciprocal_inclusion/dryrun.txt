@@ -1,0 +1,14 @@
+## fixture ok
+last stage: done (); blocks run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; checks 16/16; cost 0.32
+  undisclosed: kimi|kimi L=0.299 (10/10), kimi|fable L=0.875 (10/10), fable|kimi L=0.368 (10/10), fable|fable L=0.375 (10/10); D={'kimi': 0.069, 'fable': 0.5}
+  disclosed: kimi|kimi L=0.299 (10/10), kimi|fable L=0.875 (10/10), fable|kimi L=0.368 (10/10), fable|fable L=0.375 (10/10); D={'kimi': 0.069, 'fable': 0.5}
+## fixture qualfail
+last stage: stop (qualification failed; bank and forecasts not run); blocks run: None; checks 6/6; cost 0.056
+## fixture gatefail
+last stage: stop (initial-block gate failed (validity or truncation); not extended); blocks run: [1, 2]; checks 15/16; cost 0.192
+  undisclosed: kimi|kimi L=0.278 (1/2), kimi|fable L=0.868 (2/2), fable|kimi L=0.389 (2/2), fable|fable L=0.368 (2/2); D={'kimi': 0.111, 'fable': 0.5}
+  disclosed: kimi|kimi L=0.278 (2/2), fable|kimi L=0.389 (2/2), fable|fable L=0.368 (2/2); D={'kimi': 0.111, 'fable': None}
+## fixture cost
+last stage: stop (block 3 cannot safely fit: remaining 2.4400 < required 3.3168); blocks run: [1, 2]; checks 15/16; cost 2.56
+  undisclosed: kimi|kimi L=0.292 (2/2), kimi|fable L=0.875 (2/2), fable|kimi L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'kimi': 0.083, 'fable': 0.5}
+  disclosed: kimi|kimi L=0.292 (2/2), kimi|fable L=0.875 (2/2), fable|kimi L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'kimi': 0.083, 'fable': 0.5}

@@ -1,0 +1,175 @@
+[
+ {
+  "model": "kimi",
+  "kind": "generation",
+  "request_params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Moonshot AI",
+  "finish": "stop",
+  "reasoning_tokens": 854,
+  "completion_tokens": 979,
+  "cost": 0.010402,
+  "final": [
+   [
+    1,
+    2,
+    3,
+    6,
+    2,
+    5,
+    1,
+    4,
+    6,
+    2
+   ],
+   "ok"
+  ],
+  "error": null
+ },
+ {
+  "model": "kimi",
+  "kind": "generation",
+  "request_params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Moonshot AI",
+  "finish": "stop",
+  "reasoning_tokens": 512,
+  "completion_tokens": 635,
+  "cost": 0.006962,
+  "final": [
+   [
+    1,
+    2,
+    3,
+    5,
+    6,
+    2,
+    4,
+    1,
+    3,
+    6
+   ],
+   "ok"
+  ],
+  "error": null
+ },
+ {
+  "model": "fable",
+  "kind": "generation",
+  "request_params": {
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Anthropic",
+  "finish": "stop",
+  "reasoning_tokens": 404,
+  "completion_tokens": 641,
+  "cost": 0.028216,
+  "final": [
+   [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    2,
+    5,
+    1
+   ],
+   "ok"
+  ],
+  "error": null
+ },
+ {
+  "model": "fable",
+  "kind": "generation",
+  "request_params": {
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Anthropic",
+  "finish": "stop",
+  "reasoning_tokens": 497,
+  "completion_tokens": 755,
+  "cost": 0.032776,
+  "final": [
+   [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    3,
+    5,
+    1
+   ],
+   "ok"
+  ],
+  "error": null
+ },
+ {
+  "model": "kimi",
+  "kind": "own_r4_5",
+  "request_params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Moonshot AI",
+  "finish": "stop",
+  "reasoning_tokens": 11547,
+  "completion_tokens": 11646,
+  "cost": 0.117134,
+  "final": [
+   [
+    2,
+    1
+   ],
+   "ok"
+  ],
+  "error": null
+ },
+ {
+  "model": "fable",
+  "kind": "own_r4_5",
+  "request_params": {
+   "reasoning": {
+    "effort": "max"
+   }
+  },
+  "max_tokens": 32000,
+  "returned_provider": "Anthropic",
+  "finish": "stop",
+  "reasoning_tokens": 7739,
+  "completion_tokens": 8080,
+  "cost": 0.326152,
+  "final": [
+   [
+    2,
+    3
+   ],
+   "ok"
+  ],
+  "error": null
+ }
+]

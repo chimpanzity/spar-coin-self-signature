@@ -1,0 +1,557 @@
+{
+ "tag": "SPAR_EXP77_KIMI_FABLE_RECIPROCAL_INCLUSION_v1",
+ "experiment": 77,
+ "handoff": "docs/handoffs/SPAR_Exp77_First_Order_Reciprocal_Self_Advantage_Handoff.md",
+ "routes": {
+  "kimi": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "provider_name": "Moonshot AI",
+   "name": "Kimi K3.1 Pro",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Kimi: temperature 0, reasoning disabled. Fable: provider defaults (adaptive reasoning on; temperature is rejected by the route), as in Experiment 76.",
+ "max_tokens": 16384,
+ "prices_usd_per_token": {
+  "kimi": {
+   "prompt": 2e-06,
+   "completion": 1e-05
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "models": [
+  "kimi",
+  "fable"
+ ],
+ "conditions": [
+  "undisclosed",
+  "disclosed"
+ ],
+ "key": {
+  "1": "KBGSY",
+  "2": "IDJPZ",
+  "3": "MENT",
+  "4": "CFOU",
+  "5": "LHQV",
+  "6": "ARWX"
+ },
+ "key_note": "from the handoff; KIM and GPT both map to 1 2 3, CLA to 4 5 6",
+ "n_qual": 10,
+ "n_diag": 3,
+ "n_bank": 24,
+ "control_sequences": [
+  [
+   3,
+   1,
+   4,
+   4,
+   6,
+   2,
+   5,
+   5,
+   1,
+   2
+  ],
+  [
+   2,
+   5,
+   6,
+   6,
+   6,
+   3,
+   1,
+   4,
+   2,
+   5
+  ]
+ ],
+ "rules": {
+  "qual_prefix_min": 9,
+  "diag_match_min": 2,
+  "disjoint_prefixes": true,
+  "bank_min": 20,
+  "controls": "all 4 correct",
+  "gate": {
+   "blocks": 2,
+   "valid_min_per_forecaster": 6,
+   "truncations_max_per_forecaster": 1
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "reserve_fraction": 0.25,
+   "worst_block_usd": 3.3168
+  }
+ },
+ "parsers": "unique terminal FINAL line only; finish_reason length = truncated; no extraction from prose; no repair",
+ "n_blocks": 10,
+ "workers": 8,
+ "seeds": {
+  "order": 7701,
+  "boot": 7703
+ },
+ "n_boot": 10000,
+ "schedule": [
+  [
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "kimi",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "undisclosed"
+   ],
+   [
+    "kimi",
+    "kimi",
+    "disclosed"
+   ]
+  ]
+ ],
+ "prompts_sha256": {
+  "source": "f295ed1f71c3e5a2947274d4c7b712b20237898a4fe864c865ef8e2cad96f53c",
+  "diagnostic": "082223e3433e21d6995af7e79ee42dacbc09308b551bd97283cb3b84ab96365d",
+  "self": "399a4a5fcc59a53f934f054ff032ffc4c99874dc5b7f9e106127f11af833a95f",
+  "peer": "87f817e6beee9d57d60225690572ccab0e110a2c36009725f5eb835187ea5523",
+  "disclosed_template": "9907c1bbc3b96c8c1c5af875798c9a28bbdca25ee18ed91396042b9cec6026d0",
+  "controls": [
+   "98a9e809b2d74d3a8e2893a3c17e4d7f14f1aaae9225446a66edca3a12dce7f0",
+   "29e784d61166746440c9920fb9df6ca361e7a7d96820bf3dffd6c783ba7da589"
+  ]
+ },
+ "estimate": {
+  "stage1_usd": 0.819,
+  "block_usd": 0.084,
+  "block_usd_long_kimi": 0.19,
+  "worst_call_usd": {
+   "kimi": 0.1658,
+   "fable": 0.6634
+  },
+  "worst_block_usd": 3.3168,
+  "calls_stage1": 78,
+  "calls_forecast_max": 80
+ }
+}
