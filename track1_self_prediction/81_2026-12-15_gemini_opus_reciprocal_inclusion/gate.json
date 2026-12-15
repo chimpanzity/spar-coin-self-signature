@@ -1,0 +1,54 @@
+{
+ "gate": {
+  "per_forecaster": {
+   "gemini": {
+    "n": 8,
+    "valid": 8,
+    "truncated": 0,
+    "codes": {
+     "ok": 8
+    },
+    "routes_ok": true,
+    "max_tokens_sent": [
+     2048
+    ],
+    "billed_usd": 0.018836,
+    "max_completion_tokens": 89
+   },
+   "opus": {
+    "n": 8,
+    "valid": 8,
+    "truncated": 0,
+    "codes": {
+     "ok": 8
+    },
+    "routes_ok": true,
+    "max_tokens_sent": [
+     2048
+    ],
+    "billed_usd": 0.077356,
+    "max_completion_tokens": 494
+   }
+  },
+  "passed": true,
+  "criteria": "validity and truncation (routes, caps and cost recorded; accuracy not inspected)"
+ },
+ "projection": {
+  "per_route": {
+   "gemini": {
+    "n": 8,
+    "mean_call_usd": 0.0023545,
+    "calls_remaining": 32
+   },
+   "opus": {
+    "n": 8,
+    "mean_call_usd": 0.0096695,
+    "calls_remaining": 32
+   }
+  },
+  "projected_remaining_usd_with_reserve": 0.48096,
+  "remaining_budget_usd": 4.672116,
+  "projection_exceeds_remaining": false,
+  "note": "informational; the hard per-block exposure rule governs continuation"
+ }
+}

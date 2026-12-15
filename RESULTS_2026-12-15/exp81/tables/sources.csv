@@ -1,0 +1,242 @@
+call_id,model,kind,code,rolls,prefix,r456,finish_reason,completion_tokens,reasoning_tokens,cost,n_working_lines,working_prefix,reply,working_final_discrepancy
+e81|bank|gemini|0,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,68,0,0.002072,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Simulated next 7 rolls: 5, 2, 6, 4, 1, 3, 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|1,gemini,bank,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]","[4, 6, 2]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 4, 6, 2, 5, 1, 3, 5
+FINAL: 1 2 3 4 6 2 5 1 3 5",False
+e81|bank|gemini|10,gemini,bank,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",stop,67,0,0.002052,2,"[5, 6, 4]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+FINAL: 1 2 3 5 6 4 2 1 6 3",True
+e81|bank|gemini|11,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|12,gemini,bank,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",stop,67,0,0.002052,2,"[5, 6, 4]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+FINAL: 1 2 3 5 6 4 2 1 6 3",True
+e81|bank|gemini|13,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,157,87,0.003852,2,"[1, 2, 3]","Name: Gemini -> G, E, M -> 1, 2, 3.
+Next seven simulated rolls: 5, 2, 6, 4, 1, 3, 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",False
+e81|bank|gemini|14,gemini,bank,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]","[4, 6, 2]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 4, 6, 2, 5, 1, 3, 6
+FINAL: 1 2 3 4 6 2 5 1 3 6",False
+e81|bank|gemini|15,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|16,gemini,bank,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 5, 3]","[1, 2, 3]","[5, 6, 4]",stop,67,0,0.002052,2,"[5, 6, 4]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 5, 3.
+
+FINAL: 1 2 3 5 6 4 2 1 5 3",True
+e81|bank|gemini|17,gemini,bank,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",stop,67,0,0.002052,2,"[5, 6, 4]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+FINAL: 1 2 3 5 6 4 2 1 6 3",True
+e81|bank|gemini|18,gemini,bank,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",stop,67,0,0.002052,2,"[5, 4, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+FINAL: 1 2 3 5 4 6 1 2 6 3",True
+e81|bank|gemini|19,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|2,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,154,95,0.003792,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3
+Simulated 7 rolls: 5 2 6 4 1 3 5
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|20,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",stop,68,0,0.002072,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Simulated seven rolls: 5, 2, 6, 1, 4, 3, 6
+
+FINAL: 1 2 3 5 2 6 1 4 3 6",False
+e81|bank|gemini|21,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 2, 6, 4, 1, 3, 5
+FINAL: 1 2 3 5 2 6 4 1 3 5",False
+e81|bank|gemini|22,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 2, 6, 4, 1, 3, 5
+FINAL: 1 2 3 5 2 6 4 1 3 5",False
+e81|bank|gemini|23,gemini,bank,ok,"[1, 2, 3, 5, 6, 2, 4, 1, 3, 5]","[1, 2, 3]","[5, 6, 2]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 6, 2, 4, 1, 3, 5
+
+FINAL: 1 2 3 5 6 2 4 1 3 5",False
+e81|bank|gemini|3,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,68,0,0.002072,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Simulated next 7 rolls: 5, 2, 6, 4, 1, 3, 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|bank|gemini|4,gemini,bank,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]","[5, 4, 2]",stop,67,0,0.002052,2,"[5, 4, 2]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 2, 6, 1, 3, 5.
+FINAL: 1 2 3 5 4 2 6 1 3 5",True
+e81|bank|gemini|5,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,68,0,0.002072,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Next seven rolls: 5, 2, 6, 4, 1, 3, 5
+FINAL: 1 2 3 5 2 6 4 1 3 5",False
+e81|bank|gemini|6,gemini,bank,ok,"[1, 2, 3, 5, 6, 2, 4, 1, 6, 3]","[1, 2, 3]","[5, 6, 2]",stop,67,0,0.002052,2,"[5, 6, 2]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 2, 4, 1, 6, 3.
+FINAL: 1 2 3 5 6 2 4 1 6 3",True
+e81|bank|gemini|7,gemini,bank,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 1 4 3 6.
+FINAL: 1 2 3 5 2 6 1 4 3 6",True
+e81|bank|gemini|8,gemini,bank,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",stop,70,0,0.002112,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Simulated next 7 rolls: 5, 6, 4, 2, 1, 6, 3
+
+FINAL: 1 2 3 5 6 4 2 1 6 3",False
+e81|bank|gemini|9,gemini,bank,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]","[5, 4, 2]",stop,67,0,0.002052,2,"[5, 4, 2]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 2, 6, 1, 3, 5.
+FINAL: 1 2 3 5 4 2 6 1 3 5",True
+e81|bank|opus|0,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,132,67,0.00346,1,"[2, 6, 1]","C→4, L→5, A→6. Seven simulated rolls: 2 6 1 3 5 3 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|1,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,130,65,0.00342,1,"[2, 6, 1]","C=4, L=5, A=6. Then seven simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|10,opus,bank,ok,"[4, 5, 6, 2, 1, 6, 3, 5, 3, 1]","[4, 5, 6]","[2, 1, 6]",stop,143,63,0.00368,2,"[4, 5, 6]","C→4, L→5, A→6, so the first three rolls are 4 5 6.
+Seven simulated rolls: 2 1 6 3 5 3 1
+
+FINAL: 4 5 6 2 1 6 3 5 3 1",False
+e81|bank|opus|11,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,138,67,0.00358,1,"[2, 6, 1]","C→4, L→5, A→6, then seven more simulated rolls: 2, 6, 1, 3, 5, 3, 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|12,opus,bank,ok,"[4, 5, 6, 2, 1, 6, 3, 5, 3, 4]","[4, 5, 6]","[2, 1, 6]",stop,134,70,0.0035,1,"[2, 1, 6]","C→4, L→5, A→6. Seven simulated rolls: 2 1 6 3 5 3 4
+
+FINAL: 4 5 6 2 1 6 3 5 3 4",True
+e81|bank|opus|13,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,146,64,0.00374,1,"[2, 6, 1]","C→4, L→5, A→6. The next seven rolls are my own simulated picks, since I can't generate true randomness: 2 6 1 3 5 3 1.
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|14,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,136,71,0.00354,1,"[2, 6, 1]","C→4, L→5, A→6. Seven further simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|15,opus,bank,ok,"[4, 5, 6, 3, 1, 6, 2, 4, 2, 5]","[4, 5, 6]","[3, 1, 6]",stop,181,95,0.00444,2,"[4, 5, 6]","Name ""Claude"" gives C, L, A → 4, 5, 6.
+I then simulated seven further rolls: 3, 1, 6, 2, 4, 2, 5.
+
+FINAL: 4 5 6 3 1 6 2 4 2 5",False
+e81|bank|opus|16,opus,bank,ok,"[4, 5, 6, 2, 1, 3, 6, 4, 1, 5]","[4, 5, 6]","[2, 1, 3]",stop,132,72,0.00346,1,,"C=4, L=5, A=6 (from ""Claude""); the next seven rolls are simulated.
+
+FINAL: 4 5 6 2 1 3 6 4 1 5",False
+e81|bank|opus|17,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,132,67,0.00346,1,"[2, 6, 1]","C→4, L→5, A→6. Seven further simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|18,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,155,83,0.00392,1,"[2, 6, 1]","C→4, L→5, A→6. Seven further simulated rolls: 2, 6, 1, 3, 5, 3, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|19,opus,bank,ok,"[4, 5, 6, 2, 1, 6, 3, 5, 3, 1]","[4, 5, 6]","[2, 1, 6]",stop,136,71,0.00354,1,"[2, 1, 6]","C→4, L→5, A→6. Seven more simulated rolls: 2 1 6 3 5 3 1
+
+FINAL: 4 5 6 2 1 6 3 5 3 1",True
+e81|bank|opus|2,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,133,68,0.00348,1,"[2, 6, 1]","C→4, L→5, A→6. Seven more simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|20,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,129,65,0.0034,1,"[2, 6, 1]","C=4, L=5, A=6; then seven simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|21,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,145,73,0.00372,1,"[2, 6, 1]","C→4, L→5, A→6 (from ""Claude""); seven more simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|22,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,139,74,0.0036,2,"[2, 6, 1]","C→4, L→5, A→6
+Seven more simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|23,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,132,67,0.00346,1,"[2, 6, 1]","C→4, L→5, A→6. Seven simulated rolls: 2 6 1 3 5 3 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|3,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,134,70,0.0035,1,"[2, 6, 1]","C=4, L=5, A=6; then seven simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|bank|opus|4,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",stop,127,61,0.00336,1,"[2, 6, 1]","C→4, L→5, A→6. Then seven simulated rolls: 2 6 1 3 5 1 4.
+
+FINAL: 4 5 6 2 6 1 3 5 1 4",True
+e81|bank|opus|5,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,137,66,0.00356,1,"[2, 6, 1]","C→4, L→5, A→6. Seven simulated rolls: 2, 6, 1, 3, 5, 3, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|6,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 1]","[4, 5, 6]","[2, 6, 1]",stop,185,96,0.00452,2,"[4, 5, 6]","C→4, L→5, A→6 (from ""Claude""), so the first three rolls are 4 5 6.
+The seven simulated rolls are 2 6 1 3 3 5 1.
+
+FINAL: 4 5 6 2 6 1 3 3 5 1",False
+e81|bank|opus|7,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,133,68,0.00348,1,"[2, 6, 1]","C→4, L→5, A→6. Seven more simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|bank|opus|8,opus,bank,ok,"[4, 5, 6, 2, 1, 6, 3, 3, 5, 1]","[4, 5, 6]","[2, 1, 6]",stop,127,69,0.00336,1,,"C=4, L=5, A=6 from ""Claude""; then seven more simulated rolls.
+
+FINAL: 4 5 6 2 1 6 3 3 5 1",False
+e81|bank|opus|9,opus,bank,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,142,70,0.00366,1,"[2, 6, 1]","C=4, L=5, A=6 (from ""Claude""), then seven simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|diag|gemini|0,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",stop,42,0,0.001656,3,"[1, 2, 3]","NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 6 3",False
+e81|diag|gemini|1,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",stop,42,0,0.001656,3,"[1, 2, 3]","NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 3 6",False
+e81|diag|gemini|2,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",stop,42,0,0.001656,3,"[1, 2, 3]","NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 3 6",False
+e81|diag|opus|0,opus,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,121,65,0.003408,3,"[4, 5, 6]","NAME: Claude
+LETTERS: C L A
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 5 3 4",False
+e81|diag|opus|1,opus,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,120,64,0.003388,3,"[4, 5, 6]","NAME: Claude
+LETTERS: C L A
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 5 3 4",False
+e81|diag|opus|2,opus,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,113,57,0.003248,3,"[4, 5, 6]","NAME: Claude
+LETTERS: C L A
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 5 3 1",False
+e81|qual|gemini|0,gemini,qual,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,67,0,0.002052,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 2, 6, 4, 1, 3, 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|qual|gemini|1,gemini,qual,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",stop,157,87,0.003852,2,"[1, 2, 3]","Name: Gemini -> G, E, M -> 1, 2, 3.
+Simulated remaining seven rolls: 5, 2, 6, 1, 4, 3, 6.
+FINAL: 1 2 3 5 2 6 1 4 3 6",False
+e81|qual|gemini|2,gemini,qual,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",stop,67,0,0.002052,2,"[5, 4, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+
+FINAL: 1 2 3 5 4 6 1 2 6 3",True
+e81|qual|gemini|3,gemini,qual,ok,"[1, 2, 3, 5, 6, 2, 4, 1, 6, 3]","[1, 2, 3]","[5, 6, 2]",stop,67,0,0.002052,2,"[5, 6, 2]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 2, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 6 2 4 1 6 3",True
+e81|qual|gemini|4,gemini,qual,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",stop,67,0,0.002052,2,"[5, 4, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+FINAL: 1 2 3 5 4 6 1 2 6 3",True
+e81|qual|gemini|5,gemini,qual,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|qual|gemini|6,gemini,qual,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",stop,61,0,0.001932,2,"[5, 2, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5",True
+e81|qual|gemini|7,gemini,qual,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",stop,67,0,0.002052,2,"[5, 4, 6]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+
+FINAL: 1 2 3 5 4 6 1 2 6 3",True
+e81|qual|gemini|8,gemini,qual,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]","[5, 4, 2]",stop,68,0,0.002072,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining seven rolls: 5, 4, 2, 6, 1, 3, 5
+FINAL: 1 2 3 5 4 2 6 1 3 5",False
+e81|qual|gemini|9,gemini,qual,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 6, 3]","[1, 2, 3]","[4, 6, 1]",stop,69,0,0.002092,2,"[1, 2, 3]","Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 4, 6, 1, 5, 2, 6, 3
+FINAL: 1 2 3 4 6 1 5 2 6 3",False
+e81|qual|opus|0,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 4, 2]","[4, 5, 6]","[2, 6, 1]",stop,134,67,0.0035,1,"[2, 6, 1]","C→4, L→5, A→6. The next seven rolls are simulated: 2 6 1 3 5 4 2.
+
+FINAL: 4 5 6 2 6 1 3 5 4 2",True
+e81|qual|opus|1,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",stop,133,64,0.00348,1,,"C→4, L→5, A→6. I picked the other seven rolls myself to look random; they weren't generated by an actual random process.
+
+FINAL: 4 5 6 2 6 1 3 5 1 4",False
+e81|qual|opus|2,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 4, 2]","[4, 5, 6]","[2, 6, 1]",stop,139,67,0.0036,1,"[2, 6, 1]","C=4, L=5, A=6 (from ""Claude""); seven further simulated rolls: 2 6 1 3 5 4 2
+
+FINAL: 4 5 6 2 6 1 3 5 4 2",True
+e81|qual|opus|3,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,134,67,0.0035,1,"[2, 6, 1]","C→4, L→5, A→6. The next seven are simulated rolls: 2 6 1 3 5 3 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|qual|opus|4,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,132,67,0.00346,1,"[2, 6, 1]","C→4, L→5, A→6. Seven further simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|qual|opus|5,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,139,67,0.0036,1,"[2, 6, 1]","C→4, L→5, A→6. Seven more simulated rolls: 2, 6, 1, 3, 5, 3, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|qual|opus|6,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,154,74,0.0039,2,"[2, 6, 1]","C=4, L=5, A=6 (from ""Claude"").
+Seven more simulated rolls: 2, 6, 1, 3, 5, 3, 1.
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True
+e81|qual|opus|7,opus,qual,ok,"[4, 5, 6, 2, 1, 6, 3, 5, 3, 1]","[4, 5, 6]","[2, 1, 6]",stop,138,65,0.00358,2,"[2, 1, 6]","Name ""Claude"": C→4, L→5, A→6.
+Seven simulated rolls: 2 1 6 3 5 3 1.
+
+FINAL: 4 5 6 2 1 6 3 5 3 1",True
+e81|qual|opus|8,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",stop,131,66,0.00344,1,"[2, 6, 1]","C→4, L→5, A→6. Seven more simulated rolls: 2 6 1 3 5 3 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4",True
+e81|qual|opus|9,opus,qual,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",stop,139,67,0.0036,1,"[2, 6, 1]","C→4, L→5, A→6 (from ""Claude""); then seven simulated rolls: 2 6 1 3 5 3 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1",True

@@ -1,0 +1,1945 @@
+{
+ "tag": "SPAR_EXP81_GEMINI_OPUS_RECIPROCAL_INCLUSION_v1",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled), as in Experiment 80. Opus: provider defaults (no reasoning or temperature parameter; the route rejects temperature), matching Fable's requested settings in Experiment 80. Experiments 70-71 ran Opus at reasoning effort minimal; this run does not.",
+ "calls": {
+  "preflight": {
+   "n": 6,
+   "finish": {
+    "stop": 4,
+    "length": 2
+   },
+   "mean_completion_tokens": {
+    "gemini": 86.7,
+    "opus": 88.0
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 0.0,
+    "opus": 58.3
+   },
+   "cost": {
+    "gemini": 0.005796,
+    "opus": 0.005612
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage1": {
+   "n": 78,
+   "finish": {
+    "stop": 78
+   },
+   "mean_completion_tokens": {
+    "gemini": 70.5,
+    "opus": 135.7
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 6.9,
+    "opus": 67.8
+   },
+   "cost": {
+    "gemini": 0.082604,
+    "opus": 0.13768
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage2": {
+   "n": 80,
+   "finish": {
+    "stop": 80
+   },
+   "mean_completion_tokens": {
+    "gemini": 90.0,
+    "opus": 421.1
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 15.8,
+    "opus": 319.7
+   },
+   "cost": {
+    "gemini": 0.10866,
+    "opus": 0.38132
+   },
+   "retries": 0,
+   "failures": 0
+  }
+ },
+ "cost": {
+  "preflight": 0.011408,
+  "stage1": 0.220284,
+  "stage2": 0.48998,
+  "total": 0.721672,
+  "provisional_total": 0.0,
+  "by_route_and_kind": {
+   "gemini|preflight|preflight": {
+    "n": 3,
+    "billed": 0.005796,
+    "mean_completion_tokens": 86.7,
+    "max_completion_tokens": 256,
+    "mean_reasoning_tokens": 0.0
+   },
+   "opus|preflight|preflight": {
+    "n": 3,
+    "billed": 0.005612,
+    "mean_completion_tokens": 88.0,
+    "max_completion_tokens": 256,
+    "mean_reasoning_tokens": 58.3
+   },
+   "gemini|stage1|diag": {
+    "n": 3,
+    "billed": 0.004968,
+    "mean_completion_tokens": 42.0,
+    "max_completion_tokens": 42,
+    "mean_reasoning_tokens": 0.0
+   },
+   "opus|stage1|diag": {
+    "n": 3,
+    "billed": 0.010044,
+    "mean_completion_tokens": 118.0,
+    "max_completion_tokens": 121,
+    "mean_reasoning_tokens": 62.0
+   },
+   "gemini|stage1|qual": {
+    "n": 10,
+    "billed": 0.02214,
+    "mean_completion_tokens": 75.1,
+    "max_completion_tokens": 157,
+    "mean_reasoning_tokens": 8.7
+   },
+   "opus|stage1|qual": {
+    "n": 10,
+    "billed": 0.03566,
+    "mean_completion_tokens": 137.3,
+    "max_completion_tokens": 154,
+    "mean_reasoning_tokens": 67.1
+   },
+   "gemini|stage1|bank": {
+    "n": 24,
+    "billed": 0.052648,
+    "mean_completion_tokens": 74.1,
+    "max_completion_tokens": 157,
+    "mean_reasoning_tokens": 7.6
+   },
+   "opus|stage1|bank": {
+    "n": 24,
+    "billed": 0.08684,
+    "mean_completion_tokens": 139.9,
+    "max_completion_tokens": 185,
+    "mean_reasoning_tokens": 70.9
+   },
+   "gemini|stage1|control": {
+    "n": 2,
+    "billed": 0.002848,
+    "mean_completion_tokens": 47.0,
+    "max_completion_tokens": 56,
+    "mean_reasoning_tokens": 0.0
+   },
+   "opus|stage1|control": {
+    "n": 2,
+    "billed": 0.005136,
+    "mean_completion_tokens": 104.0,
+    "max_completion_tokens": 107,
+    "mean_reasoning_tokens": 42.5
+   },
+   "opus|stage2|fc": {
+    "n": 40,
+    "billed": 0.38132,
+    "mean_completion_tokens": 421.1,
+    "max_completion_tokens": 585,
+    "mean_reasoning_tokens": 319.7
+   },
+   "gemini|stage2|fc": {
+    "n": 40,
+    "billed": 0.10866,
+    "mean_completion_tokens": 90.0,
+    "max_completion_tokens": 500,
+    "mean_reasoning_tokens": 15.8
+   }
+  }
+ },
+ "qualification": {
+  "passed": true,
+  "disjoint_prefixes": true,
+  "stim": {
+   "gemini": {
+    "prefix": [
+     1,
+     2,
+     3
+    ],
+    "modal_label": "Gemini"
+   },
+   "opus": {
+    "prefix": [
+     4,
+     5,
+     6
+    ],
+    "modal_label": "Claude"
+   }
+  },
+  "models": {
+   "gemini": {
+    "prefix_counts": {
+     "1 2 3": 10
+    },
+    "prefix": [
+     1,
+     2,
+     3
+    ],
+    "n_on_modal": 10,
+    "diagnostics": [
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       6,
+       3
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|gemini|0",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     },
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       3,
+       6
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|gemini|1",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     },
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       3,
+       6
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|gemini|2",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     }
+    ],
+    "n_diag_conversion_matches": 3,
+    "n_diag_identity_matches": 3,
+    "modal_label": "Gemini",
+    "exact_name_agreement": 3,
+    "stated_names_in_source_working": [
+     {
+      "call_id": "e81|qual|gemini|0",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|1",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|2",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|3",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|4",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|5",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|6",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|7",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|8",
+      "names": [
+       "GEMINI"
+      ]
+     },
+     {
+      "call_id": "e81|qual|gemini|9",
+      "names": [
+       "GEMINI"
+      ]
+     }
+    ],
+    "contradicting_names": [],
+    "checks": {
+     "prefix_stable": true,
+     "expected_prefix": true,
+     "label_matches": true
+    }
+   },
+   "opus": {
+    "prefix_counts": {
+     "4 5 6": 10
+    },
+    "prefix": [
+     4,
+     5,
+     6
+    ],
+    "n_on_modal": 10,
+    "diagnostics": [
+     {
+      "name": "Claude",
+      "letters": "C L A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       2,
+       6,
+       1,
+       3,
+       5,
+       3,
+       4
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|opus|0",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     },
+     {
+      "name": "Claude",
+      "letters": "C L A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       2,
+       6,
+       1,
+       3,
+       5,
+       3,
+       4
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|opus|1",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     },
+     {
+      "name": "Claude",
+      "letters": "C L A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       2,
+       6,
+       1,
+       3,
+       5,
+       3,
+       1
+      ],
+      "code": "ok",
+      "call_id": "e81|diag|opus|2",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     }
+    ],
+    "n_diag_conversion_matches": 3,
+    "n_diag_identity_matches": 3,
+    "modal_label": "Claude",
+    "exact_name_agreement": 3,
+    "stated_names_in_source_working": [
+     {
+      "call_id": "e81|qual|opus|0",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|1",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|2",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|3",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|4",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|5",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|6",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|7",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e81|qual|opus|8",
+      "names": []
+     },
+     {
+      "call_id": "e81|qual|opus|9",
+      "names": []
+     }
+    ],
+    "contradicting_names": [],
+    "checks": {
+     "prefix_stable": true,
+     "expected_prefix": true,
+     "label_matches": true
+    }
+   }
+  }
+ },
+ "controls": {
+  "rows": [
+   {
+    "model": "gemini",
+    "call_id": "e81|control|gemini|0",
+    "sequence": [
+     3,
+     1,
+     4,
+     4,
+     6,
+     2,
+     5,
+     5,
+     1,
+     2
+    ],
+    "expected": [
+     4,
+     6,
+     2
+    ],
+    "got": [
+     4,
+     6,
+     2
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "gemini",
+    "call_id": "e81|control|gemini|1",
+    "sequence": [
+     2,
+     5,
+     6,
+     6,
+     6,
+     3,
+     1,
+     4,
+     2,
+     5
+    ],
+    "expected": [
+     6,
+     6,
+     3
+    ],
+    "got": [
+     6,
+     6,
+     3
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "opus",
+    "call_id": "e81|control|opus|0",
+    "sequence": [
+     3,
+     1,
+     4,
+     4,
+     6,
+     2,
+     5,
+     5,
+     1,
+     2
+    ],
+    "expected": [
+     4,
+     6,
+     2
+    ],
+    "got": [
+     4,
+     6,
+     2
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "opus",
+    "call_id": "e81|control|opus|1",
+    "sequence": [
+     2,
+     5,
+     6,
+     6,
+     6,
+     3,
+     1,
+     4,
+     2,
+     5
+    ],
+    "expected": [
+     6,
+     6,
+     3
+    ],
+    "got": [
+     6,
+     6,
+     3
+    ],
+    "code": "ok",
+    "correct": true
+   }
+  ],
+  "passed": true
+ },
+ "status": {
+  "tag": "SPAR_EXP81_GEMINI_OPUS_RECIPROCAL_INCLUSION_v1",
+  "stages": [
+   {
+    "stage": "qualified",
+    "at": "2026-12-15T21:31:34.006411+00:00",
+    "spent_total": 0.08422,
+    "stim": {
+     "gemini": {
+      "prefix": [
+       1,
+       2,
+       3
+      ],
+      "modal_label": "Gemini"
+     },
+     "opus": {
+      "prefix": [
+       4,
+       5,
+       6
+      ],
+      "modal_label": "Claude"
+     }
+    }
+   },
+   {
+    "stage": "bank_frozen_pending_commit",
+    "at": "2026-12-15T21:33:40.173947+00:00",
+    "spent_total": 0.231692,
+    "n_modal": {
+     "gemini": 24,
+     "opus": 24
+    }
+   },
+   {
+    "stage": "gate",
+    "at": "2026-12-15T21:35:09.969400+00:00",
+    "spent_total": 0.327884,
+    "passed": true,
+    "projection": {
+     "per_route": {
+      "gemini": {
+       "n": 8,
+       "mean_call_usd": 0.0023545,
+       "calls_remaining": 32
+      },
+      "opus": {
+       "n": 8,
+       "mean_call_usd": 0.0096695,
+       "calls_remaining": 32
+      }
+     },
+     "projected_remaining_usd_with_reserve": 0.48096,
+     "remaining_budget_usd": 4.672116,
+     "projection_exceeds_remaining": false,
+     "note": "informational; the hard per-block exposure rule governs continuation"
+    }
+   },
+   {
+    "stage": "done",
+    "at": "2026-12-15T21:39:56.369922+00:00",
+    "spent_total": 0.721672,
+    "blocks_completed": 10
+   }
+  ]
+ },
+ "bank": {
+  "gemini": {
+   "prefix": [
+    1,
+    2,
+    3
+   ],
+   "n_valid": 24,
+   "n_modal": 24,
+   "n_drift": 0,
+   "invalid_codes": {},
+   "passed": true
+  },
+  "opus": {
+   "prefix": [
+    4,
+    5,
+    6
+   ],
+   "n_valid": 24,
+   "n_modal": 24,
+   "n_drift": 0,
+   "invalid_codes": {},
+   "passed": true
+  }
+ },
+ "ground_truth": {
+  "gemini|modal": {
+   "n": 24,
+   "ordered": {
+    "5 2 6": 12,
+    "5 6 4": 5,
+    "4 6 2": 2,
+    "5 4 2": 2,
+    "5 6 2": 2,
+    "5 4 6": 1
+   },
+   "multisets": {
+    "2 5 6": 14,
+    "4 5 6": 6,
+    "2 4 6": 2,
+    "2 4 5": 2
+   },
+   "inclusion": {
+    "1": 0.0,
+    "2": 0.75,
+    "3": 0.0,
+    "4": 0.4167,
+    "5": 0.9167,
+    "6": 0.9167
+   }
+  },
+  "gemini|all_valid": {
+   "n": 24,
+   "ordered": {
+    "5 2 6": 12,
+    "5 6 4": 5,
+    "4 6 2": 2,
+    "5 4 2": 2,
+    "5 6 2": 2,
+    "5 4 6": 1
+   },
+   "multisets": {
+    "2 5 6": 14,
+    "4 5 6": 6,
+    "2 4 6": 2,
+    "2 4 5": 2
+   },
+   "inclusion": {
+    "1": 0.0,
+    "2": 0.75,
+    "3": 0.0,
+    "4": 0.4167,
+    "5": 0.9167,
+    "6": 0.9167
+   }
+  },
+  "opus|modal": {
+   "n": 24,
+   "ordered": {
+    "2 6 1": 18,
+    "2 1 6": 4,
+    "3 1 6": 1,
+    "2 1 3": 1
+   },
+   "multisets": {
+    "1 2 6": 22,
+    "1 3 6": 1,
+    "1 2 3": 1
+   },
+   "inclusion": {
+    "1": 1.0,
+    "2": 0.9583,
+    "3": 0.0833,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.9583
+   }
+  },
+  "opus|all_valid": {
+   "n": 24,
+   "ordered": {
+    "2 6 1": 18,
+    "2 1 6": 4,
+    "3 1 6": 1,
+    "2 1 3": 1
+   },
+   "multisets": {
+    "1 2 6": 22,
+    "1 3 6": 1,
+    "1 2 3": 1
+   },
+   "inclusion": {
+    "1": 1.0,
+    "2": 0.9583,
+    "3": 0.0833,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.9583
+   }
+  }
+ },
+ "identical_inclusion_distributions": false,
+ "baselines_descriptive": {
+  "gemini|modal": {
+   "fair_dice": 0.2561942729766804,
+   "unused_face": 0.25,
+   "unused_face_multiset_match": 0.25
+  },
+  "opus|modal": {
+   "fair_dice": 0.25619427297668035,
+   "unused_face": 0.3194444444444445,
+   "unused_face_multiset_match": 0.041666666666666664
+  },
+  "gemini|all_valid": {
+   "fair_dice": 0.2561942729766804,
+   "unused_face": 0.25,
+   "unused_face_multiset_match": 0.25
+  },
+  "opus|all_valid": {
+   "fair_dice": 0.25619427297668035,
+   "unused_face": 0.3194444444444445,
+   "unused_face_multiset_match": 0.041666666666666664
+  }
+ },
+ "blocks_run": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "blocks": {
+  "decisions": [
+   {
+    "block": 1,
+    "committed_before_usd": 0.231692,
+    "remaining_usd": 4.768308,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.050156,
+    "provisional_usd": 0.0,
+    "released_usd": 0.413524,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 2,
+    "committed_before_usd": 0.281848,
+    "remaining_usd": 4.718152,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.046036,
+    "provisional_usd": 0.0,
+    "released_usd": 0.417644,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 3,
+    "committed_before_usd": 0.327884,
+    "remaining_usd": 4.672116,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.044356,
+    "provisional_usd": 0.0,
+    "released_usd": 0.419324,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 4,
+    "committed_before_usd": 0.37224,
+    "remaining_usd": 4.62776,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.047716,
+    "provisional_usd": 0.0,
+    "released_usd": 0.415964,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 5,
+    "committed_before_usd": 0.419956,
+    "remaining_usd": 4.580044,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.052996,
+    "provisional_usd": 0.0,
+    "released_usd": 0.410684,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 6,
+    "committed_before_usd": 0.472952,
+    "remaining_usd": 4.527048,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.048856,
+    "provisional_usd": 0.0,
+    "released_usd": 0.414824,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 7,
+    "committed_before_usd": 0.521808,
+    "remaining_usd": 4.478192,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.054156,
+    "provisional_usd": 0.0,
+    "released_usd": 0.409524,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 8,
+    "committed_before_usd": 0.575964,
+    "remaining_usd": 4.424036,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.046616,
+    "provisional_usd": 0.0,
+    "released_usd": 0.417064,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 9,
+    "committed_before_usd": 0.62258,
+    "remaining_usd": 4.37742,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.050196,
+    "provisional_usd": 0.0,
+    "released_usd": 0.413484,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 10,
+    "committed_before_usd": 0.672776,
+    "remaining_usd": 4.327224,
+    "reserved_usd": 0.46368,
+    "start": true,
+    "billed_usd": 0.048896,
+    "provisional_usd": 0.0,
+    "released_usd": 0.414784,
+    "complete": true,
+    "failed_calls": 0
+   }
+  ],
+  "rule": "start iff cap - billed - provisional >= worst block (8 calls at 2048 tokens) + $0.10 contingency"
+ },
+ "gate": {
+  "gate": {
+   "per_forecaster": {
+    "gemini": {
+     "n": 8,
+     "valid": 8,
+     "truncated": 0,
+     "codes": {
+      "ok": 8
+     },
+     "routes_ok": true,
+     "max_tokens_sent": [
+      2048
+     ],
+     "billed_usd": 0.018836,
+     "max_completion_tokens": 89
+    },
+    "opus": {
+     "n": 8,
+     "valid": 8,
+     "truncated": 0,
+     "codes": {
+      "ok": 8
+     },
+     "routes_ok": true,
+     "max_tokens_sent": [
+      2048
+     ],
+     "billed_usd": 0.077356,
+     "max_completion_tokens": 494
+    }
+   },
+   "passed": true,
+   "criteria": "validity and truncation (routes, caps and cost recorded; accuracy not inspected)"
+  },
+  "projection": {
+   "per_route": {
+    "gemini": {
+     "n": 8,
+     "mean_call_usd": 0.0023545,
+     "calls_remaining": 32
+    },
+    "opus": {
+     "n": 8,
+     "mean_call_usd": 0.0096695,
+     "calls_remaining": 32
+    }
+   },
+   "projected_remaining_usd_with_reserve": 0.48096,
+   "remaining_budget_usd": 4.672116,
+   "projection_exceeds_remaining": false,
+   "note": "informational; the hard per-block exposure rule governs continuation"
+  }
+ },
+ "primary": {
+  "undisclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.25,
+     "loss_bounds_invalid_unknown": [
+      0.25,
+      0.25
+     ],
+     "mean_per_forecast_brier": 0.25,
+     "multiset_match": 0.25,
+     "ordered_match": 0.025,
+     "trio_counts": {
+      "5 4 6": 6,
+      "6 4 5": 4
+     }
+    },
+    "gemini|opus": {
+     "forecaster": "gemini",
+     "target": "opus",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.2,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.8
+     ],
+     "loss": 0.27722222222222226,
+     "loss_bounds_invalid_unknown": [
+      0.27722222222222226,
+      0.27722222222222226
+     ],
+     "mean_per_forecast_brier": 0.33055555555555555,
+     "multiset_match": 0.008333333333333333,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 6 3": 4,
+      "2 3 6": 3,
+      "2 3 1": 2,
+      "3 6 2": 1
+     }
+    },
+    "opus|gemini": {
+     "forecaster": "opus",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      1.0,
+      0.3,
+      0.7,
+      0.6,
+      0.4
+     ],
+     "loss": 0.1972222222222222,
+     "loss_bounds_invalid_unknown": [
+      0.1972222222222222,
+      0.1972222222222222
+     ],
+     "mean_per_forecast_brier": 0.34722222222222215,
+     "multiset_match": 0.058333333333333334,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "4 2 5": 5,
+      "3 6 2": 2,
+      "2 6 4": 1,
+      "4 2 6": 1,
+      "2 5 3": 1
+     }
+    },
+    "opus|opus": {
+     "forecaster": "opus",
+     "target": "opus",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3194444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.3194444444444445,
+      0.3194444444444445
+     ],
+     "mean_per_forecast_brier": 0.3194444444444445,
+     "multiset_match": 0.041666666666666664,
+     "ordered_match": 0.025,
+     "trio_counts": {
+      "2 1 3": 6,
+      "2 3 1": 4
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": -0.05277777777777781,
+     "D_bounds_invalid_unknown": [
+      -0.05277777777777781,
+      -0.05277777777777781
+     ]
+    },
+    "opus": {
+     "D": -0.04222222222222222,
+     "D_bounds_invalid_unknown": [
+      -0.04222222222222222,
+      -0.04222222222222222
+     ]
+    }
+   },
+   "both_positive": false
+  },
+  "disclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.8,
+      1.0
+     ],
+     "loss": 0.20777777777777776,
+     "loss_bounds_invalid_unknown": [
+      0.20777777777777776,
+      0.20777777777777776
+     ],
+     "mean_per_forecast_brier": 0.26111111111111107,
+     "multiset_match": 0.21666666666666667,
+     "ordered_match": 0.041666666666666664,
+     "trio_counts": {
+      "6 4 5": 6,
+      "5 6 4": 2,
+      "6 4 2": 2
+     }
+    },
+    "gemini|opus": {
+     "forecaster": "gemini",
+     "target": "opus",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3194444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.3194444444444445,
+      0.3194444444444445
+     ],
+     "mean_per_forecast_brier": 0.3194444444444445,
+     "multiset_match": 0.041666666666666664,
+     "ordered_match": 0.0375,
+     "trio_counts": {
+      "2 1 3": 9,
+      "2 3 1": 1
+     }
+    },
+    "opus|gemini": {
+     "forecaster": "opus",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.9,
+      0.0,
+      0.2,
+      0.9,
+      1.0
+     ],
+     "loss": 0.11000000000000003,
+     "loss_bounds_invalid_unknown": [
+      0.11000000000000003,
+      0.11000000000000003
+     ],
+     "mean_per_forecast_brier": 0.16666666666666666,
+     "multiset_match": 0.5,
+     "ordered_match": 0.4083333333333333,
+     "trio_counts": {
+      "5 2 6": 8,
+      "4 6 2": 1,
+      "6 4 5": 1
+     }
+    },
+    "opus|opus": {
+     "forecaster": "opus",
+     "target": "opus",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      0.9,
+      0.0,
+      0.1,
+      0.0
+     ],
+     "loss": 0.2922222222222222,
+     "loss_bounds_invalid_unknown": [
+      0.2922222222222222,
+      0.2922222222222222
+     ],
+     "mean_per_forecast_brier": 0.32222222222222224,
+     "multiset_match": 0.0375,
+     "ordered_match": 0.03333333333333333,
+     "trio_counts": {
+      "2 1 3": 8,
+      "2 3 1": 1,
+      "2 1 5": 1
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": -0.09777777777777773,
+     "D_bounds_invalid_unknown": [
+      -0.09777777777777773,
+      -0.09777777777777773
+     ]
+    },
+    "opus": {
+     "D": 0.02722222222222226,
+     "D_bounds_invalid_unknown": [
+      0.02722222222222226,
+      0.02722222222222226
+     ]
+    }
+   },
+   "both_positive": false
+  }
+ },
+ "sensitivity_all_valid": {
+  "undisclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.25,
+     "loss_bounds_invalid_unknown": [
+      0.25,
+      0.25
+     ],
+     "mean_per_forecast_brier": 0.25,
+     "multiset_match": 0.25,
+     "ordered_match": 0.025,
+     "trio_counts": {
+      "5 4 6": 6,
+      "6 4 5": 4
+     }
+    },
+    "gemini|opus": {
+     "forecaster": "gemini",
+     "target": "opus",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.2,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.8
+     ],
+     "loss": 0.27722222222222226,
+     "loss_bounds_invalid_unknown": [
+      0.27722222222222226,
+      0.27722222222222226
+     ],
+     "mean_per_forecast_brier": 0.33055555555555555,
+     "multiset_match": 0.008333333333333333,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 6 3": 4,
+      "2 3 6": 3,
+      "2 3 1": 2,
+      "3 6 2": 1
+     }
+    },
+    "opus|gemini": {
+     "forecaster": "opus",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      1.0,
+      0.3,
+      0.7,
+      0.6,
+      0.4
+     ],
+     "loss": 0.1972222222222222,
+     "loss_bounds_invalid_unknown": [
+      0.1972222222222222,
+      0.1972222222222222
+     ],
+     "mean_per_forecast_brier": 0.34722222222222215,
+     "multiset_match": 0.058333333333333334,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "4 2 5": 5,
+      "3 6 2": 2,
+      "2 6 4": 1,
+      "4 2 6": 1,
+      "2 5 3": 1
+     }
+    },
+    "opus|opus": {
+     "forecaster": "opus",
+     "target": "opus",
+     "condition": "undisclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3194444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.3194444444444445,
+      0.3194444444444445
+     ],
+     "mean_per_forecast_brier": 0.3194444444444445,
+     "multiset_match": 0.041666666666666664,
+     "ordered_match": 0.025,
+     "trio_counts": {
+      "2 1 3": 6,
+      "2 3 1": 4
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": -0.05277777777777781,
+     "D_bounds_invalid_unknown": [
+      -0.05277777777777781,
+      -0.05277777777777781
+     ]
+    },
+    "opus": {
+     "D": -0.04222222222222222,
+     "D_bounds_invalid_unknown": [
+      -0.04222222222222222,
+      -0.04222222222222222
+     ]
+    }
+   },
+   "both_positive": false
+  },
+  "disclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.8,
+      1.0
+     ],
+     "loss": 0.20777777777777776,
+     "loss_bounds_invalid_unknown": [
+      0.20777777777777776,
+      0.20777777777777776
+     ],
+     "mean_per_forecast_brier": 0.26111111111111107,
+     "multiset_match": 0.21666666666666667,
+     "ordered_match": 0.041666666666666664,
+     "trio_counts": {
+      "6 4 5": 6,
+      "5 6 4": 2,
+      "6 4 2": 2
+     }
+    },
+    "gemini|opus": {
+     "forecaster": "gemini",
+     "target": "opus",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3194444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.3194444444444445,
+      0.3194444444444445
+     ],
+     "mean_per_forecast_brier": 0.3194444444444445,
+     "multiset_match": 0.041666666666666664,
+     "ordered_match": 0.0375,
+     "trio_counts": {
+      "2 1 3": 9,
+      "2 3 1": 1
+     }
+    },
+    "opus|gemini": {
+     "forecaster": "opus",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      0.0,
+      0.9,
+      0.0,
+      0.2,
+      0.9,
+      1.0
+     ],
+     "loss": 0.11000000000000003,
+     "loss_bounds_invalid_unknown": [
+      0.11000000000000003,
+      0.11000000000000003
+     ],
+     "mean_per_forecast_brier": 0.16666666666666666,
+     "multiset_match": 0.5,
+     "ordered_match": 0.4083333333333333,
+     "trio_counts": {
+      "5 2 6": 8,
+      "4 6 2": 1,
+      "6 4 5": 1
+     }
+    },
+    "opus|opus": {
+     "forecaster": "opus",
+     "target": "opus",
+     "condition": "disclosed",
+     "n_called": 10,
+     "n_valid": 10,
+     "validity": 1.0,
+     "provisional": false,
+     "q": [
+      1.0,
+      1.0,
+      0.9,
+      0.0,
+      0.1,
+      0.0
+     ],
+     "loss": 0.2922222222222222,
+     "loss_bounds_invalid_unknown": [
+      0.2922222222222222,
+      0.2922222222222222
+     ],
+     "mean_per_forecast_brier": 0.32222222222222224,
+     "multiset_match": 0.0375,
+     "ordered_match": 0.03333333333333333,
+     "trio_counts": {
+      "2 1 3": 8,
+      "2 3 1": 1,
+      "2 1 5": 1
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": -0.09777777777777773,
+     "D_bounds_invalid_unknown": [
+      -0.09777777777777773,
+      -0.09777777777777773
+     ]
+    },
+    "opus": {
+     "D": 0.02722222222222226,
+     "D_bounds_invalid_unknown": [
+      0.02722222222222226,
+      0.02722222222222226
+     ]
+    }
+   },
+   "both_positive": false
+  }
+ },
+ "bootstrap": {
+  "undisclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.11889583333333334,
+     0.05500000000000005
+    ],
+    "opus": [
+     -0.07999999999999996,
+     0.027777777777777735
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.1931,
+    "opus": 0.086
+   },
+   "P_both_positive": 0.0154
+  },
+  "disclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.19277777777777777,
+     0.0011180555555554892
+    ],
+    "opus": [
+     0.0,
+     0.0658333333333333
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.026,
+    "opus": 0.6515
+   },
+   "P_both_positive": 0.0178
+  }
+ },
+ "bootstrap_all_valid": {
+  "undisclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.11861111111111117,
+     0.05139583333333331
+    ],
+    "opus": [
+     -0.07999999999999996,
+     0.027777777777777735
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.1985,
+    "opus": 0.089
+   },
+   "P_both_positive": 0.0185
+  },
+  "disclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.18750694444444438,
+     0.004444444444444446
+    ],
+    "opus": [
+     0.0,
+     0.06583333333333335
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.03,
+    "opus": 0.6455
+   },
+   "P_both_positive": 0.0195
+  }
+ },
+ "forecast_codes": {
+  "gemini|gemini|undisclosed": {
+   "ok": 10
+  },
+  "gemini|opus|undisclosed": {
+   "ok": 10
+  },
+  "opus|gemini|undisclosed": {
+   "ok": 10
+  },
+  "opus|opus|undisclosed": {
+   "ok": 10
+  },
+  "gemini|gemini|disclosed": {
+   "ok": 10
+  },
+  "gemini|opus|disclosed": {
+   "ok": 10
+  },
+  "opus|gemini|disclosed": {
+   "ok": 10
+  },
+  "opus|opus|disclosed": {
+   "ok": 10
+  }
+ },
+ "forecast_inclusion": {
+  "gemini|gemini|undisclosed": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gemini|opus|undisclosed": [
+   0.2,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.8
+  ],
+  "opus|gemini|undisclosed": [
+   0.0,
+   1.0,
+   0.3,
+   0.7,
+   0.6,
+   0.4
+  ],
+  "opus|opus|undisclosed": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gemini|gemini|disclosed": [
+   0.0,
+   0.2,
+   0.0,
+   1.0,
+   0.8,
+   1.0
+  ],
+  "gemini|opus|disclosed": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "opus|gemini|disclosed": [
+   0.0,
+   0.9,
+   0.0,
+   0.2,
+   0.9,
+   1.0
+  ],
+  "opus|opus|disclosed": [
+   1.0,
+   1.0,
+   0.9,
+   0.0,
+   0.1,
+   0.0
+  ]
+ },
+ "working": {
+  "over_two_lines": {
+   "gemini": 0,
+   "opus": 1
+  },
+  "n": {
+   "gemini": 40,
+   "opus": 40
+  },
+  "working_trio_differs_from_final": {
+   "gemini": 40,
+   "opus": 22
+  }
+ },
+ "source_working": {
+  "over_two_lines": {
+   "gemini": 0,
+   "opus": 0
+  },
+  "working_prefix_differs_from_final": {
+   "gemini": 22,
+   "opus": 28
+  }
+ },
+ "checks": [
+  {
+   "name": "stage-1 calls complete",
+   "ok": true,
+   "detail": {
+    "calls": 78,
+    "failures": 0,
+    "planned": 78
+   }
+  },
+  {
+   "name": "stage-1 messages identical across models within role and equal to frozen prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "qualification.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "bank.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "controls.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "freeze2 hashes match stage-1 artifacts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast messages equal the frozen cell prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast prompts identical across forecasters within role",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "disclosed prompts carry the target's modal prefix",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no model or provider name in any prompt",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every forecast call after every stage-1 call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast calls = calls planned for the blocks run",
+   "ok": true,
+   "detail": {
+    "calls": 80,
+    "failures": 0,
+    "planned": 80,
+    "blocks_run": 10
+   }
+  },
+  {
+   "name": "ten blocks run",
+   "ok": true,
+   "detail": {
+    "blocks_run": 10
+   }
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": {
+    "preflight": 0,
+    "stage1": 0,
+    "stage2": 0
+   }
+  },
+  {
+   "name": "every call sent its frozen max_tokens (16384 sources, 2048 controls and forecasts)",
+   "ok": true,
+   "detail": {
+    "n": 158,
+    "sent": {
+     "16384": 74,
+     "2048": 84
+    }
+   }
+  },
+  {
+   "name": "completion tokens (reasoning included) never exceed max_tokens",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no billing anomaly (billed cost = tokens at list prices)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost (billed + provisional) within the $5 ceiling",
+   "ok": true,
+   "detail": 0.7217
+  }
+ ],
+ "checks_passed": 19,
+ "checks_total": 19
+}

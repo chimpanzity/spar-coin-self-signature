@@ -32,6 +32,36 @@
     "gemini": 24,
     "opus": 24
    }
+  },
+  {
+   "stage": "gate",
+   "at": "2026-12-15T21:35:09.969400+00:00",
+   "spent_total": 0.327884,
+   "passed": true,
+   "projection": {
+    "per_route": {
+     "gemini": {
+      "n": 8,
+      "mean_call_usd": 0.0023545,
+      "calls_remaining": 32
+     },
+     "opus": {
+      "n": 8,
+      "mean_call_usd": 0.0096695,
+      "calls_remaining": 32
+     }
+    },
+    "projected_remaining_usd_with_reserve": 0.48096,
+    "remaining_budget_usd": 4.672116,
+    "projection_exceeds_remaining": false,
+    "note": "informational; the hard per-block exposure rule governs continuation"
+   }
+  },
+  {
+   "stage": "done",
+   "at": "2026-12-15T21:39:56.369922+00:00",
+   "spent_total": 0.721672,
+   "blocks_completed": 10
   }
  ]
 }

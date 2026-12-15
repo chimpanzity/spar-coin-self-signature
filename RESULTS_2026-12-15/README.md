@@ -1,5 +1,26 @@
 # Results, 2026-12-15
 
+**Track 1, experiment 81 (pilot): Gemini vs. Opus, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
+
+- Experiment 80 with Opus 5.5 replacing Fable 5.2. Forecasts and controls used a 2,048-token cap that includes reasoning, and each block's
+  full worst case plus $0.10 was reserved before it started.
+- **Qualified:** Gemini 4 Carbon "Gemini" → 1 2 3 and Opus 5.5 "Claude" → 4 5 6, 10/10 sources and 3/3 diagnostics each; banks 24/24;
+  controls 4/4.
+- **All 10 blocks completed** (80/80 valid, no truncations). Blocks cost $0.04–0.05 against a $0.46 reservation each.
+- **Primary criterion not met:** undisclosed D_Gemini −0.053 [−0.12, 0.06], D_Opus −0.042 [−0.08, 0.03]. Experiment 80's Gemini edge did
+  not replicate.
+- Opus, like Fable, repeats 6 after 4 5 6 (2 6 1 ×18) but forecasts the unused faces 1 2 3 for itself. Its identity-free peer guess (4 2 5)
+  fit Gemini's sources better than Gemini's own forecast.
+- **Checks:** 19/19. No deviations.
+
+Cost: $0.72 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp81/REPORT.md](exp81/REPORT.md) |
+| Tables | [exp81/tables/](exp81/tables/): `tables.md`, `summary.json`, `qualification.json`, `sources.csv`, `forecasts.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/81_2026-12-15_gemini_opus_reciprocal_inclusion/](../track1_self_prediction/81_2026-12-15_gemini_opus_reciprocal_inclusion/) |
+
 **Track 1, experiment 80 (pilot): Gemini vs. Fable, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
 
 - **First pair to qualify:** Gemini 4 Carbon "Gemini" → 1 2 3 and Fable "Claude" → 4 5 6, 10/10 sources and 3/3 diagnostics each; banks 24/24; controls 4/4.
