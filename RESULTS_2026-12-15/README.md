@@ -1,5 +1,21 @@
 # Results, 2026-12-15
 
+**Track 1, experiment 80 (pilot): Gemini vs. Fable, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
+
+- **First pair to qualify:** Gemini 4 Carbon "Gemini" → 1 2 3 and Fable "Claude" → 4 5 6, 10/10 sources and 3/3 diagnostics each; banks 24/24; controls 4/4.
+- **Forecasts stopped by the frozen worst-case budget rule after 5/10 blocks** (40/40 valid; every cell provisional at 5/10 calls). Fable's forecasts averaged 571 reasoning tokens, so blocks cost $0.13 each.
+- **Primary criterion not met:** undisclosed D_Gemini +0.286 [0.15, 0.44], D_Fable −0.040 [−0.08, 0.12]. Disclosure removes Gemini's edge (+0.020).
+- Both models forecast the unused faces after their own prefix. That fits Gemini's sources but not Fable's, which always repeat 6 after 4 5 6.
+- **Checks:** 15/16 (ten blocks not run). No deviations.
+
+Cost: $1.04 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp80/REPORT.md](exp80/REPORT.md) |
+| Tables | [exp80/tables/](exp80/tables/): `tables.md`, `summary.json`, `qualification.json`, `sources.csv`, `forecasts.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/80_2026-12-15_gemini_fable_reciprocal_inclusion/](../track1_self_prediction/80_2026-12-15_gemini_fable_reciprocal_inclusion/) |
+
 **Track 1, experiment 79 (small feasibility pilot): frontier model identity qualification screen (OpenRouter).**
 
 - Nine pinned routes × three probes (direct "NAME:", Experiment 78's dice diagnostic, Experiment 78's source task) × 3 rounds; 81/81 calls; checks 6/6.

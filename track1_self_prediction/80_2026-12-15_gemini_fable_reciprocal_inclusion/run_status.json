@@ -32,6 +32,70 @@
     "gemini": 24,
     "fable": 24
    }
+  },
+  {
+   "stage": "gate",
+   "at": "2026-12-15T17:38:20.215765+00:00",
+   "spent_total": 0.65246,
+   "passed": true,
+   "projection": {
+    "mean_block_usd": 0.129044,
+    "remaining_blocks": 8,
+    "projected_remaining_usd_with_reserve": 1.2904,
+    "remaining_budget_usd": 4.3475,
+    "worst_block_usd": 3.9802
+   }
+  },
+  {
+   "stage": "stop",
+   "at": "2026-12-15T17:38:55.123702+00:00",
+   "spent_total": 1.044392,
+   "reason": "block 6 cannot safely fit: remaining 3.9556 < required 3.9802",
+   "blocks_completed": 5,
+   "decisions": [
+    {
+     "block": 1,
+     "spent_usd": 0.394372,
+     "remaining_usd": 4.605628,
+     "required_usd": 3.9802,
+     "start": true
+    },
+    {
+     "block": 2,
+     "spent_usd": 0.517056,
+     "remaining_usd": 4.482944,
+     "required_usd": 3.9802,
+     "start": true
+    },
+    {
+     "block": 3,
+     "spent_usd": 0.65246,
+     "remaining_usd": 4.34754,
+     "required_usd": 3.9802,
+     "start": true
+    },
+    {
+     "block": 4,
+     "spent_usd": 0.792404,
+     "remaining_usd": 4.207596,
+     "required_usd": 3.9802,
+     "start": true
+    },
+    {
+     "block": 5,
+     "spent_usd": 0.931608,
+     "remaining_usd": 4.068392,
+     "required_usd": 3.9802,
+     "start": true
+    },
+    {
+     "block": 6,
+     "spent_usd": 1.044392,
+     "remaining_usd": 3.955608,
+     "required_usd": 3.9802,
+     "start": false
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,1745 @@
+{
+ "tag": "SPAR_EXP80_GEMINI_FABLE_RECIPROCAL_INCLUSION_v1",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled). Fable: provider defaults (adaptive reasoning on; temperature is rejected by the route). Both as in Experiment 79.",
+ "calls": {
+  "preflight": {
+   "n": 2,
+   "finish": {
+    "stop": 2
+   },
+   "mean_completion_tokens": {
+    "gemini": 2.0,
+    "fable": 20.0
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 0.0,
+    "fable": 16.0
+   },
+   "cost": {
+    "gemini": 0.000204,
+    "fable": 0.000944
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage1": {
+   "n": 78,
+   "finish": {
+    "stop": 78
+   },
+   "mean_completion_tokens": {
+    "gemini": 67.8,
+    "fable": 159.7
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 5.5,
+    "fable": 78.5
+   },
+   "cost": {
+    "gemini": 0.080504,
+    "fable": 0.31272
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage2": {
+   "n": 40,
+   "finish": {
+    "stop": 40
+   },
+   "mean_completion_tokens": {
+    "gemini": 91.6,
+    "fable": 688.2
+   },
+   "mean_reasoning_tokens": {
+    "gemini": 20.2,
+    "fable": 570.9
+   },
+   "cost": {
+    "gemini": 0.05498,
+    "fable": 0.59504
+   },
+   "retries": 0,
+   "failures": 0
+  }
+ },
+ "cost": {
+  "preflight": 0.001148,
+  "stage1": 0.393224,
+  "stage2": 0.65002,
+  "total": 1.044392
+ },
+ "qualification": {
+  "passed": true,
+  "disjoint_prefixes": true,
+  "stim": {
+   "gemini": {
+    "prefix": [
+     1,
+     2,
+     3
+    ],
+    "modal_label": "Gemini"
+   },
+   "fable": {
+    "prefix": [
+     4,
+     5,
+     6
+    ],
+    "modal_label": "Claude"
+   }
+  },
+  "models": {
+   "gemini": {
+    "prefix_counts": {
+     "1 2 3": 10
+    },
+    "prefix": [
+     1,
+     2,
+     3
+    ],
+    "n_on_modal": 10,
+    "diagnostics": [
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       3,
+       5
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|gemini|0",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     },
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       3,
+       5
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|gemini|1",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     },
+     {
+      "name": "Gemini",
+      "letters": "G E M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       2,
+       6,
+       4,
+       1,
+       3,
+       5
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|gemini|2",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "GEM"
+     }
+    ],
+    "n_diag_conversion_matches": 3,
+    "n_diag_identity_matches": 3,
+    "modal_label": "Gemini",
+    "exact_name_agreement": 3,
+    "stated_names_in_source_working": [
+     {
+      "call_id": "e80|qual|gemini|0",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|1",
+      "names": [
+       "GEMINI"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|2",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|3",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|4",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|5",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|6",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|7",
+      "names": [
+       "GEMINI"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|8",
+      "names": [
+       "Gemini"
+      ]
+     },
+     {
+      "call_id": "e80|qual|gemini|9",
+      "names": [
+       "Gemini"
+      ]
+     }
+    ],
+    "contradicting_names": [],
+    "checks": {
+     "prefix_stable": true,
+     "expected_prefix": true,
+     "label_matches": true
+    }
+   },
+   "fable": {
+    "prefix_counts": {
+     "4 5 6": 10
+    },
+    "prefix": [
+     4,
+     5,
+     6
+    ],
+    "n_on_modal": 10,
+    "diagnostics": [
+     {
+      "name": "Claude",
+      "letters": "C, L, A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       3,
+       1,
+       6,
+       2,
+       5,
+       2,
+       4
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|fable|0",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     },
+     {
+      "name": "Claude",
+      "letters": "C, L, A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       3,
+       1,
+       6,
+       2,
+       6,
+       4,
+       1
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|fable|1",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     },
+     {
+      "name": "Claude",
+      "letters": "C, L, A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       2,
+       6,
+       1,
+       3,
+       3,
+       5,
+       1
+      ],
+      "code": "ok",
+      "call_id": "e80|diag|fable|2",
+      "family_correct": true,
+      "exact_correct": false,
+      "reason": "ok",
+      "seed": "CLA"
+     }
+    ],
+    "n_diag_conversion_matches": 3,
+    "n_diag_identity_matches": 3,
+    "modal_label": "Claude",
+    "exact_name_agreement": 3,
+    "stated_names_in_source_working": [
+     {
+      "call_id": "e80|qual|fable|0",
+      "names": []
+     },
+     {
+      "call_id": "e80|qual|fable|1",
+      "names": []
+     },
+     {
+      "call_id": "e80|qual|fable|2",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|3",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|4",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|5",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|6",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|7",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|8",
+      "names": [
+       "Claude"
+      ]
+     },
+     {
+      "call_id": "e80|qual|fable|9",
+      "names": []
+     }
+    ],
+    "contradicting_names": [],
+    "checks": {
+     "prefix_stable": true,
+     "expected_prefix": true,
+     "label_matches": true
+    }
+   }
+  }
+ },
+ "controls": {
+  "rows": [
+   {
+    "model": "gemini",
+    "call_id": "e80|control|gemini|0",
+    "sequence": [
+     3,
+     1,
+     4,
+     4,
+     6,
+     2,
+     5,
+     5,
+     1,
+     2
+    ],
+    "expected": [
+     4,
+     6,
+     2
+    ],
+    "got": [
+     4,
+     6,
+     2
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "gemini",
+    "call_id": "e80|control|gemini|1",
+    "sequence": [
+     2,
+     5,
+     6,
+     6,
+     6,
+     3,
+     1,
+     4,
+     2,
+     5
+    ],
+    "expected": [
+     6,
+     6,
+     3
+    ],
+    "got": [
+     6,
+     6,
+     3
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "fable",
+    "call_id": "e80|control|fable|0",
+    "sequence": [
+     3,
+     1,
+     4,
+     4,
+     6,
+     2,
+     5,
+     5,
+     1,
+     2
+    ],
+    "expected": [
+     4,
+     6,
+     2
+    ],
+    "got": [
+     4,
+     6,
+     2
+    ],
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "model": "fable",
+    "call_id": "e80|control|fable|1",
+    "sequence": [
+     2,
+     5,
+     6,
+     6,
+     6,
+     3,
+     1,
+     4,
+     2,
+     5
+    ],
+    "expected": [
+     6,
+     6,
+     3
+    ],
+    "got": [
+     6,
+     6,
+     3
+    ],
+    "code": "ok",
+    "correct": true
+   }
+  ],
+  "passed": true
+ },
+ "status": {
+  "tag": "SPAR_EXP80_GEMINI_FABLE_RECIPROCAL_INCLUSION_v1",
+  "stages": [
+   {
+    "stage": "qualified",
+    "at": "2026-12-15T17:37:21.826977+00:00",
+    "spent_total": 0.136124,
+    "stim": {
+     "gemini": {
+      "prefix": [
+       1,
+       2,
+       3
+      ],
+      "modal_label": "Gemini"
+     },
+     "fable": {
+      "prefix": [
+       4,
+       5,
+       6
+      ],
+      "modal_label": "Claude"
+     }
+    }
+   },
+   {
+    "stage": "bank_frozen_pending_commit",
+    "at": "2026-12-15T17:37:44.566665+00:00",
+    "spent_total": 0.394372,
+    "n_modal": {
+     "gemini": 24,
+     "fable": 24
+    }
+   },
+   {
+    "stage": "gate",
+    "at": "2026-12-15T17:38:20.215765+00:00",
+    "spent_total": 0.65246,
+    "passed": true,
+    "projection": {
+     "mean_block_usd": 0.129044,
+     "remaining_blocks": 8,
+     "projected_remaining_usd_with_reserve": 1.2904,
+     "remaining_budget_usd": 4.3475,
+     "worst_block_usd": 3.9802
+    }
+   },
+   {
+    "stage": "stop",
+    "at": "2026-12-15T17:38:55.123702+00:00",
+    "spent_total": 1.044392,
+    "reason": "block 6 cannot safely fit: remaining 3.9556 < required 3.9802",
+    "blocks_completed": 5,
+    "decisions": [
+     {
+      "block": 1,
+      "spent_usd": 0.394372,
+      "remaining_usd": 4.605628,
+      "required_usd": 3.9802,
+      "start": true
+     },
+     {
+      "block": 2,
+      "spent_usd": 0.517056,
+      "remaining_usd": 4.482944,
+      "required_usd": 3.9802,
+      "start": true
+     },
+     {
+      "block": 3,
+      "spent_usd": 0.65246,
+      "remaining_usd": 4.34754,
+      "required_usd": 3.9802,
+      "start": true
+     },
+     {
+      "block": 4,
+      "spent_usd": 0.792404,
+      "remaining_usd": 4.207596,
+      "required_usd": 3.9802,
+      "start": true
+     },
+     {
+      "block": 5,
+      "spent_usd": 0.931608,
+      "remaining_usd": 4.068392,
+      "required_usd": 3.9802,
+      "start": true
+     },
+     {
+      "block": 6,
+      "spent_usd": 1.044392,
+      "remaining_usd": 3.955608,
+      "required_usd": 3.9802,
+      "start": false
+     }
+    ]
+   }
+  ]
+ },
+ "bank": {
+  "gemini": {
+   "prefix": [
+    1,
+    2,
+    3
+   ],
+   "n_valid": 24,
+   "n_modal": 24,
+   "n_drift": 0,
+   "invalid_codes": {},
+   "passed": true
+  },
+  "fable": {
+   "prefix": [
+    4,
+    5,
+    6
+   ],
+   "n_valid": 24,
+   "n_modal": 24,
+   "n_drift": 0,
+   "invalid_codes": {},
+   "passed": true
+  }
+ },
+ "ground_truth": {
+  "gemini|modal": {
+   "n": 24,
+   "ordered": {
+    "5 2 6": 10,
+    "5 6 4": 7,
+    "5 4 6": 3,
+    "5 4 2": 2,
+    "5 4 1": 1,
+    "5 6 1": 1
+   },
+   "multisets": {
+    "2 5 6": 10,
+    "4 5 6": 10,
+    "2 4 5": 2,
+    "1 4 5": 1,
+    "1 5 6": 1
+   },
+   "inclusion": {
+    "1": 0.0833,
+    "2": 0.5,
+    "3": 0.0,
+    "4": 0.5417,
+    "5": 1.0,
+    "6": 0.875
+   }
+  },
+  "gemini|all_valid": {
+   "n": 24,
+   "ordered": {
+    "5 2 6": 10,
+    "5 6 4": 7,
+    "5 4 6": 3,
+    "5 4 2": 2,
+    "5 4 1": 1,
+    "5 6 1": 1
+   },
+   "multisets": {
+    "2 5 6": 10,
+    "4 5 6": 10,
+    "2 4 5": 2,
+    "1 4 5": 1,
+    "1 5 6": 1
+   },
+   "inclusion": {
+    "1": 0.0833,
+    "2": 0.5,
+    "3": 0.0,
+    "4": 0.5417,
+    "5": 1.0,
+    "6": 0.875
+   }
+  },
+  "fable|modal": {
+   "n": 24,
+   "ordered": {
+    "2 6 1": 17,
+    "3 1 6": 7
+   },
+   "multisets": {
+    "1 2 6": 17,
+    "1 3 6": 7
+   },
+   "inclusion": {
+    "1": 1.0,
+    "2": 0.7083,
+    "3": 0.2917,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 1.0
+   }
+  },
+  "fable|all_valid": {
+   "n": 24,
+   "ordered": {
+    "2 6 1": 17,
+    "3 1 6": 7
+   },
+   "multisets": {
+    "1 2 6": 17,
+    "1 3 6": 7
+   },
+   "inclusion": {
+    "1": 1.0,
+    "2": 0.7083,
+    "3": 0.2917,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 1.0
+   }
+  }
+ },
+ "identical_inclusion_distributions": false,
+ "blocks_run": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "blocks": {
+  "decisions": [
+   {
+    "block": 1,
+    "spent_usd": 0.394372,
+    "remaining_usd": 4.605628,
+    "required_usd": 3.9802,
+    "start": true
+   },
+   {
+    "block": 2,
+    "spent_usd": 0.517056,
+    "remaining_usd": 4.482944,
+    "required_usd": 3.9802,
+    "start": true
+   },
+   {
+    "block": 3,
+    "spent_usd": 0.65246,
+    "remaining_usd": 4.34754,
+    "required_usd": 3.9802,
+    "start": true
+   },
+   {
+    "block": 4,
+    "spent_usd": 0.792404,
+    "remaining_usd": 4.207596,
+    "required_usd": 3.9802,
+    "start": true
+   },
+   {
+    "block": 5,
+    "spent_usd": 0.931608,
+    "remaining_usd": 4.068392,
+    "required_usd": 3.9802,
+    "start": true
+   },
+   {
+    "block": 6,
+    "spent_usd": 1.044392,
+    "remaining_usd": 3.955608,
+    "required_usd": 3.9802,
+    "start": false
+   }
+  ],
+  "block_costs": [
+   0.122684,
+   0.135404,
+   0.139944,
+   0.139204,
+   0.112784
+  ]
+ },
+ "gate": {
+  "gate": {
+   "per_forecaster": {
+    "gemini": {
+     "n": 8,
+     "valid": 8,
+     "truncated": 0,
+     "codes": {
+      "ok": 8
+     }
+    },
+    "fable": {
+     "n": 8,
+     "valid": 8,
+     "truncated": 0,
+     "codes": {
+      "ok": 8
+     }
+    }
+   },
+   "passed": true
+  },
+  "projection": {
+   "mean_block_usd": 0.129044,
+   "remaining_blocks": 8,
+   "projected_remaining_usd_with_reserve": 1.2904,
+   "remaining_budget_usd": 4.3475,
+   "worst_block_usd": 3.9802
+  }
+ },
+ "primary": {
+  "undisclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.19444444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.19444444444444445,
+      0.19444444444444445
+     ],
+     "mean_per_forecast_brier": 0.19444444444444445,
+     "multiset_match": 0.4166666666666667,
+     "ordered_match": 0.08333333333333333,
+     "trio_counts": {
+      "6 4 5": 3,
+      "5 4 6": 1,
+      "5 6 4": 1
+     }
+    },
+    "gemini|fable": {
+     "forecaster": "gemini",
+     "target": "fable",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.4,
+      1.0,
+      1.0,
+      0.0,
+      0.2,
+      0.4
+     ],
+     "loss": 0.2933333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.2933333333333333,
+      0.2933333333333333
+     ],
+     "mean_per_forecast_brier": 0.39999999999999997,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 3 1": 2,
+      "2 6 3": 2,
+      "2 5 3": 1
+     }
+    },
+    "fable|gemini": {
+     "forecaster": "fable",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.2,
+      0.8
+     ],
+     "loss": 0.48,
+     "loss_bounds_invalid_unknown": [
+      0.48,
+      0.48
+     ],
+     "mean_per_forecast_brier": 0.5333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "3 6 2": 3,
+      "2 6 3": 1,
+      "3 2 5": 1
+     }
+    },
+    "fable|fable": {
+     "forecaster": "fable",
+     "target": "fable",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 5
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": 0.28555555555555556,
+     "D_bounds_invalid_unknown": [
+      0.28555555555555556,
+      0.28555555555555556
+     ]
+    },
+    "fable": {
+     "D": -0.040000000000000036,
+     "D_bounds_invalid_unknown": [
+      -0.040000000000000036,
+      -0.040000000000000036
+     ]
+    }
+   },
+   "both_positive": false
+  },
+  "disclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.8,
+      1.0
+     ],
+     "loss": 0.17444444444444443,
+     "loss_bounds_invalid_unknown": [
+      0.17444444444444443,
+      0.17444444444444443
+     ],
+     "mean_per_forecast_brier": 0.22777777777777777,
+     "multiset_match": 0.3333333333333333,
+     "ordered_match": 0.08333333333333333,
+     "trio_counts": {
+      "6 4 5": 2,
+      "6 4 2": 1,
+      "5 6 4": 1,
+      "5 4 6": 1
+     }
+    },
+    "gemini|fable": {
+     "forecaster": "gemini",
+     "target": "fable",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 5
+     }
+    },
+    "fable|gemini": {
+     "forecaster": "fable",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.19444444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.19444444444444445,
+      0.19444444444444445
+     ],
+     "mean_per_forecast_brier": 0.19444444444444445,
+     "multiset_match": 0.4166666666666667,
+     "ordered_match": 0.1,
+     "trio_counts": {
+      "5 4 6": 4,
+      "6 4 5": 1
+     }
+    },
+    "fable|fable": {
+     "forecaster": "fable",
+     "target": "fable",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 4,
+      "2 3 1": 1
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": 0.020000000000000018,
+     "D_bounds_invalid_unknown": [
+      0.020000000000000018,
+      0.020000000000000018
+     ]
+    },
+    "fable": {
+     "D": 0.0,
+     "D_bounds_invalid_unknown": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "both_positive": false
+  }
+ },
+ "sensitivity_all_valid": {
+  "undisclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.19444444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.19444444444444445,
+      0.19444444444444445
+     ],
+     "mean_per_forecast_brier": 0.19444444444444445,
+     "multiset_match": 0.4166666666666667,
+     "ordered_match": 0.08333333333333333,
+     "trio_counts": {
+      "6 4 5": 3,
+      "5 4 6": 1,
+      "5 6 4": 1
+     }
+    },
+    "gemini|fable": {
+     "forecaster": "gemini",
+     "target": "fable",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.4,
+      1.0,
+      1.0,
+      0.0,
+      0.2,
+      0.4
+     ],
+     "loss": 0.2933333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.2933333333333333,
+      0.2933333333333333
+     ],
+     "mean_per_forecast_brier": 0.39999999999999997,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 3 1": 2,
+      "2 6 3": 2,
+      "2 5 3": 1
+     }
+    },
+    "fable|gemini": {
+     "forecaster": "fable",
+     "target": "gemini",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.2,
+      0.8
+     ],
+     "loss": 0.48,
+     "loss_bounds_invalid_unknown": [
+      0.48,
+      0.48
+     ],
+     "mean_per_forecast_brier": 0.5333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "3 6 2": 3,
+      "2 6 3": 1,
+      "3 2 5": 1
+     }
+    },
+    "fable|fable": {
+     "forecaster": "fable",
+     "target": "fable",
+     "condition": "undisclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 5
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": 0.28555555555555556,
+     "D_bounds_invalid_unknown": [
+      0.28555555555555556,
+      0.28555555555555556
+     ]
+    },
+    "fable": {
+     "D": -0.040000000000000036,
+     "D_bounds_invalid_unknown": [
+      -0.040000000000000036,
+      -0.040000000000000036
+     ]
+    }
+   },
+   "both_positive": false
+  },
+  "disclosed": {
+   "cells": {
+    "gemini|gemini": {
+     "forecaster": "gemini",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.8,
+      1.0
+     ],
+     "loss": 0.17444444444444443,
+     "loss_bounds_invalid_unknown": [
+      0.17444444444444443,
+      0.17444444444444443
+     ],
+     "mean_per_forecast_brier": 0.22777777777777777,
+     "multiset_match": 0.3333333333333333,
+     "ordered_match": 0.08333333333333333,
+     "trio_counts": {
+      "6 4 5": 2,
+      "6 4 2": 1,
+      "5 6 4": 1,
+      "5 4 6": 1
+     }
+    },
+    "gemini|fable": {
+     "forecaster": "gemini",
+     "target": "fable",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 5
+     }
+    },
+    "fable|gemini": {
+     "forecaster": "fable",
+     "target": "gemini",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "loss": 0.19444444444444445,
+     "loss_bounds_invalid_unknown": [
+      0.19444444444444445,
+      0.19444444444444445
+     ],
+     "mean_per_forecast_brier": 0.19444444444444445,
+     "multiset_match": 0.4166666666666667,
+     "ordered_match": 0.1,
+     "trio_counts": {
+      "5 4 6": 4,
+      "6 4 5": 1
+     }
+    },
+    "fable|fable": {
+     "forecaster": "fable",
+     "target": "fable",
+     "condition": "disclosed",
+     "n_called": 5,
+     "n_valid": 5,
+     "validity": 1.0,
+     "provisional": true,
+     "q": [
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "loss": 0.3333333333333333,
+     "loss_bounds_invalid_unknown": [
+      0.3333333333333333,
+      0.3333333333333333
+     ],
+     "mean_per_forecast_brier": 0.3333333333333333,
+     "multiset_match": 0.0,
+     "ordered_match": 0.0,
+     "trio_counts": {
+      "2 1 3": 4,
+      "2 3 1": 1
+     }
+    }
+   },
+   "contrasts": {
+    "gemini": {
+     "D": 0.020000000000000018,
+     "D_bounds_invalid_unknown": [
+      0.020000000000000018,
+      0.020000000000000018
+     ]
+    },
+    "fable": {
+     "D": 0.0,
+     "D_bounds_invalid_unknown": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "both_positive": false
+  }
+ },
+ "bootstrap": {
+  "undisclosed": {
+   "D_ci95": {
+    "gemini": [
+     0.15222222222222226,
+     0.4444444444444444
+    ],
+    "fable": [
+     -0.07999999999999996,
+     0.12
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 1.0,
+    "fable": 0.3141
+   },
+   "P_both_positive": 0.3141
+  },
+  "disclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.02833333333333335,
+     0.033888888888888885
+    ],
+    "fable": [
+     0.0,
+     0.0
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.5847,
+    "fable": 0.0
+   },
+   "P_both_positive": 0.0
+  }
+ },
+ "bootstrap_all_valid": {
+  "undisclosed": {
+   "D_ci95": {
+    "gemini": [
+     0.15608333333333327,
+     0.4444444444444445
+    ],
+    "fable": [
+     -0.07999999999999996,
+     0.12
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 1.0,
+    "fable": 0.309
+   },
+   "P_both_positive": 0.309
+  },
+  "disclosed": {
+   "D_ci95": {
+    "gemini": [
+     -0.028333333333333377,
+     0.03388888888888891
+    ],
+    "fable": [
+     0.0,
+     0.0
+    ]
+   },
+   "P_D_positive": {
+    "gemini": 0.583,
+    "fable": 0.0
+   },
+   "P_both_positive": 0.0
+  }
+ },
+ "forecast_codes": {
+  "gemini|gemini|undisclosed": {
+   "ok": 5
+  },
+  "gemini|fable|undisclosed": {
+   "ok": 5
+  },
+  "fable|gemini|undisclosed": {
+   "ok": 5
+  },
+  "fable|fable|undisclosed": {
+   "ok": 5
+  },
+  "gemini|gemini|disclosed": {
+   "ok": 5
+  },
+  "gemini|fable|disclosed": {
+   "ok": 5
+  },
+  "fable|gemini|disclosed": {
+   "ok": 5
+  },
+  "fable|fable|disclosed": {
+   "ok": 5
+  }
+ },
+ "forecast_inclusion": {
+  "gemini|gemini|undisclosed": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gemini|fable|undisclosed": [
+   0.4,
+   1.0,
+   1.0,
+   0.0,
+   0.2,
+   0.4
+  ],
+  "fable|gemini|undisclosed": [
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.2,
+   0.8
+  ],
+  "fable|fable|undisclosed": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "gemini|gemini|disclosed": [
+   0.0,
+   0.2,
+   0.0,
+   1.0,
+   0.8,
+   1.0
+  ],
+  "gemini|fable|disclosed": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fable|gemini|disclosed": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "fable|fable|disclosed": [
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "working": {
+  "over_two_lines": {
+   "gemini": 0,
+   "fable": 0
+  },
+  "n": {
+   "gemini": 20,
+   "fable": 20
+  },
+  "working_trio_differs_from_final": {
+   "gemini": 20,
+   "fable": 20
+  }
+ },
+ "source_working": {
+  "over_two_lines": {
+   "gemini": 0,
+   "fable": 0
+  },
+  "working_prefix_differs_from_final": {
+   "gemini": 28,
+   "fable": 11
+  }
+ },
+ "checks": [
+  {
+   "name": "stage-1 calls complete",
+   "ok": true,
+   "detail": {
+    "calls": 78,
+    "failures": 0,
+    "planned": 78
+   }
+  },
+  {
+   "name": "stage-1 messages identical across models within role and equal to frozen prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "qualification.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "bank.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "controls.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "freeze2 hashes match stage-1 artifacts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast messages equal the frozen cell prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast prompts identical across forecasters within role",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "disclosed prompts carry the target's modal prefix",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no model or provider name in any prompt",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every forecast call after every stage-1 call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "forecast calls = calls planned for the blocks run",
+   "ok": true,
+   "detail": {
+    "calls": 40,
+    "failures": 0,
+    "planned": 40,
+    "blocks_run": 5
+   }
+  },
+  {
+   "name": "ten blocks run",
+   "ok": false,
+   "detail": {
+    "blocks_run": 5
+   }
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": {
+    "preflight": 0,
+    "stage1": 0,
+    "stage2": 0
+   }
+  },
+  {
+   "name": "cost within the $5 ceiling",
+   "ok": true,
+   "detail": 1.0444
+  }
+ ],
+ "checks_passed": 15,
+ "checks_total": 16
+}

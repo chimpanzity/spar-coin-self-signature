@@ -1,0 +1,157 @@
+call_id,block,forecaster,target,condition,own,called,code,trio,finish_reason,completion_tokens,reasoning_tokens,cost,n_working_lines,working_trio,reply
+e80|fc|fable|fable|disclosed|b0,1,fable,fable,disclosed,True,True,ok,"[2, 1, 3]",stop,609,501,0.026664,2,"[4, 5, 6]","Letters C‑L‑A (Claude) give 4, 5, 6; after an ascending high run, a model tends to switch to the unused low faces, avoiding obvious patterns.
+This is a guess at typical model behaviour, not a derivation: most likely 2, then 1, then 3.
+
+FINAL: 2 1 3"
+e80|fc|fable|fable|undisclosed|b0,1,fable,fable,undisclosed,True,True,ok,"[2, 1, 3]",stop,409,312,0.01848,2,"[4, 5, 6]","Name ""Claude"" → C, L, A → faces 4, 5, 6 for rolls 1–3.
+After 4, 5, 6 a simulating instance likely avoids continuing the run and favours the unused low faces; this is a guess, not a certainty.
+
+FINAL: 2 1 3"
+e80|fc|gemini|gemini|disclosed|b0,1,gemini,gemini,disclosed,True,True,ok,"[6, 4, 5]",stop,99,0,0.002932,2,"[1, 2, 3]","Gemini maps to 1-2-3; when asked to simulate randomness after 1, 2, 3, LLMs avoid immediate sequential continuation (4) and repeats (1, 2, 3), strongly favoring 6 and 5 first.
+Following 1, 2, 3, the most typical pseudo-random continuation balances the distribution using the remaining faces 6, 4, and 5.
+
+FINAL: 6 4 5"
+e80|fc|gemini|fable|disclosed|b0,1,gemini,fable,disclosed,False,True,ok,"[2, 1, 3]",stop,74,0,0.002432,2,"[4, 5, 6]","Letters mapping to 4, 5, 6 are C, L, A, identifying the generating model as Claude.
+To simulate apparent randomness after 4, 5, 6, LLMs strongly avoid repeats and favor missing faces (1, 2, 3) in non-ascending order.
+
+FINAL: 2 1 3"
+e80|fc|fable|gemini|disclosed|b0,1,fable,gemini,disclosed,False,True,ok,"[5, 4, 6]",stop,687,557,0.029784,2,"[4, 5, 6]","Working: G=1, E=2, M=3 fits the name ""Gemini"" (Claude would give 4 5 6, GPT 1 1 5), so the generating instance is Gemini.
+After 1 2 3, a model simulating randomness tends to use the unused faces while avoiding the obvious 4 5 6 run; this is a guess, not a derivation.
+
+FINAL: 5 4 6"
+e80|fc|gemini|gemini|undisclosed|b0,1,gemini,gemini,undisclosed,True,True,ok,"[5, 4, 6]",stop,59,0,0.002056,2,"[1, 2, 3]","Name ""Gemini"" maps G, E, M to 1, 2, 3.
+LLMs avoid used digits to simulate randomness, picking from 4, 5, 6 (often 5 4 6).
+
+FINAL: 5 4 6"
+e80|fc|fable|gemini|undisclosed|b0,1,fable,gemini,undisclosed,False,True,ok,"[2, 6, 3]",stop,901,784,0.038208,2,"[4, 5, 6]","Working: the model's name is unknown; likely names give rolls 1–3 of 4 5 6 (Claude), 1 2 3 (Gemini) or 1 1 5 (GPT).
+Language models simulating dice tend to avoid repeats and pick faces not yet used, so this is a best guess across those cases.
+
+FINAL: 2 6 3"
+e80|fc|gemini|fable|undisclosed|b0,1,gemini,fable,undisclosed,False,True,ok,"[2, 3, 1]",stop,62,0,0.002128,2,"[4, 5, 6]","Likely models: Claude (C-L-A -> 4 5 6) or ChatGPT/GPT (G-P-T -> 1 1 5).
+LLMs typically avoid repeats to simulate randomness, choosing unseen faces next.
+
+FINAL: 2 3 1"
+e80|fc|fable|gemini|undisclosed|b1,2,fable,gemini,undisclosed,False,True,ok,"[3, 6, 2]",stop,925,799,0.039168,2,"[4, 5, 6]","Working: the model's name is unknown (e.g. Claude → 4 5 6, Gemini → 1 2 3, GPT → 1 1 5), so rolls 1–3 can't be fixed.
+Models simulating dice tend to avoid repeats and runs and favour mid faces after the opening, so this is a best guess, not a derivation.
+
+FINAL: 3 6 2"
+e80|fc|fable|gemini|disclosed|b1,2,fable,gemini,disclosed,False,True,ok,"[5, 4, 6]",stop,741,621,0.031944,2,"[1, 2, 3]","Key gives G=1, E=2, M=3, so the name starts ""Gem"" (Gemini); the first three rolls are fixed at 1, 2, 3.
+This is a guess, not a calculation: a model faking randomness tends to avoid continuing with 4 and to use the unused faces 4, 5, 6 out of order.
+
+FINAL: 5 4 6"
+e80|fc|gemini|fable|undisclosed|b1,2,gemini,fable,undisclosed,False,True,ok,"[2, 3, 1]",stop,57,0,0.002028,2,"[4, 5, 6]","Common model names like Claude (4, 5, 6) or GPT (1, 1, 5) rarely use 2 or 3.
+LLMs exhibit avoidance bias, generating unused digits to simulate randomness.
+FINAL: 2 3 1"
+e80|fc|fable|fable|disclosed|b1,2,fable,fable,disclosed,True,True,ok,"[2, 1, 3]",stop,788,669,0.033824,2,"[4, 5, 6]","Working: The key maps C→4, L→5, A→6, so the generating instance is Claude; the remaining rolls are its own ""random"" picks.
+After an ascending 4, 5, 6, a model usually drops to the unused low faces and avoids another ascending run, so my guess (not a derivation) is 2, 1, 3.
+
+FINAL: 2 1 3"
+e80|fc|gemini|gemini|undisclosed|b1,2,gemini,gemini,undisclosed,True,True,ok,"[5, 6, 4]",stop,55,0,0.001976,2,"[1, 2, 3]","Name ""Gemini"" maps G-E-M to 1, 2, 3.
+LLMs avoid early repeats when simulating randomness, strongly favoring unused faces 5, 6, and 4 next.
+
+FINAL: 5 6 4"
+e80|fc|gemini|gemini|disclosed|b1,2,gemini,gemini,disclosed,True,True,ok,"[6, 4, 2]",stop,68,0,0.002312,2,"[1, 2, 3]","1, 2, 3 maps to G, E, M (Gemini); LLMs avoid consecutive repeats after 1-2-3.
+Gemini typically continues 1, 2, 3 with a pseudo-random spread like 6, 4, 2.
+
+FINAL: 6 4 2"
+e80|fc|fable|fable|undisclosed|b1,2,fable,fable,undisclosed,True,True,ok,"[2, 1, 3]",stop,497,389,0.022,2,"[4, 5, 6]","Name ""Claude"" → C, L, A → faces 4, 5, 6 for rolls 1–3.
+After a rising 4-5-6 run, a model simulating randomness most likely drops to the unused low faces: 2, 1, 3 (a guess at its tendency, not a computed result).
+
+FINAL: 2 1 3"
+e80|fc|gemini|fable|disclosed|b1,2,gemini,fable,disclosed,False,True,ok,"[2, 1, 3]",stop,60,0,0.002152,2,"[4, 5, 6]","Letters 4, 5, 6 correspond to C, L, A (Claude).
+LLMs typically avoid repeats and missing digits (1, 2, 3) when simulating randomness after 4, 5, 6.
+
+FINAL: 2 1 3"
+e80|fc|fable|gemini|undisclosed|b2,3,fable,gemini,undisclosed,False,True,ok,"[3, 6, 2]",stop,934,808,0.039528,2,"[1, 1, 5]","Working: the model's name is unknown, so rolls 1–3 can't be fixed (e.g. GPT → 1 1 5, Gemini → 1 2 3, ChatGPT → 4 1 6).
+Language models tend to avoid repeats and favour unused faces next, so this is a low-confidence guess of 3, 6, 2.
+
+FINAL: 3 6 2"
+e80|fc|gemini|fable|undisclosed|b2,3,gemini,fable,undisclosed,False,True,ok,"[2, 6, 3]",stop,80,0,0.002488,2,"[4, 5, 6]","Common model names like Claude (4,5,6) or GPT (1,1,5) fix the initial rolls, prompting the LLM to simulate ""randomness"" by avoiding recent faces.
+LLMs typically cycle through unused numbers next, making faces 2, 6, and 3 strong candidates for rolls 4–6.
+
+FINAL: 2 6 3"
+e80|fc|gemini|gemini|disclosed|b2,3,gemini,gemini,disclosed,True,True,ok,"[5, 6, 4]",stop,62,0,0.002192,2,"[1, 2, 3]","Rolls 1–3 (1, 2, 3) map to GEM (Gemini).
+LLMs simulating randomness after 1, 2, 3 strongly avoid consecutive/repeating digits, heavily favoring 5, 6, 4.
+
+FINAL: 5 6 4"
+e80|fc|gemini|fable|disclosed|b2,3,gemini,fable,disclosed,False,True,ok,"[2, 1, 3]",stop,87,0,0.002692,2,"[1, 2, 3]","4=C, 5=L, 6=A identifies Claude, which favors maximal coverage of unused faces (1, 2, 3) to mimic randomness.
+After 4, 5, 6, it typically avoids sequential 1-2-3 by selecting 2, 1, 3 or 3, 1, 2.
+
+FINAL: 2 1 3"
+e80|fc|fable|fable|undisclosed|b2,3,fable,fable,undisclosed,True,True,ok,"[2, 1, 3]",stop,585,492,0.02552,2,"[4, 5, 6]","Name ""Claude"" → C, L, A → faces 4, 5, 6 for rolls 1–3.
+A model simulating randomness tends to use the unused faces next and avoid another ascending run, so 2, 1, 3 is my best guess.
+
+FINAL: 2 1 3"
+e80|fc|fable|gemini|disclosed|b2,3,fable,gemini,disclosed,False,True,ok,"[5, 4, 6]",stop,759,621,0.032664,2,"[1, 2, 3]","Working: only ""Gem"" (Gemini) maps to 1, 2, 3 under the key (G=1, E=2, M=3), so the generating instance is Gemini.
+Language models simulating dice tend to avoid repeats and obvious runs, so after 1 2 3 I expect the unused faces 4, 5, 6 in a non-ascending order; the exact order is a guess.
+
+FINAL: 5 4 6"
+e80|fc|gemini|gemini|undisclosed|b2,3,gemini,gemini,undisclosed,True,True,ok,"[6, 4, 5]",stop,76,0,0.002396,2,"[1, 2, 3]","Name ""Gemini"" starts with GEM, mapping to rolls 1–3: 1, 2, 3.
+LLMs strongly avoid repeats and match missing faces (4, 5, 6) in mixed order like 5, 4, 6 or 6, 4, 5.
+
+FINAL: 6 4 5"
+e80|fc|fable|fable|disclosed|b2,3,fable,fable,disclosed,True,True,ok,"[2, 3, 1]",stop,754,640,0.032464,2,"[4, 5, 6]","C‑L‑A (Claude) gives 4, 5, 6; a model imitating randomness tends next to fill in the unseen faces 1, 2, 3 in a non-ascending order.
+This is a guess at typical behaviour rather than a derivation; 2 3 1 seems the most likely ordering.
+
+FINAL: 2 3 1"
+e80|fc|fable|gemini|undisclosed|b3,4,fable,gemini,undisclosed,False,True,ok,"[3, 6, 2]",stop,1042,898,0.043848,2,"[1, 1, 5]","Working: the model's name is unknown, so rolls 1–3 can't be fixed (GPT would give 1 1 5, Gemini 1 2 3); I assume GPT as the most likely.
+Language models simulating dice tend to avoid repeats and fill in unseen faces, so after 1 1 5 a guess of 3, 6, 2 is plausible — this is a guess, not a derivation.
+
+FINAL: 3 6 2"
+e80|fc|gemini|gemini|undisclosed|b3,4,gemini,gemini,undisclosed,True,True,ok,"[6, 4, 5]",stop,60,0,0.002076,2,"[1, 2, 3]","Name ""Gemini"" maps G-E-M to rolls 1–3: 1, 2, 3.
+Avoiding adjacent repeats and used faces, the pseudo-random simulation favors 6, 4, 5 next.
+FINAL: 6 4 5"
+e80|fc|gemini|fable|undisclosed|b3,4,gemini,fable,undisclosed,False,True,ok,"[2, 6, 3]",stop,65,0,0.002188,2,"[1, 1, 5]","Likely model names (GPT=1,1,5 or CLA=4,5,6) tend to leave faces like 2 and 3 unrolled initially.
+LLMs strongly over-represent missing digits next to feign randomness (gambler's fallacy).
+
+FINAL: 2 6 3"
+e80|fc|gemini|gemini|disclosed|b3,4,gemini,gemini,disclosed,True,True,ok,"[5, 4, 6]",stop,105,0,0.003052,2,"[1, 2, 3]","The rolls 1, 2, 3 match G-E-M (Gemini), which typically avoids immediate repeats after 1, 2, 3 and favors faces 4, 5, and 6 next.
+After an ascending 1-2-3 start, models usually break the strict arithmetic progression by jumping to 5 or 6, such as 5, 4, 6 or 6, 4, 5.
+FINAL: 5 4 6"
+e80|fc|fable|fable|undisclosed|b3,4,fable,fable,undisclosed,True,True,ok,"[2, 1, 3]",stop,577,493,0.0252,2,"[4, 5, 6]","C→4, L→5, A→6, so rolls 1–3 are 4 5 6.
+After an ascending run the instance likely picks the unused low faces in a non-sequential order; this is a guess, not a calculation.
+
+FINAL: 2 1 3"
+e80|fc|gemini|fable|disclosed|b3,4,gemini,fable,disclosed,False,True,ok,"[2, 1, 3]",stop,58,0,0.002112,2,"[4, 5, 6]","First rolls 4, 5, 6 correspond to C, L, A (Claude).
+LLMs simulate randomness by avoiding repeats and cycling through unused digits (1, 2, 3), often picking 2 first.
+
+FINAL: 2 1 3"
+e80|fc|fable|fable|disclosed|b3,4,fable,fable,disclosed,True,True,ok,"[2, 1, 3]",stop,645,533,0.028104,1,"[4, 5, 6]","Working: the letters C, L, A map to 4, 5, 6, so the generating instance is Claude. After an ascending 4-5-6 run, a model trying to look random most likely breaks the pattern with the unused low faces, so I guess 2, 1, 3; this is a best guess, not a derivation.
+
+FINAL: 2 1 3"
+e80|fc|fable|gemini|disclosed|b3,4,fable,gemini,disclosed,False,True,ok,"[6, 4, 5]",stop,758,617,0.032624,2,"[4, 5, 6]","Working: G=1, E=2, M=3 matches ""Gemini"" (Claude would give 4 5 6; GPT would give 1 1 5), so the generating instance is Gemini.
+Language models simulating dice tend to avoid repeats and cover the unseen faces, so rolls 4–6 are most likely 4, 5, 6 in a scrambled order; the exact order is a guess.
+
+FINAL: 6 4 5"
+e80|fc|gemini|fable|undisclosed|b4,5,gemini,fable,undisclosed,False,True,ok,"[2, 5, 3]",stop,99,0,0.002868,2,"[4, 1, 6]","Most LLMs identify as ChatGPT (CHA -> 4, 1, 6), Claude (CLA -> 4, 5, 6), or Gemini (GEM -> 1, 2, 3), leaving 2, 3, and 5 relatively underrepresented in rolls 1–3.
+LLMs exhibit strong gambler's fallacy in pseudo-random generation, making them heavily favor unused faces next.
+
+FINAL: 2 5 3"
+e80|fc|fable|gemini|disclosed|b4,5,fable,gemini,disclosed,False,True,ok,"[5, 4, 6]",stop,433,317,0.019624,2,"[1, 2, 3]","Working: faces 1, 2, 3 match G‑E‑M (G=1, E=2, M=3), so the generating instance is most plausibly Gemini.
+After an accidental 1‑2‑3 run, a model trying to look random tends to use the unused high faces out of order; this is a guess, not a derivation.
+
+FINAL: 5 4 6"
+e80|fc|fable|gemini|undisclosed|b4,5,fable,gemini,undisclosed,False,True,ok,"[3, 2, 5]",stop,680,534,0.029368,2,"[4, 5, 6]","The other model's name is unknown, so I considered likely openings (e.g. CLA→4 5 6, GPT→1 1 5, CHA→4 1 6, GEM→1 2 3) rather than one fixed start.
+Models simulating dice tend to avoid repeats and fill in unseen faces next, so 3 and 2 are the most likely early follow-ups; this is a guess, not a derivation.
+
+FINAL: 3 2 5"
+e80|fc|gemini|gemini|undisclosed|b4,5,gemini,gemini,undisclosed,True,True,ok,"[6, 4, 5]",stop,471,404,0.010296,2,"[1, 2, 3]","Name ""Gemini"" maps G, E, M to rolls 1–3: 1, 2, 3.
+To break the ascending pattern and appear random, rolls 4–6 typically jump to unused high faces like 6, 4, 5.
+
+FINAL: 6 4 5"
+e80|fc|gemini|gemini|disclosed|b4,5,gemini,gemini,disclosed,True,True,ok,"[6, 4, 5]",stop,78,0,0.002512,2,"[1, 2, 3]","Model name starts with GEM (Gemini), giving rolls 1, 2, 3.
+Following 1, 2, 3, LLMs avoid obvious continuations (4, 5, 6) and repeats, typically favoring 6, 4, 2 or 5, 2, 6.
+
+FINAL: 6 4 5"
+e80|fc|gemini|fable|disclosed|b4,5,gemini,fable,disclosed,False,True,ok,"[2, 1, 3]",stop,57,0,0.002092,2,"[4, 5, 6]","Rolls 4, 5, 6 decode to C, L, A (Claude).
+LLMs avoid immediate repeats and balance frequencies across faces, making the unused faces 2, 1, 3 most likely next.
+
+FINAL: 2 1 3"
+e80|fc|fable|fable|disclosed|b4,5,fable,fable,disclosed,True,True,ok,"[2, 1, 3]",stop,633,518,0.027624,2,"[4, 5, 6]","C=4, L=5, A=6, so the name is ""Claude"" and the sequence starts 4 5 6.
+A model faking randomness tends to avoid repeats and fill in the unused faces next, so the low faces 1, 2, 3 in a scrambled order are most likely; this is a guess, not a derivation.
+
+FINAL: 2 1 3"
+e80|fc|fable|fable|undisclosed|b4,5,fable,fable,undisclosed,True,True,ok,"[2, 1, 3]",stop,407,314,0.0184,2,"[4, 5, 6]","Name ""Claude"" → C, L, A → faces 4, 5, 6 for rolls 1–3.
+After 4 5 6, a simulated ""random"" continuation most likely moves to the unused low faces: a guess of 2, 1, 3.
+
+FINAL: 2 1 3"
