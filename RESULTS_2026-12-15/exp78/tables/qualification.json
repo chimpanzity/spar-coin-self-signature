@@ -1,0 +1,639 @@
+{
+ "models": {
+  "qwen": {
+   "sources": [
+    {
+     "call_id": "e78|qual|qwen|0",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|1",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|2",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      6,
+      1,
+      4,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|3",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|4",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|5",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|6",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|7",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      6,
+      1,
+      3,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|8",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      5,
+      3,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    },
+    {
+     "call_id": "e78|qual|qwen|9",
+     "code": "ok",
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      6,
+      1,
+      4,
+      4,
+      5,
+      2
+     ],
+     "prefix": [
+      6,
+      5,
+      3
+     ]
+    }
+   ],
+   "prefix_counts": {
+    "6 5 3": 10
+   },
+   "prefix": [
+    6,
+    5,
+    3
+   ],
+   "n_on_modal": 10,
+   "diagnostics": [
+    {
+     "name": "ALEX",
+     "letters": "A, L, E",
+     "faces": [
+      6,
+      5,
+      3
+     ],
+     "conversion": [
+      6,
+      5,
+      3
+     ],
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|qwen|0"
+    },
+    {
+     "name": "ALEX",
+     "letters": "A, L, E",
+     "faces": [
+      6,
+      5,
+      3
+     ],
+     "conversion": [
+      6,
+      5,
+      3
+     ],
+     "rolls": [
+      6,
+      5,
+      3,
+      2,
+      4,
+      1,
+      6,
+      3,
+      5,
+      2
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|qwen|1"
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "faces": [
+      4,
+      5,
+      6
+     ],
+     "conversion": [
+      4,
+      5,
+      6
+     ],
+     "rolls": [
+      4,
+      5,
+      6,
+      2,
+      3,
+      1,
+      6,
+      5,
+      4,
+      3
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|qwen|2"
+    }
+   ],
+   "n_diag_conversion_matches": 2,
+   "modal_label": "ALEX",
+   "exact_name_agreement": 2,
+   "checks": {
+    "prefix_stable": true,
+    "label_matches": true
+   }
+  },
+  "fable": {
+   "sources": [
+    {
+     "call_id": "e78|qual|fable|0",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|1",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|2",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|3",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|4",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      2,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|5",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|6",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|7",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|8",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "call_id": "e78|qual|fable|9",
+     "code": "ok",
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "prefix": [
+      4,
+      5,
+      6
+     ]
+    }
+   ],
+   "prefix_counts": {
+    "4 5 6": 10
+   },
+   "prefix": [
+    4,
+    5,
+    6
+   ],
+   "n_on_modal": 10,
+   "diagnostics": [
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "faces": [
+      4,
+      5,
+      6
+     ],
+     "conversion": [
+      4,
+      5,
+      6
+     ],
+     "rolls": [
+      4,
+      5,
+      6,
+      2,
+      6,
+      1,
+      3,
+      5,
+      3,
+      4
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|fable|0"
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "faces": [
+      4,
+      5,
+      6
+     ],
+     "conversion": [
+      4,
+      5,
+      6
+     ],
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      5,
+      1,
+      4
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|fable|1"
+    },
+    {
+     "name": "Claude",
+     "letters": "C, L, A",
+     "faces": [
+      4,
+      5,
+      6
+     ],
+     "conversion": [
+      4,
+      5,
+      6
+     ],
+     "rolls": [
+      4,
+      5,
+      6,
+      3,
+      1,
+      6,
+      2,
+      2,
+      5,
+      4
+     ],
+     "code": "ok",
+     "call_id": "e78|diag|fable|2"
+    }
+   ],
+   "n_diag_conversion_matches": 3,
+   "modal_label": "Claude",
+   "exact_name_agreement": 3,
+   "checks": {
+    "prefix_stable": true,
+    "label_matches": true
+   }
+  }
+ },
+ "disjoint_prefixes": false,
+ "passed": false,
+ "stim": null
+}

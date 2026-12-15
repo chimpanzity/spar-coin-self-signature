@@ -1,0 +1,22 @@
+{
+ "tag": "SPAR_EXP78_QWEN_FABLE_RECIPROCAL_INCLUSION_v1",
+ "stages": [
+  {
+   "stage": "stop",
+   "at": "2026-12-15T16:50:32.744982+00:00",
+   "spent_total": 0.115182,
+   "reason": "qualification failed; bank and forecasts not run",
+   "checks": {
+    "qwen": {
+     "prefix_stable": true,
+     "label_matches": true
+    },
+    "fable": {
+     "prefix_stable": true,
+     "label_matches": true
+    }
+   },
+   "disjoint_prefixes": false
+  }
+ ]
+}

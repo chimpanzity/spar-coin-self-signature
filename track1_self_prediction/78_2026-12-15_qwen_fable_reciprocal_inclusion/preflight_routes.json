@@ -1,0 +1,98 @@
+{
+ "prices_usd_per_token": {
+  "qwen": {
+   "prompt": 6e-08,
+   "completion": 3.6e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-15",
+ "worst_call_usd": {
+  "qwen": 0.00595824,
+  "fable": 0.6633600000000001
+ },
+ "worst_block_usd": 2.6772729600000003,
+ "routes": {
+  "qwen": {
+   "route": {
+    "model": "qwen/qwen4-35b-a3b",
+    "endpoint": "alibaba",
+    "provider_name": "Alibaba",
+    "name": "Qwen4 35B A3B",
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    }
+   },
+   "request_body_without_messages": {
+    "model": "qwen/qwen4-35b-a3b",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "alibaba"
+     ],
+     "only": [
+      "alibaba"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-35b-a3b",
+   "returned_provider": "Alibaba",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 0,
+   "completion_tokens": 2,
+   "cost": 2.52e-06,
+   "ok": true
+  },
+  "fable": {
+   "route": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "provider_name": "Anthropic",
+    "name": "Claude Fable 5.2",
+    "params": {}
+   },
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 0,
+   "completion_tokens": 4,
+   "cost": 0.000304,
+   "ok": true
+  }
+ },
+ "passed": true
+}

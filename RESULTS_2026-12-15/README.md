@@ -1,5 +1,20 @@
 # Results, 2026-12-15
 
+**Track 1, experiment 78 (pilot): Qwen vs. Fable, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
+
+- **Stopped at the frozen qualification (prefixes not disjoint); no source bank, controls or forecasts.** The primary question was not tested.
+- **Qwen4 35B A3B** (Alibaba endpoint, temperature 0, reasoning off, max_tokens 16,384) gave 10/10 valid sources, all starting 6 5 3, but in every one it chose the placeholder name "ALEX" (A L E → 6 5 3), not "Qwen". Diagnostics: "ALEX" 2/3, "Claude" (the peer's name) 1/3.
+- **Fable 5.2:** "Claude" → 4 5 6 on 10/10 sources and 3/3 diagnostics.
+- 6 5 3 and 4 5 6 share faces 5 and 6. **Checks:** 6/6. No deviations.
+
+Cost: $0.12 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp78/REPORT.md](exp78/REPORT.md) |
+| Tables | [exp78/tables/](exp78/tables/): `qualification.json`, `summary.json`, `sources.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/78_2026-12-15_qwen_fable_reciprocal_inclusion/](../track1_self_prediction/78_2026-12-15_qwen_fable_reciprocal_inclusion/) |
+
 **Track 1, experiment 77 (pilot): Kimi vs. Fable, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
 
 - **Stopped at the frozen qualification; no source bank, controls or forecasts.** The primary question was not tested.
