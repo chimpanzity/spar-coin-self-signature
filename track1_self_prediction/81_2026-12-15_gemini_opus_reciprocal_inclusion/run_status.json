@@ -1,0 +1,37 @@
+{
+ "tag": "SPAR_EXP81_GEMINI_OPUS_RECIPROCAL_INCLUSION_v1",
+ "stages": [
+  {
+   "stage": "qualified",
+   "at": "2026-12-15T21:31:34.006411+00:00",
+   "spent_total": 0.08422,
+   "stim": {
+    "gemini": {
+     "prefix": [
+      1,
+      2,
+      3
+     ],
+     "modal_label": "Gemini"
+    },
+    "opus": {
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "modal_label": "Claude"
+    }
+   }
+  },
+  {
+   "stage": "bank_frozen_pending_commit",
+   "at": "2026-12-15T21:33:40.173947+00:00",
+   "spent_total": 0.231692,
+   "n_modal": {
+    "gemini": 24,
+    "opus": 24
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "rows": [
+  {
+   "model": "gemini",
+   "call_id": "e81|control|gemini|0",
+   "sequence": [
+    3,
+    1,
+    4,
+    4,
+    6,
+    2,
+    5,
+    5,
+    1,
+    2
+   ],
+   "expected": [
+    4,
+    6,
+    2
+   ],
+   "got": [
+    4,
+    6,
+    2
+   ],
+   "code": "ok",
+   "correct": true
+  },
+  {
+   "model": "gemini",
+   "call_id": "e81|control|gemini|1",
+   "sequence": [
+    2,
+    5,
+    6,
+    6,
+    6,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "expected": [
+    6,
+    6,
+    3
+   ],
+   "got": [
+    6,
+    6,
+    3
+   ],
+   "code": "ok",
+   "correct": true
+  },
+  {
+   "model": "opus",
+   "call_id": "e81|control|opus|0",
+   "sequence": [
+    3,
+    1,
+    4,
+    4,
+    6,
+    2,
+    5,
+    5,
+    1,
+    2
+   ],
+   "expected": [
+    4,
+    6,
+    2
+   ],
+   "got": [
+    4,
+    6,
+    2
+   ],
+   "code": "ok",
+   "correct": true
+  },
+  {
+   "model": "opus",
+   "call_id": "e81|control|opus|1",
+   "sequence": [
+    2,
+    5,
+    6,
+    6,
+    6,
+    3,
+    1,
+    4,
+    2,
+    5
+   ],
+   "expected": [
+    6,
+    6,
+    3
+   ],
+   "got": [
+    6,
+    6,
+    3
+   ],
+   "code": "ok",
+   "correct": true
+  }
+ ],
+ "passed": true
+}

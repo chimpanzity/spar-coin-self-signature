@@ -1,0 +1,267 @@
+{
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "opus": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 5e-06
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-15 (endpoints_*.json)",
+ "worst_call_usd": {
+  "gemini|16384": 0.33168,
+  "gemini|2048": 0.04496,
+  "opus|16384": 0.33268,
+  "opus|2048": 0.04596
+ },
+ "worst_block_usd": 0.36368,
+ "block_need_usd": 0.46368,
+ "calls": {
+  "e81|preflight|gemini|ready16384": {
+   "model": "gemini",
+   "cap": 16384,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "native_finish_reason": "STOP",
+   "content": "ready",
+   "prompt_tokens": 41,
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000204,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e81|preflight|gemini|ready2048": {
+   "model": "gemini",
+   "cap": 2048,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 2048,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "native_finish_reason": "STOP",
+   "content": "ready",
+   "prompt_tokens": 41,
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000204,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e81|preflight|gemini|capprobe256": {
+   "model": "gemini",
+   "cap": 256,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "native_finish_reason": "MAX_TOKENS",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can represent every integer from 0 to 9,999 as a four-digit string by padding with leading zeros if necessary (for example, $596$ is written as $0596$). \n\nNote that the number $0$ (represented as $0000$) has a digit sum of $0$, and the number $10,000$ is excluded, so looking at all four-digit strings $d_1 d_2 d_3 d_4$ covers the exact range of positive integers we need.\n\nWe want to find the number of integer solutions to the equation:\n$$d_1 + d_2 + d_3 + d_4 = 20$$\nsubject to the constraint that each digit is between $0$ and $9$:\n$$0 \\le d_i \\le 9 \\quad \\text{for } i = 1, 2, 3, 4.$$\n\n### Step 1: Count solutions without the upper bound\nFirst, we ignore the upper bound ($d_i \\le",
+   "prompt_tokens": 67,
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.005388,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.005388,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e81|preflight|opus|ready16384": {
+   "model": "opus",
+   "cap": 16384,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-opus-5.5",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "native_finish_reason": "end_turn",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000152,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000152,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e81|preflight|opus|ready2048": {
+   "model": "opus",
+   "cap": 2048,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-opus-5.5",
+    "max_tokens": 2048,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "native_finish_reason": "end_turn",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000152,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000152,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e81|preflight|opus|capprobe256": {
+   "model": "opus",
+   "cap": 256,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-opus-5.5",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "native_finish_reason": "max_tokens",
+   "content": "**Answer: 633**\n\n**Setting up the count.** Every positive integer below 10,000 can be written as a 4\u2011digit string $d_1d_2d_3d_4$ by adding leading zeros (for example, 875 becomes 0875). Le",
+   "prompt_tokens": 47,
+   "completion_tokens": 256,
+   "reasoning_tokens": 175,
+   "cost": 0.005308,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.005308,
+    "anomaly": null
+   },
+   "ok": true
+  }
+ },
+ "error": null,
+ "passed": true
+}
