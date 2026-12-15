@@ -1,0 +1,301 @@
+[
+ {
+  "model_key": "fable",
+  "label": "defaults",
+  "status": 200,
+  "request_without_messages": {
+   "model": "anthropic/claude-fable-5.2",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "anthropic"
+    ],
+    "only": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   }
+  },
+  "returned_model": "anthropic/claude-fable-5.2",
+  "returned_provider": "Anthropic",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 4,
+  "reasoning_tokens": 0,
+  "cost": 0.000304,
+  "error": null
+ },
+ {
+  "model_key": "opus",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "anthropic/claude-opus-5.5",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "anthropic"
+    ],
+    "only": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "astra",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "openai/gpt-6.3-astra",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "sol",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "openai/gpt-6.2-sol",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "gemini",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "google/gemini-4-carbon",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "google-ai-studio"
+    ],
+    "only": [
+     "google-ai-studio"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "grok",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "x-ai/grok-4.7",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "xai"
+    ],
+    "only": [
+     "xai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "qwenmax",
+  "label": "off",
+  "status": 200,
+  "request_without_messages": {
+   "model": "qwen/qwen4-max",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "alibaba"
+    ],
+    "only": [
+     "alibaba"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": "qwen/qwen4-max",
+  "returned_provider": "Alibaba",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 5.13e-05,
+  "error": null
+ },
+ {
+  "model_key": "glm",
+  "label": "off",
+  "status": 400,
+  "request_without_messages": {
+   "model": "z-ai/glm-5.3",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "z-ai/fp8"
+    ],
+    "only": [
+     "z-ai/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": null,
+  "returned_provider": null,
+  "content": null,
+  "finish_reason": null,
+  "completion_tokens": null,
+  "reasoning_tokens": null,
+  "cost": null,
+  "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+ },
+ {
+  "model_key": "deepseek",
+  "label": "off",
+  "status": 200,
+  "request_without_messages": {
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "deepinfra/fp8"
+    ],
+    "only": [
+     "deepinfra/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "returned_model": "deepseek/deepseek-v4-pro-0813",
+  "returned_provider": "DeepInfra",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 1.95e-05,
+  "error": null
+ }
+]

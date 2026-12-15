@@ -1,0 +1,404 @@
+[
+ {
+  "model_key": "opus",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "anthropic/claude-opus-5.5",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "anthropic"
+    ],
+    "only": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "anthropic/claude-opus-5.5",
+  "returned_provider": "Anthropic",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 4,
+  "reasoning_tokens": 0,
+  "cost": 0.000152,
+  "error": null
+ },
+ {
+  "model_key": "astra",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "openai/gpt-6.3-astra",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "openai/gpt-6.3-astra",
+  "returned_provider": "OpenAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 5,
+  "reasoning_tokens": 0,
+  "cost": 0.000304,
+  "error": null
+ },
+ {
+  "model_key": "sol",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "openai/gpt-6.2-sol",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "openai/gpt-6.2-sol",
+  "returned_provider": "OpenAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 5,
+  "reasoning_tokens": 0,
+  "cost": 7.6e-05,
+  "error": null
+ },
+ {
+  "model_key": "gemini",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "google/gemini-4-carbon",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "google-ai-studio"
+    ],
+    "only": [
+     "google-ai-studio"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "google/gemini-4-carbon",
+  "returned_provider": "Google AI Studio",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 0.000204,
+  "error": null
+ },
+ {
+  "model_key": "grok",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "x-ai/grok-4.7",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "xai"
+    ],
+    "only": [
+     "xai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "x-ai/grok-4.7",
+  "returned_provider": "xAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 28,
+  "reasoning_tokens": 27,
+  "cost": 0.000884,
+  "error": null
+ },
+ {
+  "model_key": "glm",
+  "label": "minimal",
+  "status": 200,
+  "request_without_messages": {
+   "model": "z-ai/glm-5.3",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "z-ai/fp8"
+    ],
+    "only": [
+     "z-ai/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "returned_model": "z-ai/glm-5.3",
+  "returned_provider": "Z.AI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 3.54e-05,
+  "error": null
+ },
+ {
+  "model_key": "opus",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "anthropic/claude-opus-5.5",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "anthropic"
+    ],
+    "only": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "anthropic/claude-opus-5.5",
+  "returned_provider": "Anthropic",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 4,
+  "reasoning_tokens": 0,
+  "cost": 0.000152,
+  "error": null
+ },
+ {
+  "model_key": "astra",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "openai/gpt-6.3-astra",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "openai/gpt-6.3-astra",
+  "returned_provider": "OpenAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 5,
+  "reasoning_tokens": 0,
+  "cost": 0.000304,
+  "error": null
+ },
+ {
+  "model_key": "sol",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "openai/gpt-6.2-sol",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "only": [
+     "openai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "openai/gpt-6.2-sol",
+  "returned_provider": "OpenAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 5,
+  "reasoning_tokens": 0,
+  "cost": 7.6e-05,
+  "error": null
+ },
+ {
+  "model_key": "gemini",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "google/gemini-4-carbon",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "google-ai-studio"
+    ],
+    "only": [
+     "google-ai-studio"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "google/gemini-4-carbon",
+  "returned_provider": "Google AI Studio",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 0.000204,
+  "error": null
+ },
+ {
+  "model_key": "grok",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "x-ai/grok-4.7",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "xai"
+    ],
+    "only": [
+     "xai"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "x-ai/grok-4.7",
+  "returned_provider": "xAI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 36,
+  "reasoning_tokens": 35,
+  "cost": 0.000932,
+  "error": null
+ },
+ {
+  "model_key": "glm",
+  "label": "low",
+  "status": 200,
+  "request_without_messages": {
+   "model": "z-ai/glm-5.3",
+   "max_tokens": 4096,
+   "usage": {
+    "include": true
+   },
+   "provider": {
+    "order": [
+     "z-ai/fp8"
+    ],
+    "only": [
+     "z-ai/fp8"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true
+   },
+   "temperature": 0,
+   "reasoning": {
+    "effort": "low"
+   }
+  },
+  "returned_model": "z-ai/glm-5.3",
+  "returned_provider": "Z.AI",
+  "content": "ready",
+  "finish_reason": "stop",
+  "completion_tokens": 2,
+  "reasoning_tokens": 0,
+  "cost": 3.54e-05,
+  "error": null
+ }
+]

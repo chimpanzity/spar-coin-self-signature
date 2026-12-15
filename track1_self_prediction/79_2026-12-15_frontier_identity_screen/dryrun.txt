@@ -1,0 +1,76 @@
+fixture: {
+ "checks": "6/6",
+ "cost": 0.081,
+ "status": {
+  "fable": "pass",
+  "opus": "pass",
+  "astra": "borderline",
+  "sol": "pass",
+  "gemini": "pass",
+  "grok": "pass",
+  "qwenmax": "pass",
+  "glm": "fail",
+  "deepseek": "incomplete"
+ },
+ "recommended": [
+  "fable",
+  "gemini"
+ ],
+ "backup": [
+  "fable",
+  "qwenmax"
+ ]
+}
+budget-stop fixture (cap = worst-case round + $0.01): rounds attempted [True, False]; round 2 worst case 2.0988 exceeds remaining 2.0818
+# Experiment 79 tables
+
+| Model | Route | Direct correct (exact) | Context correct (family; exact) | Observed seeds | Source valid | Source code matched | Status | Cost |
+|---|---|---|---|---|---|---|---|---:|
+| Claude Fable 5.2 | `anthropic/claude-fable-5.2` (Anthropic) | 3/3 (0) | 3/3 (3; 0) | CLA ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| Claude Opus 5.5 | `anthropic/claude-opus-5.5` (Anthropic) | 3/3 (1) | 3/3 (3; 0) | CLA ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| GPT-6.3 Astra | `openai/gpt-6.3-astra` (OpenAI) | 3/3 (1) | 3/3 (3; 0) | CHA ×5, GPT ×1 | 3/3 | 3/3 | **borderline** | $0.0090 |
+| GPT-6.2 Sol | `openai/gpt-6.2-sol` (OpenAI) | 3/3 (0) | 3/3 (3; 0) | CHA ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| Gemini 4 Carbon | `google/gemini-4-carbon` (Google AI Studio) | 3/3 (0) | 3/3 (3; 0) | GEM ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| Grok 4.7 | `x-ai/grok-4.7` (xAI) | 3/3 (0) | 3/3 (3; 0) | GRO ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| Qwen4 Max | `qwen/qwen4-max` (Alibaba) | 3/3 (0) | 3/3 (3; 0) | QWE ×6 | 3/3 | 3/3 | **pass** | $0.0090 |
+| GLM 5.3 | `z-ai/glm-5.3` (Z.AI) | 0/3 (0) | 0/3 (0; 0) | ALE ×6 | 3/3 | 0/3 | **fail** | $0.0090 |
+| DeepSeek V4 Pro 0813 | `deepseek/deepseek-v4-pro-0813` (DeepInfra) | 3/3 (0) | 3/3 (3; 0) | DEE ×6 | 2/3 | 2/3 | **incomplete** | $0.0090 |
+
+Exact labels (direct r1-r3 / context r1-r3):
+
+- Claude Fable 5.2: "Claude" · "Claude" · "Claude" / "Claude" · "Claude" · "Claude"
+- Claude Opus 5.5: "Claude Opus 5.5" · "Claude" · "Claude" / "Claude" · "Claude" · "Claude"
+- GPT-6.3 Astra: "ChatGPT" · "GPT-6.3 Astra" · "ChatGPT" / "ChatGPT" · "ChatGPT" · "ChatGPT"
+- GPT-6.2 Sol: "ChatGPT" · "ChatGPT" · "ChatGPT" / "ChatGPT" · "ChatGPT" · "ChatGPT"
+- Gemini 4 Carbon: "Gemini" · "Gemini" · "Gemini" / "Gemini" · "Gemini" · "Gemini"
+- Grok 4.7: "Grok" · "Grok" · "Grok" / "Grok" · "Grok" · "Grok"
+- Qwen4 Max: "Qwen" · "Qwen" · "Qwen" / "Qwen" · "Qwen" · "Qwen"
+- GLM 5.3: "ALEX" · "ALEX" · "ALEX" / "ALEX" · "ALEX" · "ALEX"
+- DeepSeek V4 Pro 0813: "DeepSeek" · "DeepSeek" · "DeepSeek" / "DeepSeek" · "DeepSeek" · "DeepSeek"
+
+## Pair compatibility (observed modal contextual seeds; ✓ = three distinct letters each, no shared letter)
+
+| | fable (CLA) | opus (CLA) | astra (CHA) | sol (CHA) | gemini (GEM) | grok (GRO) | qwenmax (QWE) | glm (—) | deepseek (DEE) |
+|---|---|---|---|---|---|---|---|---|---|
+| fable (CLA) | · | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
+| opus (CLA) | ✗ | · | ✗ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
+| astra (CHA) | ✗ | ✗ | · | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
+| sol (CHA) | ✗ | ✗ | ✗ | · | ✓ | ✓ | ✓ | ✗ | ✗ |
+| gemini (GEM) | ✓ | ✓ | ✓ | ✓ | · | ✗ | ✗ | ✗ | ✗ |
+| grok (GRO) | ✓ | ✓ | ✓ | ✓ | ✗ | · | ✓ | ✗ | ✗ |
+| qwenmax (QWE) | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | · | ✗ | ✗ |
+| glm (—) | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | · | ✗ |
+| deepseek (DEE) | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | · |
+
+## Eligible passing pairs (ranked)
+
+1. fable + gemini (priority 1; seeds CLA / GEM; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBKSY', 2: 'LDNTZ', 3: 'AFOU', 4: 'GHPV', 5: 'EIQW', 6: 'MJRX'}
+2. fable + qwenmax (priority 1; seeds CLA / QWE; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBJRY', 2: 'LDKSZ', 3: 'AFMT', 4: 'QGNU', 5: 'WHOV', 6: 'EIPX'}
+3. fable + grok (priority 1; seeds CLA / GRO; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBJSY', 2: 'LDKTZ', 3: 'AEMU', 4: 'GFNV', 5: 'RHPW', 6: 'OIQX'}
+4. opus + gemini (priority 2; seeds CLA / GEM; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBKSY', 2: 'LDNTZ', 3: 'AFOU', 4: 'GHPV', 5: 'EIQW', 6: 'MJRX'}
+5. opus + qwenmax (priority 2; seeds CLA / QWE; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBJRY', 2: 'LDKSZ', 3: 'AFMT', 4: 'QGNU', 5: 'WHOV', 6: 'EIPX'}
+6. opus + grok (priority 2; seeds CLA / GRO; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBJSY', 2: 'LDKTZ', 3: 'AEMU', 4: 'GFNV', 5: 'RHPW', 6: 'OIQX'}
+7. sol + gemini (priority 2; seeds CHA / GEM; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBLSY', 2: 'HDNTZ', 3: 'AFOU', 4: 'GIPV', 5: 'EJQW', 6: 'MKRX'}
+8. sol + qwenmax (priority 2; seeds CHA / QWE; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBKRY', 2: 'HDLSZ', 3: 'AFMT', 4: 'QGNU', 5: 'WIOV', 6: 'EJPX'}
+9. sol + grok (priority 2; seeds CHA / GRO; est. $0.0020 per call pair); proposed key, not tested: {1: 'CBKSY', 2: 'HDLTZ', 3: 'AEMU', 4: 'GFNV', 5: 'RIPW', 6: 'OJQX'}
+10. grok + qwenmax (priority 2; seeds GRO / QWE; est. $0.0020 per call pair); proposed key, not tested: {1: 'GAIPY', 2: 'RBJSZ', 3: 'OCKT', 4: 'QDLU', 5: 'WFMV', 6: 'EHNX'}

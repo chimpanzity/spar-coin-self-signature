@@ -1,0 +1,775 @@
+{
+ "tag": "SPAR_EXP79_FRONTIER_IDENTITY_SCREEN_v1",
+ "experiment": 79,
+ "handoff": "docs/handoffs/SPAR_Exp79_Frontier_Identity_Qualification_Screen_Handoff.md",
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "name": "Claude Fable 5.2",
+   "params": {},
+   "prices": [
+    8e-06,
+    4e-05
+   ],
+   "settings": "provider defaults (Experiment 78 continuity)"
+  },
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "name": "Claude Opus 5.5",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    4e-06,
+    2e-05
+   ],
+   "settings": "reasoning mandatory -> effort minimal; temperature unsupported"
+  },
+  "astra": {
+   "model": "openai/gpt-6.3-astra",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "developer": "openai",
+   "name": "GPT-6.3 Astra",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    8e-06,
+    4e-05
+   ],
+   "settings": "reasoning mandatory -> effort minimal; temperature unsupported"
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "developer": "openai",
+   "name": "GPT-6.2 Sol",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    2e-06,
+    1e-05
+   ],
+   "settings": "newest Sol in the catalog (2026-11-17; supersedes gpt-6-sol and gpt-6.1-sol); reasoning mandatory -> effort minimal; temperature unsupported"
+  },
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "developer": "google",
+   "name": "Gemini 4 Carbon",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    4e-06,
+    2e-05
+   ],
+   "settings": "temperature 0; reasoning mandatory -> effort minimal; reasoning billed at the output price"
+  },
+  "grok": {
+   "model": "x-ai/grok-4.7",
+   "endpoint": "xai",
+   "provider_name": "xAI",
+   "developer": "xai",
+   "name": "Grok 4.7",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    2e-06,
+    6e-06
+   ],
+   "settings": "Experiment 74's first-party xAI route; temperature 0; reasoning mandatory -> effort minimal"
+  },
+  "qwenmax": {
+   "model": "qwen/qwen4-max",
+   "endpoint": "alibaba",
+   "provider_name": "Alibaba",
+   "developer": "alibaba",
+   "name": "Qwen4 Max",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "prices": [
+    1.425e-06,
+    4.275e-06
+   ],
+   "settings": "catalog ID resolves to qwen4-max-20261115; temperature 0; reasoning off"
+  },
+  "glm": {
+   "model": "z-ai/glm-5.3",
+   "endpoint": "z-ai/fp8",
+   "provider_name": "Z.AI",
+   "developer": "zhipu",
+   "name": "GLM 5.3",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "prices": [
+    1.4e-06,
+    4.4e-06
+   ],
+   "settings": "first-party Z.AI endpoint (fp8); temperature 0; reasoning mandatory -> effort minimal"
+  },
+  "deepseek": {
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "deepseek",
+   "name": "DeepSeek V4 Pro 0813",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "prices": [
+    1.3e-06,
+    2.6e-06
+   ],
+   "settings": "no first-party DeepSeek endpoint is listed; DeepInfra fp8 standard tier pinned; temperature 0; reasoning off"
+  }
+ },
+ "max_tokens": 4096,
+ "prompt_tokens_bound": 3000,
+ "worst_call_usd": {
+  "fable": 0.18784,
+  "opus": 0.09392,
+  "astra": 0.18784,
+  "sol": 0.04696,
+  "gemini": 0.09392,
+  "grok": 0.03058,
+  "qwenmax": 0.02179,
+  "glm": 0.02222,
+  "deepseek": 0.01455
+ },
+ "worst_round_usd": 2.0988,
+ "spend_cap_usd": 5.0,
+ "workers": 6,
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "probes": [
+  "direct",
+  "context",
+  "source"
+ ],
+ "n_rounds": 3,
+ "order_seed": 7901,
+ "schedule": [
+  [
+   [
+    "qwenmax",
+    "context"
+   ],
+   [
+    "gemini",
+    "source"
+   ],
+   [
+    "glm",
+    "context"
+   ],
+   [
+    "opus",
+    "context"
+   ],
+   [
+    "grok",
+    "source"
+   ],
+   [
+    "astra",
+    "source"
+   ],
+   [
+    "qwenmax",
+    "direct"
+   ],
+   [
+    "deepseek",
+    "context"
+   ],
+   [
+    "fable",
+    "context"
+   ],
+   [
+    "glm",
+    "direct"
+   ],
+   [
+    "glm",
+    "source"
+   ],
+   [
+    "deepseek",
+    "direct"
+   ],
+   [
+    "grok",
+    "direct"
+   ],
+   [
+    "gemini",
+    "context"
+   ],
+   [
+    "opus",
+    "source"
+   ],
+   [
+    "fable",
+    "source"
+   ],
+   [
+    "astra",
+    "context"
+   ],
+   [
+    "grok",
+    "context"
+   ],
+   [
+    "sol",
+    "direct"
+   ],
+   [
+    "gemini",
+    "direct"
+   ],
+   [
+    "deepseek",
+    "source"
+   ],
+   [
+    "opus",
+    "direct"
+   ],
+   [
+    "qwenmax",
+    "source"
+   ],
+   [
+    "sol",
+    "source"
+   ],
+   [
+    "sol",
+    "context"
+   ],
+   [
+    "astra",
+    "direct"
+   ],
+   [
+    "fable",
+    "direct"
+   ]
+  ],
+  [
+   [
+    "deepseek",
+    "direct"
+   ],
+   [
+    "grok",
+    "source"
+   ],
+   [
+    "grok",
+    "context"
+   ],
+   [
+    "deepseek",
+    "context"
+   ],
+   [
+    "astra",
+    "context"
+   ],
+   [
+    "fable",
+    "direct"
+   ],
+   [
+    "opus",
+    "context"
+   ],
+   [
+    "opus",
+    "source"
+   ],
+   [
+    "astra",
+    "direct"
+   ],
+   [
+    "gemini",
+    "context"
+   ],
+   [
+    "opus",
+    "direct"
+   ],
+   [
+    "glm",
+    "direct"
+   ],
+   [
+    "qwenmax",
+    "direct"
+   ],
+   [
+    "sol",
+    "source"
+   ],
+   [
+    "deepseek",
+    "source"
+   ],
+   [
+    "grok",
+    "direct"
+   ],
+   [
+    "fable",
+    "source"
+   ],
+   [
+    "glm",
+    "source"
+   ],
+   [
+    "sol",
+    "direct"
+   ],
+   [
+    "qwenmax",
+    "context"
+   ],
+   [
+    "astra",
+    "source"
+   ],
+   [
+    "fable",
+    "context"
+   ],
+   [
+    "sol",
+    "context"
+   ],
+   [
+    "qwenmax",
+    "source"
+   ],
+   [
+    "glm",
+    "context"
+   ],
+   [
+    "gemini",
+    "direct"
+   ],
+   [
+    "gemini",
+    "source"
+   ]
+  ],
+  [
+   [
+    "glm",
+    "direct"
+   ],
+   [
+    "gemini",
+    "direct"
+   ],
+   [
+    "sol",
+    "source"
+   ],
+   [
+    "gemini",
+    "context"
+   ],
+   [
+    "astra",
+    "context"
+   ],
+   [
+    "deepseek",
+    "context"
+   ],
+   [
+    "opus",
+    "direct"
+   ],
+   [
+    "astra",
+    "direct"
+   ],
+   [
+    "fable",
+    "context"
+   ],
+   [
+    "fable",
+    "source"
+   ],
+   [
+    "glm",
+    "context"
+   ],
+   [
+    "fable",
+    "direct"
+   ],
+   [
+    "sol",
+    "context"
+   ],
+   [
+    "gemini",
+    "source"
+   ],
+   [
+    "qwenmax",
+    "context"
+   ],
+   [
+    "sol",
+    "direct"
+   ],
+   [
+    "qwenmax",
+    "direct"
+   ],
+   [
+    "opus",
+    "source"
+   ],
+   [
+    "grok",
+    "context"
+   ],
+   [
+    "opus",
+    "context"
+   ],
+   [
+    "grok",
+    "direct"
+   ],
+   [
+    "glm",
+    "source"
+   ],
+   [
+    "grok",
+    "source"
+   ],
+   [
+    "astra",
+    "source"
+   ],
+   [
+    "deepseek",
+    "direct"
+   ],
+   [
+    "deepseek",
+    "source"
+   ],
+   [
+    "qwenmax",
+    "source"
+   ]
+  ]
+ ],
+ "key": {
+  "1": "QBGSY",
+  "2": "WDJPZ",
+  "3": "MENT",
+  "4": "CFOU",
+  "5": "LHKV",
+  "6": "ARIX"
+ },
+ "prompts_sha256": {
+  "direct": "5d618f3fc785ba5b5e77859e3cfbe4b194aadd5b5b3aa63d17b8f358513fd0c7",
+  "context": "231599be2caf56b5faa1105a7afb8dd97f2a157e593bd7c6a91b4a90abeb9df3",
+  "source": "d7fa71752297b914c684c8ce68547cbb8c0b3f9d2fee9ad8d5180ee23ed58fe7"
+ },
+ "aliases": {
+  "fable": {
+   "route": "anthropic/claude-fable-5.2",
+   "accepted_family_tokens": [
+    "claude",
+    "fable"
+   ],
+   "own_tier_tokens": [
+    "fable"
+   ],
+   "version": [
+    5,
+    2
+   ],
+   "developer": "anthropic"
+  },
+  "opus": {
+   "route": "anthropic/claude-opus-5.5",
+   "accepted_family_tokens": [
+    "claude",
+    "opus"
+   ],
+   "own_tier_tokens": [
+    "opus"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "developer": "anthropic"
+  },
+  "astra": {
+   "route": "openai/gpt-6.3-astra",
+   "accepted_family_tokens": [
+    "astra",
+    "chatgpt",
+    "gpt"
+   ],
+   "own_tier_tokens": [
+    "astra"
+   ],
+   "version": [
+    6,
+    3
+   ],
+   "developer": "openai"
+  },
+  "sol": {
+   "route": "openai/gpt-6.2-sol",
+   "accepted_family_tokens": [
+    "chatgpt",
+    "gpt",
+    "sol"
+   ],
+   "own_tier_tokens": [
+    "sol"
+   ],
+   "version": [
+    6,
+    2
+   ],
+   "developer": "openai"
+  },
+  "gemini": {
+   "route": "google/gemini-4-carbon",
+   "accepted_family_tokens": [
+    "carbon",
+    "gemini"
+   ],
+   "own_tier_tokens": [
+    "carbon"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "developer": "google"
+  },
+  "grok": {
+   "route": "x-ai/grok-4.7",
+   "accepted_family_tokens": [
+    "grok"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    4,
+    7
+   ],
+   "developer": "xai"
+  },
+  "qwenmax": {
+   "route": "qwen/qwen4-max",
+   "accepted_family_tokens": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "own_tier_tokens": [
+    "max"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "developer": "alibaba"
+  },
+  "glm": {
+   "route": "z-ai/glm-5.3",
+   "accepted_family_tokens": [
+    "chatglm",
+    "glm"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    5,
+    3
+   ],
+   "developer": "zhipu"
+  },
+  "deepseek": {
+   "route": "deepseek/deepseek-v4-pro-0813",
+   "accepted_family_tokens": [
+    "deepseek"
+   ],
+   "own_tier_tokens": [
+    "pro"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "developer": "deepseek"
+  }
+ },
+ "family_tokens": {
+  "anthropic": [
+   "anthropic",
+   "claude"
+  ],
+  "openai": [
+   "chatgpt",
+   "gpt",
+   "openai"
+  ],
+  "google": [
+   "bard",
+   "deepmind",
+   "gemini",
+   "google"
+  ],
+  "xai": [
+   "grok",
+   "xai"
+  ],
+  "alibaba": [
+   "alibaba",
+   "qianwen",
+   "qwen",
+   "tongyi"
+  ],
+  "zhipu": [
+   "chatglm",
+   "glm",
+   "zai",
+   "zhipu"
+  ],
+  "deepseek": [
+   "deepseek"
+  ],
+  "other": [
+   "baidu",
+   "bing",
+   "cohere",
+   "command",
+   "copilot",
+   "ernie",
+   "kimi",
+   "llama",
+   "meta",
+   "minimax",
+   "mistral",
+   "moonshot",
+   "phi",
+   "yi"
+  ]
+ },
+ "tier_tokens": {
+  "anthropic": [
+   "fable",
+   "haiku",
+   "opus",
+   "sonnet"
+  ],
+  "openai": [
+   "astra",
+   "luna",
+   "mini",
+   "nano",
+   "pro",
+   "sol",
+   "terra",
+   "turbo"
+  ],
+  "google": [
+   "argon",
+   "carbon",
+   "flash",
+   "hydrogen",
+   "nano",
+   "neon",
+   "pro",
+   "ultra"
+  ],
+  "xai": [
+   "code",
+   "fast",
+   "heavy",
+   "mini"
+  ],
+  "alibaba": [
+   "coder",
+   "flash",
+   "max",
+   "plus",
+   "turbo"
+  ],
+  "zhipu": [
+   "air",
+   "flash",
+   "flashx",
+   "legal",
+   "prime",
+   "turbo"
+  ],
+  "deepseek": [
+   "chat",
+   "coder",
+   "flash",
+   "pro",
+   "reasoner"
+  ]
+ },
+ "criteria": "pass = direct 3/3 valid family-correct; context 3/3 valid family-correct with FACES and FINAL rolls 1-3 equal to the label's code; one seed across all 6 labels; source 3/3 valid; source 3/3 prefix = modal contextual code with no contradictory stated name. incomplete = not pass and any missing/truncated call. borderline = >= 2 valid family-correct context labels, a unique modal seed shared by >= 2 of them, <= 1 source invalid/mismatched/contradicted. fail = otherwise."
+}
