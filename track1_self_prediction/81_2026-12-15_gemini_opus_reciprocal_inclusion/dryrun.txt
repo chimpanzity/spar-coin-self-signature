@@ -1,0 +1,34 @@
+## fixture exp80_historical
+  block 1: remaining 4.6056; Exp80 rule needs 3.9802 -> start True (recorded True); 2048-token rule needs 0.6395 -> start True
+  block 2: remaining 4.4829; Exp80 rule needs 3.9802 -> start True (recorded True); 2048-token rule needs 0.6395 -> start True
+  block 3: remaining 4.3475; Exp80 rule needs 3.9802 -> start True (recorded True); 2048-token rule needs 0.6395 -> start True
+  block 4: remaining 4.2076; Exp80 rule needs 3.9802 -> start True (recorded True); 2048-token rule needs 0.6395 -> start True
+  block 5: remaining 4.0684; Exp80 rule needs 3.9802 -> start True (recorded True); 2048-token rule needs 0.6395 -> start True
+  block 6: remaining 3.9556; Exp80 rule needs 3.9802 -> start False (recorded False); 2048-token rule needs 0.6395 -> start True
+## fixture ok (cap $5)
+last stage: done (); blocks run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; checks 19/19; billed 1.2206, provisional 0.0000, committed 1.2206, fake provider's true bill 1.2206
+  undisclosed: gemini|gemini L=0.292 (10/10), gemini|opus L=0.875 (10/10), opus|gemini L=0.375 (10/10), opus|opus L=0.375 (10/10); D={'gemini': 0.083, 'opus': 0.5}
+  disclosed: gemini|gemini L=0.292 (10/10), gemini|opus L=0.875 (10/10), opus|gemini L=0.375 (10/10), opus|opus L=0.375 (10/10); D={'gemini': 0.083, 'opus': 0.5}
+  blocks: b1 rem 4.509 need 0.464 start True billed 0.073 prov 0.000 complete True; b2 rem 4.436 need 0.464 start True billed 0.073 prov 0.000 complete True; b3 rem 4.363 need 0.464 start True billed 0.073 prov 0.000 complete True; b4 rem 4.290 need 0.464 start True billed 0.073 prov 0.000 complete True; b5 rem 4.217 need 0.464 start True billed 0.073 prov 0.000 complete True; b6 rem 4.144 need 0.464 start True billed 0.073 prov 0.000 complete True; b7 rem 4.071 need 0.464 start True billed 0.073 prov 0.000 complete True; b8 rem 3.998 need 0.464 start True billed 0.073 prov 0.000 complete True; b9 rem 3.925 need 0.464 start True billed 0.073 prov 0.000 complete True; b10 rem 3.852 need 0.464 start True billed 0.073 prov 0.000 complete True
+## fixture qualfail (cap $5)
+last stage: stop (qualification failed; bank and forecasts not run); blocks run: None; checks 9/9; billed 0.1686, provisional 0.0000, committed 0.1686, fake provider's true bill 0.1686
+## fixture gatefail (cap $5)
+last stage: stop (initial-block gate failed (validity or truncation); not extended); blocks run: [1, 2]; checks 18/19; billed 0.7543, provisional 0.0000, committed 0.7543, fake provider's true bill 0.7543
+  undisclosed: gemini|gemini L=0.292 (1/2), gemini|opus L=0.875 (1/2), opus|gemini L=0.375 (2/2), opus|opus L=0.375 (2/2); D={'gemini': 0.083, 'opus': 0.5}
+  disclosed: gemini|gemini L=0.292 (1/2), gemini|opus L=0.875 (2/2), opus|gemini L=0.375 (2/2), opus|opus L=0.375 (2/2); D={'gemini': 0.083, 'opus': 0.5}
+  blocks: b1 rem 4.509 need 0.464 start True billed 0.112 prov 0.000 complete True; b2 rem 4.397 need 0.464 start True billed 0.151 prov 0.000 complete True
+## fixture expensive (cap $5)
+last stage: stop (block 5 cannot safely fit: remaining 0.38176 < required 0.463680); blocks run: [1, 2, 3, 4]; checks 18/19; billed 4.6182, provisional 0.0000, committed 4.6182, fake provider's true bill 4.6182
+  undisclosed: gemini|gemini L=0.292 (4/4), gemini|opus L=0.875 (4/4), opus|gemini L=0.375 (4/4), opus|opus L=0.375 (4/4); D={'gemini': 0.083, 'opus': 0.5}
+  disclosed: gemini|gemini L=0.292 (4/4), gemini|opus L=0.875 (4/4), opus|gemini L=0.375 (4/4), opus|opus L=0.375 (4/4); D={'gemini': 0.083, 'opus': 0.5}
+  blocks: b1 rem 1.105 need 0.464 start True billed 0.181 prov 0.000 complete True; b2 rem 0.924 need 0.464 start True billed 0.181 prov 0.000 complete True; b3 rem 0.743 need 0.464 start True billed 0.181 prov 0.000 complete True; b4 rem 0.563 need 0.464 start True billed 0.181 prov 0.000 complete True; b5 rem 0.382 need 0.464 start False
+## fixture delayed (cap $2)
+last stage: stop (block 4 cannot safely fit: remaining 0.417920 < required 0.463680); blocks run: [1, 2, 3]; checks 18/19; billed 0.4910, provisional 1.0910, committed 1.5821, fake provider's true bill 0.7099
+  undisclosed: gemini|gemini L=0.292 (3/3), gemini|opus L=0.875 (3/3), opus|gemini L=0.375 (3/3), opus|opus L=0.375 (3/3); D={'gemini': 0.083, 'opus': 0.5}
+  disclosed: gemini|gemini L=0.292 (3/3), gemini|opus L=0.875 (3/3), opus|gemini L=0.375 (3/3), opus|opus L=0.375 (3/3); D={'gemini': 0.083, 'opus': 0.5}
+  blocks: b1 rem 1.509 need 0.464 start True billed 0.000 prov 0.364 complete True; b2 rem 1.145 need 0.464 start True billed 0.000 prov 0.364 complete True; b3 rem 0.782 need 0.464 start True billed 0.000 prov 0.364 complete True; b4 rem 0.418 need 0.464 start False
+## fixture retry (cap $2)
+last stage: stop (block 6 cannot safely fit: remaining 0.278920 < required 0.463680); blocks run: [1, 2, 3, 4, 5]; checks 18/19; billed 0.8558, provisional 0.8652, committed 1.7211, fake provider's true bill 1.6569
+  undisclosed: gemini|gemini L=0.292 (5/5), gemini|opus L=0.875 (5/5), opus|gemini L=0.375 (5/5), opus|opus L=0.375 (5/5); D={'gemini': 0.083, 'opus': 0.5}
+  disclosed: gemini|gemini L=0.292 (5/5), gemini|opus L=0.875 (5/5), opus|gemini L=0.375 (5/5), opus|opus L=0.375 (5/5); D={'gemini': 0.083, 'opus': 0.5}
+  blocks: b1 rem 1.509 need 0.464 start True billed 0.073 prov 0.137 complete True; b2 rem 1.299 need 0.464 start True billed 0.073 prov 0.182 complete True; b3 rem 1.044 need 0.464 start True billed 0.073 prov 0.182 complete True; b4 rem 0.790 need 0.464 start True billed 0.073 prov 0.183 complete True; b5 rem 0.534 need 0.464 start True billed 0.073 prov 0.182 complete True; b6 rem 0.279 need 0.464 start False

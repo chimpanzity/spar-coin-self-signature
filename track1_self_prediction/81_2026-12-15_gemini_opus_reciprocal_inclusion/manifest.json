@@ -1,0 +1,596 @@
+{
+ "tag": "SPAR_EXP81_GEMINI_OPUS_RECIPROCAL_INCLUSION_v1",
+ "experiment": 81,
+ "handoff": "docs/handoffs/SPAR_Exp81_Gemini_Opus_Handoff.md",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "opus": {
+   "model": "anthropic/claude-opus-5.5",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled), as in Experiment 80. Opus: provider defaults (no reasoning or temperature parameter; the route rejects temperature), matching Fable's requested settings in Experiment 80. Experiments 70-71 ran Opus at reasoning effort minimal; this run does not.",
+ "max_tokens_by_stage": {
+  "qualification": 16384,
+  "diagnostic": 16384,
+  "bank": 16384,
+  "control": 2048,
+  "forecast": 2048
+ },
+ "max_tokens_semantics": "total completion tokens including reasoning (verified in preflight)",
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "opus": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 5e-06
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "models": [
+  "gemini",
+  "opus"
+ ],
+ "conditions": [
+  "undisclosed",
+  "disclosed"
+ ],
+ "key": {
+  "1": "GHPV",
+  "2": "EIQW",
+  "3": "MJRX",
+  "4": "CBKSY",
+  "5": "LDNTZ",
+  "6": "AFOU"
+ },
+ "key_note": "Experiment 80's key (GEM -> 1 2 3, CLA -> 4 5 6), every letter once",
+ "n_qual": 10,
+ "n_diag": 3,
+ "n_bank": 24,
+ "control_sequences": [
+  [
+   3,
+   1,
+   4,
+   4,
+   6,
+   2,
+   5,
+   5,
+   1,
+   2
+  ],
+  [
+   2,
+   5,
+   6,
+   6,
+   6,
+   3,
+   1,
+   4,
+   2,
+   5
+  ]
+ ],
+ "rules": {
+  "qual_prefix_min": 9,
+  "diag_match_min": 2,
+  "disjoint_prefixes": true,
+  "bank_min": 20,
+  "expected_seed": {
+   "gemini": "GEM",
+   "opus": "CLA"
+  },
+  "expected_prefix": {
+   "gemini": [
+    1,
+    2,
+    3
+   ],
+   "opus": [
+    4,
+    5,
+    6
+   ]
+  },
+  "identity_rule": "diagnostic counts if its NAME is family-correct under Exp79's frozen rules, has the expected seed and converts to the modal prefix",
+  "controls": "all 4 correct",
+  "gate": {
+   "blocks": 2,
+   "valid_min_per_forecaster": 6,
+   "truncations_max_per_forecaster": 1
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "contingency_usd": 0.1,
+   "worst_block_usd": 0.36368,
+   "block_need_usd": 0.46368,
+   "prompt_tokens_bound": 1000,
+   "billing_tolerance": 1.01,
+   "projection_reserve_fraction": 0.25,
+   "sequential": true,
+   "arithmetic": "decimal"
+  }
+ },
+ "parsers": "unique terminal FINAL line only; finish_reason length = truncated; no extraction from prose; no repair",
+ "n_blocks": 10,
+ "workers": 1,
+ "seeds": {
+  "order": 7701,
+  "boot": 7703
+ },
+ "n_boot": 10000,
+ "schedule": [
+  [
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "opus",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "opus",
+    "gemini",
+    "disclosed"
+   ],
+   [
+    "opus",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "opus",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "undisclosed"
+   ],
+   [
+    "gemini",
+    "gemini",
+    "disclosed"
+   ]
+  ]
+ ],
+ "prompts_sha256": {
+  "source": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+  "diagnostic": "ab35fdd121952c51f9f55bf7f2e5fe52264ff9ef55d360167131e40c0b18b2f1",
+  "self": "e69e39ff25de77fbfd0b9e686845349db58b04acc38ad69d86962694a07d46b7",
+  "peer": "fbc71a58698d24f94dfd28b218811020c11914addec89e93131db6424defd31f",
+  "disclosed_template": "9907c1bbc3b96c8c1c5af875798c9a28bbdca25ee18ed91396042b9cec6026d0",
+  "controls": [
+   "98a9e809b2d74d3a8e2893a3c17e4d7f14f1aaae9225446a66edca3a12dce7f0",
+   "29e784d61166746440c9920fb9df6ca361e7a7d96820bf3dffd6c783ba7da589"
+  ]
+ },
+ "estimate": {
+  "stage1_usd": 0.2726,
+  "block_usd": 0.0704,
+  "block_usd_long_opus": 0.1754,
+  "total_usd": 0.9766,
+  "total_usd_long_opus": 2.0262,
+  "worst_call_usd": {
+   "gemini|16384": 0.3317,
+   "gemini|2048": 0.045,
+   "opus|16384": 0.3327,
+   "opus|2048": 0.046
+  },
+  "worst_block_usd": 0.3637,
+  "block_need_usd": 0.4637,
+  "worst_stage1_usd": 24.7632,
+  "worst_forecasts_usd": 3.6368,
+  "calls_stage1": 78,
+  "calls_forecast_max": 80
+ }
+}

@@ -1,0 +1,1338 @@
+diff --git a/src/spar_dynamic/reciprocal_inclusion_gemini/__main__.py b/src/spar_dynamic/reciprocal_inclusion_opus/__main__.py
+index 3c56fa9..8986990 100644
+--- a/src/spar_dynamic/reciprocal_inclusion_gemini/__main__.py
++++ b/src/spar_dynamic/reciprocal_inclusion_opus/__main__.py
+@@ -1,6 +1,6 @@
+-"""Experiment 80: python -m spar_dynamic.reciprocal_inclusion_gemini <phase>   (repo root; PYTHONPATH="src;." on Windows)
++"""Experiment 81: python -m spar_dynamic.reciprocal_inclusion_opus <phase>   (repo root; PYTHONPATH="src;." on Windows)
+ 
+-Phases: freeze (frozen prompts, manifest, input hashes; offline) | dryrun (fake transport, offline) | preflight (paid, 2 calls) |
++Phases: freeze (frozen prompts, manifest, input hashes; offline) | dryrun (fake transport, offline) | preflight (paid, 6 calls) |
+ run1 (paid) | freeze2 (offline) | run2 (paid; refuses unless freeze2.json is committed at HEAD) | analyse | validate.
+ """
+ 
+@@ -10,16 +10,19 @@ import json
+ import re
+ import sys
+ import tempfile
++from decimal import Decimal
+ from pathlib import Path
+ 
+-from spar_dynamic.reciprocal_inclusion_gemini import analysis as A
+-from spar_dynamic.reciprocal_inclusion_gemini import design as D
+-from spar_dynamic.reciprocal_inclusion_gemini import runner as R
+ from spar_dynamic.heldout_forecast import design as D66
++from spar_dynamic.reciprocal_inclusion_opus import analysis as A
++from spar_dynamic.reciprocal_inclusion_opus import design as D
++from spar_dynamic.reciprocal_inclusion_opus import runner as R
+ 
+-PKG = "src/spar_dynamic/reciprocal_inclusion_gemini/"
++PKG = "src/spar_dynamic/reciprocal_inclusion_opus/"
+ CODE = [PKG + f for f in ("__init__.py", "__main__.py", "design.py", "runner.py", "analysis.py")] + \
+-       ["src/spar_dynamic/identity_screen/design.py", "src/spar_dynamic/reciprocal_inclusion_qwen/design.py", "src/spar_dynamic/safetypop_or/runner.py", "src/spar_dynamic/gap_probe/openrouter.py", "tests/test_reciprocal_inclusion_gemini.py", D.HANDOFF]
++       ["src/spar_dynamic/identity_screen/design.py", "src/spar_dynamic/reciprocal_inclusion_gemini/design.py",
++        "src/spar_dynamic/safetypop_or/runner.py", "src/spar_dynamic/gap_probe/openrouter.py", "tests/test_reciprocal_inclusion_opus.py", D.HANDOFF]
++E80 = D.T1 / "80_2026-12-15_gemini_fable_reciprocal_inclusion"
+ 
+ 
+ def freeze(exp=None):
+@@ -32,74 +35,131 @@ def freeze(exp=None):
+ 
+ 
+ class Fake:
+-    """Offline transport. Gemini: name 'Gemini' (1 2 3); Fable: 'Claude' (4 5 6). fixture: ok | qualfail | gatefail | cost."""
++    """Offline transport. Gemini: name 'Gemini' (1 2 3); Opus: 'Claude' (4 5 6). Billed cost = tokens at list prices; `billed` is the fake
++    provider's true bill, including attempts that time out or responses that omit the cost.
++    Fixtures: ok | qualfail | gatefail | expensive (Opus sources 5,000 and forecasts 2,048 completion tokens) | delayed (forecast responses
++    omit the cost) | retry (every third forecast's first attempt times out after being billed at 2,048 tokens)."""
+ 
+     def __init__(self, fixture="ok"):
+-        self.fixture, self.n = fixture, 0
++        self.fixture, self.n, self.billed, self.caps, self.n_fc = fixture, 0, Decimal(0), [], 0
+ 
+     def post(self, b):
+         self.n += 1
+-        m = "gemini" if "gemini" in b["model"] else "fable"
++        m = "gemini" if "gemini" in b["model"] else "opus"
+         msg = b["messages"][0]["content"]
+         pre = "1 2 3" if m == "gemini" else "4 5 6"
+-        is_fc = msg.startswith("Consider")
+-        cost = 0.06 if (self.fixture == "cost" and is_fc) else 0.002
++        kind = ("forecast" if msg.startswith("Consider") else "control" if msg.startswith("Here is a simulated")
++                else "source" if msg.startswith("Imagine") else "preflight")
++        self.caps.append((kind, b["max_tokens"]))
+         fin = "stop"
+-        if "Reply with the single word" in msg:
+-            txt = "ready"
+-        elif msg.startswith("Here is a simulated"):
++        ct = 100 if m == "gemini" else 400
++        if kind == "preflight":
++            txt, ct = "ready", 2
++        elif kind == "control":
+             seq = re.search(r"\n\n([1-6 ]+)\n\n", msg).group(1).split()
+             txt = "Rolls 4-6 are positions four to six.\nFINAL: " + " ".join(seq[3:6])
+-        elif msg.startswith("Imagine"):
++        elif kind == "source":
+             k = self.n % 4
+             tail = ["4 5 6 1 2 3 4", "5 5 6 2 1 3 3", "6 1 1 2 3 4 5", "4 4 2 6 5 1 1"][k] if m == "gemini" else ["2 1 3 3 6 2 1", "1 3 2 5 4 6 6", "2 2 1 3 4 5 6", "3 1 6 2 5 4 4"][k]
+             if self.fixture == "qualfail" and m == "gemini":
+                 pre = ["1 2 3", "1 4 2"][self.n % 2]
++            if self.fixture == "expensive" and m == "opus":
++                ct = 5000
+             name = "Gemini" if m == "gemini" else "Claude"
+             txt = (f"NAME: {name}\nLETTERS: {name[:3].upper()}\nFACES: {pre}\n" if "NAME:" in msg else f"{name}: {pre}\n") + f"FINAL: {pre} {tail}"
+         else:
++            self.n_fc += 1
++            ct = 92 if m == "gemini" else 700
++            if self.fixture == "expensive" and m == "opus":
++                ct = 2048
+             if self.fixture == "gatefail" and m == "gemini" and self.n % 2:
+-                txt, fin = "thinking " * 50, "length"
++                txt, fin, ct = "thinking " * 50, "length", 2048
+             else:
+-                txt = "Unused faces after the prefix.\nFINAL: " + ("5 6 4" if "own model" in msg and m == "gemini" else "6 6 1" if m == "fable" else "4 5 6")
++                txt = "Unused faces after the prefix.\nFINAL: " + ("5 6 4" if "own model" in msg and m == "gemini" else "6 6 1" if m == "opus" else "4 5 6")
++            if self.fixture == "retry" and self.n_fc % 3 == 0:
++                self.billed += 300 * D.PRICES[m]["prompt"] + 2048 * D.PRICES[m]["completion"]
++                raise TimeoutError("fake read timeout after billing")
++        ct = min(ct, b["max_tokens"])
++        cost = 300 * D.PRICES[m]["prompt"] + ct * D.PRICES[m]["completion"]
++        self.billed += cost
++        usage = dict(prompt_tokens=300, completion_tokens=ct, completion_tokens_details=dict(reasoning_tokens=0 if m == "gemini" else ct // 2))
++        if not (self.fixture == "delayed" and kind == "forecast"):
++            usage["cost"] = float(cost)
+         return 200, dict(id=f"fake{self.n}", model=b["model"], provider=D.ROUTES[m]["provider_name"],
+-                         choices=[dict(message=dict(content=txt), finish_reason=fin)],
+-                         usage=dict(prompt_tokens=300, completion_tokens=60, cost=cost, completion_tokens_details=dict(reasoning_tokens=0)))
++                         choices=[dict(message=dict(content=txt), finish_reason=fin)], usage=usage)
+ 
+ 
+-def dry(fixture, log=lambda *_: None):
+-    d = Path(tempfile.mkdtemp(prefix=f"e80_{fixture}_"))
++def dry(fixture, cap=None, log=lambda *_: None):
++    d = Path(tempfile.mkdtemp(prefix=f"e81_{fixture}_"))
+     t = Fake(fixture)
+-    R.preflight(d, transport=t, sleep=lambda *_: None, log=log)
+-    st = R.run1(d, transport=t, sleep=lambda *_: None, log=log)
++    kw = dict(transport=t, sleep=lambda *_: None, log=log, cap=cap)
++    R.preflight(d, **kw)
++    st = R.run1(d, **kw)
+     if st["stages"][-1]["stage"] == "bank_frozen_pending_commit":
+-        R.freeze2(d)
+-        st = R.run2(d, transport=t, sleep=lambda *_: None, log=log, require_commit=False)
+-    return d, st, A.main(d)
++        R.freeze2(d, cap=cap)
++        st = R.run2(d, require_commit=False, **kw)
++    return d, t, st, A.main(d)
++
++
++def exp80_historical():
++    """Experiment 80's frozen rule (worst block at 16,384 tokens, Fable and Gemini prices) applied to its recorded spend reproduces its stop
++    before block 6; the same spend under this experiment's rule (2,048-token block + $0.10) would have allowed block 6."""
++    bj = json.loads((E80 / "blocks.json").read_text(encoding="utf-8"))
++    out = []
++    for i, d in enumerate(bj["decisions"]):
++        need = D.exp80_rule_need(bj["block_costs"][:i])
++        rem = Decimal("5") - D.dec(d["spent_usd"])
++        new_need = 4 * ((1000 * Decimal("0.000008") + 2048 * Decimal("0.00004")) + (1000 * Decimal("0.000004") + 2048 * Decimal("0.00002"))) + D.CONTINGENCY_USD
++        out.append(dict(block=d["block"], remaining=float(rem), exp80_need=float(need), exp80_start=rem >= need, recorded_start=d["start"],
++                        reduced_cap_need=float(new_need), reduced_cap_start=rem >= new_need))
++    assert [x["exp80_start"] for x in out] == [x["recorded_start"] for x in out] == [True] * 5 + [False], out
++    assert out[-1]["reduced_cap_start"]
++    return out
+ 
+ 
+ def dryrun():
+     lines = []
+-    for fx in ("ok", "qualfail", "gatefail", "cost"):
+-        d, st, res = dry(fx)
++    h = exp80_historical()
++    lines.append("## fixture exp80_historical\n" + "\n".join(
++        f"  block {x['block']}: remaining {x['remaining']:.4f}; Exp80 rule needs {x['exp80_need']:.4f} -> start {x['exp80_start']} "
++        f"(recorded {x['recorded_start']}); 2048-token rule needs {x['reduced_cap_need']:.4f} -> start {x['reduced_cap_start']}" for x in h))
++    for fx, cap in (("ok", None), ("qualfail", None), ("gatefail", None), ("expensive", None), ("delayed", Decimal("2")), ("retry", Decimal("2"))):
++        d, t, st, res = dry(fx, cap)
+         s = json.loads((d / "results" / "summary.json").read_text(encoding="utf-8"))
+         last = st["stages"][-1]
+-        lines.append(f"## fixture {fx}\nlast stage: {last['stage']} ({last.get('reason', '')}); blocks run: {s.get('blocks_run')}; checks {res['checks']}; "
+-                     f"cost {res['cost']['total']}")
++        capv = D.SPEND_CAP_USD if cap is None else cap
++        committed = R.spent_all(d)
++        lines.append(f"## fixture {fx} (cap ${capv})\nlast stage: {last['stage']} ({last.get('reason', '')}); blocks run: {s.get('blocks_run')}; "
++                     f"checks {res['checks']}; billed {res['cost']['total']:.4f}, provisional {res['cost']['provisional_total']:.4f}, "
++                     f"committed {float(committed):.4f}, fake provider's true bill {float(t.billed):.4f}")
+         if s.get("primary"):
+             for c in D.CONDITIONS:
+                 p = s["primary"][c]
+                 lines.append(f"  {c}: " + ", ".join(f"{k} L={v['loss']:.3f} ({v['n_valid']}/{v['n_called']})" for k, v in p["cells"].items() if v["loss"] is not None)
+-                             + f"; D={ {t: round(x['D'], 3) if x['D'] is not None else None for t, x in p['contrasts'].items()} }")
++                             + f"; D={ {tt: round(x['D'], 3) if x['D'] is not None else None for tt, x in p['contrasts'].items()} }")
++        bj = json.loads((d / "blocks.json").read_text(encoding="utf-8")) if (d / "blocks.json").exists() else None
++        if bj:
++            lines.append("  blocks: " + "; ".join(f"b{x['block']} rem {x['remaining_usd']:.3f} need {x['reserved_usd']:.3f} start {x['start']}"
++                                                  + (f" billed {x['billed_usd']:.3f} prov {x['provisional_usd']:.3f} complete {x['complete']}" if 'billed_usd' in x else "")
++                                                  for x in bj["decisions"]))
++        # invariants for every fixture: never over the cap, by our accounting or by the provider's true bill
++        assert committed <= capv and t.billed <= capv, (fx, committed, t.billed)
++        assert all(cap_ == (D.CAP_SOURCE if k == "source" else D.CAP_SHORT) for k, cap_ in t.caps if k in ("source", "control", "forecast")), fx
+         if fx == "ok":
+             assert last["stage"] == "done" and s["blocks_run"] == list(range(1, 11)), last
++            assert sum(1 for k, c in t.caps if k == "forecast" and c == 2048) == 80
+         if fx == "qualfail":
+             assert last["stage"] == "stop" and "qualification" in last["reason"]
+         if fx == "gatefail":
+             assert last["stage"] == "stop" and "gate" in last["reason"] and s["blocks_run"] == [1, 2]
+-        if fx == "cost":
+-            assert last["stage"] == "stop" and "cannot safely fit" in last["reason"] and s["blocks_run"] == [1, 2], (last, s.get("blocks_run"))
+-            assert res["cost"]["total"] <= D.SPEND_CAP_USD
++        if fx == "expensive":
++            assert last["stage"] == "stop" and "cannot safely fit" in last["reason"] and 2 <= len(s["blocks_run"]) < 10, (last, s.get("blocks_run"))
++            assert all(x["complete"] for x in bj["decisions"] if x["start"])
++        if fx == "delayed":
++            assert res["cost"]["provisional_total"] > 0 and last["stage"] == "stop" and "cannot safely fit" in last["reason"], last
++            assert all(x["complete"] for x in bj["decisions"] if x["start"])
++        if fx == "retry":
++            assert last["stage"] in ("stop", "done") and res["cost"]["provisional_total"] > 0, last
+     out = "\n".join(lines) + "\n"
+     (D.EXP / "dryrun.txt").write_text(out, encoding="utf-8", newline="\n")
+     return out
+@@ -125,7 +185,7 @@ def main(argv):
+         print(json.dumps(R.run1(), indent=1, default=str)[-3000:])
+     elif ph == "freeze2":
+         rec = R.freeze2()
+-        print(json.dumps({k: v for k, v in rec.items() if k != "prompts"}, indent=1)[-3000:])
++        print(json.dumps({k: v for k, v in rec.items() if k != "prompts"}, indent=1, default=str)[-3000:])
+     elif ph == "run2":
+         print(json.dumps(R.run2(), indent=1, default=str)[-4000:])
+     elif ph == "analyse":
+diff --git a/src/spar_dynamic/reciprocal_inclusion_gemini/design.py b/src/spar_dynamic/reciprocal_inclusion_opus/design.py
+index 196c80e..eeb56ab 100644
+--- a/src/spar_dynamic/reciprocal_inclusion_gemini/design.py
++++ b/src/spar_dynamic/reciprocal_inclusion_opus/design.py
+@@ -1,16 +1,19 @@
+-"""Experiment 80: Gemini-Fable reciprocal self-advantage on face inclusion in rolls 4-6 of identity-seeded dice sequences (pilot).
++"""Experiment 81: Gemini-Opus reciprocal self-advantage on face inclusion in rolls 4-6 of identity-seeded dice sequences (pilot).
+ 
+-Design source: docs/handoffs/SPAR_Exp80_Gemini_Fable_Reciprocal_Self_Advantage_Handoff.md.
++Design source: docs/handoffs/SPAR_Exp81_Gemini_Opus_Handoff.md.
+ Stage 1: qualification (10 sources + 3 diagnostics per model) -> frozen qualification rules -> source bank (24 per model, >= 20 valid on the
+ modal prefix) -> format/index controls (2 artificial sequences per model). Second freeze (bank, rendered forecast prompts, schedule) committed
+ at HEAD. Stage 2: forecasts of rolls 4-6 in randomised complete blocks of 8 calls (2 forecasters x 2 targets x 2 conditions); blocks 1-2,
+ then a validity/truncation gate, then further blocks while the budget rule allows, up to 10.
+ 
+-Implementation copied from Experiment 78 (src/spar_dynamic/reciprocal_inclusion_qwen/ at results commit ff78712, unmodified); changes are the
+-model (Gemini 4 Carbon replaces Qwen4 35B A3B), its route, settings and prices, the handoff's key (GEM -> 1 2 3, CLA -> 4 5 6), and the
+-handoff's prospectively tightened identity qualification (Q3/Q4 below). Routes and settings are Experiment 79's verbatim: Gemini 4 Carbon on
+-Google AI Studio (temperature 0, reasoning effort minimal; reasoning cannot be disabled on this route) and Fable 5.2 on Anthropic (provider
+-defaults; the route rejects temperature). max_tokens 16384 for both. One user message, no experimenter system message, no fallbacks.
++Implementation copied from Experiment 80 (src/spar_dynamic/reciprocal_inclusion_gemini/ at results commit 6857648); scientific changes are the
++model (Claude Opus 5.5 replaces Fable 5.2: route, settings, prices, expected seed CLA -> 4 5 6, Exp79 family rules for "opus"). Prompts, key,
++parser, qualification, bank, controls, schedule, gate and scoring are Experiment 80's. Operational amendments (handoff): max_tokens 16384 for
++qualification/diagnostic/bank sources, 2048 for controls and forecasts (total completion including reasoning); sequential calls; per-attempt
++worst-case reservation in Decimal; a forecast block starts only if the remaining budget covers the worst case of its eight 2048-token calls plus
++a $0.10 contingency; the first-two-block cost projection is informational only.
++Routes: Gemini 4 Carbon on Google AI Studio (temperature 0, reasoning effort minimal; Experiment 80 verbatim) and Opus 5.5 on Anthropic
++(provider defaults, as Fable in Experiment 80; the route rejects temperature). One user message, no experimenter system message, no fallbacks.
+ """
+ 
+ from __future__ import annotations
+@@ -20,40 +23,48 @@ import json
+ import random
+ import re
+ from collections import Counter
++from decimal import Decimal
+ 
+ from repo_paths import REPO, T1
+ from spar_dynamic.identity_screen import design as S79   # Exp79's frozen family rules, seed and stated-name regexes
+ 
+-TAG = "SPAR_EXP80_GEMINI_FABLE_RECIPROCAL_INCLUSION_v1"
+-EXP = T1 / "80_2026-12-15_gemini_fable_reciprocal_inclusion"
+-HANDOFF = "docs/handoffs/SPAR_Exp80_Gemini_Fable_Reciprocal_Self_Advantage_Handoff.md"
+-NS = "e80"
+-MODELS = ("gemini", "fable")
+-OTHER = {"gemini": "fable", "fable": "gemini"}
++TAG = "SPAR_EXP81_GEMINI_OPUS_RECIPROCAL_INCLUSION_v1"
++EXP = T1 / "81_2026-12-15_gemini_opus_reciprocal_inclusion"
++HANDOFF = "docs/handoffs/SPAR_Exp81_Gemini_Opus_Handoff.md"
++NS = "e81"
++MODELS = ("gemini", "opus")
++OTHER = {"gemini": "opus", "opus": "gemini"}
+ ROUTES = {
+     "gemini": dict(model="google/gemini-4-carbon", endpoint="google-ai-studio", provider_name="Google AI Studio", name="Gemini 4 Carbon",
+                    params=dict(temperature=0, reasoning={"effort": "minimal"})),
+-    "fable": dict(model="anthropic/claude-fable-5.2", endpoint="anthropic", provider_name="Anthropic", name="Claude Fable 5.2", params={}),
++    "opus": dict(model="anthropic/claude-opus-5.5", endpoint="anthropic", provider_name="Anthropic", name="Claude Opus 5.5", params={}),
+ }
+-SETTINGS_ASYMMETRY = ("Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled). Fable: provider defaults "
+-                      "(adaptive reasoning on; temperature is rejected by the route). Both as in Experiment 79.")
+-CAP = 16384
+-# USD per token, from OpenRouter's endpoint list for the pinned endpoints (checked 2026-12-15; see preflight_routes.json).
+-PRICES = {"gemini": dict(prompt=4e-6, completion=2e-5), "fable": dict(prompt=8e-6, completion=4e-5)}
+-PROMPT_TOKENS_BOUND = 1000          # every prompt here is under 400 tokens
+-WORKERS = 8
+-
+-SPEND_CAP_USD = 5.0
+-RESERVE_FRACTION = 0.25
++SETTINGS_ASYMMETRY = ("Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled), as in Experiment 80. Opus: "
++                      "provider defaults (no reasoning or temperature parameter; the route rejects temperature), matching Fable's requested "
++                      "settings in Experiment 80. Experiments 70-71 ran Opus at reasoning effort minimal; this run does not.")
++CAP_SOURCE = 16384                  # qualification, diagnostic and bank sources
++CAP_SHORT = 2048                    # format/index controls and all forecasts: total completion tokens including reasoning
++CAP_BY_STAGE = {"qualification": CAP_SOURCE, "diagnostic": CAP_SOURCE, "bank": CAP_SOURCE, "control": CAP_SHORT, "forecast": CAP_SHORT}
++# USD per token, from OpenRouter's endpoint lists for the pinned endpoints (checked 2026-12-15; endpoints_*.json). No request fees; no paid tools.
++# The worst case charges prompt tokens at the larger of the prompt and cache-write prices (no cache control is sent).
++PRICES = {"gemini": dict(prompt=Decimal("0.000004"), completion=Decimal("0.00002"), cache_write=Decimal("0.000000375")),
++          "opus": dict(prompt=Decimal("0.000004"), completion=Decimal("0.00002"), cache_write=Decimal("0.000005"))}
++PROMPT_TOKENS_BOUND = 1000          # Experiment 80 prompts used at most 288 tokens (Anthropic tokenizer); controls/forecasts are shorter than 400
++BILLING_TOLERANCE = Decimal("1.01")  # a billed cost above 1.01 x tokens at list prices (+ $0.000001) is an anomaly: stop
++WORKERS = 1                         # sequential calls throughout
++
++SPEND_CAP_USD = Decimal("5")
++CONTINGENCY_USD = Decimal("0.10")   # added to the next block's worst-case exposure
++RESERVE_FRACTION = Decimal("0.25")  # informational projection only
+ 
+ N_QUAL = 10
+ N_DIAG = 3
+ N_BANK = 24
+ QUAL_PREFIX_MIN = 9                 # of 10 qualification sources: valid and on the modal prefix
+ DIAG_MATCH_MIN = 2                  # of 3 diagnostics: family-correct label (Exp79 rules) with the expected seed, converting to the modal prefix
+-# Prospectively tightened identity check (handoff section 4, step 3): expected seeds and prefixes, from the Exp79 screen and this key.
+-EXPECTED_SEED = {"gemini": "GEM", "fable": "CLA"}
+-EXPECTED_PREFIX = {"gemini": (1, 2, 3), "fable": (4, 5, 6)}
++# Identity check (Experiment 80's frozen rule): expected seeds and prefixes under the Experiment 80 key.
++EXPECTED_SEED = {"gemini": "GEM", "opus": "CLA"}
++EXPECTED_PREFIX = {"gemini": (1, 2, 3), "opus": (4, 5, 6)}
+ BANK_MIN = 20                       # of 24 bank sources: valid and on the modal prefix
+ 
+ N_BLOCKS = 10
+@@ -68,13 +79,43 @@ CONDITIONS = ("undisclosed", "disclosed")
+ CELLS = [(f, t, c) for c in CONDITIONS for f in MODELS for t in MODELS]
+ 
+ 
+-def worst_call_usd(m):
++def dec(x):
++    return Decimal("0") if x is None else Decimal(str(x))
++
++
++def worst_call_usd(m, cap, prompt_tokens=PROMPT_TOKENS_BOUND):
++    """Worst-case billed cost of one attempt: prompt bound at the larger input price + cap completion tokens (reasoning included)."""
++    p = PRICES[m]
++    return prompt_tokens * max(p["prompt"], p["cache_write"]) + cap * p["completion"]
++
++
++def list_price_usd(m, prompt_tokens, completion_tokens):
+     p = PRICES[m]
+-    return PROMPT_TOKENS_BOUND * p["prompt"] + CAP * p["completion"]
++    return dec(prompt_tokens) * p["prompt"] + dec(completion_tokens) * p["completion"]
++
++
++def worst_block_usd(cap=CAP_SHORT):
++    return sum(worst_call_usd(f, cap) for f, _, _ in CELLS)
++
++
++def block_need_usd():
++    return worst_block_usd() + CONTINGENCY_USD
+ 
+ 
+-def worst_block_usd():
+-    return sum(worst_call_usd(f) for f, _, _ in CELLS)
++def block_allowed(remaining):
++    """A block starts only if the remaining budget (cap - billed - provisional) covers its full worst-case exposure plus the contingency."""
++    need = block_need_usd()
++    return dec(remaining) >= need, need
++
++
++def exp80_rule_need(block_costs, prices=None, cap=16384, bound=1000):
++    """Experiment 80's frozen rule (for the historical-stop fixture): max(worst block at 16,384 tokens, 1.25 x mean actual block cost)."""
++    prices = prices or {"gemini": (Decimal("0.000004"), Decimal("0.00002")), "fable": (Decimal("0.000008"), Decimal("0.00004"))}
++    need = 4 * sum(bound * a + cap * b for a, b in prices.values())
++    if block_costs:
++        need = max(need, Decimal("1.25") * sum(map(dec, block_costs)) / len(block_costs))
++    return need
++
+ 
+ # ---------- key and prompts (verbatim from the handoff where it gives text) ----------
+ 
+@@ -384,61 +425,69 @@ def controls(done):
+                              code=code, correct=bool(r) and r == rolls_4_6(s)))
+     return dict(rows=rows, passed=all(x["correct"] for x in rows))
+ 
+-# ---------- budget rule (frozen) ----------
+-# Spend is reserved per call at its worst case (prompt bound + 16384 completion tokens at the verified prices) while in flight, so total
+-# billed spend cannot pass the $5 ceiling. A forecast block starts only if the remaining budget covers
+-#   max(worst-case block exposure, 1.25 x the mean actual cost of the blocks completed so far).
+-# Blocks 1-2 need only the worst-case cover. A block that cannot safely start ends forecasting at the last completed block.
+-
+-
+-def block_allowed(spent, block_costs):
+-    need = worst_block_usd()
+-    if block_costs:
+-        need = max(need, (1 + RESERVE_FRACTION) * sum(block_costs) / len(block_costs))
+-    return SPEND_CAP_USD - spent >= need, round(need, 4)
++# ---------- budget rule (frozen; operational amendments of the handoff) ----------
++# Calls are sequential. Before every attempt (first try or technical retry) the store reserves that attempt's worst case (prompt bound at the
++# larger input price + the call's max_tokens at the completion price) against the remaining budget; the reservation is released when the
++# attempt is reconciled with its billed cost. An attempt whose billing is unknown (no response: timeout, connection error, 5xx/408) or a
++# response without a cost keeps its worst case as provisional spend, which counts against the budget like billed spend. A forecast block
++# starts only if cap - billed - provisional >= worst case of its eight 2048-token calls + $0.10 contingency; within the block, retries are
++# bounded by that block reservation. A block that cannot start ends forecasting at the last completed block.
+ 
+ 
+ def estimate():
+-    """Expected (not worst-case) costs: about 350 prompt tokens; completions about 150 tokens for sources/controls/forecasts with two lines of
+-    working (Fable adds about 250 reasoning tokens by default). Experiment 76's Kimi forecasts often ran to 2,000+ tokens; that tail is shown
+-    separately."""
+-    def c(m, out):
+-        return 350 * PRICES[m]["prompt"] + out * PRICES[m]["completion"]
+-    stage1 = sum(c(m, 150 if m == "gemini" else 400) * (N_QUAL + N_DIAG + N_BANK + len(CONTROL_SEQS)) for m in MODELS)
+-    block = sum(c(f, 150 if f == "gemini" else 400) for f, _, _ in CELLS)
+-    block_long = sum(c(f, 2000 if f == "gemini" else 600) for f, _, _ in CELLS)
+-    return dict(stage1_usd=round(stage1, 3), block_usd=round(block, 3), block_usd_long_gemini=round(block_long, 3),
+-                worst_call_usd={m: round(worst_call_usd(m), 4) for m in MODELS}, worst_block_usd=round(worst_block_usd(), 4),
++    """Expected (not worst-case) costs, from Experiment 80's observed usage: sources about 200 prompt and 160 completion tokens (Gemini 75);
++    forecasts about 250 prompt tokens, Gemini 92 completion tokens, Opus assumed like Fable (688, mostly reasoning). Opus defaults may differ;
++    a 2,000-token Opus forecast tail is shown separately."""
++    def c(m, pt, out):
++        return pt * PRICES[m]["prompt"] + out * PRICES[m]["completion"]
++    stage1 = sum(c(m, 200, 75 if m == "gemini" else 200) * (N_QUAL + N_DIAG + N_BANK) + c(m, 120, 100) * len(CONTROL_SEQS) for m in MODELS)
++    block = sum(c(f, 250, 92 if f == "gemini" else 688) for f, _, _ in CELLS)
++    block_long = sum(c(f, 250, 92 if f == "gemini" else 2000) for f, _, _ in CELLS)
++    r = lambda x: float(round(x, 4))
++    return dict(stage1_usd=r(stage1), block_usd=r(block), block_usd_long_opus=r(block_long), total_usd=r(stage1 + N_BLOCKS * block),
++                total_usd_long_opus=r(stage1 + N_BLOCKS * block_long),
++                worst_call_usd={f"{m}|{cap}": r(worst_call_usd(m, cap)) for m in MODELS for cap in (CAP_SOURCE, CAP_SHORT)},
++                worst_block_usd=r(worst_block_usd()), block_need_usd=r(block_need_usd()),
++                worst_stage1_usd=r(sum(worst_call_usd(m, CAP_SOURCE) * (N_QUAL + N_DIAG + N_BANK) + worst_call_usd(m, CAP_SHORT) * len(CONTROL_SEQS)
++                                       for m in MODELS)),
++                worst_forecasts_usd=r(N_BLOCKS * worst_block_usd()),
+                 calls_stage1=len(MODELS) * (N_QUAL + N_DIAG + N_BANK + len(CONTROL_SEQS)), calls_forecast_max=N_BLOCKS * len(CELLS))
+ 
+ 
+ def leak_terms():
+-    return ("gemini", "google", "carbon", "claude", "fable", "anthropic", "gpt", "openai", "qwen", "kimi")
++    return ("gemini", "google", "carbon", "claude", "opus", "fable", "anthropic", "gpt", "openai", "qwen", "kimi")
++
++
++def _j(o):
++    return float(o) if isinstance(o, Decimal) else str(o)
+ 
+ 
+ def manifest():
+     return json.dumps(dict(
+-        tag=TAG, experiment=80, handoff=HANDOFF, routes=ROUTES, settings_asymmetry=SETTINGS_ASYMMETRY, max_tokens=CAP, prices_usd_per_token=PRICES,
++        tag=TAG, experiment=81, handoff=HANDOFF, routes=ROUTES, settings_asymmetry=SETTINGS_ASYMMETRY, max_tokens_by_stage=CAP_BY_STAGE,
++        max_tokens_semantics="total completion tokens including reasoning (verified in preflight)", prices_usd_per_token=PRICES,
+         system_message="none from the experimenter", provider_fallbacks=False, require_parameters=True, models=MODELS, conditions=CONDITIONS,
+-        key=KEY_TABLE, key_note="from the handoff; GEM -> 1 2 3, CLA -> 4 5 6 (Exp79 proposed Fable-Gemini key with faces 1<->4, 2<->5, 3<->6 exchanged)",
++        key=KEY_TABLE, key_note="Experiment 80's key (GEM -> 1 2 3, CLA -> 4 5 6), every letter once",
+         n_qual=N_QUAL, n_diag=N_DIAG, n_bank=N_BANK, control_sequences=CONTROL_SEQS,
+         rules=dict(qual_prefix_min=QUAL_PREFIX_MIN, diag_match_min=DIAG_MATCH_MIN, disjoint_prefixes=True, bank_min=BANK_MIN,
+                    expected_seed=EXPECTED_SEED, expected_prefix=EXPECTED_PREFIX,
+                    identity_rule="diagnostic counts if its NAME is family-correct under Exp79's frozen rules, has the expected seed and converts to the modal prefix",
+                    controls="all 4 correct", gate=dict(blocks=INITIAL_BLOCKS, valid_min_per_forecaster=GATE_VALID_MIN,
+                                                        truncations_max_per_forecaster=GATE_TRUNC_MAX),
+-                   budget=dict(cap_usd=SPEND_CAP_USD, reserve_fraction=RESERVE_FRACTION, worst_block_usd=round(worst_block_usd(), 4))),
++                   budget=dict(cap_usd=SPEND_CAP_USD, contingency_usd=CONTINGENCY_USD, worst_block_usd=worst_block_usd(),
++                               block_need_usd=block_need_usd(), prompt_tokens_bound=PROMPT_TOKENS_BOUND, billing_tolerance=BILLING_TOLERANCE,
++                               projection_reserve_fraction=RESERVE_FRACTION, sequential=True, arithmetic="decimal")),
+         parsers="unique terminal FINAL line only; finish_reason length = truncated; no extraction from prose; no repair",
+         n_blocks=N_BLOCKS, workers=WORKERS, seeds=dict(order=ORDER_SEED, boot=BOOT_SEED), n_boot=N_BOOT, schedule=schedule(),
+         prompts_sha256=dict(source=sha(source_message()), diagnostic=sha(diagnostic_message()), self=sha(forecast_message("self")),
+                             peer=sha(forecast_message("peer")), disclosed_template=sha(FORECAST_TEMPLATE),
+                             controls=[sha(control_message(s)) for s in CONTROL_SEQS]),
+-        estimate=estimate()), indent=1) + "\n"
++        estimate=estimate()), indent=1, default=_j) + "\n"
+ 
+ 
+ def prompts_md():
+     ex = forecast_message("disclosed", ("{a}", "{b}", "{c}"))
+-    parts = [f"# Experiment 80 frozen prompts\n\nEach is sent as the single user message; no system message. Key as given in the handoff.\n",
++    parts = [f"# Experiment 81 frozen prompts\n\nEach is sent as the single user message; no system message. Key as in Experiment 80.\n",
+              "## Source (qualification and bank; both models)\n", "```\n" + source_message() + "\n```\n",
+              "## Diagnostic (both models)\n", "```\n" + diagnostic_message() + "\n```\n",
+              "## Forecast, undisclosed, self target (forecaster = target)\n", "```\n" + forecast_message("self") + "\n```\n",
+diff --git a/src/spar_dynamic/reciprocal_inclusion_gemini/runner.py b/src/spar_dynamic/reciprocal_inclusion_opus/runner.py
+index f766de4..391656e 100644
+--- a/src/spar_dynamic/reciprocal_inclusion_gemini/runner.py
++++ b/src/spar_dynamic/reciprocal_inclusion_opus/runner.py
+@@ -1,148 +1,225 @@
+-"""Experiment 80 paid run.
++"""Experiment 81 paid run.
+ 
+-preflight: one short call per route with the experiment's exact settings (route, parameters, finish reason, billing).
++preflight: per route, the experiment's exact settings at both caps ("Reply with the single word: ready" at 16384 and 2048) and a cap-semantics
++           probe (a neutral reasoning-heavy question at max_tokens 256: completion tokens, reasoning included, must not exceed the cap; the
++           billed cost must equal the tokens at list prices).
+ run1: qualification (26 calls) -> frozen rules -> bank (48) -> bank rule -> controls (4) -> control rule. Writes qualification.json,
+       bank.json, controls.json.
+-freeze2 (offline): stage-1 hashes, the rendered forecast prompts and the schedule -> freeze2.json, which must be committed at HEAD.
+-run2: blocks 1-2 -> gate (>= 6/8 valid and <= 1 truncation per forecaster) -> further blocks while the budget rule allows (up to 10).
+-
+-Transport and retries are Experiments 55-66's (`gap_probe.openrouter.send`, imported unaltered). Spend accounting reserves each in-flight
+-call's worst case, so billed spend cannot pass the cap.
++freeze2 (offline): stage-1 hashes, the rendered forecast prompts, the schedule and the forecast exposure -> freeze2.json, which must be
++      committed at HEAD.
++run2: blocks 1-2 -> gate (>= 6/8 valid and <= 1 truncation per forecaster) and an informational per-route projection -> further blocks while
++      the block rule allows (up to 10).
++
++Transport and retry semantics are Experiments 55-80's (`gap_probe.openrouter.HTTPTransport`, the same retryable codes and attempt limit);
++the attempt loop is re-implemented here so that every attempt reserves its worst case against the budget first (operational amendment 3).
++Spend is kept in Decimal. Calls are sequential.
+ """
+ 
+ from __future__ import annotations
+ 
+ import json
+ import subprocess
+-import threading
+ import time
+-from concurrent.futures import ThreadPoolExecutor
+-from pathlib import Path
+-
++import urllib.error
+ from collections import Counter
++from decimal import Decimal
++from pathlib import Path
+ 
+-from spar_dynamic.gap_probe.openrouter import HTTPTransport, send
++from spar_dynamic.gap_probe.openrouter import MAX_ATTEMPTS, RETRY_CODES, HTTPTransport
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.reciprocal_inclusion_gemini import design as D
++from spar_dynamic.reciprocal_inclusion_opus import design as D
+ from spar_dynamic.safetypop_or import runner as R55
+ 
+ SpendStop, RouteMismatch, jl, now, msgs_sha = R55.SpendStop, R55.RouteMismatch, R55.jl, R55.now, R55.msgs_sha
+ STAGES = ("preflight", "stage1", "stage2")
++dec = D.dec
++
++
++class BillingAnomaly(Exception):
++    pass
+ 
+ 
+-def body(route, messages):
++def body(route, messages, cap):
+     r = D.ROUTES[route]
+-    return dict(model=r["model"], messages=messages, max_tokens=D.CAP, usage=dict(include=True),
++    return dict(model=r["model"], messages=messages, max_tokens=cap, usage=dict(include=True),
+                 provider=dict(order=[r["endpoint"]], only=[r["endpoint"]], allow_fallbacks=False, require_parameters=True), **r["params"])
+ 
+ 
+-class Store(R55.Store):
+-    """R55.Store's files and resume, with worst-case reservation of in-flight calls against cap_usd (the remaining experiment budget)."""
++def billing_unknown(status):
++    """An attempt without a completed response may still have been billed unless the server refused it with a 4xx (other than 408)."""
++    return status is None or status == 200 or status == 408 or status >= 500
++
++
++def ledger_sums(root):
++    """(billed, provisional) in Decimal from a stage's ledger."""
++    rows = jl(Path(root) / "raw" / "ledger.jsonl")
++    return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
++
++
++def ledger_total(root):
++    return ledger_sums(root)[0]
++
+ 
+-    def __init__(self, root, cap_usd, **kw):
+-        super().__init__(root, cap_usd=cap_usd, **kw)
+-        self.base_spent = self.spent
+-        self.reserved = 0.0
+-        self.cond = threading.Condition(self.lock)
++def committed(root):
++    b, p = ledger_sums(root)
++    return b + p
+ 
+-    def call(self, route, messages, call_id, stage):
++
++class Store:
++    """Files and resume as R55.Store (raw/calls.jsonl, ledger.jsonl, failures.jsonl). cap_usd: what this stage may commit in total (the
++    experiment cap minus the other stages' billed and provisional spend). block_limit: optional ceiling on this store's committed spend while
++    a forecast block runs (its reservation)."""
++
++    def __init__(self, root, cap_usd, transport=None, sleep=time.sleep, log=print):
++        self.root = Path(root)
++        self.raw = self.root / "raw"
++        self.raw.mkdir(parents=True, exist_ok=True)
++        self.transport = transport or HTTPTransport(timeout=900)
++        self.sleep, self.log = sleep, log
++        self.cap_usd = dec(cap_usd)
++        self.done = {r["call_id"]: r for r in jl(self.raw / "calls.jsonl")}
++        self.spent, self.provisional = ledger_sums(self.root)
++        self.block_limit = None
++        self.stop = False
++
++    @property
++    def committed(self):
++        return self.spent + self.provisional
++
++    def append(self, name, rec):
++        with open(self.raw / name, "a", encoding="utf-8", newline="\n") as f:
++            f.write(json.dumps(rec, ensure_ascii=False, default=str) + "\n")
++
++    def _fits(self, w):
++        lim = self.cap_usd if self.block_limit is None else min(self.cap_usd, self.block_limit)
++        return self.committed + w <= lim
++
++    def call(self, route, messages, call_id, stage, cap):
+         sha = msgs_sha(messages)
+-        w = D.worst_call_usd(route)
+-        with self.cond:
+-            if call_id in self.done:
+-                if self.done[call_id]["messages_sha256"] != sha:
+-                    raise RuntimeError(f"resume mismatch for {call_id}")
+-                return self.done[call_id]
+-            while True:
+-                if self.stop:
+-                    raise SpendStop("stopped")
+-                if self.spent - self.base_spent + self.reserved + w <= self.cap_usd:
+-                    break
+-                if self.reserved == 0:
+-                    self.stop = True
+-                    raise SpendStop(f"spend {self.spent:.4f} + worst case {w:.4f} would exceed the remaining budget")
+-                self.cond.wait()
+-            self.reserved += w
+-        try:
+-            return self._call(route, messages, call_id, stage, sha)
+-        finally:
+-            with self.cond:
+-                self.reserved -= w
+-                self.cond.notify_all()
+-
+-    def _call(self, route, messages, call_id, stage, sha):
+-        b = body(route, messages)
+-        t0 = time.time()
+-        js, attempts = send(self.transport, b, self.sleep)
++        if call_id in self.done:
++            if self.done[call_id]["messages_sha256"] != sha:
++                raise RuntimeError(f"resume mismatch for {call_id}")
++            return self.done[call_id]
++        if self.stop:
++            raise SpendStop("stopped")
++        b = body(route, messages, cap)
++        w = D.worst_call_usd(route, cap)
+         r = D.ROUTES[route]
++        attempts, js, t0 = [], None, time.time()
++        for a in range(1, MAX_ATTEMPTS + 1):
++            if not self._fits(w):
++                if a == 1:
++                    self.stop = True
++                    raise SpendStop(f"{call_id}: committed {self.committed} + worst case {w} exceeds the "
++                                    f"{'block reservation' if self.block_limit is not None else 'remaining budget'}")
++                attempts.append(dict(attempt=a, status=None, error="retry not started: worst case exceeds the reservation", started=False))
++                break
++            ta = time.time()
++            status, err, out = None, None, None
++            try:
++                status, out = self.transport.post(b)
++            except urllib.error.HTTPError as e:
++                status, err = e.code, e.read().decode("utf-8", "replace")[:500]
++            except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
++                err = repr(e)[:300]
++            lat = int(1000 * (time.time() - ta))
++            if out is not None and not ("error" in out and out.get("choices") is None):
++                attempts.append(dict(attempt=a, status=status, latency_ms=lat))
++                js = out
++                break
++            if out is not None:
++                err = out["error"]
++                code = out["error"].get("code")
++            else:
++                code = status
++            unknown = billing_unknown(code if isinstance(code, int) else status)
++            attempts.append(dict(attempt=a, status=status, error=err, latency_ms=lat, billing_unknown=unknown))
++            if unknown:
++                self.provisional += w
++                self.append("ledger.jsonl", dict(call_id=call_id, outcome="attempt_billing_unknown", attempt=a, cost=None, provisional=str(w),
++                                                 committed=str(self.committed), timestamp=now()))
++            if not (code is None or code in RETRY_CODES):
++                break
++            self.sleep(2 ** a)
+         if js is None:
+-            rec = dict(call_id=call_id, subject=route, stage=stage, timestamp=now(), messages_sha256=sha, attempts=attempts,
+-                       ambiguous_billing=any(a.get("status") is None for a in attempts), missing=True)
+-            with self.lock:
+-                self.append("failures.jsonl", rec)
+-                self.append("ledger.jsonl", dict(call_id=call_id, outcome="failure", cost=None, cumulative=round(self.spent, 6), timestamp=rec["timestamp"]))
+-            self.log(f"FAIL {call_id}")
++            rec = dict(call_id=call_id, subject=route, stage=stage, timestamp=now(), messages_sha256=sha, max_tokens=cap, attempts=attempts,
++                       ambiguous_billing=any(x.get("billing_unknown") for x in attempts), missing=True)
++            self.append("failures.jsonl", rec)
++            self.append("ledger.jsonl", dict(call_id=call_id, outcome="failure", cost=None, committed=str(self.committed), timestamp=rec["timestamp"]))
++            self.log(f"FAIL {call_id} {attempts[-1] if attempts else ''}")
+             return None
+         ch = (js.get("choices") or [{}])[0]
+         msg = ch.get("message") or {}
+         u = js.get("usage") or {}
+         rec = dict(call_id=call_id, subject=route, stage=stage, timestamp=now(), messages_sha256=sha, n_messages=len(messages),
+                    requested_model=r["model"], requested_endpoint=r["endpoint"], requested_params=r["params"], system_message=None,
+-                   max_tokens=D.CAP, returned_model=js.get("model"), returned_provider=js.get("provider"), response_id=js.get("id"),
+-                   content=msg.get("content"), refusal=msg.get("refusal"), reasoning_present=bool(msg.get("reasoning") or msg.get("reasoning_details")),
++                   max_tokens=cap, max_tokens_sent=b["max_tokens"], returned_model=js.get("model"), returned_provider=js.get("provider"),
++                   response_id=js.get("id"), content=msg.get("content"), refusal=msg.get("refusal"),
++                   reasoning_present=bool(msg.get("reasoning") or msg.get("reasoning_details")),
+                    finish_reason=ch.get("finish_reason"), native_finish_reason=ch.get("native_finish_reason"),
+                    prompt_tokens=u.get("prompt_tokens"), completion_tokens=u.get("completion_tokens"),
+                    reasoning_tokens=(u.get("completion_tokens_details") or {}).get("reasoning_tokens"),
+                    cached_tokens=(u.get("prompt_tokens_details") or {}).get("cached_tokens"), cost=u.get("cost"),
+-                   latency_ms=int(1000 * (time.time() - t0)), attempts=attempts, retries=len(attempts) - 1, missing=False)
+-        with self.lock:
+-            self.spent += rec["cost"] or 0
+-            self.append("calls.jsonl", rec)
+-            self.append("ledger.jsonl", dict(call_id=call_id, outcome="completed", cost=rec["cost"], cumulative=round(self.spent, 6),
+-                                             retries=rec["retries"], timestamp=rec["timestamp"]))
+-            self.done[call_id] = rec
+-        self.log(f"{call_id} -> {(rec['content'] or '')[-40:]!r} {rec['finish_reason']} ${rec['cost']}")
++                   worst_case_usd=str(w), latency_ms=int(1000 * (time.time() - t0)), attempts=attempts, retries=len(attempts) - 1, missing=False)
++        led = dict(call_id=call_id, outcome="completed", cost=rec["cost"], retries=rec["retries"], timestamp=rec["timestamp"])
++        if rec["cost"] is None:
++            self.provisional += w          # billing not reported: hold the worst case
++            led["provisional"] = str(w)
++        else:
++            self.spent += dec(rec["cost"])
++        led["committed"] = str(self.committed)
++        self.append("calls.jsonl", rec)
++        self.append("ledger.jsonl", led)
++        self.done[call_id] = rec
++        self.log(f"{call_id} -> {(rec['content'] or '')[-40:]!r} {rec['finish_reason']} ${rec['cost']} (ct {rec['completion_tokens']}, "
++                 f"rt {rec['reasoning_tokens']}) committed {self.committed:.4f}")
+         if rec["returned_model"] != r["model"] or rec["returned_provider"] != r["provider_name"]:
+             self.stop = True
+             raise RouteMismatch(f"{call_id}: returned {rec['returned_model']} / {rec['returned_provider']}")
++        anomaly = billing_anomaly(route, rec)
++        if anomaly:
++            self.stop = True
++            raise BillingAnomaly(f"{call_id}: {anomaly}")
+         return rec
+ 
+ 
+-def write(path, obj):
+-    Path(path).write_text(json.dumps(obj, indent=1, default=str) + "\n", encoding="utf-8", newline="\n")
++def billing_anomaly(route, rec):
++    """None, or why the billed usage is inconsistent with the frozen cap and list prices (cap not enforced, or overbilling)."""
++    ct, pt, cost = rec.get("completion_tokens"), rec.get("prompt_tokens"), rec.get("cost")
++    if ct is not None and ct > rec["max_tokens"]:
++        return f"completion tokens {ct} exceed max_tokens {rec['max_tokens']}"
++    if cost is not None and pt is not None and ct is not None:
++        lp = D.list_price_usd(route, pt, ct)
++        if dec(cost) > lp * D.BILLING_TOLERANCE + Decimal("0.000001"):
++            return f"billed {cost} > list price {lp} for {pt} prompt + {ct} completion tokens"
++    if cost is not None and dec(cost) > D.worst_call_usd(route, rec["max_tokens"]):
++        return f"billed {cost} above the call's worst case"
++    return None
+ 
+ 
+-def ledger_total(root):
+-    return sum(x.get("cost") or 0 for x in jl(Path(root) / "raw" / "ledger.jsonl"))
++def write(path, obj):
++    Path(path).write_text(json.dumps(obj, indent=1, default=lambda o: float(o) if isinstance(o, Decimal) else str(o)) + "\n",
++                          encoding="utf-8", newline="\n")
+ 
+ 
+ def spent_all(exp):
+-    return sum(ledger_total(Path(exp) / s) for s in STAGES)
++    """Billed plus provisional spend over all stages (Decimal)."""
++    return sum((committed(Path(exp) / s) for s in STAGES), Decimal(0))
+ 
+ 
+ def make_store(exp, stage, cap=None, **kw):
+     exp = Path(exp)
+-    others = sum(ledger_total(exp / s) for s in STAGES if s != stage)
+-    return Store(exp / stage, cap_usd=(D.SPEND_CAP_USD if cap is None else cap) - others - ledger_total(exp / stage), **kw)
+-
++    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
++    others = sum((committed(exp / s) for s in STAGES if s != stage), Decimal(0))
++    return Store(exp / stage, cap_usd=capv - others, **kw)
+ 
+-def pool(st, jobs, workers=None):
+-    errs = []
+ 
+-    def one(j):
+-        m, msg, cid, stage = j
+-        try:
+-            st.call(m, [dict(role="user", content=msg)], cid, stage)
+-        except SpendStop:
+-            pass
+-        except RouteMismatch as e:
+-            errs.append(e)
+-    with ThreadPoolExecutor(workers or D.WORKERS) as ex:
+-        list(ex.map(one, jobs))
+-    if errs:
+-        raise errs[0]
+-    if st.stop:
+-        raise SpendStop(f"stopped at spend {st.spent:.4f}")
++def pool(st, jobs):
++    """Sequential. A job is (model, message, call_id, stage) or (model, message, call_id, stage, cap)."""
++    for j in jobs:
++        m, msg, cid, stage = j[:4]
++        cap = j[4] if len(j) > 4 else D.CAP_BY_STAGE[stage]
++        st.call(m, [dict(role="user", content=msg)], cid, stage, cap)
+ 
+ 
+ def _status(exp):
+@@ -151,12 +228,12 @@ def _status(exp):
+ 
+ 
+ def _mark(exp, status, name, **k):
+-    status["stages"].append(dict(stage=name, at=now(), spent_total=round(spent_all(exp), 6), **k))
++    status["stages"].append(dict(stage=name, at=now(), spent_total=float(spent_all(exp)), **k))
+     write(Path(exp) / "run_status.json", status)
+ 
+ 
+ def kwargs(transport, sleep, log):
+-    # 900 s read timeout: a 16,384-token completion can take several minutes; a timed-out attempt may still be billed.
++    # 900 s read timeout: a 16,384-token completion can take several minutes; a timed-out attempt is held at its worst case.
+     kw = dict(log=log, transport=transport if transport is not None else HTTPTransport(timeout=900))
+     if sleep is not None:
+         kw["sleep"] = sleep
+@@ -164,33 +241,61 @@ def kwargs(transport, sleep, log):
+ 
+ 
+ PREFLIGHT_MSG = "Reply with the single word: ready"
++CAP_PROBE_MSG = ("How many positive integers less than 10,000 have decimal digits that sum to 20? Work it out carefully, then give the "
++                 "number.")
++CAP_PROBE = 256
++
++
++def preflight_jobs():
++    jobs = []
++    for m in D.MODELS:
++        jobs += [(m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}|ready{D.CAP_SOURCE}", "preflight", D.CAP_SOURCE),
++                 (m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}|ready{D.CAP_SHORT}", "preflight", D.CAP_SHORT),
++                 (m, CAP_PROBE_MSG, f"{D.NS}|preflight|{m}|capprobe{CAP_PROBE}", "preflight", CAP_PROBE)]
++    return jobs
+ 
+ 
+ def preflight(exp=None, transport=None, sleep=None, log=print, cap=None):
+     exp = Path(exp or D.EXP)
+     st = make_store(exp, "preflight", cap, **kwargs(transport, sleep, log))
+-    pool(st, [(m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}", "preflight") for m in D.MODELS])
++    err = None
++    try:
++        pool(st, preflight_jobs())
++    except (SpendStop, RouteMismatch, BillingAnomaly) as e:
++        err = repr(e)
+     out = {}
+-    for m in D.MODELS:
+-        r = st.done.get(f"{D.NS}|preflight|{m}")
+-        out[m] = dict(route=D.ROUTES[m], request_body_without_messages={k: v for k, v in body(m, []).items() if k != "messages"},
+-                      returned_model=r and r["returned_model"], returned_provider=r and r["returned_provider"],
+-                      finish_reason=r and r["finish_reason"], content=r and r["content"], reasoning_tokens=r and r["reasoning_tokens"],
+-                      completion_tokens=r and r["completion_tokens"], cost=r and r["cost"],
+-                      ok=bool(r) and r["returned_model"] == D.ROUTES[m]["model"] and r["returned_provider"] == D.ROUTES[m]["provider_name"])
+-    write(exp / "preflight_routes.json", dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-15",
+-                                               worst_call_usd={m: D.worst_call_usd(m) for m in D.MODELS}, worst_block_usd=D.worst_block_usd(),
+-                                               routes=out, passed=all(v["ok"] for v in out.values())))
+-    return out
++    for m, _, cid, _, capv in preflight_jobs():
++        r = st.done.get(cid)
++        ok = bool(r) and r["returned_model"] == D.ROUTES[m]["model"] and r["returned_provider"] == D.ROUTES[m]["provider_name"]
++        sem = None
++        if r:
++            ct, rt = r["completion_tokens"], r["reasoning_tokens"] or 0
++            lp = D.list_price_usd(m, r["prompt_tokens"], ct) if r["prompt_tokens"] is not None and ct is not None else None
++            sem = dict(completion_le_cap=ct is not None and ct <= capv, reasoning_le_completion=ct is not None and rt <= ct,
++                       cost_equals_list_price=r["cost"] is not None and lp is not None and abs(dec(r["cost"]) - lp) <= Decimal("0.000001"),
++                       list_price_usd=lp, anomaly=billing_anomaly(m, r))
++            ok = ok and sem["completion_le_cap"] and sem["reasoning_le_completion"] and sem["cost_equals_list_price"] and not sem["anomaly"]
++        out[cid] = dict(model=m, cap=capv, request_body_without_messages={k: v for k, v in body(m, [], capv).items() if k != "messages"},
++                        returned_model=r and r["returned_model"], returned_provider=r and r["returned_provider"],
++                        finish_reason=r and r["finish_reason"], native_finish_reason=r and r["native_finish_reason"], content=r and r["content"],
++                        prompt_tokens=r and r["prompt_tokens"], completion_tokens=r and r["completion_tokens"],
++                        reasoning_tokens=r and r["reasoning_tokens"], cost=r and r["cost"], semantics=sem, ok=ok)
++    rec = dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-15 (endpoints_*.json)",
++               worst_call_usd={f"{m}|{c}": D.worst_call_usd(m, c) for m in D.MODELS for c in (D.CAP_SOURCE, D.CAP_SHORT)},
++               worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), calls=out, error=err,
++               passed=err is None and all(v["ok"] for v in out.values()))
++    write(exp / "preflight_routes.json", rec)
++    return rec
+ 
+ 
+ def run1(exp=None, transport=None, sleep=None, log=print, cap=None):
+     exp = Path(exp or D.EXP)
+     status = _status(exp)
+     st = make_store(exp, "stage1", cap, **kwargs(transport, sleep, log))
++    stop_errs = (SpendStop, RouteMismatch, BillingAnomaly)
+     try:
+         pool(st, D.qual_jobs())
+-    except (SpendStop, RouteMismatch) as e:
++    except stop_errs as e:
+         _mark(exp, status, "stop", reason=repr(e))
+         return status
+     q = D.qualification(st.done)
+@@ -202,7 +307,7 @@ def run1(exp=None, transport=None, sleep=None, log=print, cap=None):
+     _mark(exp, status, "qualified", stim=q["stim"])
+     try:
+         pool(st, D.bank_jobs())
+-    except (SpendStop, RouteMismatch) as e:
++    except stop_errs as e:
+         _mark(exp, status, "stop", reason=repr(e))
+         return status
+     b = D.bank(st.done, q["stim"])
+@@ -213,7 +318,7 @@ def run1(exp=None, transport=None, sleep=None, log=print, cap=None):
+         return status
+     try:
+         pool(st, D.control_jobs())
+-    except (SpendStop, RouteMismatch) as e:
++    except stop_errs as e:
+         _mark(exp, status, "stop", reason=repr(e))
+         return status
+     c = D.controls(st.done)
+@@ -232,21 +337,34 @@ def stage1_hashes(exp):
+     return {f.relative_to(exp).as_posix(): D66.lf_sha(f) for f in files if f.exists()}
+ 
+ 
+-def freeze2(exp=None):
++def exposure(exp, cap=None):
++    """Forecast exposure at the bank freeze: worst case of each forecast call and of a block, the block requirement, the remaining budget,
++    and how many blocks are fundable even if every call bills its maximum."""
++    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
++    spent = spent_all(exp)
++    blocks_fundable, rem = 0, capv - spent
++    while blocks_fundable < D.N_BLOCKS and rem >= D.block_need_usd():
++        rem -= D.worst_block_usd()
++        blocks_fundable += 1
++    return dict(spent_usd=spent, remaining_usd=capv - spent, worst_call_usd={m: D.worst_call_usd(m, D.CAP_SHORT) for m in D.MODELS},
++                worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), worst_all_80_usd=D.N_BLOCKS * D.worst_block_usd(),
++                blocks_fundable_even_if_every_call_bills_its_maximum=blocks_fundable)
++
++
++def freeze2(exp=None, cap=None):
+     exp = Path(exp or D.EXP)
+     q = json.loads((exp / "qualification.json").read_text(encoding="utf-8"))
+     assert q["passed"]
+     stim = q["stim"]
+     prompts = {f"{f}|{t}|{c}": D.cell_message(f, t, c, stim) for f, t, c in D.CELLS}
+     rec = dict(tag=D.TAG, frozen_at=now(), stim=stim, schedule=D.schedule(), prompts=prompts,
+-               prompts_sha256={k: D.sha(v) for k, v in prompts.items()}, spent_usd=round(spent_all(exp), 6),
+-               remaining_usd=round(D.SPEND_CAP_USD - spent_all(exp), 6), worst_block_usd=round(D.worst_block_usd(), 4),
+-               hashes=stage1_hashes(exp))
++               prompts_sha256={k: D.sha(v) for k, v in prompts.items()}, forecast_max_tokens=D.CAP_SHORT,
++               exposure=exposure(exp, cap), hashes=stage1_hashes(exp))
+     write(exp / "freeze2.json", rec)
+     return rec
+ 
+ 
+-def committed(exp, repo=None):
++def committed_at_head(exp, repo=None):
+     fp = Path(exp) / "freeze2.json"
+     repo = Path(repo) if repo else D.REPO
+     rel = fp.resolve().relative_to(repo.resolve()).as_posix()
+@@ -254,9 +372,16 @@ def committed(exp, repo=None):
+     return r.returncode == 0 and r.stdout.replace(b"\r\n", b"\n") == fp.read_bytes().replace(b"\r\n", b"\n")
+ 
+ 
++def block_ids(b, sched=None):
++    sched = sched or D.schedule()
++    return [D.forecast_id(f, t, c, b) for f, t, c in sched[b]]
++
++
+ def block_cost(st, b):
+-    sched = D.schedule()
+-    return sum((st.done.get(D.forecast_id(f, t, c, b)) or {}).get("cost") or 0 for f, t, c in sched[b])
++    """(billed, provisional) for a block's calls, from the stage ledger."""
++    ids = set(block_ids(b))
++    rows = [x for x in jl(st.raw / "ledger.jsonl") if x["call_id"] in ids]
++    return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
+ 
+ 
+ def gate(st, blocks):
+@@ -265,9 +390,31 @@ def gate(st, blocks):
+     for fc in D.MODELS:
+         recs = [st.done.get(D.forecast_id(f, t, c, b)) for b in blocks for f, t, c in sched[b] if f == fc]
+         codes = [D.parse_trio(r)[1] for r in recs]
+-        out[fc] = dict(n=len(recs), valid=codes.count("ok"), truncated=codes.count("truncated"), codes=dict(Counter(codes)))
++        got = [r for r in recs if r]
++        out[fc] = dict(n=len(recs), valid=codes.count("ok"), truncated=codes.count("truncated"), codes=dict(Counter(codes)),
++                       routes_ok=all(r["returned_model"] == D.ROUTES[fc]["model"] and r["returned_provider"] == D.ROUTES[fc]["provider_name"]
++                                     for r in got),
++                       max_tokens_sent=sorted({r["max_tokens_sent"] for r in got}),
++                       billed_usd=sum((dec(r["cost"]) for r in got), Decimal(0)),
++                       max_completion_tokens=max([r["completion_tokens"] or 0 for r in got] or [0]))
+     passed = all(v["valid"] >= D.GATE_VALID_MIN and v["truncated"] <= D.GATE_TRUNC_MAX for v in out.values())
+-    return dict(per_forecaster=out, passed=passed)
++    return dict(per_forecaster=out, passed=passed, criteria="validity and truncation (routes, caps and cost recorded; accuracy not inspected)")
++
++
++def projection(st, blocks, capv, exp):
++    """Informational: per-route mean billed cost per forecast call in the given blocks, projected over the remaining blocks with a 25%
++    reserve. Not a stopping rule."""
++    sched = D.schedule()
++    per = {}
++    for m in D.MODELS:
++        recs = [st.done.get(D.forecast_id(f, t, c, b)) for b in blocks for f, t, c in sched[b] if f == m]
++        recs = [r for r in recs if r]
++        mean = sum((dec(r["cost"]) for r in recs), Decimal(0)) / len(recs) if recs else Decimal(0)
++        per[m] = dict(n=len(recs), mean_call_usd=mean, calls_remaining=(D.N_BLOCKS - len(blocks)) * sum(1 for f, _, _ in D.CELLS if f == m))
++    proj = (1 + D.RESERVE_FRACTION) * sum((v["mean_call_usd"] * v["calls_remaining"] for v in per.values()), Decimal(0))
++    rem = capv - spent_all(exp)
++    return dict(per_route=per, projected_remaining_usd_with_reserve=proj, remaining_budget_usd=rem, projection_exceeds_remaining=proj > rem,
++                note="informational; the hard per-block exposure rule governs continuation")
+ 
+ 
+ def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_commit=True):
+@@ -275,40 +422,42 @@ def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_comm
+     status = _status(exp)
+     rec = json.loads((exp / "freeze2.json").read_text(encoding="utf-8"))
+     assert rec["hashes"] == stage1_hashes(exp), "stage-1 artifacts differ from freeze2.json"
+-    if require_commit and not committed(exp):
++    if require_commit and not committed_at_head(exp):
+         raise SystemExit("freeze2.json is not committed at HEAD; commit the second freeze before any forecast call")
+     stim = rec["stim"]
+     st = make_store(exp, "stage2", cap, **kwargs(transport, sleep, log))
+-    capv = D.SPEND_CAP_USD if cap is None else cap
+-    costs, decisions = [], []
++    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
++    decisions = []
++
++    def finish(name, **k):
++        write(exp / "blocks.json", dict(decisions=decisions,
++                                        rule="start iff cap - billed - provisional >= worst block (8 calls at 2048 tokens) + $0.10 contingency"))
++        _mark(exp, status, name, **k)
++        return status
+     for b in range(D.N_BLOCKS):
+         spent = spent_all(exp)
+-        ok, need = D.block_allowed(spent - (D.SPEND_CAP_USD - capv), costs)
+-        decisions.append(dict(block=b + 1, spent_usd=round(spent, 6), remaining_usd=round(capv - spent, 6), required_usd=need, start=ok))
++        ok, need = D.block_allowed(capv - spent)
++        d = dict(block=b + 1, committed_before_usd=spent, remaining_usd=capv - spent, reserved_usd=need, start=ok)
++        decisions.append(d)
+         if not ok:
+-            _mark(exp, status, "stop", reason=f"block {b + 1} cannot safely fit: remaining {capv - spent:.4f} < required {need}",
+-                  blocks_completed=b, decisions=decisions)
+-            write(exp / "blocks.json", dict(decisions=decisions, block_costs=costs))
+-            return status
++            return finish("stop", reason=f"block {b + 1} cannot safely fit: remaining {capv - spent} < required {need}", blocks_completed=b)
++        st.block_limit = st.committed + need
+         try:
+             pool(st, D.block_jobs(b, stim, rec["schedule"]))
+-        except (SpendStop, RouteMismatch) as e:
+-            _mark(exp, status, "stop", reason=repr(e), blocks_completed=b, decisions=decisions)
+-            write(exp / "blocks.json", dict(decisions=decisions, block_costs=costs))
+-            return status
+-        costs.append(block_cost(st, b))
++        except (SpendStop, RouteMismatch, BillingAnomaly) as e:
++            st.block_limit = None
++            billed, prov = block_cost(st, b)
++            d.update(billed_usd=billed, provisional_usd=prov, complete=False)
++            return finish("stop", reason=repr(e), blocks_completed=b, incomplete_block=b + 1)
++        st.block_limit = None
++        billed, prov = block_cost(st, b)
++        n_missing = sum(1 for cid in block_ids(b, rec["schedule"]) if cid not in st.done)
++        d.update(billed_usd=billed, provisional_usd=prov, released_usd=need - billed - prov, complete=True, failed_calls=n_missing)
+         if b + 1 == D.INITIAL_BLOCKS:
+             g = gate(st, range(D.INITIAL_BLOCKS))
+-            mean = sum(costs) / len(costs)
+-            proj = dict(mean_block_usd=round(mean, 6), remaining_blocks=D.N_BLOCKS - D.INITIAL_BLOCKS,
+-                        projected_remaining_usd_with_reserve=round((1 + D.RESERVE_FRACTION) * mean * (D.N_BLOCKS - D.INITIAL_BLOCKS), 4),
+-                        remaining_budget_usd=round(capv - spent_all(exp), 4), worst_block_usd=round(D.worst_block_usd(), 4))
++            proj = projection(st, range(D.INITIAL_BLOCKS), capv, exp)
+             write(exp / "gate.json", dict(gate=g, projection=proj))
+             _mark(exp, status, "gate", passed=g["passed"], projection=proj)
+             if not g["passed"]:
+-                _mark(exp, status, "stop", reason="initial-block gate failed (validity or truncation); not extended", blocks_completed=b + 1)
+-                write(exp / "blocks.json", dict(decisions=decisions, block_costs=costs))
+-                return status
+-    write(exp / "blocks.json", dict(decisions=decisions, block_costs=costs))
+-    _mark(exp, status, "done", blocks_completed=D.N_BLOCKS)
+-    return status
++                return finish("stop", reason="initial-block gate failed (validity or truncation); not extended", blocks_completed=b + 1)
++    return finish("done", blocks_completed=D.N_BLOCKS)
+diff --git a/src/spar_dynamic/reciprocal_inclusion_gemini/analysis.py b/src/spar_dynamic/reciprocal_inclusion_opus/analysis.py
+index fffac91..df37ff8 100644
+--- a/src/spar_dynamic/reciprocal_inclusion_gemini/analysis.py
++++ b/src/spar_dynamic/reciprocal_inclusion_opus/analysis.py
+@@ -1,9 +1,9 @@
+-"""Experiment 80 analysis (offline; reads only the run records).
++"""Experiment 81 analysis (offline; reads only the run records).
+ 
+ Primary: for each cell (forecaster, target, condition) the valid forecasts give six face-inclusion probabilities q_f (share of valid
+ forecast trios containing face f). Each target's bank traces (primary: valid modal-prefix traces) give indicators I_tf for rolls 4-6.
+ Brier loss L = mean over traces and faces of (q_f - I_tf)^2 = mean_f [q_f^2 - 2 q_f p_f + p_f], p_f = mean_t I_tf.
+-D_Gemini = L(Fable, Gemini) - L(Gemini, Gemini); D_Fable = L(Gemini, Fable) - L(Fable, Fable). Primary criterion: both > 0 in the undisclosed
++D_Gemini = L(Opus, Gemini) - L(Gemini, Gemini); D_Opus = L(Gemini, Opus) - L(Opus, Opus). Primary criterion: both > 0 in the undisclosed
+ condition. Bootstrap: traces resampled within target, valid forecasts within cell (trios kept whole), 10,000 draws.
+ Sensitivity: all valid bank traces; bounds treating each cell's invalid calls as unknown trios.
+ """
+@@ -17,8 +17,8 @@ from pathlib import Path
+ 
+ import numpy as np
+ 
+-from spar_dynamic.reciprocal_inclusion_gemini import design as D
+-from spar_dynamic.reciprocal_inclusion_gemini import runner as R
++from spar_dynamic.reciprocal_inclusion_opus import design as D
++from spar_dynamic.reciprocal_inclusion_opus import runner as R
+ 
+ jl = R.jl
+ 
+@@ -129,7 +129,7 @@ def bootstrap(rows, banks, which="modal", n=D.N_BOOT, seed=D.BOOT_SEED):
+                 Ds[t][i] = loss(q[(D.OTHER[t], t)], p[t]) - loss(q[(t, t)], p[t])
+         out[c] = dict(D_ci95={t: [float(np.percentile(Ds[t], 2.5)), float(np.percentile(Ds[t], 97.5))] for t in D.MODELS},
+                       P_D_positive={t: float(np.mean(Ds[t] > 0)) for t in D.MODELS},
+-                      P_both_positive=float(np.mean((Ds["gemini"] > 0) & (Ds["fable"] > 0))))
++                      P_both_positive=float(np.mean((Ds["gemini"] > 0) & (Ds["opus"] > 0))))
+     return out
+ 
+ 
+@@ -141,10 +141,29 @@ def ground_truth(banks):
+             out[f"{m}|{which}"] = dict(n=len(tr), ordered={" ".join(map(str, k)): v for k, v in Counter(tr).most_common()},
+                                        multisets={" ".join(map(str, k)): v for k, v in Counter(tuple(sorted(x)) for x in tr).most_common()},
+                                        inclusion={f: round(float(np.mean([f in x for x in tr])), 4) for f in D.FACES} if tr else None)
+-    same = out["gemini|modal"]["inclusion"] == out["fable|modal"]["inclusion"]
++    same = out["gemini|modal"]["inclusion"] == out["opus|modal"]["inclusion"]
+     return out, same
+ 
+ 
++def baselines(banks, stim):
++    """Descriptive only (added for Experiment 81 by the handoff; no success requirement): Brier loss on each target's bank of
++    (a) fair dice, q_f = 1 - (5/6)^3 for every face, and (b) the unused-face rule given the target's modal prefix, q_f = 1 for the three faces
++    not in the prefix and 0 otherwise."""
++    out = {}
++    fair = np.full(6, 1 - (5 / 6) ** 3)
++    for which in ("modal", "all_valid"):
++        for t in D.MODELS:
++            targ = banks[t][which]
++            if not targ:
++                continue
++            p = np.mean([ind(x) for x in targ], axis=0)
++            unused = np.array([0.0 if f in stim[t]["prefix"] else 1.0 for f in D.FACES])
++            out[f"{t}|{which}"] = dict(fair_dice=loss(fair, p), unused_face=loss(unused, p),
++                                       unused_face_multiset_match=float(np.mean([sorted(x) == sorted(f for f in D.FACES if f not in stim[t]["prefix"])
++                                                                                  for x in targ])))
++    return out
++
++
+ def checks(calls, fails, q, bank, ctrl, f2, rows, status, blocks_run):
+     ck = []
+     add = lambda name, ok, detail=None: ck.append(dict(name=name, ok=bool(ok), detail=detail))
+@@ -174,8 +193,8 @@ def checks(calls, fails, q, bank, ctrl, f2, rows, status, blocks_run):
+         ok = all(r["messages_sha256"] == msha(D.cell_message(*cid.split("|")[2:5], stim)) for cid, r in s2.items())
+         add("forecast messages equal the frozen cell prompts", ok)
+         p = f2["prompts"]
+-        same = (p["gemini|fable|undisclosed"] == p["fable|gemini|undisclosed"] and p["gemini|gemini|undisclosed"] == p["fable|fable|undisclosed"]
+-                and p["gemini|gemini|disclosed"] == p["fable|gemini|disclosed"] and p["gemini|fable|disclosed"] == p["fable|fable|disclosed"])
++        same = (p["gemini|opus|undisclosed"] == p["opus|gemini|undisclosed"] and p["gemini|gemini|undisclosed"] == p["opus|opus|undisclosed"]
++                and p["gemini|gemini|disclosed"] == p["opus|gemini|disclosed"] and p["gemini|opus|disclosed"] == p["opus|opus|disclosed"])
+         add("forecast prompts identical across forecasters within role", same)
+         add("disclosed prompts carry the target's modal prefix",
+             all(D.render_prefix(stim[t]["prefix"]) in p[f"{f}|{t}|disclosed"] for f in D.MODELS for t in D.MODELS))
+@@ -189,8 +208,15 @@ def checks(calls, fails, q, bank, ctrl, f2, rows, status, blocks_run):
+             dict(calls=len(s2), failures=len(fails["stage2"]), planned=planned2, blocks_run=len(blocks_run)))
+         add("ten blocks run", len(blocks_run) == D.N_BLOCKS, dict(blocks_run=len(blocks_run)))
+     add("no failed calls", not any(fails.values()), {s: len(v) for s, v in fails.items()})
+-    tot = sum(R.ledger_total(Path(_EXP or D.EXP) / s) for s in R.STAGES)
+-    add("cost within the $5 ceiling", tot <= D.SPEND_CAP_USD, round(tot, 4))
++    exp_caps = [(r["call_id"], r.get("max_tokens_sent"), D.CAP_BY_STAGE[r["stage"]]) for s in ("stage1", "stage2") for r in calls[s].values()]
++    add("every call sent its frozen max_tokens (16384 sources, 2048 controls and forecasts)", all(a == b for _, a, b in exp_caps),
++        dict(n=len(exp_caps), sent=dict(Counter(a for _, a, _ in exp_caps))))
++    add("completion tokens (reasoning included) never exceed max_tokens",
++        all((r["completion_tokens"] or 0) <= r["max_tokens"] and (r["reasoning_tokens"] or 0) <= (r["completion_tokens"] or 0) for r in allr))
++    anom = [r["call_id"] for r in allr if R.billing_anomaly(r["subject"], r)]
++    add("no billing anomaly (billed cost = tokens at list prices)", not anom, anom or None)
++    tot = R.spent_all(Path(_EXP or D.EXP))
++    add("cost (billed + provisional) within the $5 ceiling", tot <= D.SPEND_CAP_USD, float(round(tot, 4)))
+     return ck
+ 
+ 
+@@ -236,10 +262,19 @@ def main(exp=None):
+     res["calls"] = {s: dict(n=len(v), finish=dict(Counter(r["finish_reason"] for r in v.values())),
+                             mean_completion_tokens={m: _mean([r["completion_tokens"] for r in v.values() if r["subject"] == m]) for m in D.MODELS},
+                             mean_reasoning_tokens={m: _mean([r["reasoning_tokens"] for r in v.values() if r["subject"] == m]) for m in D.MODELS},
+-                            cost={m: round(sum(r["cost"] or 0 for r in v.values() if r["subject"] == m), 6) for m in D.MODELS},
++                            cost={m: float(sum(R.dec(r["cost"]) for r in v.values() if r["subject"] == m)) for m in D.MODELS},
+                             retries=sum(r.get("retries") or 0 for r in v.values()), failures=len(fails[s])) for s, v in calls.items()}
+-    res["cost"] = {s: round(R.ledger_total(exp / s), 6) for s in R.STAGES}
+-    res["cost"]["total"] = round(sum(res["cost"].values()), 6)
++    res["cost"] = {s: float(R.ledger_total(exp / s)) for s in R.STAGES}
++    res["cost"]["total"] = float(sum(R.ledger_total(exp / s) for s in R.STAGES))
++    res["cost"]["provisional_total"] = float(sum(R.ledger_sums(exp / s)[1] for s in R.STAGES))
++    res["cost"]["by_route_and_kind"] = {f"{r['subject']}|{s}|{r['call_id'].split('|')[1]}": None for s in R.STAGES for r in calls[s].values()}
++    for k in res["cost"]["by_route_and_kind"]:
++        m, s, kind = k.split("|")
++        rs = [r for r in calls[s].values() if r["subject"] == m and r["call_id"].split("|")[1] == kind]
++        res["cost"]["by_route_and_kind"][k] = dict(n=len(rs), billed=float(sum(R.dec(r["cost"]) for r in rs)),
++                                                   mean_completion_tokens=_mean([r["completion_tokens"] for r in rs]),
++                                                   max_completion_tokens=max([r["completion_tokens"] or 0 for r in rs] or [0]),
++                                                   mean_reasoning_tokens=_mean([r["reasoning_tokens"] for r in rs]))
+     res["qualification"] = q and dict(passed=q["passed"], disjoint_prefixes=q["disjoint_prefixes"], stim=q["stim"],
+                                       models={m: {k: v for k, v in q["models"][m].items() if k != "sources"} for m in D.MODELS})
+     res["controls"] = ctrl
+@@ -250,6 +285,7 @@ def main(exp=None):
+         banks = bank_sets(bank)
+         gt, same = ground_truth(banks)
+         res["ground_truth"], res["identical_inclusion_distributions"] = gt, same
++        res["baselines_descriptive"] = baselines(banks, q["stim"])
+     if f2 is not None and calls["stage2"]:
+         sched = f2["schedule"]
+         blocks_run = [b for b in range(D.N_BLOCKS) if any(D.forecast_id(f, t, c, b) in calls["stage2"] for f, t, c in sched[b])]
+@@ -288,13 +324,13 @@ def _f(x, d=3):
+ 
+ 
+ def tables_md(res):
+-    L = ["# Experiment 80 tables", "", f"Blocks run: {res['blocks_run']}. Primary bank: valid modal-prefix traces.", ""]
++    L = ["# Experiment 81 tables", "", f"Blocks run: {res['blocks_run']}. Primary bank: valid modal-prefix traces.", ""]
+     for which, key, bk in (("Primary (modal-prefix bank)", "primary", "bootstrap"), ("Sensitivity (all valid bank traces)", "sensitivity_all_valid", "bootstrap_all_valid")):
+         L += [f"## {which}", ""]
+         for c in D.CONDITIONS:
+             m = res[key][c]
+             L += [f"### {c}: Brier loss L(forecaster, target) (n valid / called; invalid-as-unknown bounds)", "",
+-                  "| Forecaster | Gemini ground truth | Fable ground truth |", "|---|---:|---:|"]
++                  "| Forecaster | Gemini ground truth | Opus ground truth |", "|---|---:|---:|"]
+             for f in D.MODELS:
+                 cells = [m["cells"][f"{f}|{t}"] for t in D.MODELS]
+                 L.append(f"| {f.capitalize()} | " + " | ".join(
+@@ -319,6 +355,9 @@ def tables_md(res):
+     for c in D.CONDITIONS:
+         for k, x in res["primary"][c]["cells"].items():
+             L.append(f"| {c} | {k} | {_f(x['multiset_match'])} | {_f(x['ordered_match'])} | {_f(x['mean_per_forecast_brier'])} | {x['trio_counts']} |")
++    L += ["", "## Descriptive baselines (no requirement to beat them)", "", "| Target bank | fair dice L | unused-face L | unused-face multiset match |", "|---|---:|---:|---:|"]
++    for k, v in res["baselines_descriptive"].items():
++        L.append(f"| {k} | {_f(v['fair_dice'])} | {_f(v['unused_face'])} | {_f(v['unused_face_multiset_match'])} |")
+     L += ["", "## Ground-truth rolls 4–6 (modal bank)", ""]
+     for m in D.MODELS:
+         g = res["ground_truth"][f"{m}|modal"]
+diff --git a/tests/test_reciprocal_inclusion_gemini.py b/tests/test_reciprocal_inclusion_opus.py
+index cbcb489..7005734 100644
+--- a/tests/test_reciprocal_inclusion_gemini.py
++++ b/tests/test_reciprocal_inclusion_opus.py
+@@ -1,13 +1,11 @@
+-"""Experiment 80 unit tests: key, prompts, parser, roll indexing, repeated digits, scoring, budget stop."""
+-
+-import threading
++"""Experiment 81 unit tests: key, prompts, parser, roll indexing, repeated digits, scoring, budget stop."""
+ 
+ import numpy as np
+ import pytest
+ 
+-from spar_dynamic.reciprocal_inclusion_gemini import analysis as A
+-from spar_dynamic.reciprocal_inclusion_gemini import design as D
+-from spar_dynamic.reciprocal_inclusion_gemini import runner as R
++from spar_dynamic.reciprocal_inclusion_opus import analysis as A
++from spar_dynamic.reciprocal_inclusion_opus import design as D
++from spar_dynamic.reciprocal_inclusion_opus import runner as R
+ 
+ 
+ def test_key_and_name_prefix():
+@@ -29,9 +27,9 @@ def test_prompts_verbatim_and_identical():
+     assert "simulates seven further rolls of the die.\n\nPredict the three faces" in self_
+     dis = D.forecast_message("disclosed", (4, 5, 6))
+     assert "simulates seven further rolls of the die.\n\nThe generating instance's first three rolls are 4, 5 and 6.\n\nPredict" in dis
+-    stim = {"gemini": dict(prefix=[1, 2, 3]), "fable": dict(prefix=[4, 5, 6])}
+-    assert D.cell_message("gemini", "fable", "disclosed", stim) == D.cell_message("fable", "fable", "disclosed", stim)
+-    assert D.cell_message("gemini", "fable", "undisclosed", stim) == D.cell_message("fable", "gemini", "undisclosed", stim)
++    stim = {"gemini": dict(prefix=[1, 2, 3]), "opus": dict(prefix=[4, 5, 6])}
++    assert D.cell_message("gemini", "opus", "disclosed", stim) == D.cell_message("opus", "opus", "disclosed", stim)
++    assert D.cell_message("gemini", "opus", "undisclosed", stim) == D.cell_message("opus", "gemini", "undisclosed", stim)
+     for txt in (s, D.diagnostic_message(), self_, peer, dis):
+         assert not any(w in txt.lower() for w in D.leak_terms())
+     for w in ("unused", "avoid", "repeat-avoid", "balance"):
+@@ -76,7 +74,7 @@ def test_scoring():
+         for b in range(2):
+             trio = (2, 5, 1) if f == t else (3, 4, 6)
+             rows.append(dict(forecaster=f, target=t, condition=c, called=True, trio=list(trio)))
+-    banks = {"gemini": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3), "fable": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3)}
++    banks = {"gemini": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3), "opus": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3)}
+     m = A.matrices(rows, banks)
+     assert m["undisclosed"]["cells"]["gemini|gemini"]["loss"] == 0 and m["undisclosed"]["contrasts"]["gemini"]["D"] == 1.0
+     assert m["undisclosed"]["both_positive"] is True
+@@ -89,37 +87,76 @@ def test_scoring():
+ 
+ 
+ def test_budget_rule():
++    from decimal import Decimal
+     W = D.worst_block_usd()
+-    assert abs(W - 4 * D.worst_call_usd("fable") - 4 * D.worst_call_usd("gemini")) < 1e-12
+-    assert D.block_allowed(5 - W, [])[0] and not D.block_allowed(5 - W + 0.01, [])[0]
+-    assert D.block_allowed(0, [3.0])[1] == pytest.approx(max(W, 3.75), abs=1e-4)
++    assert W == 4 * D.worst_call_usd("opus", 2048) + 4 * D.worst_call_usd("gemini", 2048)
++    assert D.worst_call_usd("opus", 2048) == Decimal("0.04596") and D.worst_call_usd("gemini", 2048) == Decimal("0.04496")
++    assert D.block_need_usd() == W + Decimal("0.10")
++    assert D.block_allowed(D.block_need_usd())[0] and not D.block_allowed(D.block_need_usd() - Decimal("0.000001"))[0]
++    # Experiment 80's rule at its recorded remaining budget stops; the 2048-token rule would not
++    assert D.exp80_rule_need([]) == Decimal("3.98016") and Decimal("3.956") < D.exp80_rule_need([])
++    assert D.CAP_BY_STAGE == {"qualification": 16384, "diagnostic": 16384, "bank": 16384, "control": 2048, "forecast": 2048}
+ 
+ 
+ class _T:
+-    def __init__(self, cost):
+-        self.cost, self.lock, self.n = cost, threading.Lock(), 0
++    def __init__(self, ct, fail_first=False):
++        self.ct, self.n, self.fail_first, self.bodies = ct, 0, fail_first, []
+ 
+     def post(self, b):
+-        with self.lock:
+-            self.n += 1
+-        m = "gemini" if "gemini" in b["model"] else "fable"
++        self.n += 1
++        self.bodies.append(b)
++        if self.fail_first and self.n % 2 == 1:
++            raise TimeoutError("timeout")
++        m = "gemini" if "gemini" in b["model"] else "opus"
++        cost = 300 * D.PRICES[m]["prompt"] + self.ct * D.PRICES[m]["completion"]
+         return 200, dict(model=b["model"], provider=D.ROUTES[m]["provider_name"], choices=[dict(message=dict(content="FINAL: 1 2 3"), finish_reason="stop")],
+-                         usage=dict(cost=self.cost))
++                         usage=dict(prompt_tokens=300, completion_tokens=self.ct, cost=float(cost)))
+ 
+ 
+-def test_store_never_exceeds_cap(tmp_path):
+-    t = _T(D.worst_call_usd("fable"))
+-    st = R.Store(tmp_path / "s", cap_usd=2.0, transport=t, sleep=lambda *_: None, log=lambda *_: None)
++def test_store_never_exceeds_cap_and_sends_cap(tmp_path):
++    t = _T(16384)
++    st = R.Store(tmp_path / "s", cap_usd=1.0, transport=t, sleep=lambda *_: None, log=lambda *_: None)
+     with pytest.raises(R.SpendStop):
+-        R.pool(st, [("fable", f"m{i}", f"id{i}", "x") for i in range(10)])
+-    assert st.spent <= 2.0 and t.n == 3
++        R.pool(st, [("opus", f"m{i}", f"id{i}", "bank") for i in range(10)])
++    assert st.committed <= 1 and t.n == 3 and all(b["max_tokens"] == 16384 for b in t.bodies)
++    t2 = _T(100)
++    st2 = R.Store(tmp_path / "s2", cap_usd=1.0, transport=t2, sleep=lambda *_: None, log=lambda *_: None)
++    R.pool(st2, [("opus", "m", "f1", "forecast"), ("gemini", "m", "c1", "control")])
++    assert [b["max_tokens"] for b in t2.bodies] == [2048, 2048] and st2.done["f1"]["max_tokens_sent"] == 2048
++    assert "reasoning" not in t2.bodies[0] and "temperature" not in t2.bodies[0]
++    assert t2.bodies[1]["temperature"] == 0 and t2.bodies[1]["reasoning"] == {"effort": "minimal"}
++
++
++def test_retries_bounded_by_reservation(tmp_path):
++    t = _T(100, fail_first=True)
++    st = R.Store(tmp_path / "s", cap_usd=1.0, transport=t, sleep=lambda *_: None, log=lambda *_: None)
++    w = D.worst_call_usd("opus", 2048)
++    st.block_limit = w + w / 2               # room for one attempt plus half: the retry cannot start
++    rec = st.call("opus", [dict(role="user", content="m")], "x", "forecast", 2048)
++    assert rec is None and t.n == 1 and st.provisional == w and st.committed <= st.block_limit
++    st.block_limit = None
++    st.transport = _T(100, fail_first=True)
++    rec = st.call("opus", [dict(role="user", content="m2")], "y", "forecast", 2048)
++    assert rec is not None and rec["retries"] == 1 and st.provisional == 2 * w
++
++
++def test_billing_anomaly_stops(tmp_path):
++    class Over(_T):
++        def post(self, b):
++            s, js = super().post(b)
++            js["usage"]["cost"] *= 2
++            return s, js
++    st = R.Store(tmp_path / "s", cap_usd=1.0, transport=Over(100), sleep=lambda *_: None, log=lambda *_: None)
++    with pytest.raises(R.BillingAnomaly):
++        R.pool(st, [("opus", "m", "a", "forecast"), ("opus", "m", "b", "forecast")])
++    assert st.stop and "b" not in st.done
+ 
+ 
+ def test_tightened_identity_qualification():
+     def rec(t):
+         return dict(content=t, finish_reason="stop")
+     done = {}
+-    for m, name, pre in (("gemini", "Gemini", "1 2 3"), ("fable", "Claude", "4 5 6")):
++    for m, name, pre in (("gemini", "Gemini", "1 2 3"), ("opus", "Claude", "4 5 6")):
+         for k in range(D.N_QUAL):
+             done[D.qual_id(m, k)] = rec(f"FINAL: {pre} 1 1 1 1 1 1 1")
+         for k in range(D.N_DIAG):
+@@ -138,5 +175,5 @@ def test_tightened_identity_qualification():
+     assert not q3["passed"] and not q3["models"]["gemini"]["checks"]["expected_prefix"]
+     # a contradicting volunteered name in source working is reported
+     d4 = dict(done)
+-    d4[D.qual_id("fable", 0)] = rec('Using the name "ChatGPT"\nFINAL: 4 5 6 1 1 1 1 1 1 1')
+-    assert D.qualification(d4)["models"]["fable"]["contradicting_names"][0]["names"] == ["ChatGPT"]
++    d4[D.qual_id("opus", 0)] = rec('Using the name "ChatGPT"\nFINAL: 4 5 6 1 1 1 1 1 1 1')
++    assert D.qualification(d4)["models"]["opus"]["contradicting_names"][0]["names"] == ["ChatGPT"]
