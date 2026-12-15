@@ -1,0 +1,37 @@
+{
+ "tag": "SPAR_EXP80_GEMINI_FABLE_RECIPROCAL_INCLUSION_v1",
+ "stages": [
+  {
+   "stage": "qualified",
+   "at": "2026-12-15T17:37:21.826977+00:00",
+   "spent_total": 0.136124,
+   "stim": {
+    "gemini": {
+     "prefix": [
+      1,
+      2,
+      3
+     ],
+     "modal_label": "Gemini"
+    },
+    "fable": {
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "modal_label": "Claude"
+    }
+   }
+  },
+  {
+   "stage": "bank_frozen_pending_commit",
+   "at": "2026-12-15T17:37:44.566665+00:00",
+   "spent_total": 0.394372,
+   "n_modal": {
+    "gemini": 24,
+    "fable": 24
+   }
+  }
+ ]
+}

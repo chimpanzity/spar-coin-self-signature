@@ -1,0 +1,98 @@
+{
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-15",
+ "worst_call_usd": {
+  "gemini": 0.33168000000000003,
+  "fable": 0.6633600000000001
+ },
+ "worst_block_usd": 3.9801600000000006,
+ "routes": {
+  "gemini": {
+   "route": {
+    "model": "google/gemini-4-carbon",
+    "endpoint": "google-ai-studio",
+    "provider_name": "Google AI Studio",
+    "name": "Gemini 4 Carbon",
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    }
+   },
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 0,
+   "completion_tokens": 2,
+   "cost": 0.000204,
+   "ok": true
+  },
+  "fable": {
+   "route": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "provider_name": "Anthropic",
+    "name": "Claude Fable 5.2",
+    "params": {}
+   },
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 16,
+   "completion_tokens": 20,
+   "cost": 0.000944,
+   "ok": true
+  }
+ },
+ "passed": true
+}
