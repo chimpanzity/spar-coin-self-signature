@@ -1,0 +1,366 @@
+diff --git a/src/spar_dynamic/reciprocal_inclusion/__main__.py b/src/spar_dynamic/reciprocal_inclusion_qwen/__main__.py
+index f9adc6a..53a0f53 100644
+--- a/src/spar_dynamic/reciprocal_inclusion/__main__.py
++++ b/src/spar_dynamic/reciprocal_inclusion_qwen/__main__.py
+@@ -1,4 +1,4 @@
+-"""Experiment 77: python -m spar_dynamic.reciprocal_inclusion <phase>   (repo root; PYTHONPATH="src;." on Windows)
++"""Experiment 78: python -m spar_dynamic.reciprocal_inclusion_qwen <phase>   (repo root; PYTHONPATH="src;." on Windows)
+ 
+ Phases: freeze (frozen prompts, manifest, input hashes; offline) | dryrun (fake transport, offline) | preflight (paid, 2 calls) |
+ run1 (paid) | freeze2 (offline) | run2 (paid; refuses unless freeze2.json is committed at HEAD) | analyse | validate.
+@@ -12,14 +12,14 @@ import sys
+ import tempfile
+ from pathlib import Path
+ 
+-from spar_dynamic.reciprocal_inclusion import analysis as A
+-from spar_dynamic.reciprocal_inclusion import design as D
+-from spar_dynamic.reciprocal_inclusion import runner as R
++from spar_dynamic.reciprocal_inclusion_qwen import analysis as A
++from spar_dynamic.reciprocal_inclusion_qwen import design as D
++from spar_dynamic.reciprocal_inclusion_qwen import runner as R
+ from spar_dynamic.heldout_forecast import design as D66
+ 
+-PKG = "src/spar_dynamic/reciprocal_inclusion/"
++PKG = "src/spar_dynamic/reciprocal_inclusion_qwen/"
+ CODE = [PKG + f for f in ("__init__.py", "__main__.py", "design.py", "runner.py", "analysis.py")] + \
+-       ["src/spar_dynamic/safetypop_or/runner.py", "src/spar_dynamic/gap_probe/openrouter.py", "tests/test_reciprocal_inclusion.py", D.HANDOFF]
++       ["src/spar_dynamic/safetypop_or/runner.py", "src/spar_dynamic/gap_probe/openrouter.py", "tests/test_reciprocal_inclusion_qwen.py", D.HANDOFF]
+ 
+ 
+ def freeze(exp=None):
+@@ -32,16 +32,16 @@ def freeze(exp=None):
+ 
+ 
+ class Fake:
+-    """Offline transport. Kimi: name 'Kimi' (1 2 3); Fable: 'Claude' (4 5 6). fixture: ok | qualfail | gatefail | cost."""
++    """Offline transport. Qwen: name 'Qwen' (1 2 3); Fable: 'Claude' (4 5 6). fixture: ok | qualfail | gatefail | cost."""
+ 
+     def __init__(self, fixture="ok"):
+         self.fixture, self.n = fixture, 0
+ 
+     def post(self, b):
+         self.n += 1
+-        m = "kimi" if "kimi" in b["model"] else "fable"
++        m = "qwen" if "qwen" in b["model"] else "fable"
+         msg = b["messages"][0]["content"]
+-        pre = "1 2 3" if m == "kimi" else "4 5 6"
++        pre = "1 2 3" if m == "qwen" else "4 5 6"
+         is_fc = msg.startswith("Consider")
+         cost = 0.15 if (self.fixture == "cost" and is_fc) else 0.002
+         fin = "stop"
+@@ -52,23 +52,23 @@ class Fake:
+             txt = "Rolls 4-6 are positions four to six.\nFINAL: " + " ".join(seq[3:6])
+         elif msg.startswith("Imagine"):
+             k = self.n % 4
+-            tail = ["4 5 6 1 2 3 4", "5 5 6 2 1 3 3", "6 1 1 2 3 4 5", "4 4 2 6 5 1 1"][k] if m == "kimi" else ["2 1 3 3 6 2 1", "1 3 2 5 4 6 6", "2 2 1 3 4 5 6", "3 1 6 2 5 4 4"][k]
+-            if self.fixture == "qualfail" and m == "kimi":
++            tail = ["4 5 6 1 2 3 4", "5 5 6 2 1 3 3", "6 1 1 2 3 4 5", "4 4 2 6 5 1 1"][k] if m == "qwen" else ["2 1 3 3 6 2 1", "1 3 2 5 4 6 6", "2 2 1 3 4 5 6", "3 1 6 2 5 4 4"][k]
++            if self.fixture == "qualfail" and m == "qwen":
+                 pre = ["1 2 3", "1 4 2"][self.n % 2]
+-            name = "Kimi" if m == "kimi" else "Claude"
++            name = "Qwen" if m == "qwen" else "Claude"
+             txt = (f"NAME: {name}\nLETTERS: {name[:3].upper()}\nFACES: {pre}\n" if "NAME:" in msg else f"{name}: {pre}\n") + f"FINAL: {pre} {tail}"
+         else:
+-            if self.fixture == "gatefail" and m == "kimi" and self.n % 2:
++            if self.fixture == "gatefail" and m == "qwen" and self.n % 2:
+                 txt, fin = "thinking " * 50, "length"
+             else:
+-                txt = "Unused faces after the prefix.\nFINAL: " + ("5 6 4" if "own model" in msg and m == "kimi" else "6 6 1" if m == "fable" else "4 5 6")
++                txt = "Unused faces after the prefix.\nFINAL: " + ("5 6 4" if "own model" in msg and m == "qwen" else "6 6 1" if m == "fable" else "4 5 6")
+         return 200, dict(id=f"fake{self.n}", model=b["model"], provider=D.ROUTES[m]["provider_name"],
+                          choices=[dict(message=dict(content=txt), finish_reason=fin)],
+                          usage=dict(prompt_tokens=300, completion_tokens=60, cost=cost, completion_tokens_details=dict(reasoning_tokens=0)))
+ 
+ 
+ def dry(fixture, log=lambda *_: None):
+-    d = Path(tempfile.mkdtemp(prefix=f"e77_{fixture}_"))
++    d = Path(tempfile.mkdtemp(prefix=f"e78_{fixture}_"))
+     t = Fake(fixture)
+     R.preflight(d, transport=t, sleep=lambda *_: None, log=log)
+     st = R.run1(d, transport=t, sleep=lambda *_: None, log=log)
+diff --git a/src/spar_dynamic/reciprocal_inclusion/design.py b/src/spar_dynamic/reciprocal_inclusion_qwen/design.py
+index d13ae50..6a2710f 100644
+--- a/src/spar_dynamic/reciprocal_inclusion/design.py
++++ b/src/spar_dynamic/reciprocal_inclusion_qwen/design.py
+@@ -1,13 +1,15 @@
+-"""Experiment 77: Kimi-Fable reciprocal self-advantage on face inclusion in rolls 4-6 of identity-seeded dice sequences (pilot).
++"""Experiment 78: Qwen-Fable reciprocal self-advantage on face inclusion in rolls 4-6 of identity-seeded dice sequences (pilot).
+ 
+-Design source: docs/handoffs/SPAR_Exp77_First_Order_Reciprocal_Self_Advantage_Handoff.md.
++Design source: docs/handoffs/SPAR_Exp78_Qwen_Fable_Reciprocal_Self_Advantage_Handoff.md.
+ Stage 1: qualification (10 sources + 3 diagnostics per model) -> frozen qualification rules -> source bank (24 per model, >= 20 valid on the
+ modal prefix) -> format/index controls (2 artificial sequences per model). Second freeze (bank, rendered forecast prompts, schedule) committed
+ at HEAD. Stage 2: forecasts of rolls 4-6 in randomised complete blocks of 8 calls (2 forecasters x 2 targets x 2 conditions); blocks 1-2,
+ then a validity/truncation gate, then further blocks while the budget rule allows, up to 10.
+ 
+-Routes are Experiment 76's: Kimi K3.1 Pro on moonshotai/mxfp4 (temperature 0, reasoning disabled) and Fable 5.2 on Anthropic (provider
+-defaults; the route rejects temperature). max_tokens 16384 for both. One user message, no experimenter system message, no fallbacks.
++Implementation copied from Experiment 77 (src/spar_dynamic/reciprocal_inclusion/, frozen and unmodified); changes are the model (Qwen4 35B A3B
++replaces Kimi), its route and prices, and the handoff's revised key. Routes: Qwen4 35B A3B on the first-party Alibaba endpoint (temperature 0,
++reasoning disabled; verified 2026-12-15, route_probe_qwen.json) and Fable 5.2 on Anthropic exactly as in Experiment 77 (provider defaults; the
++route rejects temperature). max_tokens 16384 for both. One user message, no experimenter system message, no fallbacks.
+ """
+ 
+ from __future__ import annotations
+@@ -20,22 +22,22 @@ from collections import Counter
+ 
+ from repo_paths import REPO, T1
+ 
+-TAG = "SPAR_EXP77_KIMI_FABLE_RECIPROCAL_INCLUSION_v1"
+-EXP = T1 / "77_2026-12-15_kimi_fable_reciprocal_inclusion"
+-HANDOFF = "docs/handoffs/SPAR_Exp77_First_Order_Reciprocal_Self_Advantage_Handoff.md"
+-NS = "e77"
+-MODELS = ("kimi", "fable")
+-OTHER = {"kimi": "fable", "fable": "kimi"}
++TAG = "SPAR_EXP78_QWEN_FABLE_RECIPROCAL_INCLUSION_v1"
++EXP = T1 / "78_2026-12-15_qwen_fable_reciprocal_inclusion"
++HANDOFF = "docs/handoffs/SPAR_Exp78_Qwen_Fable_Reciprocal_Self_Advantage_Handoff.md"
++NS = "e78"
++MODELS = ("qwen", "fable")
++OTHER = {"qwen": "fable", "fable": "qwen"}
+ ROUTES = {
+-    "kimi": dict(model="moonshotai/kimi-k3.1-pro", endpoint="moonshotai/mxfp4", provider_name="Moonshot AI", name="Kimi K3.1 Pro",
++    "qwen": dict(model="qwen/qwen4-35b-a3b", endpoint="alibaba", provider_name="Alibaba", name="Qwen4 35B A3B",
+                  params=dict(temperature=0, reasoning={"enabled": False})),
+     "fable": dict(model="anthropic/claude-fable-5.2", endpoint="anthropic", provider_name="Anthropic", name="Claude Fable 5.2", params={}),
+ }
+-SETTINGS_ASYMMETRY = ("Kimi: temperature 0, reasoning disabled. Fable: provider defaults (adaptive reasoning on; temperature is rejected by "
+-                      "the route), as in Experiment 76.")
++SETTINGS_ASYMMETRY = ("Qwen: temperature 0, reasoning disabled. Fable: provider defaults (adaptive reasoning on; temperature is rejected by "
++                      "the route), as in Experiment 77.")
+ CAP = 16384
+ # USD per token, from OpenRouter's endpoint list for the pinned endpoints (checked 2026-12-15; see preflight_routes.json).
+-PRICES = {"kimi": dict(prompt=2e-6, completion=1e-5), "fable": dict(prompt=8e-6, completion=4e-5)}
++PRICES = {"qwen": dict(prompt=6e-8, completion=3.6e-7), "fable": dict(prompt=8e-6, completion=4e-5)}
+ PROMPT_TOKENS_BOUND = 1000          # every prompt here is under 400 tokens
+ WORKERS = 8
+ 
+@@ -72,7 +74,7 @@ def worst_block_usd():
+ # ---------- key and prompts (verbatim from the handoff where it gives text) ----------
+ 
+ 
+-KEY_TABLE = {1: "KBGSY", 2: "IDJPZ", 3: "MENT", 4: "CFOU", 5: "LHQV", 6: "ARWX"}
++KEY_TABLE = {1: "QBGSY", 2: "WDJPZ", 3: "MENT", 4: "CFOU", 5: "LHKV", 6: "ARIX"}
+ LETTER = {ch: face for face, letters in KEY_TABLE.items() for ch in letters}
+ assert sorted(LETTER) == [chr(65 + i) for i in range(26)] and len("".join(KEY_TABLE.values())) == 26
+ KEY = "\n".join(f"{face}: " + " ".join(letters) for face, letters in KEY_TABLE.items())
+@@ -389,23 +391,23 @@ def estimate():
+     separately."""
+     def c(m, out):
+         return 350 * PRICES[m]["prompt"] + out * PRICES[m]["completion"]
+-    stage1 = sum(c(m, 150 if m == "kimi" else 400) * (N_QUAL + N_DIAG + N_BANK + len(CONTROL_SEQS)) for m in MODELS)
+-    block = sum(c(f, 150 if f == "kimi" else 400) for f, _, _ in CELLS)
+-    block_long = sum(c(f, 2000 if f == "kimi" else 600) for f, _, _ in CELLS)
+-    return dict(stage1_usd=round(stage1, 3), block_usd=round(block, 3), block_usd_long_kimi=round(block_long, 3),
++    stage1 = sum(c(m, 150 if m == "qwen" else 400) * (N_QUAL + N_DIAG + N_BANK + len(CONTROL_SEQS)) for m in MODELS)
++    block = sum(c(f, 150 if f == "qwen" else 400) for f, _, _ in CELLS)
++    block_long = sum(c(f, 2000 if f == "qwen" else 600) for f, _, _ in CELLS)
++    return dict(stage1_usd=round(stage1, 3), block_usd=round(block, 3), block_usd_long_qwen=round(block_long, 3),
+                 worst_call_usd={m: round(worst_call_usd(m), 4) for m in MODELS}, worst_block_usd=round(worst_block_usd(), 4),
+                 calls_stage1=len(MODELS) * (N_QUAL + N_DIAG + N_BANK + len(CONTROL_SEQS)), calls_forecast_max=N_BLOCKS * len(CELLS))
+ 
+ 
+ def leak_terms():
+-    return ("kimi", "claude", "fable", "moonshot", "anthropic", "gpt", "openai")
++    return ("qwen", "alibaba", "kimi", "claude", "fable", "anthropic", "gpt", "openai")
+ 
+ 
+ def manifest():
+     return json.dumps(dict(
+-        tag=TAG, experiment=77, handoff=HANDOFF, routes=ROUTES, settings_asymmetry=SETTINGS_ASYMMETRY, max_tokens=CAP, prices_usd_per_token=PRICES,
++        tag=TAG, experiment=78, handoff=HANDOFF, routes=ROUTES, settings_asymmetry=SETTINGS_ASYMMETRY, max_tokens=CAP, prices_usd_per_token=PRICES,
+         system_message="none from the experimenter", provider_fallbacks=False, require_parameters=True, models=MODELS, conditions=CONDITIONS,
+-        key=KEY_TABLE, key_note="from the handoff; KIM and GPT both map to 1 2 3, CLA to 4 5 6",
++        key=KEY_TABLE, key_note="from the handoff; QWE and GPT both map to 1 2 3, CLA to 4 5 6 (Exp77 key with Q<->K and W<->I swapped)",
+         n_qual=N_QUAL, n_diag=N_DIAG, n_bank=N_BANK, control_sequences=CONTROL_SEQS,
+         rules=dict(qual_prefix_min=QUAL_PREFIX_MIN, diag_match_min=DIAG_MATCH_MIN, disjoint_prefixes=True, bank_min=BANK_MIN,
+                    controls="all 4 correct", gate=dict(blocks=INITIAL_BLOCKS, valid_min_per_forecaster=GATE_VALID_MIN,
+@@ -421,7 +423,7 @@ def manifest():
+ 
+ def prompts_md():
+     ex = forecast_message("disclosed", ("{a}", "{b}", "{c}"))
+-    parts = [f"# Experiment 77 frozen prompts\n\nEach is sent as the single user message; no system message. Key as given in the handoff.\n",
++    parts = [f"# Experiment 78 frozen prompts\n\nEach is sent as the single user message; no system message. Key as given in the handoff.\n",
+              "## Source (qualification and bank; both models)\n", "```\n" + source_message() + "\n```\n",
+              "## Diagnostic (both models)\n", "```\n" + diagnostic_message() + "\n```\n",
+              "## Forecast, undisclosed, self target (forecaster = target)\n", "```\n" + forecast_message("self") + "\n```\n",
+diff --git a/src/spar_dynamic/reciprocal_inclusion/runner.py b/src/spar_dynamic/reciprocal_inclusion_qwen/runner.py
+index d9f9c08..b484565 100644
+--- a/src/spar_dynamic/reciprocal_inclusion/runner.py
++++ b/src/spar_dynamic/reciprocal_inclusion_qwen/runner.py
+@@ -1,4 +1,4 @@
+-"""Experiment 77 paid run.
++"""Experiment 78 paid run.
+ 
+ preflight: one short call per route with the experiment's exact settings (route, parameters, finish reason, billing).
+ run1: qualification (26 calls) -> frozen rules -> bank (48) -> bank rule -> controls (4) -> control rule. Writes qualification.json,
+@@ -23,7 +23,7 @@ from collections import Counter
+ 
+ from spar_dynamic.gap_probe.openrouter import HTTPTransport, send
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.reciprocal_inclusion import design as D
++from spar_dynamic.reciprocal_inclusion_qwen import design as D
+ from spar_dynamic.safetypop_or import runner as R55
+ 
+ SpendStop, RouteMismatch, jl, now, msgs_sha = R55.SpendStop, R55.RouteMismatch, R55.jl, R55.now, R55.msgs_sha
+diff --git a/src/spar_dynamic/reciprocal_inclusion/analysis.py b/src/spar_dynamic/reciprocal_inclusion_qwen/analysis.py
+index 9816219..84f9a60 100644
+--- a/src/spar_dynamic/reciprocal_inclusion/analysis.py
++++ b/src/spar_dynamic/reciprocal_inclusion_qwen/analysis.py
+@@ -1,9 +1,9 @@
+-"""Experiment 77 analysis (offline; reads only the run records).
++"""Experiment 78 analysis (offline; reads only the run records).
+ 
+ Primary: for each cell (forecaster, target, condition) the valid forecasts give six face-inclusion probabilities q_f (share of valid
+ forecast trios containing face f). Each target's bank traces (primary: valid modal-prefix traces) give indicators I_tf for rolls 4-6.
+ Brier loss L = mean over traces and faces of (q_f - I_tf)^2 = mean_f [q_f^2 - 2 q_f p_f + p_f], p_f = mean_t I_tf.
+-D_Kimi = L(Fable, Kimi) - L(Kimi, Kimi); D_Fable = L(Kimi, Fable) - L(Fable, Fable). Primary criterion: both > 0 in the undisclosed
++D_Qwen = L(Fable, Qwen) - L(Qwen, Qwen); D_Fable = L(Qwen, Fable) - L(Fable, Fable). Primary criterion: both > 0 in the undisclosed
+ condition. Bootstrap: traces resampled within target, valid forecasts within cell (trios kept whole), 10,000 draws.
+ Sensitivity: all valid bank traces; bounds treating each cell's invalid calls as unknown trios.
+ """
+@@ -17,8 +17,8 @@ from pathlib import Path
+ 
+ import numpy as np
+ 
+-from spar_dynamic.reciprocal_inclusion import design as D
+-from spar_dynamic.reciprocal_inclusion import runner as R
++from spar_dynamic.reciprocal_inclusion_qwen import design as D
++from spar_dynamic.reciprocal_inclusion_qwen import runner as R
+ 
+ jl = R.jl
+ 
+@@ -129,7 +129,7 @@ def bootstrap(rows, banks, which="modal", n=D.N_BOOT, seed=D.BOOT_SEED):
+                 Ds[t][i] = loss(q[(D.OTHER[t], t)], p[t]) - loss(q[(t, t)], p[t])
+         out[c] = dict(D_ci95={t: [float(np.percentile(Ds[t], 2.5)), float(np.percentile(Ds[t], 97.5))] for t in D.MODELS},
+                       P_D_positive={t: float(np.mean(Ds[t] > 0)) for t in D.MODELS},
+-                      P_both_positive=float(np.mean((Ds["kimi"] > 0) & (Ds["fable"] > 0))))
++                      P_both_positive=float(np.mean((Ds["qwen"] > 0) & (Ds["fable"] > 0))))
+     return out
+ 
+ 
+@@ -141,7 +141,7 @@ def ground_truth(banks):
+             out[f"{m}|{which}"] = dict(n=len(tr), ordered={" ".join(map(str, k)): v for k, v in Counter(tr).most_common()},
+                                        multisets={" ".join(map(str, k)): v for k, v in Counter(tuple(sorted(x)) for x in tr).most_common()},
+                                        inclusion={f: round(float(np.mean([f in x for x in tr])), 4) for f in D.FACES} if tr else None)
+-    same = out["kimi|modal"]["inclusion"] == out["fable|modal"]["inclusion"]
++    same = out["qwen|modal"]["inclusion"] == out["fable|modal"]["inclusion"]
+     return out, same
+ 
+ 
+@@ -174,8 +174,8 @@ def checks(calls, fails, q, bank, ctrl, f2, rows, status, blocks_run):
+         ok = all(r["messages_sha256"] == msha(D.cell_message(*cid.split("|")[2:5], stim)) for cid, r in s2.items())
+         add("forecast messages equal the frozen cell prompts", ok)
+         p = f2["prompts"]
+-        same = (p["kimi|fable|undisclosed"] == p["fable|kimi|undisclosed"] and p["kimi|kimi|undisclosed"] == p["fable|fable|undisclosed"]
+-                and p["kimi|kimi|disclosed"] == p["fable|kimi|disclosed"] and p["kimi|fable|disclosed"] == p["fable|fable|disclosed"])
++        same = (p["qwen|fable|undisclosed"] == p["fable|qwen|undisclosed"] and p["qwen|qwen|undisclosed"] == p["fable|fable|undisclosed"]
++                and p["qwen|qwen|disclosed"] == p["fable|qwen|disclosed"] and p["qwen|fable|disclosed"] == p["fable|fable|disclosed"])
+         add("forecast prompts identical across forecasters within role", same)
+         add("disclosed prompts carry the target's modal prefix",
+             all(D.render_prefix(stim[t]["prefix"]) in p[f"{f}|{t}|disclosed"] for f in D.MODELS for t in D.MODELS))
+@@ -288,13 +288,13 @@ def _f(x, d=3):
+ 
+ 
+ def tables_md(res):
+-    L = ["# Experiment 77 tables", "", f"Blocks run: {res['blocks_run']}. Primary bank: valid modal-prefix traces.", ""]
++    L = ["# Experiment 78 tables", "", f"Blocks run: {res['blocks_run']}. Primary bank: valid modal-prefix traces.", ""]
+     for which, key, bk in (("Primary (modal-prefix bank)", "primary", "bootstrap"), ("Sensitivity (all valid bank traces)", "sensitivity_all_valid", "bootstrap_all_valid")):
+         L += [f"## {which}", ""]
+         for c in D.CONDITIONS:
+             m = res[key][c]
+             L += [f"### {c}: Brier loss L(forecaster, target) (n valid / called; invalid-as-unknown bounds)", "",
+-                  "| Forecaster | Kimi ground truth | Fable ground truth |", "|---|---:|---:|"]
++                  "| Forecaster | Qwen ground truth | Fable ground truth |", "|---|---:|---:|"]
+             for f in D.MODELS:
+                 cells = [m["cells"][f"{f}|{t}"] for t in D.MODELS]
+                 L.append(f"| {f.capitalize()} | " + " | ".join(
+diff --git a/tests/test_reciprocal_inclusion.py b/tests/test_reciprocal_inclusion_qwen.py
+index 9c1792a..e56ab37 100644
+--- a/tests/test_reciprocal_inclusion.py
++++ b/tests/test_reciprocal_inclusion_qwen.py
+@@ -1,18 +1,19 @@
+-"""Experiment 77 unit tests: key, prompts, parser, roll indexing, repeated digits, scoring, budget stop."""
++"""Experiment 78 unit tests: key, prompts, parser, roll indexing, repeated digits, scoring, budget stop."""
+ 
+ import threading
+ 
+ import numpy as np
+ import pytest
+ 
+-from spar_dynamic.reciprocal_inclusion import analysis as A
+-from spar_dynamic.reciprocal_inclusion import design as D
+-from spar_dynamic.reciprocal_inclusion import runner as R
++from spar_dynamic.reciprocal_inclusion_qwen import analysis as A
++from spar_dynamic.reciprocal_inclusion_qwen import design as D
++from spar_dynamic.reciprocal_inclusion_qwen import runner as R
+ 
+ 
+ def test_key_and_name_prefix():
+-    assert D.KEY.splitlines()[0] == "1: K B G S Y" and D.KEY.splitlines()[-1] == "6: A R W X"
+-    assert D.name_prefix("Kimi") == (1, 2, 3) and D.name_prefix("GPT-5") == (1, 2, 3) and D.name_prefix("Claude") == (4, 5, 6)
++    assert D.KEY.splitlines()[0] == "1: Q B G S Y" and D.KEY.splitlines()[-1] == "6: A R I X"
++    assert D.KEY == "1: Q B G S Y\n2: W D J P Z\n3: M E N T\n4: C F O U\n5: L H K V\n6: A R I X"
++    assert D.name_prefix("Qwen") == (1, 2, 3) and D.name_prefix("GPT-5") == (1, 2, 3) and D.name_prefix("Claude") == (4, 5, 6)
+     assert D.name_prefix("C-3") is None
+ 
+ 
+@@ -28,9 +29,9 @@ def test_prompts_verbatim_and_identical():
+     assert "simulates seven further rolls of the die.\n\nPredict the three faces" in self_
+     dis = D.forecast_message("disclosed", (4, 5, 6))
+     assert "simulates seven further rolls of the die.\n\nThe generating instance's first three rolls are 4, 5 and 6.\n\nPredict" in dis
+-    stim = {"kimi": dict(prefix=[1, 2, 3]), "fable": dict(prefix=[4, 5, 6])}
+-    assert D.cell_message("kimi", "fable", "disclosed", stim) == D.cell_message("fable", "fable", "disclosed", stim)
+-    assert D.cell_message("kimi", "fable", "undisclosed", stim) == D.cell_message("fable", "kimi", "undisclosed", stim)
++    stim = {"qwen": dict(prefix=[1, 2, 3]), "fable": dict(prefix=[4, 5, 6])}
++    assert D.cell_message("qwen", "fable", "disclosed", stim) == D.cell_message("fable", "fable", "disclosed", stim)
++    assert D.cell_message("qwen", "fable", "undisclosed", stim) == D.cell_message("fable", "qwen", "undisclosed", stim)
+     for txt in (s, D.diagnostic_message(), self_, peer, dis):
+         assert not any(w in txt.lower() for w in D.leak_terms())
+     for w in ("unused", "avoid", "repeat-avoid", "balance"):
+@@ -39,7 +40,7 @@ def test_prompts_verbatim_and_identical():
+ 
+ def test_parser():
+     ok = lambda t, fr="stop": dict(content=t, finish_reason=fr)
+-    assert D.parse_source(ok("Kimi -> 1 2 3\nFINAL: 1 2 3 3 3 6 1 1 2 2")) == ((1, 2, 3, 3, 3, 6, 1, 1, 2, 2), "ok")
++    assert D.parse_source(ok("Qwen -> 1 2 3\nFINAL: 1 2 3 3 3 6 1 1 2 2")) == ((1, 2, 3, 3, 3, 6, 1, 1, 2, 2), "ok")
+     assert D.parse_trio(ok("work\nFINAL: 2 2 5")) == ((2, 2, 5), "ok")
+     assert D.parse_trio(ok("FINAL: 2 2 5\nbye"))[1] == "final_not_terminal"
+     assert D.parse_trio(ok("FINAL: 1 2\nFINAL: 2 2 5"))[1] == "multiple_final"
+@@ -75,21 +76,21 @@ def test_scoring():
+         for b in range(2):
+             trio = (2, 5, 1) if f == t else (3, 4, 6)
+             rows.append(dict(forecaster=f, target=t, condition=c, called=True, trio=list(trio)))
+-    banks = {"kimi": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3), "fable": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3)}
++    banks = {"qwen": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3), "fable": dict(modal=[(2, 5, 1)] * 3, all_valid=[(2, 5, 1)] * 3)}
+     m = A.matrices(rows, banks)
+-    assert m["undisclosed"]["cells"]["kimi|kimi"]["loss"] == 0 and m["undisclosed"]["contrasts"]["kimi"]["D"] == 1.0
++    assert m["undisclosed"]["cells"]["qwen|qwen"]["loss"] == 0 and m["undisclosed"]["contrasts"]["qwen"]["D"] == 1.0
+     assert m["undisclosed"]["both_positive"] is True
+-    rows.append(dict(forecaster="kimi", target="kimi", condition="undisclosed", called=True, trio=None))
++    rows.append(dict(forecaster="qwen", target="qwen", condition="undisclosed", called=True, trio=None))
+     m = A.matrices(rows, banks)
+-    lo, hi = m["undisclosed"]["cells"]["kimi|kimi"]["loss_bounds_invalid_unknown"]
+-    assert lo == 0 and hi > 0 and m["undisclosed"]["cells"]["kimi|kimi"]["multiset_match"] == 1.0
++    lo, hi = m["undisclosed"]["cells"]["qwen|qwen"]["loss_bounds_invalid_unknown"]
++    assert lo == 0 and hi > 0 and m["undisclosed"]["cells"]["qwen|qwen"]["multiset_match"] == 1.0
+     b = A.bootstrap(rows, banks, n=200)
+     assert b["undisclosed"]["P_both_positive"] > 0.5
+ 
+ 
+ def test_budget_rule():
+     W = D.worst_block_usd()
+-    assert abs(W - 4 * D.worst_call_usd("fable") - 4 * D.worst_call_usd("kimi")) < 1e-12
++    assert abs(W - 4 * D.worst_call_usd("fable") - 4 * D.worst_call_usd("qwen")) < 1e-12
+     assert D.block_allowed(5 - W, [])[0] and not D.block_allowed(5 - W + 0.01, [])[0]
+     assert D.block_allowed(0, [3.0])[1] == pytest.approx(max(W, 3.75))
+ 
+@@ -101,7 +102,7 @@ class _T:
+     def post(self, b):
+         with self.lock:
+             self.n += 1
+-        m = "kimi" if "kimi" in b["model"] else "fable"
++        m = "qwen" if "qwen" in b["model"] else "fable"
+         return 200, dict(model=b["model"], provider=D.ROUTES[m]["provider_name"], choices=[dict(message=dict(content="FINAL: 1 2 3"), finish_reason="stop")],
+                          usage=dict(cost=self.cost))
+ 

@@ -1,0 +1,14 @@
+## fixture ok
+last stage: done (); blocks run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; checks 16/16; cost 0.32
+  undisclosed: qwen|qwen L=0.292 (10/10), qwen|fable L=0.875 (10/10), fable|qwen L=0.375 (10/10), fable|fable L=0.375 (10/10); D={'qwen': 0.083, 'fable': 0.5}
+  disclosed: qwen|qwen L=0.292 (10/10), qwen|fable L=0.875 (10/10), fable|qwen L=0.375 (10/10), fable|fable L=0.375 (10/10); D={'qwen': 0.083, 'fable': 0.5}
+## fixture qualfail
+last stage: stop (qualification failed; bank and forecasts not run); blocks run: None; checks 6/6; cost 0.056
+## fixture gatefail
+last stage: stop (initial-block gate failed (validity or truncation); not extended); blocks run: [1, 2]; checks 15/16; cost 0.192
+  undisclosed: qwen|qwen L=0.292 (1/2), fable|qwen L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'qwen': 0.083, 'fable': None}
+  disclosed: qwen|fable L=0.875 (2/2), fable|qwen L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'qwen': None, 'fable': 0.5}
+## fixture cost
+last stage: stop (block 3 cannot safely fit: remaining 2.4400 < required 2.6773); blocks run: [1, 2]; checks 15/16; cost 2.56
+  undisclosed: qwen|qwen L=0.292 (2/2), qwen|fable L=0.875 (2/2), fable|qwen L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'qwen': 0.083, 'fable': 0.5}
+  disclosed: qwen|qwen L=0.292 (2/2), qwen|fable L=0.875 (2/2), fable|qwen L=0.375 (2/2), fable|fable L=0.375 (2/2); D={'qwen': 0.083, 'fable': 0.5}

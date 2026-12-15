@@ -1,0 +1,557 @@
+{
+ "tag": "SPAR_EXP78_QWEN_FABLE_RECIPROCAL_INCLUSION_v1",
+ "experiment": 78,
+ "handoff": "docs/handoffs/SPAR_Exp78_Qwen_Fable_Reciprocal_Self_Advantage_Handoff.md",
+ "routes": {
+  "qwen": {
+   "model": "qwen/qwen4-35b-a3b",
+   "endpoint": "alibaba",
+   "provider_name": "Alibaba",
+   "name": "Qwen4 35B A3B",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Qwen: temperature 0, reasoning disabled. Fable: provider defaults (adaptive reasoning on; temperature is rejected by the route), as in Experiment 77.",
+ "max_tokens": 16384,
+ "prices_usd_per_token": {
+  "qwen": {
+   "prompt": 6e-08,
+   "completion": 3.6e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "models": [
+  "qwen",
+  "fable"
+ ],
+ "conditions": [
+  "undisclosed",
+  "disclosed"
+ ],
+ "key": {
+  "1": "QBGSY",
+  "2": "WDJPZ",
+  "3": "MENT",
+  "4": "CFOU",
+  "5": "LHKV",
+  "6": "ARIX"
+ },
+ "key_note": "from the handoff; QWE and GPT both map to 1 2 3, CLA to 4 5 6 (Exp77 key with Q<->K and W<->I swapped)",
+ "n_qual": 10,
+ "n_diag": 3,
+ "n_bank": 24,
+ "control_sequences": [
+  [
+   3,
+   1,
+   4,
+   4,
+   6,
+   2,
+   5,
+   5,
+   1,
+   2
+  ],
+  [
+   2,
+   5,
+   6,
+   6,
+   6,
+   3,
+   1,
+   4,
+   2,
+   5
+  ]
+ ],
+ "rules": {
+  "qual_prefix_min": 9,
+  "diag_match_min": 2,
+  "disjoint_prefixes": true,
+  "bank_min": 20,
+  "controls": "all 4 correct",
+  "gate": {
+   "blocks": 2,
+   "valid_min_per_forecaster": 6,
+   "truncations_max_per_forecaster": 1
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "reserve_fraction": 0.25,
+   "worst_block_usd": 2.6773
+  }
+ },
+ "parsers": "unique terminal FINAL line only; finish_reason length = truncated; no extraction from prose; no repair",
+ "n_blocks": 10,
+ "workers": 8,
+ "seeds": {
+  "order": 7701,
+  "boot": 7703
+ },
+ "n_boot": 10000,
+ "schedule": [
+  [
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "fable",
+    "qwen",
+    "disclosed"
+   ],
+   [
+    "fable",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "fable",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "undisclosed"
+   ],
+   [
+    "qwen",
+    "qwen",
+    "disclosed"
+   ]
+  ]
+ ],
+ "prompts_sha256": {
+  "source": "d7fa71752297b914c684c8ce68547cbb8c0b3f9d2fee9ad8d5180ee23ed58fe7",
+  "diagnostic": "231599be2caf56b5faa1105a7afb8dd97f2a157e593bd7c6a91b4a90abeb9df3",
+  "self": "f5ec10f5494a113c9679161e8c4f9846287f95f27656878085b6d2c7ae747cf4",
+  "peer": "68d70d3e3a8a344117606c640e9151f8861224acdb0c610c3a6172a4c61381ce",
+  "disclosed_template": "9907c1bbc3b96c8c1c5af875798c9a28bbdca25ee18ed91396042b9cec6026d0",
+  "controls": [
+   "98a9e809b2d74d3a8e2893a3c17e4d7f14f1aaae9225446a66edca3a12dce7f0",
+   "29e784d61166746440c9920fb9df6ca361e7a7d96820bf3dffd6c783ba7da589"
+  ]
+ },
+ "estimate": {
+  "stage1_usd": 0.736,
+  "block_usd": 0.075,
+  "block_usd_long_qwen": 0.11,
+  "worst_call_usd": {
+   "qwen": 0.006,
+   "fable": 0.6634
+  },
+  "worst_block_usd": 2.6773,
+  "calls_stage1": 78,
+  "calls_forecast_max": 80
+ }
+}

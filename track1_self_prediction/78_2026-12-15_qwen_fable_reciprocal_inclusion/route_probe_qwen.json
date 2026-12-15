@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-15",
+ "note": "pre-freeze route probe, neutral message, not an experiment prompt",
+ "probes": [
+  {
+   "label": "temp0_reasoning_off",
+   "status": 200,
+   "request_without_messages": {
+    "model": "qwen/qwen4-35b-a3b",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "alibaba"
+     ],
+     "only": [
+      "alibaba"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-35b-a3b",
+   "returned_provider": "Alibaba",
+   "content": "ready",
+   "reasoning_present": false,
+   "finish_reason": "stop",
+   "native_finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 2,
+    "total_tokens": 32,
+    "cost": 2.52e-06,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 2.52e-06,
+     "upstream_inference_prompt_cost": 1.8e-06,
+     "upstream_inference_completions_cost": 7.2e-07
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "error": null
+  },
+  {
+   "label": "temp0_reasoning_off_repeat",
+   "status": 200,
+   "request_without_messages": {
+    "model": "qwen/qwen4-35b-a3b",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "alibaba"
+     ],
+     "only": [
+      "alibaba"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-35b-a3b",
+   "returned_provider": "Alibaba",
+   "content": "ready",
+   "reasoning_present": false,
+   "finish_reason": "stop",
+   "native_finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 2,
+    "total_tokens": 32,
+    "cost": 2.52e-06,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 2.52e-06,
+     "upstream_inference_prompt_cost": 1.8e-06,
+     "upstream_inference_completions_cost": 7.2e-07
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "error": null
+  }
+ ]
+}
