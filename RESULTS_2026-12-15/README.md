@@ -1,5 +1,20 @@
 # Results, 2026-12-15
 
+**Track 1, experiment 79 (small feasibility pilot): frontier model identity qualification screen (OpenRouter).**
+
+- Nine pinned routes × three probes (direct "NAME:", Experiment 78's dice diagnostic, Experiment 78's source task) × 3 rounds; 81/81 calls; checks 6/6.
+- **Pass:** Fable 5.2 and Opus 5.5 ("Claude"), GPT-6.3 Astra and GPT-6.2 Sol ("ChatGPT"), Gemini 4 Carbon ("Gemini 4 Carbon" / "Gemini").
+- **Fail:** Grok 4.7 (declines to use a name in the dice prompts), Qwen4 Max ("Qwen" directly, "Claude" in the dice context), GLM 5.3 (correct "GLM", but 2/3 sources broken by leaked template tokens), DeepSeek V4 Pro 0813 (invented "Michael"/"Alex"; once "Gemini").
+- CLA and CHA share letters, so no Claude–GPT pair can have disjoint prefixes. **Recommended next pair: Fable + Gemini (CLA / GEM); backup Sol + Gemini (CHA / GEM).** Proposed, not tested.
+
+Cost: $0.18 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp79/REPORT.md](exp79/REPORT.md) |
+| Tables | [exp79/tables/](exp79/tables/): `tables.md`, `summary.json`, `calls.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/79_2026-12-15_frontier_identity_screen/](../track1_self_prediction/79_2026-12-15_frontier_identity_screen/) |
+
 **Track 1, experiment 78 (pilot): Qwen vs. Fable, reciprocal self-advantage on face inclusion in rolls 4–6 (OpenRouter).**
 
 - **Stopped at the frozen qualification (prefixes not disjoint); no source bank, controls or forecasts.** The primary question was not tested.

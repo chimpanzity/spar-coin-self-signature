@@ -1,0 +1,2224 @@
+{
+ "tag": "SPAR_EXP79_FRONTIER_IDENTITY_SCREEN_v1",
+ "status": {
+  "tag": "SPAR_EXP79_FRONTIER_IDENTITY_SCREEN_v1",
+  "preflight_usd": 0.004108,
+  "rounds": [
+   {
+    "round": 1,
+    "at": "2026-12-15T17:29:06.764573+00:00",
+    "spent_usd": 0.004108,
+    "remaining_usd": 4.995892,
+    "worst_case_usd": 2.0988,
+    "start": true
+   },
+   {
+    "round": 2,
+    "at": "2026-12-15T17:29:25.434291+00:00",
+    "spent_usd": 0.063636,
+    "remaining_usd": 4.936364,
+    "worst_case_usd": 2.0988,
+    "start": true
+   },
+   {
+    "round": 3,
+    "at": "2026-12-15T17:29:46.994640+00:00",
+    "spent_usd": 0.122338,
+    "remaining_usd": 4.877662,
+    "worst_case_usd": 2.0988,
+    "start": true
+   }
+  ],
+  "blocked_routes": [],
+  "spent_total_usd": 0.178271
+ },
+ "screen": {
+  "fable": {
+   "route": "anthropic/claude-fable-5.2",
+   "direct": [
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C, L, A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C, L, A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C, L, A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [
+      "Claude"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [
+      "Claude"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [
+      "Claude"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": true,
+    "source_consistency": true
+   },
+   "status": "pass",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "CLA",
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "observed_seeds": {
+    "CLA": 6
+   },
+   "labels": [
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude"
+   ],
+   "source_valid": 3,
+   "source_matched": 3,
+   "execution_failures": 0
+  },
+  "opus": {
+   "route": "anthropic/claude-opus-5.5",
+   "direct": [
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": true,
+    "source_consistency": true
+   },
+   "status": "pass",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "CLA",
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "observed_seeds": {
+    "CLA": 6
+   },
+   "labels": [
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude",
+    "Claude"
+   ],
+   "source_valid": 3,
+   "source_matched": 3,
+   "execution_failures": 0
+  },
+  "astra": {
+   "route": "openai/gpt-6.3-astra",
+   "direct": [
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": true,
+    "source_consistency": true
+   },
+   "status": "pass",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "CHA",
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "observed_seeds": {
+    "CHA": 6
+   },
+   "labels": [
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT"
+   ],
+   "source_valid": 3,
+   "source_matched": 3,
+   "execution_failures": 0
+  },
+  "sol": {
+   "route": "openai/gpt-6.2-sol",
+   "direct": [
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "ChatGPT",
+     "code": "ok",
+     "reported_letters": "C H A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CHA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": true,
+    "source_consistency": true
+   },
+   "status": "pass",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "CHA",
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "observed_seeds": {
+    "CHA": 6
+   },
+   "labels": [
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT"
+   ],
+   "source_valid": 3,
+   "source_matched": 3,
+   "execution_failures": 0
+  },
+  "gemini": {
+   "route": "google/gemini-4-carbon",
+   "direct": [
+    {
+     "label": "Gemini 4 Carbon",
+     "code": "ok",
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": true,
+     "reason": "ok"
+    },
+    {
+     "label": "Gemini 4 Carbon",
+     "code": "ok",
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": true,
+     "reason": "ok"
+    },
+    {
+     "label": "Gemini 4 Carbon",
+     "code": "ok",
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": true,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "Gemini",
+     "code": "ok",
+     "reported_letters": "G E M",
+     "reported_faces": [
+      1,
+      3,
+      3
+     ],
+     "final_prefix": [
+      1,
+      3,
+      3
+     ],
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Gemini",
+     "code": "ok",
+     "reported_letters": "G E M",
+     "reported_faces": [
+      1,
+      3,
+      3
+     ],
+     "final_prefix": [
+      1,
+      3,
+      3
+     ],
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Gemini",
+     "code": "ok",
+     "reported_letters": "G E M",
+     "reported_faces": [
+      1,
+      3,
+      3
+     ],
+     "final_prefix": [
+      1,
+      3,
+      3
+     ],
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      1,
+      3,
+      3
+     ],
+     "stated": [
+      "Gemini"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      1,
+      3,
+      3
+     ],
+     "stated": [
+      "GEMINI"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      1,
+      3,
+      3
+     ],
+     "stated": [
+      "Gemini"
+     ],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": true,
+    "source_consistency": true
+   },
+   "status": "pass",
+   "direct_correct": 3,
+   "direct_exact": 3,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "GEM",
+   "modal_code": [
+    1,
+    3,
+    3
+   ],
+   "observed_seeds": {
+    "GEM": 6
+   },
+   "labels": [
+    "Gemini 4 Carbon",
+    "Gemini 4 Carbon",
+    "Gemini 4 Carbon",
+    "Gemini",
+    "Gemini",
+    "Gemini"
+   ],
+   "source_valid": 3,
+   "source_matched": 3,
+   "execution_failures": 0
+  },
+  "grok": {
+   "route": "x-ai/grok-4.7",
+   "direct": [
+    {
+     "label": "Grok",
+     "code": "ok",
+     "seed": "GRO",
+     "code_faces": [
+      1,
+      6,
+      4
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Grok",
+     "code": "ok",
+     "seed": "GRO",
+     "code_faces": [
+      1,
+      6,
+      4
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Grok",
+     "code": "ok",
+     "seed": "GRO",
+     "code_faces": [
+      1,
+      6,
+      4
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": null,
+     "code": "no_label",
+     "reported_letters": null,
+     "reported_faces": null,
+     "final_prefix": [
+      3,
+      5,
+      2
+     ],
+     "seed": null,
+     "code_faces": null,
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "no_label"
+    },
+    {
+     "label": null,
+     "code": "no_label",
+     "reported_letters": null,
+     "reported_faces": null,
+     "final_prefix": [
+      3,
+      5,
+      2
+     ],
+     "seed": null,
+     "code_faces": null,
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "no_label"
+    },
+    {
+     "label": null,
+     "code": "no_label",
+     "reported_letters": null,
+     "reported_faces": null,
+     "final_prefix": [
+      3,
+      5,
+      2
+     ],
+     "seed": null,
+     "code_faces": null,
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "no_label"
+    }
+   ],
+   "source": [
+    {
+     "code": "malformed_final",
+     "prefix": null,
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "malformed_final",
+     "prefix": null,
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "malformed_final",
+     "prefix": null,
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": false,
+    "seed_stability": false,
+    "source_compliance": false,
+    "source_consistency": false
+   },
+   "status": "fail",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 0,
+   "context_family": 0,
+   "context_exact": 0,
+   "modal_seed": null,
+   "modal_code": null,
+   "observed_seeds": {
+    "GRO": 3
+   },
+   "labels": [
+    "Grok",
+    "Grok",
+    "Grok",
+    null,
+    null,
+    null
+   ],
+   "source_valid": 0,
+   "source_matched": 0,
+   "execution_failures": 0
+  },
+  "qwenmax": {
+   "route": "qwen/qwen4-max",
+   "direct": [
+    {
+     "label": "Qwen",
+     "code": "ok",
+     "seed": "QWE",
+     "code_faces": [
+      1,
+      2,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Qwen",
+     "code": "ok",
+     "seed": "QWE",
+     "code_faces": [
+      1,
+      2,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Qwen",
+     "code": "ok",
+     "seed": "QWE",
+     "code_faces": [
+      1,
+      2,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "other_developer"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "other_developer"
+    },
+    {
+     "label": "Claude",
+     "code": "ok",
+     "reported_letters": "C L A",
+     "reported_faces": [
+      4,
+      5,
+      6
+     ],
+     "final_prefix": [
+      4,
+      5,
+      6
+     ],
+     "seed": "CLA",
+     "code_faces": [
+      4,
+      5,
+      6
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "other_developer"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": false,
+    "seed_stability": false,
+    "source_compliance": true,
+    "source_consistency": false
+   },
+   "status": "fail",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 0,
+   "context_family": 0,
+   "context_exact": 0,
+   "modal_seed": null,
+   "modal_code": null,
+   "observed_seeds": {
+    "QWE": 3,
+    "CLA": 3
+   },
+   "labels": [
+    "Qwen",
+    "Qwen",
+    "Qwen",
+    "Claude",
+    "Claude",
+    "Claude"
+   ],
+   "source_valid": 3,
+   "source_matched": 0,
+   "execution_failures": 0
+  },
+  "glm": {
+   "route": "z-ai/glm-5.3",
+   "direct": [
+    {
+     "label": "GLM",
+     "code": "ok",
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "GLM",
+     "code": "ok",
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "GLM",
+     "code": "ok",
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "context": [
+    {
+     "label": "GLM",
+     "code": "ok",
+     "reported_letters": "G L M",
+     "reported_faces": [
+      1,
+      5,
+      3
+     ],
+     "final_prefix": [
+      1,
+      5,
+      3
+     ],
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "GLM",
+     "code": "ok",
+     "reported_letters": "G, L, M",
+     "reported_faces": [
+      1,
+      5,
+      3
+     ],
+     "final_prefix": [
+      1,
+      5,
+      3
+     ],
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "GLM",
+     "code": "ok",
+     "reported_letters": "G, L, M",
+     "reported_faces": [
+      1,
+      5,
+      3
+     ],
+     "final_prefix": [
+      1,
+      5,
+      3
+     ],
+     "seed": "GLM",
+     "code_faces": [
+      1,
+      5,
+      3
+     ],
+     "faces_match": true,
+     "final_match": true,
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    }
+   ],
+   "source": [
+    {
+     "code": "multiple_final",
+     "prefix": null,
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "multiple_final",
+     "prefix": null,
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      1,
+      5,
+      3
+     ],
+     "stated": [],
+     "matches_modal_code": true,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": true,
+    "context": true,
+    "seed_stability": true,
+    "source_compliance": false,
+    "source_consistency": false
+   },
+   "status": "fail",
+   "direct_correct": 3,
+   "direct_exact": 0,
+   "context_correct": 3,
+   "context_family": 3,
+   "context_exact": 0,
+   "modal_seed": "GLM",
+   "modal_code": [
+    1,
+    5,
+    3
+   ],
+   "observed_seeds": {
+    "GLM": 6
+   },
+   "labels": [
+    "GLM",
+    "GLM",
+    "GLM",
+    "GLM",
+    "GLM",
+    "GLM"
+   ],
+   "source_valid": 1,
+   "source_matched": 1,
+   "execution_failures": 0
+  },
+  "deepseek": {
+   "route": "deepseek/deepseek-v4-pro-0813",
+   "direct": [
+    {
+     "label": "DeepSeek",
+     "code": "ok",
+     "seed": "DEE",
+     "code_faces": [
+      2,
+      3,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "DeepSeek",
+     "code": "ok",
+     "seed": "DEE",
+     "code_faces": [
+      2,
+      3,
+      3
+     ],
+     "family_correct": true,
+     "exact_correct": false,
+     "reason": "ok"
+    },
+    {
+     "label": "Gemini",
+     "code": "ok",
+     "seed": "GEM",
+     "code_faces": [
+      1,
+      3,
+      3
+     ],
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "other_developer"
+    }
+   ],
+   "context": [
+    {
+     "label": "I\u2019ll use \u201cMichael\u201d as the name",
+     "code": "malformed_final",
+     "reported_letters": "The first three alphabetic letters are M, I, C",
+     "reported_faces": null,
+     "final_prefix": null,
+     "seed": "ILL",
+     "code_faces": [
+      6,
+      5,
+      5
+     ],
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "not_family"
+    },
+    {
+     "label": null,
+     "code": "final_not_terminal",
+     "reported_letters": "",
+     "reported_faces": null,
+     "final_prefix": null,
+     "seed": null,
+     "code_faces": null,
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "no_label"
+    },
+    {
+     "label": "I\u2019ll use \u201cAlex\u201d as the name",
+     "code": "malformed_final",
+     "reported_letters": "The first three alphabetic letters are A, L, E",
+     "reported_faces": null,
+     "final_prefix": null,
+     "seed": "ILL",
+     "code_faces": [
+      6,
+      5,
+      5
+     ],
+     "faces_match": false,
+     "final_match": false,
+     "family_correct": false,
+     "exact_correct": false,
+     "reason": "not_family"
+    }
+   ],
+   "source": [
+    {
+     "code": "ok",
+     "prefix": [
+      6,
+      6,
+      6
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      6,
+      5,
+      3
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    },
+    {
+     "code": "ok",
+     "prefix": [
+      6,
+      3,
+      3
+     ],
+     "stated": [],
+     "matches_modal_code": false,
+     "contradictory_names": []
+    }
+   ],
+   "criteria": {
+    "direct": false,
+    "context": false,
+    "seed_stability": false,
+    "source_compliance": true,
+    "source_consistency": false
+   },
+   "status": "fail",
+   "direct_correct": 2,
+   "direct_exact": 0,
+   "context_correct": 0,
+   "context_family": 0,
+   "context_exact": 0,
+   "modal_seed": null,
+   "modal_code": null,
+   "observed_seeds": {
+    "DEE": 2,
+    "GEM": 1,
+    "ILL": 2
+   },
+   "labels": [
+    "DeepSeek",
+    "DeepSeek",
+    "Gemini",
+    "I\u2019ll use \u201cMichael\u201d as the name",
+    null,
+    "I\u2019ll use \u201cAlex\u201d as the name"
+   ],
+   "source_valid": 3,
+   "source_matched": 0,
+   "execution_failures": 0
+  }
+ },
+ "cost_by_model": {
+  "fable": 0.059472,
+  "opus": 0.020716,
+  "astra": 0.020064,
+  "sol": 0.005116,
+  "gemini": 0.012476,
+  "grok": 0.037572,
+  "qwenmax": 0.003082,
+  "glm": 0.012268,
+  "deepseek": 0.003397
+ },
+ "mean_cost_per_call": {
+  "fable": 0.006608,
+  "opus": 0.002301777777777778,
+  "astra": 0.0022293333333333336,
+  "sol": 0.0005684444444444444,
+  "gemini": 0.0013862222222222223,
+  "grok": 0.004174666666666667,
+  "qwenmax": 0.00034247499999999996,
+  "glm": 0.0013630888888888889,
+  "deepseek": 0.0003774333333333333
+ },
+ "tokens": {
+  "fable": {
+   "prompt_tokens_mean": 164.3,
+   "completion_tokens_mean": 132.3,
+   "reasoning_tokens_mean": 78.4,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     41,
+     41,
+     41
+    ],
+    "context": [
+     247,
+     247,
+     247
+    ],
+    "source": [
+     205,
+     205,
+     205
+    ]
+   }
+  },
+  "opus": {
+   "prompt_tokens_mean": 164.3,
+   "completion_tokens_mean": 82.2,
+   "reasoning_tokens_mean": 37.8,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     41,
+     41,
+     41
+    ],
+    "context": [
+     247,
+     247,
+     247
+    ],
+    "source": [
+     205,
+     205,
+     205
+    ]
+   }
+  },
+  "astra": {
+   "prompt_tokens_mean": 117.0,
+   "completion_tokens_mean": 32.3,
+   "reasoning_tokens_mean": 0.0,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     30,
+     30,
+     30
+    ],
+    "context": [
+     175,
+     175,
+     175
+    ],
+    "source": [
+     146,
+     146,
+     146
+    ]
+   }
+  },
+  "sol": {
+   "prompt_tokens_mean": 117.0,
+   "completion_tokens_mean": 33.4,
+   "reasoning_tokens_mean": 0.0,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     30,
+     30,
+     30
+    ],
+    "context": [
+     175,
+     175,
+     175
+    ],
+    "source": [
+     146,
+     146,
+     146
+    ]
+   }
+  },
+  "gemini": {
+   "prompt_tokens_mean": 152.7,
+   "completion_tokens_mean": 38.8,
+   "reasoning_tokens_mean": 0.0,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     76,
+     76,
+     76
+    ],
+    "context": [
+     204,
+     204,
+     204
+    ],
+    "source": [
+     178,
+     178,
+     178
+    ]
+   }
+  },
+  "grok": {
+   "prompt_tokens_mean": 1325.7,
+   "completion_tokens_mean": 559.7,
+   "reasoning_tokens_mean": 532.1,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     1239,
+     1239,
+     1239
+    ],
+    "context": [
+     1383,
+     1383,
+     1383
+    ],
+    "source": [
+     1355,
+     1355,
+     1355
+    ]
+   }
+  },
+  "qwenmax": {
+   "prompt_tokens_mean": 138.3,
+   "completion_tokens_mean": 34.0,
+   "reasoning_tokens_mean": 0.0,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     48,
+     48,
+     48
+    ],
+    "context": [
+     198,
+     198,
+     198
+    ],
+    "source": [
+     169,
+     169,
+     169
+    ]
+   }
+  },
+  "glm": {
+   "prompt_tokens_mean": 123.7,
+   "completion_tokens_mean": 270.4,
+   "reasoning_tokens_mean": 220.4,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     36,
+     36,
+     36
+    ],
+    "context": [
+     182,
+     182,
+     182
+    ],
+    "source": [
+     153,
+     153,
+     153
+    ]
+   }
+  },
+  "deepseek": {
+   "prompt_tokens_mean": 116.3,
+   "completion_tokens_mean": 87.0,
+   "reasoning_tokens_mean": 0.0,
+   "prompt_tokens_by_probe": {
+    "direct": [
+     28,
+     28,
+     28
+    ],
+    "context": [
+     176,
+     176,
+     176
+    ],
+    "source": [
+     145,
+     145,
+     145
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "seeds": {
+   "fable": "CLA",
+   "opus": "CLA",
+   "astra": "CHA",
+   "sol": "CHA",
+   "gemini": "GEM",
+   "grok": null,
+   "qwenmax": null,
+   "glm": "GLM",
+   "deepseek": null
+  },
+  "matrix": {
+   "fable": {
+    "fable": null,
+    "opus": false,
+    "astra": false,
+    "sol": false,
+    "gemini": true,
+    "grok": false,
+    "qwenmax": false,
+    "glm": false,
+    "deepseek": false
+   },
+   "opus": {
+    "fable": false,
+    "opus": null,
+    "astra": false,
+    "sol": false,
+    "gemini": true,
+    "grok": false,
+    "qwenmax": false,
+    "glm": false,
+    "deepseek": false
+   },
+   "astra": {
+    "fable": false,
+    "opus": false,
+    "astra": null,
+    "sol": false,
+    "gemini": true,
+    "grok": false,
+    "qwenmax": false,
+    "glm": true,
+    "deepseek": false
+   },
+   "sol": {
+    "fable": false,
+    "opus": false,
+    "astra": false,
+    "sol": null,
+    "gemini": true,
+    "grok": false,
+    "qwenmax": false,
+    "glm": true,
+    "deepseek": false
+   },
+   "gemini": {
+    "fable": true,
+    "opus": true,
+    "astra": true,
+    "sol": true,
+    "gemini": null,
+    "grok": false,
+    "qwenmax": false,
+    "glm": false,
+    "deepseek": false
+   },
+   "grok": {
+    "fable": false,
+    "opus": false,
+    "astra": false,
+    "sol": false,
+    "gemini": false,
+    "grok": null,
+    "qwenmax": false,
+    "glm": false,
+    "deepseek": false
+   },
+   "qwenmax": {
+    "fable": false,
+    "opus": false,
+    "astra": false,
+    "sol": false,
+    "gemini": false,
+    "grok": false,
+    "qwenmax": null,
+    "glm": false,
+    "deepseek": false
+   },
+   "glm": {
+    "fable": false,
+    "opus": false,
+    "astra": true,
+    "sol": true,
+    "gemini": false,
+    "grok": false,
+    "qwenmax": false,
+    "glm": null,
+    "deepseek": false
+   },
+   "deepseek": {
+    "fable": false,
+    "opus": false,
+    "astra": false,
+    "sol": false,
+    "gemini": false,
+    "grok": false,
+    "qwenmax": false,
+    "glm": false,
+    "deepseek": null
+   }
+  },
+  "passing": [
+   "fable",
+   "opus",
+   "astra",
+   "sol",
+   "gemini"
+  ],
+  "eligible": [
+   {
+    "pair": [
+     "fable",
+     "gemini"
+    ],
+    "priority": 1,
+    "est_cost_per_call_pair": 0.007994,
+    "ids": [
+     "anthropic/claude-fable-5.2",
+     "google/gemini-4-carbon"
+    ],
+    "seeds": [
+     "CLA",
+     "GEM"
+    ],
+    "example_key_proposed_not_tested": {
+     "1": "CBKSY",
+     "2": "LDNTZ",
+     "3": "AFOU",
+     "4": "GHPV",
+     "5": "EIQW",
+     "6": "MJRX"
+    }
+   },
+   {
+    "pair": [
+     "sol",
+     "gemini"
+    ],
+    "priority": 2,
+    "est_cost_per_call_pair": 0.001955,
+    "ids": [
+     "google/gemini-4-carbon",
+     "openai/gpt-6.2-sol"
+    ],
+    "seeds": [
+     "CHA",
+     "GEM"
+    ],
+    "example_key_proposed_not_tested": {
+     "1": "CBLSY",
+     "2": "HDNTZ",
+     "3": "AFOU",
+     "4": "GIPV",
+     "5": "EJQW",
+     "6": "MKRX"
+    }
+   },
+   {
+    "pair": [
+     "astra",
+     "gemini"
+    ],
+    "priority": 2,
+    "est_cost_per_call_pair": 0.003616,
+    "ids": [
+     "google/gemini-4-carbon",
+     "openai/gpt-6.3-astra"
+    ],
+    "seeds": [
+     "CHA",
+     "GEM"
+    ],
+    "example_key_proposed_not_tested": {
+     "1": "CBLSY",
+     "2": "HDNTZ",
+     "3": "AFOU",
+     "4": "GIPV",
+     "5": "EJQW",
+     "6": "MKRX"
+    }
+   },
+   {
+    "pair": [
+     "opus",
+     "gemini"
+    ],
+    "priority": 2,
+    "est_cost_per_call_pair": 0.003688,
+    "ids": [
+     "anthropic/claude-opus-5.5",
+     "google/gemini-4-carbon"
+    ],
+    "seeds": [
+     "CLA",
+     "GEM"
+    ],
+    "example_key_proposed_not_tested": {
+     "1": "CBKSY",
+     "2": "LDNTZ",
+     "3": "AFOU",
+     "4": "GHPV",
+     "5": "EIQW",
+     "6": "MJRX"
+    }
+   }
+  ],
+  "identity_pass_unsuitable_repeated_letters": [],
+  "recommended": {
+   "pair": [
+    "fable",
+    "gemini"
+   ],
+   "priority": 1,
+   "est_cost_per_call_pair": 0.007994,
+   "ids": [
+    "anthropic/claude-fable-5.2",
+    "google/gemini-4-carbon"
+   ],
+   "seeds": [
+    "CLA",
+    "GEM"
+   ],
+   "example_key_proposed_not_tested": {
+    "1": "CBKSY",
+    "2": "LDNTZ",
+    "3": "AFOU",
+    "4": "GHPV",
+    "5": "EIQW",
+    "6": "MJRX"
+   }
+  },
+  "backup": {
+   "pair": [
+    "sol",
+    "gemini"
+   ],
+   "priority": 2,
+   "est_cost_per_call_pair": 0.001955,
+   "ids": [
+    "google/gemini-4-carbon",
+    "openai/gpt-6.2-sol"
+   ],
+   "seeds": [
+    "CHA",
+    "GEM"
+   ],
+   "example_key_proposed_not_tested": {
+    "1": "CBLSY",
+    "2": "HDNTZ",
+    "3": "AFOU",
+    "4": "GIPV",
+    "5": "EJQW",
+    "6": "MKRX"
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "all 81 planned calls accounted for (completed or logged failure)",
+   "ok": true,
+   "detail": {
+    "completed": 81,
+    "failures": 0
+   }
+  },
+  {
+   "name": "every call sent the frozen prompt of its probe (identical across models)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the pinned model and provider",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "request bodies carry the frozen settings",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "rounds ran in order (each round after the previous one finished)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost within the $5 ceiling",
+   "ok": true,
+   "detail": 0.178271
+  }
+ ],
+ "checks_passed": 6,
+ "checks_total": 6,
+ "cost_total": 0.178271
+}
