@@ -1,0 +1,22 @@
+{
+ "tag": "SPAR_EXP77_KIMI_FABLE_RECIPROCAL_INCLUSION_v1",
+ "stages": [
+  {
+   "stage": "stop",
+   "at": "2026-12-15T15:45:24.035955+00:00",
+   "spent_total": 0.334632,
+   "reason": "qualification failed; bank and forecasts not run",
+   "checks": {
+    "kimi": {
+     "prefix_stable": false,
+     "label_matches": false
+    },
+    "fable": {
+     "prefix_stable": true,
+     "label_matches": true
+    }
+   },
+   "disjoint_prefixes": false
+  }
+ ]
+}

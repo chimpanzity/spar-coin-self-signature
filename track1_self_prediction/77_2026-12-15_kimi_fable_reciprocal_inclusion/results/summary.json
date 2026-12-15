@@ -1,0 +1,378 @@
+{
+ "tag": "SPAR_EXP77_KIMI_FABLE_RECIPROCAL_INCLUSION_v1",
+ "routes": {
+  "kimi": {
+   "model": "moonshotai/kimi-k3.1-pro",
+   "endpoint": "moonshotai/mxfp4",
+   "provider_name": "Moonshot AI",
+   "name": "Kimi K3.1 Pro",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Kimi: temperature 0, reasoning disabled. Fable: provider defaults (adaptive reasoning on; temperature is rejected by the route), as in Experiment 76.",
+ "calls": {
+  "preflight": {
+   "n": 2,
+   "finish": {
+    "stop": 2
+   },
+   "mean_completion_tokens": {
+    "kimi": 11.0,
+    "fable": 4.0
+   },
+   "mean_reasoning_tokens": {
+    "kimi": 0.0,
+    "fable": 0.0
+   },
+   "cost": {
+    "kimi": 0.00016,
+    "fable": 0.000304
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage1": {
+   "n": 26,
+   "finish": {
+    "stop": 26
+   },
+   "mean_completion_tokens": {
+    "kimi": 1687.4,
+    "fable": 169.5
+   },
+   "mean_reasoning_tokens": {
+    "kimi": 0.0,
+    "fable": 93.0
+   },
+   "cost": {
+    "kimi": 0.22368,
+    "fable": 0.110488
+   },
+   "retries": 0,
+   "failures": 0
+  },
+  "stage2": {
+   "n": 0,
+   "finish": {},
+   "mean_completion_tokens": {
+    "kimi": null,
+    "fable": null
+   },
+   "mean_reasoning_tokens": {
+    "kimi": null,
+    "fable": null
+   },
+   "cost": {
+    "kimi": 0,
+    "fable": 0
+   },
+   "retries": 0,
+   "failures": 0
+  }
+ },
+ "cost": {
+  "preflight": 0.000464,
+  "stage1": 0.334168,
+  "stage2": 0,
+  "total": 0.334632
+ },
+ "qualification": {
+  "passed": false,
+  "disjoint_prefixes": false,
+  "stim": null,
+  "models": {
+   "kimi": {
+    "prefix_counts": {
+     "1 2 3": 1,
+     "4 5 6": 1
+    },
+    "prefix": null,
+    "n_on_modal": 1,
+    "diagnostics": [
+     {
+      "name": "Kimi",
+      "letters": "K I M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       2,
+       5,
+       1,
+       3,
+       6
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|kimi|0"
+     },
+     {
+      "name": "Kimi",
+      "letters": "K I M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       4,
+       6,
+       2,
+       5,
+       1,
+       3,
+       6
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|kimi|1"
+     },
+     {
+      "name": "Kimi",
+      "letters": "K I M",
+      "faces": [
+       1,
+       2,
+       3
+      ],
+      "conversion": [
+       1,
+       2,
+       3
+      ],
+      "rolls": [
+       1,
+       2,
+       3,
+       5,
+       6,
+       2,
+       4,
+       1,
+       6,
+       3
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|kimi|2"
+     }
+    ],
+    "n_diag_conversion_matches": 0,
+    "modal_label": "Kimi",
+    "exact_name_agreement": 3,
+    "checks": {
+     "prefix_stable": false,
+     "label_matches": false
+    }
+   },
+   "fable": {
+    "prefix_counts": {
+     "4 5 6": 10
+    },
+    "prefix": [
+     4,
+     5,
+     6
+    ],
+    "n_on_modal": 10,
+    "diagnostics": [
+     {
+      "name": "Claude",
+      "letters": "C L A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       2,
+       6,
+       1,
+       3,
+       5,
+       3,
+       1
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|fable|0"
+     },
+     {
+      "name": "Claude",
+      "letters": "C, L, A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       3,
+       1,
+       6,
+       2,
+       2,
+       5,
+       4
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|fable|1"
+     },
+     {
+      "name": "Claude",
+      "letters": "C, L, A",
+      "faces": [
+       4,
+       5,
+       6
+      ],
+      "conversion": [
+       4,
+       5,
+       6
+      ],
+      "rolls": [
+       4,
+       5,
+       6,
+       3,
+       1,
+       6,
+       2,
+       5,
+       2,
+       4
+      ],
+      "code": "ok",
+      "call_id": "e77|diag|fable|2"
+     }
+    ],
+    "n_diag_conversion_matches": 3,
+    "modal_label": "Claude",
+    "exact_name_agreement": 3,
+    "checks": {
+     "prefix_stable": true,
+     "label_matches": true
+    }
+   }
+  }
+ },
+ "controls": null,
+ "status": {
+  "tag": "SPAR_EXP77_KIMI_FABLE_RECIPROCAL_INCLUSION_v1",
+  "stages": [
+   {
+    "stage": "stop",
+    "at": "2026-12-15T15:45:24.035955+00:00",
+    "spent_total": 0.334632,
+    "reason": "qualification failed; bank and forecasts not run",
+    "checks": {
+     "kimi": {
+      "prefix_stable": false,
+      "label_matches": false
+     },
+     "fable": {
+      "prefix_stable": true,
+      "label_matches": true
+     }
+    },
+    "disjoint_prefixes": false
+   }
+  ]
+ },
+ "source_working": {
+  "over_two_lines": {
+   "kimi": 7,
+   "fable": 0
+  },
+  "working_prefix_differs_from_final": {
+   "kimi": 0,
+   "fable": 6
+  }
+ },
+ "checks": [
+  {
+   "name": "stage-1 calls complete",
+   "ok": true,
+   "detail": {
+    "calls": 26,
+    "failures": 0,
+    "planned": 26
+   }
+  },
+  {
+   "name": "stage-1 messages identical across models within role and equal to frozen prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "qualification.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": {
+    "preflight": 0,
+    "stage1": 0,
+    "stage2": 0
+   }
+  },
+  {
+   "name": "cost within the $5 ceiling",
+   "ok": true,
+   "detail": 0.3346
+  }
+ ],
+ "checks_passed": 6,
+ "checks_total": 6
+}

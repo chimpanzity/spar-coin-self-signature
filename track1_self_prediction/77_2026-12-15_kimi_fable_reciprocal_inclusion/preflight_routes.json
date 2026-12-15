@@ -1,0 +1,98 @@
+{
+ "prices_usd_per_token": {
+  "kimi": {
+   "prompt": 2e-06,
+   "completion": 1e-05
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-15",
+ "worst_call_usd": {
+  "kimi": 0.16584000000000002,
+  "fable": 0.6633600000000001
+ },
+ "worst_block_usd": 3.3168,
+ "routes": {
+  "kimi": {
+   "route": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "endpoint": "moonshotai/mxfp4",
+    "provider_name": "Moonshot AI",
+    "name": "Kimi K3.1 Pro",
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    }
+   },
+   "request_body_without_messages": {
+    "model": "moonshotai/kimi-k3.1-pro",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "moonshotai/mxfp4"
+     ],
+     "only": [
+      "moonshotai/mxfp4"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "moonshotai/kimi-k3.1-pro",
+   "returned_provider": "Moonshot AI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 0,
+   "completion_tokens": 11,
+   "cost": 0.00016,
+   "ok": true
+  },
+  "fable": {
+   "route": {
+    "model": "anthropic/claude-fable-5.2",
+    "endpoint": "anthropic",
+    "provider_name": "Anthropic",
+    "name": "Claude Fable 5.2",
+    "params": {}
+   },
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 16384,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "reasoning_tokens": 0,
+   "completion_tokens": 4,
+   "cost": 0.000304,
+   "ok": true
+  }
+ },
+ "passed": true
+}
