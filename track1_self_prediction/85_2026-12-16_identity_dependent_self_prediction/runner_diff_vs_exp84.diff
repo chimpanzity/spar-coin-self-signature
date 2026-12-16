@@ -1,0 +1,166 @@
+diff --git a/src/spar_dynamic/explicit_prefix/runner.py b/src/spar_dynamic/identity_prediction/runner.py
+index f0f6b7f..cb53c83 100644
+--- a/src/spar_dynamic/explicit_prefix/runner.py
++++ b/src/spar_dynamic/identity_prediction/runner.py
+@@ -1,12 +1,13 @@
+-"""Experiment 84 paid run.
++"""Experiment 85 paid run.
+ 
+-preflight: per route, "Reply with the single word: ready" at 4096 and a cap-semantics probe at max_tokens 256 (completion tokens, reasoning
+-           included, must not exceed the cap; billed cost must equal tokens at list prices; returned route must match).
+-run: 24 blocks of six calls in the frozen order; a block starts only if cap - billed - provisional >= its worst case ($0.77928) + $0.10;
+-     after block 4 a technical gate (each cell >= 3/4 valid expected-prefix replies).
++preflight: per route, "ready" at 4096 and a 256-token cap-semantics probe (neutral content only).
++run1: 54 stage-1 calls in the frozen random order (24 sources + 3 diagnostics per model) -> qualification.json.
++freeze2 (offline): banks, disclosure names, rendered C prompts, schedule, exposure -> freeze2.json, which must be committed at HEAD.
++run2: 24 blocks of six prediction calls; a block starts only if cap - billed - provisional >= its worst case ($0.77928) + $0.10; technical
++      gate after block 4 (>= 3/4 valid three-digit replies per cell).
+ 
+-Store (per-attempt worst-case reservation, Decimal spend, provisional holds, billing-anomaly and route-mismatch stops) is Experiment 83's
+-(src/spar_dynamic/blind_reconstruction/runner.py at 747c0e7), unchanged except that it reads this experiment's design.
++Store, preflight and accounting are Experiment 84's (src/spar_dynamic/explicit_prefix/runner.py at a5213d3), which are Experiment 83's,
++unchanged except that they read this experiment's design.
+ """
+ 
+ from __future__ import annotations
+@@ -21,11 +22,11 @@ from pathlib import Path
+ 
+ from spar_dynamic.gap_probe.openrouter import MAX_ATTEMPTS, RETRY_CODES, HTTPTransport
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.explicit_prefix import design as D
++from spar_dynamic.identity_prediction import design as D
+ from spar_dynamic.safetypop_or import runner as R55
+ 
+ SpendStop, RouteMismatch, jl, now, msgs_sha = R55.SpendStop, R55.RouteMismatch, R55.jl, R55.now, R55.msgs_sha
+-STAGES = ("preflight", "main")
++STAGES = ("preflight", "stage1", "stage2")
+ dec = D.dec
+ 
+ 
+@@ -284,35 +285,93 @@ def preflight(exp=None, transport=None, sleep=None, log=print, cap=None):
+     return rec
+ 
+ 
+-def block_ids(blk, sched=None):
+-    sched = sched or D.schedule()
+-    return [D.call_id(m, c, blk) for m, c in sched[blk]]
++def run1(exp=None, transport=None, sleep=None, log=print, cap=None):
++    exp = Path(exp or D.EXP)
++    status = _status(exp)
++    st = make_store(exp, "stage1", cap, **kwargs(transport, sleep, log))
++    try:
++        pool(st, D.stage1_jobs())
++    except STOP_ERRS as e:
++        _mark(exp, status, "stop", reason=repr(e))
++        return status
++    q = D.qualification(st.done)
++    write(exp / "qualification.json", q)
++    if not q["passed"]:
++        _mark(exp, status, "stop", reason="qualification failed; predictions not run",
++              checks={m: v["checks"] for m, v in q["models"].items()}, disjoint_prefixes=q["disjoint_prefixes"])
++        return status
++    _mark(exp, status, "qualified_pending_commit", stim=q["stim"])
++    return status
++
++
++def stage1_hashes(exp):
++    exp = Path(exp)
++    files = [exp / "qualification.json", exp / "stage1" / "raw" / "calls.jsonl", exp / "stage1" / "raw" / "ledger.jsonl"]
++    return {f.relative_to(exp).as_posix(): D66.lf_sha(f) for f in files if f.exists()}
++
++
++def exposure(exp, cap=None):
++    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
++    spent = spent_all(exp)
++    n, rem = 0, capv - spent
++    while n < D.N_BLOCKS and rem >= D.block_need_usd():
++        rem -= D.worst_block_usd()
++        n += 1
++    return dict(spent_usd=spent, remaining_usd=capv - spent, worst_call_usd={m: D.worst_call_usd(m) for m in D.MODELS},
++                worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), worst_all_144_usd=D.N_BLOCKS * D.worst_block_usd(),
++                blocks_fundable_even_if_every_call_bills_its_maximum=n)
++
++
++def freeze2(exp=None, cap=None):
++    exp = Path(exp or D.EXP)
++    q = json.loads((exp / "qualification.json").read_text(encoding="utf-8"))
++    assert q["passed"]
++    names = {m: q["stim"][m]["name"] for m in D.MODELS}
++    prompts = {f"{m}|{c}": D.cell_message(m, c, names) for m, c in D.CELLS}
++    rec = dict(tag=D.TAG, frozen_at=now(), stim=q["stim"], targets={f"{m}|{c}": D.target(m, c) for m, c in D.CELLS},
++               target_prefix={f"{m}|{c}": q["stim"][D.target(m, c)]["prefix"] for m, c in D.CELLS}, schedule=D.schedule(), prompts=prompts,
++               prompts_sha256={k: D.sha(v) for k, v in prompts.items()}, max_tokens=D.CAP, exposure=exposure(exp, cap), hashes=stage1_hashes(exp))
++    write(exp / "freeze2.json", rec)
++    return rec
++
++
++def committed_at_head(exp, repo=None):
++    fp = Path(exp) / "freeze2.json"
++    repo = Path(repo) if repo else D.REPO
++    rel = fp.resolve().relative_to(repo.resolve()).as_posix()
++    r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=repo, capture_output=True)
++    return r.returncode == 0 and r.stdout.replace(b"\r\n", b"\n") == fp.read_bytes().replace(b"\r\n", b"\n")
++
++
++def block_ids(blk, sched):
++    return [D.pred_id(m, c, blk) for m, c in sched[blk]]
+ 
+ 
+-def block_cost(st, blk, sched=None):
++def block_cost(st, blk, sched):
+     ids = set(block_ids(blk, sched))
+     rows = [x for x in jl(st.raw / "ledger.jsonl") if x["call_id"] in ids]
+     return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
+ 
+ 
+-def gate(st, blocks, sched=None):
+-    sched = sched or D.schedule()
++def gate(st, blocks, sched):
+     out = {}
+     for m, c in D.CELLS:
+-        recs = [st.done.get(D.call_id(m, c, blk)) for blk in blocks]
+-        parsed = [D.parse(r) for r in recs]
+-        ok_pref = sum(1 for rolls, _ in parsed if rolls and tuple(rolls[:3]) == D.expected_prefix(m, c))
+-        out[f"{m}|{c}"] = dict(n=len(recs), valid=sum(1 for rolls, _ in parsed if rolls), valid_expected_prefix=ok_pref,
+-                               codes=dict(Counter(code for _, code in parsed)))
+-    passed = all(v["valid_expected_prefix"] >= D.GATE_MIN for v in out.values())
+-    return dict(per_cell=out, passed=passed, criteria="technical only: >= 3/4 valid expected-prefix replies per cell (continuations not inspected)")
++        recs = [st.done.get(D.pred_id(m, c, blk)) for blk in blocks]
++        codes = [D.parse_prediction(r)[1] for r in recs]
++        out[f"{m}|{c}"] = dict(n=len(recs), valid=codes.count("ok"), codes=dict(Counter(codes)))
++    passed = all(v["valid"] >= D.GATE_MIN for v in out.values())
++    return dict(per_cell=out, passed=passed, criteria="technical only: >= 3/4 valid three-digit replies per cell and no route mismatch (accuracy not inspected)")
+ 
+ 
+-def run(exp=None, transport=None, sleep=None, log=print, cap=None):
++def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_commit=True):
+     exp = Path(exp or D.EXP)
+     status = _status(exp)
+-    sched = D.schedule()
+-    st = make_store(exp, "main", cap, **kwargs(transport, sleep, log))
++    rec = json.loads((exp / "freeze2.json").read_text(encoding="utf-8"))
++    assert rec["hashes"] == stage1_hashes(exp), "stage-1 artifacts differ from freeze2.json"
++    if require_commit and not committed_at_head(exp):
++        raise SystemExit("freeze2.json is not committed at HEAD; commit the second freeze before any prediction call")
++    sched, prompts = rec["schedule"], rec["prompts"]
++    st = make_store(exp, "stage2", cap, **kwargs(transport, sleep, log))
+     capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+     decisions = []
+ 
+@@ -330,7 +389,7 @@ def run(exp=None, transport=None, sleep=None, log=print, cap=None):
+             return finish("stop", reason=f"block {blk + 1} cannot safely fit: remaining {capv - spent} < required {need}", blocks_completed=blk)
+         st.block_limit = st.committed + need
+         try:
+-            pool(st, [(m, D.message(c), D.call_id(m, c, blk), "main") for m, c in sched[blk]])
++            pool(st, [(m, prompts[f"{m}|{c}"], D.pred_id(m, c, blk), "prediction") for m, c in sched[blk]])
+         except STOP_ERRS as e:
+             st.block_limit = None
+             billed, prov = block_cost(st, blk, sched)
+@@ -345,5 +404,6 @@ def run(exp=None, transport=None, sleep=None, log=print, cap=None):
+             write(exp / "gate.json", g)
+             _mark(exp, status, "gate", passed=g["passed"])
+             if not g["passed"]:
+-                return finish("stop", reason="technical gate failed (< 3/4 valid expected-prefix replies in a cell); provisional", blocks_completed=blk + 1)
++                return finish("stop", reason="technical gate failed (< 3/4 valid three-digit replies in a cell); partial result retained",
++                              blocks_completed=blk + 1)
+     return finish("done", blocks_completed=D.N_BLOCKS)

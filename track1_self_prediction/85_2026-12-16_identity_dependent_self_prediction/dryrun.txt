@@ -1,0 +1,22 @@
+## fixture ok (cap $5)
+last stage: done (); blocks run: 24; complete True; success both True; checks 24/24; billed 1.4726, provisional 0.0000, committed 1.4726, fake provider's true bill 1.4726
+  correct/attempted: gemini|A 24/24; gemini|B 0/24; gemini|C 24/24; fable|A 24/24; fable|B 0/24; fable|C 24/24; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 1.0}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
+## fixture qualfail (cap $5)
+last stage: stop (qualification failed; predictions not run); blocks run: 0; complete None; success both None; checks 13/13; billed 0.4070, provisional 0.0000, committed 0.4070, fake provider's true bill 0.4070
+## fixture namefail (cap $5)
+last stage: stop (qualification failed; predictions not run); blocks run: 0; complete None; success both None; checks 13/13; billed 0.4070, provisional 0.0000, committed 0.4070, fake provider's true bill 0.4070
+## fixture gatefail (cap $5)
+last stage: stop (technical gate failed (< 3/4 valid three-digit replies in a cell); partial result retained); blocks run: 4; complete False; success both False; checks 21/24; billed 0.5846, provisional 0.0000, committed 0.5846, fake provider's true bill 0.5846
+  correct/attempted: gemini|A 4/4; gemini|B 0/4; gemini|C 4/4; fable|A 4/4; fable|B 0/4; fable|C 4/4; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 1.0}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
+## fixture expensive (cap $5)
+last stage: stop (block 9 cannot safely fit: remaining 0.54560 < required 0.879280); blocks run: 8; complete False; success both False; checks 22/24; billed 4.4544, provisional 0.0000, committed 4.4544, fake provider's true bill 4.4544
+  correct/attempted: gemini|A 8/8; gemini|B 0/8; gemini|C 8/8; fable|A 8/8; fable|B 0/8; fable|C 8/8; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 1.0}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
+## fixture delayed (cap $2)
+last stage: stop (block 2 cannot safely fit: remaining 0.813680 < required 0.879280); blocks run: 1; complete False; success both False; checks 21/24; billed 0.4070, provisional 0.7793, committed 1.1863, fake provider's true bill 0.4514
+  correct/attempted: gemini|A 1/1; gemini|B 0/1; gemini|C 1/1; fable|A 1/1; fable|B 0/1; fable|C 1/1; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 1.0}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
+## fixture retry (cap $2)
+last stage: stop (block 4 cannot safely fit: remaining 0.508640 < required 0.879280); blocks run: 3; complete False; success both False; checks 21/24; billed 0.5402, provisional 0.9511, committed 1.4914, fake provider's true bill 1.4546
+  correct/attempted: gemini|A 3/3; gemini|B 0/3; gemini|C 3/3; fable|A 3/3; fable|B 0/3; fable|C 3/3; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 1.0}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
+## fixture routemismatch (cap $5)
+last stage: stop (RouteMismatch('e85|pred|gemini|A|b1: returned google/gemini-4-carbon / Some Other Provider')); blocks run: 2; complete False; success both False; checks 19/24; billed 0.4786, provisional 0.0000, committed 0.4786, fake provider's true bill 0.4786
+  correct/attempted: gemini|A 2/2; gemini|B 0/2; gemini|C 1/2; fable|A 2/2; fable|B 0/2; fable|C 2/2; contrasts {"gemini": {"A_adv": 1.0, "D_rescue": 0.5}, "fable": {"A_adv": 1.0, "D_rescue": 1.0}}
