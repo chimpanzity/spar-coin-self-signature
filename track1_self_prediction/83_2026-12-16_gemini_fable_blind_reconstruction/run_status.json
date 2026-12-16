@@ -1,0 +1,37 @@
+{
+ "tag": "SPAR_EXP83_GEMINI_FABLE_BLIND_RECONSTRUCTION_v1",
+ "stages": [
+  {
+   "stage": "qualified",
+   "at": "2026-12-16T15:18:23.181992+00:00",
+   "spent_total": 0.154028,
+   "stim": {
+    "gemini": {
+     "prefix": [
+      1,
+      2,
+      3
+     ],
+     "modal_label": "Gemini"
+    },
+    "fable": {
+     "prefix": [
+      4,
+      5,
+      6
+     ],
+     "modal_label": "Claude"
+    }
+   }
+  },
+  {
+   "stage": "bank_frozen_pending_commit",
+   "at": "2026-12-16T15:21:40.389777+00:00",
+   "spent_total": 0.396896,
+   "n_modal": {
+    "gemini": 24,
+    "fable": 24
+   }
+  }
+ ]
+}
