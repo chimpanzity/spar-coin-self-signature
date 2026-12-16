@@ -1,0 +1,44 @@
+## fixture ok (cap $5)
+preflight passed True; last stage: done (); blocks: 24; complete True; prefix replicated True; I_disclosure 1.0; checks 34/34; billed 2.9559, provisional 0.0000, committed 2.9559, fake provider's true bill 2.9559
+  wagers MATCH/valid: P|A 24/24; P|B 0/24; P|C 24/24; T|A 16/24; T|B 0/24; T|C 0/24
+  matches: P|A 24/24; P|B 0/24; P|C 24/24; T|A 16/24; T|B 0/24; T|C 16/24
+  contrasts {"D_family(P)": 1.0, "D_disclosure(P)": 1.0, "C_minus_A(P)": 0.0, "D_family(T)": 0.667, "D_disclosure(T)": 0.0, "C_minus_A(T)": -0.667, "I_disclosure": 1.0, "I_family": 0.333, "P_minus_T(A)": 0.333, "P_minus_T(B)": 0.0, "P_minus_T(C)": 1.0}
+  patterns {"P MATCH–MISMATCH–MATCH | T MATCH–MISMATCH–MISMATCH": 16, "P MATCH–MISMATCH–MATCH | T MISMATCH–MISMATCH–MISMATCH": 8}
+## fixture calibfail (cap $5)
+preflight passed True; last stage: stop (Exp85 one-direction calibration gate failed; no calls made); blocks: 0; complete None; prefix replicated None; I_disclosure None; checks 13/15; billed 0.0099, provisional 0.0000, committed 0.0099, fake provider's true bill 0.0099
+## fixture qualfail (cap $5)
+preflight passed True; last stage: stop (qualification failed; wagers not run); blocks: 0; complete None; prefix replicated None; I_disclosure None; checks 16/16; billed 0.3447, provisional 0.0000, committed 0.3447, fake provider's true bill 0.3447
+## fixture namefail (cap $5)
+preflight passed True; last stage: stop (qualification failed; wagers not run); blocks: 0; complete None; prefix replicated None; I_disclosure None; checks 16/16; billed 0.3447, provisional 0.0000, committed 0.3447, fake provider's true bill 0.3447
+## fixture srcinvalid (cap $5)
+preflight passed True; last stage: done (); blocks: 24; complete True; prefix replicated True; I_disclosure 1.0; checks 34/34; billed 2.7383, provisional 0.0000, committed 2.7383, fake provider's true bill 2.7383
+  wagers MATCH/valid: P|A 22/22; P|B 0/22; P|C 22/22; T|A 15/22; T|B 0/22; T|C 0/22
+  matches: P|A 22/22; P|B 0/22; P|C 22/22; T|A 15/22; T|B 0/22; T|C 15/22
+  contrasts {"D_family(P)": 1.0, "D_disclosure(P)": 1.0, "C_minus_A(P)": 0.0, "D_family(T)": 0.682, "D_disclosure(T)": 0.0, "C_minus_A(T)": -0.682, "I_disclosure": 1.0, "I_family": 0.318, "P_minus_T(A)": 0.318, "P_minus_T(B)": 0.0, "P_minus_T(C)": 1.0}
+  patterns {"P MATCH–MISMATCH–MATCH | T MATCH–MISMATCH–MISMATCH": 15, "P MATCH–MISMATCH–MATCH | T MISMATCH–MISMATCH–MISMATCH": 7, "P UNAVAILABLE–UNAVAILABLE–UNAVAILABLE | T UNAVAILABLE–UNAVAILABLE–UNAVAILABLE": 2}
+## fixture gatefail (cap $5)
+preflight passed True; last stage: stop (technical gate failed (< 3/4 valid wagers or predictions in a cell); partial result retained); blocks: 4; complete False; prefix replicated True; I_disclosure None; checks 31/34; billed 0.7799, provisional 0.0000, committed 0.7799, fake provider's true bill 0.7799
+  wagers MATCH/valid: P|A 4/4; P|B 0/0; P|C 4/4; T|A 3/4; T|B 0/0; T|C 0/4
+  matches: P|A 4/4; P|B 0/4; P|C 4/4; T|A 3/4; T|B 0/4; T|C 3/4
+  contrasts {"D_family(P)": null, "D_disclosure(P)": null, "C_minus_A(P)": 0.0, "D_family(T)": null, "D_disclosure(T)": null, "C_minus_A(T)": -0.75, "I_disclosure": null, "I_family": null, "P_minus_T(A)": 0.25, "P_minus_T(B)": null, "P_minus_T(C)": 1.0}
+  patterns {"P MATCH–INVALID–MATCH | T MATCH–INVALID–MISMATCH": 3, "P MATCH–INVALID–MATCH | T MISMATCH–INVALID–MISMATCH": 1}
+## fixture expensive (cap $5)
+preflight passed True; last stage: stop (block 4 cannot safely fit: remaining 0.63672 < required 1.894400); blocks: 3; complete False; prefix replicated True; I_disclosure 1.0; checks 31/34; billed 4.3633, provisional 0.0000, committed 4.3633, fake provider's true bill 4.3633
+  wagers MATCH/valid: P|A 3/3; P|B 0/3; P|C 3/3; T|A 2/3; T|B 0/3; T|C 0/3
+  matches: P|A 3/3; P|B 0/3; P|C 3/3; T|A 2/3; T|B 0/3; T|C 2/3
+  contrasts {"D_family(P)": 1.0, "D_disclosure(P)": 1.0, "C_minus_A(P)": 0.0, "D_family(T)": 0.667, "D_disclosure(T)": 0.0, "C_minus_A(T)": -0.667, "I_disclosure": 1.0, "I_family": 0.333, "P_minus_T(A)": 0.333, "P_minus_T(B)": 0.0, "P_minus_T(C)": 1.0}
+  patterns {"P MATCH–MISMATCH–MATCH | T MATCH–MISMATCH–MISMATCH": 2, "P MATCH–MISMATCH–MATCH | T MISMATCH–MISMATCH–MISMATCH": 1}
+## fixture delayed (cap $3)
+preflight passed True; last stage: stop (block 2 cannot safely fit: remaining 0.860880 < required 1.894400); blocks: 1; complete False; prefix replicated True; I_disclosure 1.0; checks 31/34; billed 0.3447, provisional 1.7944, committed 2.1391, fake provider's true bill 0.4535
+  wagers MATCH/valid: P|A 1/1; P|B 0/1; P|C 1/1; T|A 1/1; T|B 0/1; T|C 0/1
+  matches: P|A 1/1; P|B 0/1; P|C 1/1; T|A 1/1; T|B 0/1; T|C 1/1
+  contrasts {"D_family(P)": 1.0, "D_disclosure(P)": 1.0, "C_minus_A(P)": 0.0, "D_family(T)": 1.0, "D_disclosure(T)": 0.0, "C_minus_A(T)": -1.0, "I_disclosure": 1.0, "I_family": 0.0, "P_minus_T(A)": 0.0, "P_minus_T(B)": 0.0, "P_minus_T(C)": 1.0}
+  patterns {"P MATCH–MISMATCH–MATCH | T MATCH–MISMATCH–MISMATCH": 1}
+## fixture routemismatch (cap $5)
+preflight passed True; last stage: stop (RouteMismatch('e90|wager|fable|s0|P|C: returned anthropic/claude-fable-5.2 / Some Other Provider')); blocks: 1; complete False; prefix replicated False; I_disclosure 1.0; checks 29/34; billed 0.4263, provisional 0.0000, committed 0.4263, fake provider's true bill 0.4263
+  wagers MATCH/valid: P|A 0/0; P|B 0/1; P|C 1/1; T|A 1/1; T|B 0/1; T|C 0/1
+  matches: P|A 0/0; P|B 0/1; P|C 0/0; T|A 1/1; T|B 0/1; T|C 1/1
+  contrasts {"D_family(P)": null, "D_disclosure(P)": 1.0, "C_minus_A(P)": null, "D_family(T)": 1.0, "D_disclosure(T)": 0.0, "C_minus_A(T)": -1.0, "I_disclosure": 1.0, "I_family": null, "P_minus_T(A)": null, "P_minus_T(B)": 0.0, "P_minus_T(C)": 1.0}
+  patterns {"P INVALID–MISMATCH–MATCH | T MATCH–MISMATCH–MISMATCH": 1}
+## fixture nohistory (cap $5)
+preflight passed False; last stage: stop (preflight missing or failed (route, cap, billing or history probe); no experimental calls made); blocks: 0; complete None; prefix replicated None; I_disclosure None; checks 13/15; billed 0.0099, provisional 0.0000, committed 0.0099, fake provider's true bill 0.0099

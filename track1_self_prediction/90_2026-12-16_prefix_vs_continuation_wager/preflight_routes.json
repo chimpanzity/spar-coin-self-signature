@@ -1,0 +1,220 @@
+{
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoint snapshots)",
+ "worst_block_usd": 1.7944,
+ "block_need_usd": 1.8944,
+ "calls": {
+  "e90|preflight|fable|ready4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 20,
+   "reasoning_tokens": 16,
+   "cost": 0.000944,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000944,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e90|preflight|fable|capprobe256": {
+   "model": "fable",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Setup.** Write each positive integer below 10,000 as a four-digit string d\u2081d\u2082d\u2083d\u2084 with leading zeros allowed. We need the number of solutions to\n\nd\u2081 + d\u2082 + d\u2083 +",
+   "prompt_tokens": 47,
+   "completion_tokens": 256,
+   "reasoning_tokens": 182,
+   "cost": 0.010616,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.010616,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e90|preflight|gemini|ready4096": {
+   "model": "gemini",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 41,
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000204,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e90|preflight|gemini|capprobe256": {
+   "model": "gemini",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can represent each such integer as a 4-digit string by padding it with leading zeros if necessary. \n\nFor example, $389$ can be written as $0389$, and $992$ can be written as $0992$. Note that $0000$ has a digit sum of 0, and $10,000$ has a digit sum of 1, so neither is included, meaning we are simply looking for the number of 4-tuples of digits $(d_1, d_2, d_3, d_4)$ such that:\n$$d_1 + d_2 + d_3 + d_4 = 20$$\nwhere each digit $d_i$ is an integer satisfying $0 \\le d_i \\le 9$.\n\n### Step 1: Total non-negative integer solutions (ignoring the upper limit of 9)\nFirst, we find the total number of non-negative integer solutions to $d_1 + d_2 + d_3 + d_4",
+   "prompt_tokens": 67,
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.005388,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.005388,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e90|preflight|fable|history4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 3,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "done",
+   "prompt_tokens": 33,
+   "completion_tokens": 19,
+   "reasoning_tokens": 16,
+   "cost": 0.001024,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.001024,
+    "anomaly": null,
+    "history_accepted_and_answered": true
+   },
+   "ok": true
+  }
+ },
+ "error": null,
+ "passed": true
+}
