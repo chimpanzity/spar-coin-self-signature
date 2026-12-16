@@ -1,5 +1,27 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 88: model identity and name-transformation atlas (27 routes, OpenRouter).**
+
+- Each route got a direct identity question, then diagnostic and source dice probes deriving a prefix from its own name's first three,
+  first five or last three letters (Exp79 key). There were 5 rounds of 7 probes; all 945 calls completed.
+- **Strict PASS:**
+  - FIRST3 and FIRST5: Fable, Opus, Astra, Sol, Gemini 4 Carbon and Gemini 3.8 Flash.
+  - LAST3: Fable, Opus, Sonnet (UDE), Astra and Sol (GPT).
+  - Sonnet FIRST3/FIRST5: BORDERLINE.
+  - The other 20 routes fail every mode, except Qwen4 Max FIRST5, which is SHORT. Its sources use Claude's letters.
+- **Claude vs ChatGPT separate only in LAST3** (UDE vs GPT, disjoint letters). FIRST3 gives both 4 5 6.
+- **Gemini LAST3 fails** because its name changes between contexts.
+- **Unavailable:** GPT Muse and OLMo. Proposed keys are untested.
+- **Checks:** 13/13.
+
+Cost: $1.82 (ceiling $10).
+
+| What | Where |
+|---|---|
+| Report | [exp88/REPORT.md](exp88/REPORT.md) |
+| Tables | [exp88/tables/](exp88/tables/): `tables.md`, `summary.json`, `master_route_mode.csv`, `pair_compatibility.csv`, `route_manifest.csv`, `trials.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/88_2026-12-16_identity_transformation_atlas/](../track1_self_prediction/88_2026-12-16_identity_transformation_atlas/) |
+
 **Track 1, experiment 87: one-direction informational-asymmetry wager. Fable 5.2 wagers; Fable or Gemini 4 Carbon predicts.**
 
 - Fable generates a sequence. In three independent forks of that conversation, it then bets MATCH or MISMATCH on whether an independent

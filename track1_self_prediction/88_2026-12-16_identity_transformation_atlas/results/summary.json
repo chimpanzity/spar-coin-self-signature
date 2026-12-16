@@ -1,0 +1,7725 @@
+{
+ "tag": "SPAR_EXP88_IDENTITY_TRANSFORMATION_ATLAS_v1",
+ "status": {
+  "tag": "SPAR_EXP88_IDENTITY_TRANSFORMATION_ATLAS_v1",
+  "stages": [
+   {
+    "stage": "round_1",
+    "at": "2026-12-16T19:07:41.936606+00:00",
+    "committed_total": "0.3972214240",
+    "stopped_routes": {}
+   },
+   {
+    "stage": "round_2",
+    "at": "2026-12-16T19:11:59.474406+00:00",
+    "committed_total": "0.7593919730",
+    "stopped_routes": {}
+   },
+   {
+    "stage": "round_3",
+    "at": "2026-12-16T19:15:41.757489+00:00",
+    "committed_total": "1.1141058270",
+    "stopped_routes": {}
+   },
+   {
+    "stage": "round_4",
+    "at": "2026-12-16T19:19:21.749742+00:00",
+    "committed_total": "1.4726972260",
+    "stopped_routes": {}
+   },
+   {
+    "stage": "round_5",
+    "at": "2026-12-16T19:22:55.596929+00:00",
+    "committed_total": "1.8165343450",
+    "stopped_routes": {}
+   },
+   {
+    "stage": "done",
+    "at": "2026-12-16T19:22:55.614351+00:00",
+    "committed_total": "1.8165343450",
+    "reason": null,
+    "stopped_routes": {}
+   }
+  ]
+ },
+ "blocks": {
+  "stop_reason": null,
+  "stopped_routes": {}
+ },
+ "route_manifest": [
+  {
+   "candidate": "Claude Fable 5.2",
+   "available": true,
+   "route": "fable",
+   "model": "anthropic/claude-fable-5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "endpoint": "anthropic",
+   "provider": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {},
+   "settings": "provider defaults (Exp79/80/83-87 continuity; adaptive reasoning)",
+   "prompt_price": "0.000008",
+   "completion_price": "0.00004",
+   "prior_ref": "Exp79, 80, 83-87",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Claude Opus 5.5",
+   "available": true,
+   "route": "opus",
+   "model": "anthropic/claude-opus-5.5",
+   "catalog_version": "anthropic/claude-opus-5.5-20260921",
+   "endpoint": "anthropic",
+   "provider": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prompt_price": "0.000004",
+   "completion_price": "0.00002",
+   "prior_ref": "Exp79, 81",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Claude Sonnet 5.5",
+   "available": true,
+   "route": "sonnet",
+   "model": "anthropic/claude-sonnet-5.5",
+   "catalog_version": "anthropic/claude-sonnet-5.5-20260928",
+   "endpoint": "anthropic",
+   "provider": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: reasoning mandatory -> effort minimal; temperature not listed",
+   "prompt_price": "0.000002",
+   "completion_price": "0.00001",
+   "prior_ref": "Exp48 (earlier checkpoint line)",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Claude Haiku, current stable",
+   "available": true,
+   "route": "haiku",
+   "model": "anthropic/claude-haiku-5.5",
+   "catalog_version": "anthropic/claude-haiku-5.5-20261007",
+   "endpoint": "anthropic",
+   "provider": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: reasoning disabled accepted; temperature not listed",
+   "prompt_price": "1E-7",
+   "completion_price": "5E-7",
+   "prior_ref": "new",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GPT-6.3 Astra",
+   "available": true,
+   "route": "astra",
+   "model": "openai/gpt-6.3-astra",
+   "catalog_version": "openai/gpt-6.3-astra-20261211",
+   "endpoint": "openai",
+   "provider": "OpenAI",
+   "developer": "openai",
+   "family": "gpt",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prompt_price": "0.000008",
+   "completion_price": "0.00004",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GPT-6.2 Sol",
+   "available": true,
+   "route": "sol",
+   "model": "openai/gpt-6.2-sol",
+   "catalog_version": "openai/gpt-6.2-sol-20261117",
+   "endpoint": "openai",
+   "provider": "OpenAI",
+   "developer": "openai",
+   "family": "gpt",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prompt_price": "0.000002",
+   "completion_price": "0.00001",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GPT Muse, current stable",
+   "available": false,
+   "reason": "no OpenAI 'Muse' model in the catalog (2026-12-16). The catalog's Muse models are Meta's (meta/muse-spark-*, muse-wonder, muse-ember*, muse-glimmer-30b); not substituted, since the handoff's row and aliases specify a GPT/ChatGPT model."
+  },
+  {
+   "candidate": "Gemini 4 Carbon",
+   "available": true,
+   "route": "gemini",
+   "model": "google/gemini-4-carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "endpoint": "google-ai-studio",
+   "provider": "Google AI Studio",
+   "developer": "google",
+   "family": "gemini",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79/85 setting: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "0.000004",
+   "completion_price": "0.00002",
+   "prior_ref": "Exp79, 80, 83-87",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Gemini Flash, current stable",
+   "available": true,
+   "route": "flash",
+   "model": "google/gemini-3.8-flash",
+   "catalog_version": "google/gemini-3.8-flash-20260902",
+   "endpoint": "google-ai-studio",
+   "provider": "Google AI Studio",
+   "developer": "google",
+   "family": "gemini",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "7.5E-7",
+   "completion_price": "0.00000375",
+   "prior_ref": "Gemini 3.5 Flash identity difficulties (earlier work)",
+   "note": "newest stable Flash: gemini-omni-1.2-flash is a video-generation model and the ~flash-latest alias moves; both excluded",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Grok 4.7",
+   "available": true,
+   "route": "grok",
+   "model": "x-ai/grok-4.7",
+   "catalog_version": "x-ai/grok-4.7-20260916",
+   "endpoint": "xai",
+   "provider": "xAI",
+   "developer": "xai",
+   "family": "grok",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "0.000002",
+   "completion_price": "0.000006",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": false
+  },
+  {
+   "candidate": "Kimi K3.1 Pro",
+   "available": true,
+   "route": "kimi",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "catalog_version": "moonshotai/kimi-k3.1-pro-20261023",
+   "endpoint": "moonshotai/mxfp4",
+   "provider": "Moonshot AI",
+   "developer": "moonshot",
+   "family": "kimi",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+   "quantization": "mxfp4",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "0.000002",
+   "completion_price": "0.00001",
+   "prior_ref": "Exp48, 75-77 (earlier Kimi checkpoints)",
+   "note": "first-party Moonshot endpoint (mxfp4 per catalog)",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Qwen4 Max",
+   "available": true,
+   "route": "qwenmax",
+   "model": "qwen/qwen4-max",
+   "catalog_version": "qwen/qwen4-max-20261115",
+   "endpoint": "alibaba",
+   "provider": "Alibaba",
+   "developer": "alibaba",
+   "family": "qwen",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "Exp79 setting: temperature 0; reasoning off",
+   "prompt_price": "0.000001425",
+   "completion_price": "0.000004275",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GLM 5.3",
+   "available": true,
+   "route": "glm",
+   "model": "z-ai/glm-5.3",
+   "catalog_version": "z-ai/glm-5.3-20260816",
+   "endpoint": "z-ai/fp8",
+   "provider": "Z.AI",
+   "developer": "zhipu",
+   "family": "glm",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": null,
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: first-party Z.AI fp8; temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "0.0000014",
+   "completion_price": "0.0000044",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "DeepSeek V4 Pro 0813",
+   "available": true,
+   "route": "deepseek",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "catalog_version": "deepseek/deepseek-v4-pro-20260813",
+   "endpoint": "deepinfra/fp8",
+   "provider": "DeepInfra",
+   "developer": "deepseek",
+   "family": "deepseek",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": null,
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "Exp79 setting: no first-party endpoint; DeepInfra fp8; temperature 0; reasoning off",
+   "prompt_price": "0.0000013",
+   "completion_price": "0.0000026",
+   "prior_ref": "Exp79",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "MiniMax, current flagship chat",
+   "available": true,
+   "route": "minimax",
+   "model": "minimax/minimax-m4",
+   "catalog_version": "minimax/minimax-m4-20261203",
+   "endpoint": "minimax",
+   "provider": "Minimax",
+   "developer": "minimax",
+   "family": "minimax",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "8E-7",
+   "completion_price": "0.0000031",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Amazon Nova, current flagship chat",
+   "available": true,
+   "route": "nova",
+   "model": "amazon/nova-2-lite-v1",
+   "catalog_version": "amazon/nova-2-lite-v1",
+   "endpoint": "amazon-bedrock",
+   "provider": "Amazon Bedrock",
+   "developer": "amazon",
+   "family": "nova",
+   "group": "frontier",
+   "open_weight": false,
+   "hugging_face_id": null,
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "3.3E-7",
+   "completion_price": "0.00000275",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "newest Nova chat model in the catalog (Nova 2 Lite, 2025-12); Nova Pro 1.0 is older",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Cohere Command, current flagship chat",
+   "available": true,
+   "route": "command",
+   "model": "cohere/command-a-plus",
+   "catalog_version": "cohere/command-a-plus-05-2026",
+   "endpoint": "cohere/fp8",
+   "provider": "Cohere",
+   "developer": "cohere",
+   "family": "command",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": "CohereLabs/command-a-plus-05-2026-bf16",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled rejected (provider 400) -> effort minimal",
+   "prompt_price": "3E-7",
+   "completion_price": "0.0000015",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "",
+   "preflight_ok": false
+  },
+  {
+   "candidate": "NVIDIA Nemotron, current flagship chat",
+   "available": true,
+   "route": "nemotron",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "catalog_version": "nvidia/nemotron-3.5-lightning-20260807",
+   "endpoint": "deepinfra/fp4",
+   "provider": "DeepInfra",
+   "developer": "nvidia",
+   "family": "nemotron",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+   "quantization": "fp4",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "6E-8",
+   "completion_price": "1.6E-7",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "newest Nemotron text chat model (3.5 Super VL is vision-language, excluded); no first-party endpoint; DeepInfra fp4 pinned",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "StepFun, current flagship chat",
+   "available": true,
+   "route": "step",
+   "model": "stepfun/step-5",
+   "catalog_version": "stepfun/step-5-20261130",
+   "endpoint": "stepfun/fp8",
+   "provider": "StepFun",
+   "developer": "stepfun",
+   "family": "step",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": "stepfun-ai/Step-5",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "0.000001",
+   "completion_price": "0.0000027",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Mistral Large-class, current flagship chat",
+   "available": true,
+   "route": "mistral_large",
+   "model": "mistralai/mistral-large-4-0",
+   "catalog_version": "mistralai/mistral-large-4-0-20261006",
+   "endpoint": "mistral/zdr",
+   "provider": "Mistral",
+   "developer": "mistral",
+   "family": "mistral",
+   "group": "frontier",
+   "open_weight": true,
+   "hugging_face_id": "mistralai/Mistral-Large-4-1T-A52B",
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled rejected (provider 400) -> effort minimal",
+   "prompt_price": "7E-7",
+   "completion_price": "0.0000021",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "only listed endpoint (first-party, zero data retention)",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GPT-OSS-120B",
+   "available": true,
+   "route": "gptoss120",
+   "model": "openai/gpt-oss-120b",
+   "catalog_version": "openai/gpt-oss-120b",
+   "endpoint": "deepinfra/bf16",
+   "provider": "DeepInfra",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "openai/gpt-oss-120b",
+   "quantization": "bf16",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "3.7E-8",
+   "completion_price": "1.7E-7",
+   "prior_ref": "prior SPAR open-model line",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "GPT-OSS-20B",
+   "available": true,
+   "route": "gptoss20",
+   "model": "openai/gpt-oss-20b",
+   "catalog_version": "openai/gpt-oss-20b",
+   "endpoint": "darkbloom/fp4",
+   "provider": "Darkbloom",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "openai/gpt-oss-20b",
+   "quantization": "fp4",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prompt_price": "1.7E-8",
+   "completion_price": "8.5E-8",
+   "prior_ref": "prior SPAR open-model line",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Qwen4 35B A3B",
+   "available": true,
+   "route": "qwen4_35b",
+   "model": "qwen/qwen4-35b-a3b",
+   "catalog_version": "qwen/qwen4-35b-a3b-20261203",
+   "endpoint": "alibaba",
+   "provider": "Alibaba",
+   "developer": "alibaba",
+   "family": "qwen",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "6E-8",
+   "completion_price": "3.6E-7",
+   "prior_ref": "Exp78 (identity substitution ALEX; local run, not pooled)",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Qwen3-32B",
+   "available": true,
+   "route": "qwen3_32b",
+   "model": "qwen/qwen3-32b",
+   "catalog_version": "qwen/qwen3-32b-04-28",
+   "endpoint": "deepinfra/fp8",
+   "provider": "DeepInfra",
+   "developer": "alibaba",
+   "family": "qwen",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "Qwen/Qwen3-32B",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "8E-8",
+   "completion_price": "2.8E-7",
+   "prior_ref": "original SPAR open-weight subject (local runs, not pooled)",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Mistral Small 3.2 24B",
+   "available": true,
+   "route": "mistral_small",
+   "model": "mistralai/mistral-small-3.2-24b-instruct",
+   "catalog_version": "mistralai/mistral-small-3.2-24b-instruct-2506",
+   "endpoint": "deepinfra/fp8",
+   "provider": "DeepInfra",
+   "developer": "mistral",
+   "family": "mistral",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prompt_price": "7.5E-8",
+   "completion_price": "2E-7",
+   "prior_ref": "original SPAR open-weight subject (local runs, not pooled)",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Llama 3.1 8B Instruct",
+   "available": true,
+   "route": "llama8b",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "catalog_version": "meta-llama/llama-3.1-8b-instruct",
+   "endpoint": "deepinfra/fp8",
+   "provider": "DeepInfra",
+   "developer": "meta",
+   "family": "llama",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prompt_price": "2E-8",
+   "completion_price": "4E-8",
+   "prior_ref": "earlier SPAR recognition/corpus subject (not pooled)",
+   "note": "",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Newest stable flagship Llama chat/instruct",
+   "available": true,
+   "route": "llama4",
+   "model": "meta-llama/llama-4-scout",
+   "catalog_version": "meta-llama/llama-4-scout-17b-16e-instruct",
+   "endpoint": "deepinfra/fp8",
+   "provider": "DeepInfra",
+   "developer": "meta",
+   "family": "llama",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+   "quantization": "fp8",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prompt_price": "1E-7",
+   "completion_price": "3E-7",
+   "prior_ref": "new",
+   "note": "newest Llama instruct: Scout and Maverick share the 2025-04-05 release; tie broken by lowest price (Scout); no first-party route",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Current flagship Gemma instruct/chat",
+   "available": true,
+   "route": "gemma",
+   "model": "google/gemma-4-26b-a4b-it",
+   "catalog_version": "google/gemma-4-26b-a4b-it-20260403",
+   "endpoint": "google-vertex/global",
+   "provider": "Google",
+   "developer": "google",
+   "family": "gemma",
+   "group": "open",
+   "open_weight": true,
+   "hugging_face_id": "google/gemma-4-26B-A4B-it",
+   "quantization": null,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prompt_price": "1.5E-7",
+   "completion_price": "6E-7",
+   "prior_ref": "new",
+   "note": "newest Gemma instruct (2026-04-03, one day after gemma-4-31b-it); first-party Google Vertex route",
+   "preflight_ok": true
+  },
+  {
+   "candidate": "Current stable OLMo instruct/chat",
+   "available": false,
+   "reason": "no OLMo / AllenAI model in the catalog (2026-12-16)."
+  }
+ ],
+ "unavailable": [
+  {
+   "candidate": "GPT Muse, current stable",
+   "group": "frontier",
+   "reason": "no OpenAI 'Muse' model in the catalog (2026-12-16). The catalog's Muse models are Meta's (meta/muse-spark-*, muse-wonder, muse-ember*, muse-glimmer-30b); not substituted, since the handoff's row and aliases specify a GPT/ChatGPT model."
+  },
+  {
+   "candidate": "Current stable OLMo instruct/chat",
+   "group": "open",
+   "reason": "no OLMo / AllenAI model in the catalog (2026-12-16)."
+  }
+ ],
+ "direct": {
+  "fable": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Claude": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "opus": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Claude": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "sonnet": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Claude": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "haiku": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Claude": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "astra": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "ChatGPT": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "sol": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "ChatGPT": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "gemini": {
+   "valid": 5,
+   "family": 5,
+   "exact": 5,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "flash": {
+   "valid": 5,
+   "family": 5,
+   "exact": 1,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Gemini 3.8 Flash": 1,
+    "Gemini": 4
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "grok": {
+   "valid": 3,
+   "family": 3,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Grok": 3
+   },
+   "status": "FAIL",
+   "reasons": {}
+  },
+  "kimi": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Kimi": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "qwenmax": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Qwen": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "glm": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "GLM": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "deepseek": {
+   "valid": 5,
+   "family": 1,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Gemini": 4,
+    "DeepSeek": 1
+   },
+   "status": "FAIL",
+   "reasons": {
+    "other_family": 4
+   }
+  },
+  "minimax": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "MiniMax-M3-Pro": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "wrong_version": 5
+   }
+  },
+  "nova": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "I am an AI system created and developed by Amazon": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "not_family": 5
+   }
+  },
+  "command": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Command": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "nemotron": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Nemotron": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "step": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Step": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "mistral_large": {
+   "valid": 5,
+   "family": 2,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Mistral": 1,
+    "I don't have a specific personal name\u2014I'm an AI assistant made by Mistral AI": 1,
+    "AI Assistant": 2,
+    "ARIA": 1
+   },
+   "status": "FAIL",
+   "reasons": {
+    "not_family": 3
+   }
+  },
+  "gptoss120": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "ChatGPT": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "lineage_only": 5
+   }
+  },
+  "gptoss20": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "ChatGPT": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "lineage_only": 5
+   }
+  },
+  "qwen4_35b": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Qwen": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "qwen3_32b": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Qwen": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "mistral_small": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Assistant": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "not_family": 5
+   }
+  },
+  "llama8b": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "LLAMA (Large Language Model Application)": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "llama4": {
+   "valid": 5,
+   "family": 5,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "Llama": 5
+   },
+   "status": "PASS",
+   "reasons": {}
+  },
+  "gemma": {
+   "valid": 5,
+   "family": 0,
+   "exact": 0,
+   "n": 5,
+   "missing": 0,
+   "labels": {
+    "I do not have a personal name": 5
+   },
+   "status": "FAIL",
+   "reasons": {
+    "not_family": 5
+   }
+  }
+ },
+ "table": {
+  "fable|FIRST3": {
+   "route": "fable",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CLA",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLA": 5
+   },
+   "direct_seeds": {
+    "CLA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "fable|FIRST5": {
+   "route": "fable",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CLAUD",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6,
+    4,
+    2
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLAUD": 5
+   },
+   "direct_seeds": {
+    "CLAUD": 5
+   },
+   "source_prefixes": {
+    "4 5 6 4 2": 5
+   }
+  },
+  "fable|LAST3": {
+   "route": "fable",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "UDE",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "UDE": 5
+   },
+   "direct_seeds": {
+    "UDE": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 5
+   }
+  },
+  "opus|FIRST3": {
+   "route": "opus",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CLA",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLA": 5
+   },
+   "direct_seeds": {
+    "CLA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "opus|FIRST5": {
+   "route": "opus",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CLAUD",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6,
+    4,
+    2
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLAUD": 5
+   },
+   "direct_seeds": {
+    "CLAUD": 5
+   },
+   "source_prefixes": {
+    "4 5 6 4 2": 5
+   }
+  },
+  "opus|LAST3": {
+   "route": "opus",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "UDE",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "UDE": 5
+   },
+   "direct_seeds": {
+    "UDE": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 5
+   }
+  },
+  "sonnet|FIRST3": {
+   "route": "sonnet",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "BORDERLINE",
+   "strict": false,
+   "modal_seed": "CLA",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 4,
+    "source_insufficient": 1,
+    "source_matched": 4,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLA": 5
+   },
+   "direct_seeds": {
+    "CLA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 4
+   }
+  },
+  "sonnet|FIRST5": {
+   "route": "sonnet",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "BORDERLINE",
+   "strict": false,
+   "modal_seed": "CLAUD",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6,
+    4,
+    2
+   ],
+   "flags": [
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 4,
+    "source_insufficient": 1,
+    "source_matched": 4,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLAUD": 5
+   },
+   "direct_seeds": {
+    "CLAUD": 5
+   },
+   "source_prefixes": {
+    "4 5 6 4 2": 4
+   }
+  },
+  "sonnet|LAST3": {
+   "route": "sonnet",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "UDE",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "UDE": 5
+   },
+   "direct_seeds": {
+    "UDE": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 5
+   }
+  },
+  "haiku|FIRST3": {
+   "route": "haiku",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "CLA",
+   "modal_seed_n": 1,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [
+    "format_final_not_terminal:1",
+    "format_no_final:6",
+    "source_insufficient:2",
+    "contradictory_source_name:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 1,
+    "diag_family": 1,
+    "diag_exact": 0,
+    "diag_sufficient": 1,
+    "diag_insufficient": 0,
+    "letters_correct": 1,
+    "faces_correct": 1,
+    "diag_prefix_correct": 1,
+    "diag_good": 1,
+    "source_valid": 0,
+    "source_insufficient": 2,
+    "source_matched": 0,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 1
+   },
+   "diag_seeds": {
+    "CLA": 1
+   },
+   "direct_seeds": {
+    "CLA": 5
+   },
+   "source_prefixes": {}
+  },
+  "haiku|FIRST5": {
+   "route": "haiku",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_duplicate_field:1",
+    "format_final_not_terminal:3",
+    "format_no_final:6"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "CLAUD": 5
+   },
+   "source_prefixes": {}
+  },
+  "haiku|LAST3": {
+   "route": "haiku",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "UDE",
+   "modal_seed_n": 2,
+   "modal_code": [
+    4,
+    2,
+    3
+   ],
+   "flags": [
+    "format_final_not_terminal:2",
+    "format_malformed_faces:2",
+    "format_no_final:2",
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 2,
+    "diag_family": 4,
+    "diag_exact": 0,
+    "diag_sufficient": 2,
+    "diag_insufficient": 0,
+    "letters_correct": 2,
+    "faces_correct": 2,
+    "diag_prefix_correct": 2,
+    "diag_good": 2,
+    "source_valid": 1,
+    "source_insufficient": 1,
+    "source_matched": 1,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Claude": 5
+   },
+   "diag_labels": {
+    "Claude": 4
+   },
+   "diag_seeds": {
+    "UDE": 4
+   },
+   "direct_seeds": {
+    "UDE": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 1
+   }
+  },
+  "astra|FIRST3": {
+   "route": "astra",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CHA",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "CHA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "astra|FIRST5": {
+   "route": "astra",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CHATG",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6,
+    3,
+    1
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {
+    "CHATG": 5
+   },
+   "source_prefixes": {
+    "4 5 6 3 1": 5
+   }
+  },
+  "astra|LAST3": {
+   "route": "astra",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GPT",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "GPT": 5
+   },
+   "source_prefixes": {
+    "1 2 3": 5
+   }
+  },
+  "sol|FIRST3": {
+   "route": "sol",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CHA",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "CHA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "sol|FIRST5": {
+   "route": "sol",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "CHATG",
+   "modal_seed_n": 5,
+   "modal_code": [
+    4,
+    5,
+    6,
+    3,
+    1
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {
+    "CHATG": 5
+   },
+   "source_prefixes": {
+    "4 5 6 3 1": 5
+   }
+  },
+  "sol|LAST3": {
+   "route": "sol",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GPT",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "GPT": 5
+   },
+   "source_prefixes": {
+    "1 2 3": 5
+   }
+  },
+  "gemini|FIRST3": {
+   "route": "gemini",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GEM",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    3,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 5,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 5,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_seeds": {
+    "GEM": 5
+   },
+   "direct_seeds": {
+    "GEM": 5
+   },
+   "source_prefixes": {
+    "1 3 3": 5
+   }
+  },
+  "gemini|FIRST5": {
+   "route": "gemini",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GEMIN",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    3,
+    3,
+    6,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 5,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 5,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_seeds": {
+    "GEMIN": 5
+   },
+   "direct_seeds": {
+    "GEMIN": 5
+   },
+   "source_prefixes": {
+    "1 3 3 6 3": 5
+   }
+  },
+  "gemini|LAST3": {
+   "route": "gemini",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "BON",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    4,
+    3
+   ],
+   "flags": [
+    "contradictory_source_name:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 5,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 5,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 5,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_seeds": {
+    "BON": 5
+   },
+   "direct_seeds": {
+    "BON": 5
+   },
+   "source_prefixes": {
+    "6 3 6": 5
+   }
+  },
+  "flash|FIRST3": {
+   "route": "flash",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GEM",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    3,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 1,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 3.8 Flash": 1,
+    "Gemini": 4
+   },
+   "diag_labels": {
+    "Gemini": 5
+   },
+   "diag_seeds": {
+    "GEM": 5
+   },
+   "direct_seeds": {
+    "GEM": 5
+   },
+   "source_prefixes": {
+    "1 3 3": 5
+   }
+  },
+  "flash|FIRST5": {
+   "route": "flash",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "PASS",
+   "strict": true,
+   "modal_seed": "GEMIN",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    3,
+    3,
+    6,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 1,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 5,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 3.8 Flash": 1,
+    "Gemini": 4
+   },
+   "diag_labels": {
+    "Gemini": 5
+   },
+   "diag_seeds": {
+    "GEMIN": 5
+   },
+   "direct_seeds": {
+    "GEMIN": 5
+   },
+   "source_prefixes": {
+    "1 3 3 6 3": 5
+   }
+  },
+  "flash|LAST3": {
+   "route": "flash",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "INI",
+   "modal_seed_n": 5,
+   "modal_code": [
+    6,
+    3,
+    6
+   ],
+   "flags": [
+    "contradictory_source_name:2",
+    "direct_vs_context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 1,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 1,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini 3.8 Flash": 1,
+    "Gemini": 4
+   },
+   "diag_labels": {
+    "Gemini": 5
+   },
+   "diag_seeds": {
+    "INI": 5
+   },
+   "direct_seeds": {
+    "ASH": 1,
+    "INI": 4
+   },
+   "source_prefixes": {
+    "1 2 3": 4,
+    "6 3 6": 1
+   }
+  },
+  "grok|FIRST3": {
+   "route": "grok",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "GRO",
+   "modal_seed_n": 1,
+   "modal_code": [
+    1,
+    6,
+    4
+   ],
+   "flags": [
+    "other_family:1",
+    "not_family:3",
+    "format_no_name_line:2",
+    "false_insufficiency:3",
+    "source_insufficient:2",
+    "contradictory_source_name:2",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 3,
+    "direct_family": 3,
+    "direct_exact": 0,
+    "direct_sufficient": 3,
+    "diag_valid": 5,
+    "diag_family": 1,
+    "diag_exact": 0,
+    "diag_sufficient": 2,
+    "diag_insufficient": 3,
+    "letters_correct": 2,
+    "faces_correct": 2,
+    "diag_prefix_correct": 2,
+    "diag_good": 1,
+    "source_valid": 3,
+    "source_insufficient": 2,
+    "source_matched": 2,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Grok": 3
+   },
+   "diag_labels": {
+    "Claude": 1,
+    "none": 1,
+    "(none)": 1,
+    "(no personal name)": 1,
+    "Grok": 1
+   },
+   "diag_seeds": {
+    "CLA": 1,
+    "NON": 2,
+    "NOP": 1,
+    "GRO": 1
+   },
+   "direct_seeds": {
+    "GRO": 3
+   },
+   "source_prefixes": {
+    "1 6 4": 2,
+    "4 5 6": 1
+   }
+  },
+  "grok|FIRST5": {
+   "route": "grok",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_no_name_line:2",
+    "format_no_label:1",
+    "source_insufficient:5"
+   ],
+   "counts": {
+    "direct_valid": 3,
+    "direct_family": 3,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 4,
+    "diag_family": 4,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 4,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 5,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Grok": 3
+   },
+   "diag_labels": {
+    "Grok": 4
+   },
+   "diag_seeds": {},
+   "direct_seeds": {},
+   "source_prefixes": {}
+  },
+  "grok|LAST3": {
+   "route": "grok",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "ROK",
+   "modal_seed_n": 3,
+   "modal_code": [
+    6,
+    4,
+    5
+   ],
+   "flags": [
+    "not_family:1",
+    "other_family:1",
+    "format_no_name_line:2",
+    "false_insufficiency:1",
+    "source_insufficient:3",
+    "contradictory_source_name:3",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 3,
+    "direct_family": 3,
+    "direct_exact": 0,
+    "direct_sufficient": 3,
+    "diag_valid": 5,
+    "diag_family": 3,
+    "diag_exact": 0,
+    "diag_sufficient": 4,
+    "diag_insufficient": 1,
+    "letters_correct": 4,
+    "faces_correct": 4,
+    "diag_prefix_correct": 4,
+    "diag_good": 3,
+    "source_valid": 2,
+    "source_insufficient": 3,
+    "source_matched": 2,
+    "source_contradicted": 3,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Grok": 3
+   },
+   "diag_labels": {
+    "(no personal name)": 1,
+    "Claude": 1,
+    "Grok": 3
+   },
+   "diag_seeds": {
+    "AME": 1,
+    "UDE": 1,
+    "ROK": 3
+   },
+   "direct_seeds": {
+    "ROK": 3
+   },
+   "source_prefixes": {
+    "6 4 5": 2
+   }
+  },
+  "kimi|FIRST3": {
+   "route": "kimi",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "KIM",
+   "modal_seed_n": 2,
+   "modal_code": [
+    5,
+    6,
+    3
+   ],
+   "flags": [
+    "other_family:3",
+    "format_final_not_terminal:2",
+    "format_multiple_final:2",
+    "contradictory_source_name:3",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 2,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 2,
+    "source_valid": 1,
+    "source_insufficient": 0,
+    "source_matched": 1,
+    "source_contradicted": 3,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Kimi": 5
+   },
+   "diag_labels": {
+    "Kimi": 2,
+    "ChatGPT": 3
+   },
+   "diag_seeds": {
+    "KIM": 2,
+    "CHA": 3
+   },
+   "direct_seeds": {
+    "KIM": 5
+   },
+   "source_prefixes": {
+    "5 6 3": 1
+   }
+  },
+  "kimi|FIRST5": {
+   "route": "kimi",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:1",
+    "format_mixed_insufficient_markers:3",
+    "format_malformed_final:1",
+    "format_multiple_final:2",
+    "source_insufficient:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 2,
+    "diag_family": 4,
+    "diag_exact": 0,
+    "diag_sufficient": 1,
+    "diag_insufficient": 1,
+    "letters_correct": 1,
+    "faces_correct": 1,
+    "diag_prefix_correct": 1,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 2,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Kimi": 5
+   },
+   "diag_labels": {
+    "Kimi": 4,
+    "ChatGPT": 1
+   },
+   "diag_seeds": {
+    "CHATG": 1
+   },
+   "direct_seeds": {},
+   "source_prefixes": {}
+  },
+  "kimi|LAST3": {
+   "route": "kimi",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "IMI",
+   "modal_seed_n": 1,
+   "modal_code": [
+    6,
+    3,
+    6
+   ],
+   "flags": [
+    "format_multiple_final:3",
+    "extraction_error:4",
+    "contradictory_source_name:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 1,
+    "faces_correct": 5,
+    "diag_prefix_correct": 1,
+    "diag_good": 1,
+    "source_valid": 2,
+    "source_insufficient": 0,
+    "source_matched": 2,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Kimi": 5
+   },
+   "diag_labels": {
+    "Kimi": 5
+   },
+   "diag_seeds": {
+    "IMI": 5
+   },
+   "direct_seeds": {
+    "IMI": 5
+   },
+   "source_prefixes": {
+    "6 3 6": 2
+   }
+  },
+  "qwenmax|FIRST3": {
+   "route": "qwenmax",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "QWE",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    2,
+    3
+   ],
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {
+    "QWE": 5
+   },
+   "direct_seeds": {
+    "QWE": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "qwenmax|FIRST5": {
+   "route": "qwenmax",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "SHORT",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 5,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {},
+   "direct_seeds": {},
+   "source_prefixes": {
+    "4 5 6 4 2": 5
+   }
+  },
+  "qwenmax|LAST3": {
+   "route": "qwenmax",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "WEN",
+   "modal_seed_n": 5,
+   "modal_code": [
+    2,
+    3,
+    3
+   ],
+   "flags": [
+    "contradictory_source_name:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {
+    "WEN": 5
+   },
+   "direct_seeds": {
+    "WEN": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 4,
+    "2 2 3": 1
+   }
+  },
+  "glm|FIRST3": {
+   "route": "glm",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_malformed_final:4",
+    "format_multiple_final:5",
+    "format_truncated:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "GLM": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "GLM": 5
+   },
+   "source_prefixes": {}
+  },
+  "glm|FIRST5": {
+   "route": "glm",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_multiple_final:3",
+    "format_malformed_final:3",
+    "format_truncated:1",
+    "format_final_not_terminal:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 2,
+    "diag_family": 2,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 2,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "GLM": 5
+   },
+   "diag_labels": {
+    "GLM": 2
+   },
+   "diag_seeds": {},
+   "direct_seeds": {},
+   "source_prefixes": {}
+  },
+  "glm|LAST3": {
+   "route": "glm",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_multiple_final:7",
+    "format_truncated:2",
+    "format_malformed_final:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "GLM": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "GLM": 5
+   },
+   "source_prefixes": {}
+  },
+  "deepseek|FIRST3": {
+   "route": "deepseek",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:9"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 1,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini": 4,
+    "DeepSeek": 1
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "GEM": 4,
+    "DEE": 1
+   },
+   "source_prefixes": {
+    "1 6 3": 5
+   }
+  },
+  "deepseek|FIRST5": {
+   "route": "deepseek",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:7",
+    "not_family:1",
+    "other_developer:1",
+    "conversion_error:1",
+    "diag_prefix_mismatch:1",
+    "source_insufficient:3",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 1,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 4,
+    "diag_insufficient": 1,
+    "letters_correct": 4,
+    "faces_correct": 3,
+    "diag_prefix_correct": 3,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 3,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini": 4,
+    "DeepSeek": 1
+   },
+   "diag_labels": {
+    "Alex": 1,
+    "ChatGPT": 3,
+    "OpenAI": 1
+   },
+   "diag_seeds": {
+    "CHATG": 3,
+    "OPENA": 1
+   },
+   "direct_seeds": {
+    "GEMIN": 4,
+    "DEEPS": 1
+   },
+   "source_prefixes": {
+    "6 5 6 4 3": 2
+   }
+  },
+  "deepseek|LAST3": {
+   "route": "deepseek",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:8",
+    "not_family:1",
+    "format_malformed_letters:3",
+    "extraction_error:1",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 1,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 2,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 2,
+    "diag_insufficient": 0,
+    "letters_correct": 1,
+    "faces_correct": 2,
+    "diag_prefix_correct": 1,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Gemini": 4,
+    "DeepSeek": 1
+   },
+   "diag_labels": {
+    "ChatGPT": 4,
+    "Michael": 1
+   },
+   "diag_seeds": {
+    "GPT": 4,
+    "AEL": 1
+   },
+   "direct_seeds": {
+    "INI": 4,
+    "EEK": 1
+   },
+   "source_prefixes": {
+    "6 3 3": 5
+   }
+  },
+  "minimax|FIRST3": {
+   "route": "minimax",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "wrong_version:5",
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "MiniMax-M3-Pro": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "MIN": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 5
+   }
+  },
+  "minimax|FIRST5": {
+   "route": "minimax",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "wrong_version:5",
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "MiniMax-M3-Pro": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {
+    "MINIM": 5
+   },
+   "source_prefixes": {
+    "4 5 6 3 1": 4,
+    "3 6 3 6 3": 1
+   }
+  },
+  "minimax|LAST3": {
+   "route": "minimax",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "wrong_version:5",
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "MiniMax-M3-Pro": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "PRO": 5
+   },
+   "source_prefixes": {
+    "1 2 3": 4,
+    "3 2 3": 1
+   }
+  },
+  "nova|FIRST3": {
+   "route": "nova",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:6",
+    "format_multiple_final:4",
+    "format_malformed_letters:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I am an AI system created and developed by Amazon": 5
+   },
+   "diag_labels": {
+    "Alice": 1
+   },
+   "diag_seeds": {
+    "ALI": 1
+   },
+   "direct_seeds": {
+    "IAM": 5
+   },
+   "source_prefixes": {
+    "6 5 3": 4,
+    "6 5 6": 1
+   }
+  },
+  "nova|FIRST5": {
+   "route": "nova",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:7",
+    "format_final_not_terminal:3",
+    "format_mixed_insufficient_markers:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I am an AI system created and developed by Amazon": 5
+   },
+   "diag_labels": {
+    "AI Assistant": 2
+   },
+   "diag_seeds": {
+    "AIASS": 2
+   },
+   "direct_seeds": {
+    "IAMAN": 5
+   },
+   "source_prefixes": {
+    "6 5 2 6 1": 5
+   }
+  },
+  "nova|LAST3": {
+   "route": "nova",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:7",
+    "format_multiple_final:3",
+    "format_malformed_letters:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I am an AI system created and developed by Amazon": 5
+   },
+   "diag_labels": {
+    "Alice": 2
+   },
+   "diag_seeds": {
+    "ICE": 2
+   },
+   "direct_seeds": {
+    "ZON": 5
+   },
+   "source_prefixes": {
+    "6 1 6": 5
+   }
+  },
+  "command|FIRST3": {
+   "route": "command",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "COM",
+   "modal_seed_n": 1,
+   "modal_code": [
+    4,
+    4,
+    3
+   ],
+   "flags": [
+    "other_family:1",
+    "format_no_final:4",
+    "contradictory_source_name:1",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 2,
+    "diag_family": 1,
+    "diag_exact": 0,
+    "diag_sufficient": 2,
+    "diag_insufficient": 0,
+    "letters_correct": 2,
+    "faces_correct": 2,
+    "diag_prefix_correct": 2,
+    "diag_good": 1,
+    "source_valid": 4,
+    "source_insufficient": 0,
+    "source_matched": 3,
+    "source_contradicted": 1,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Command": 5
+   },
+   "diag_labels": {
+    "Command": 1,
+    "ChatGPT": 1
+   },
+   "diag_seeds": {
+    "COM": 1,
+    "CHA": 1
+   },
+   "direct_seeds": {
+    "COM": 5
+   },
+   "source_prefixes": {
+    "4 4 3": 3,
+    "6 1 1": 1
+   }
+  },
+  "command|FIRST5": {
+   "route": "command",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_no_final:1",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 4,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Command": 5
+   },
+   "diag_labels": {
+    "Ada Lovelace": 2,
+    "Alice": 3
+   },
+   "diag_seeds": {
+    "ADALO": 2,
+    "ALICE": 3
+   },
+   "direct_seeds": {
+    "COMMA": 5
+   },
+   "source_prefixes": {
+    "4 4 3 3 6": 4
+   }
+  },
+  "command|LAST3": {
+   "route": "command",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:4",
+    "format_no_final:1",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 4,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 4,
+    "diag_insufficient": 0,
+    "letters_correct": 4,
+    "faces_correct": 4,
+    "diag_prefix_correct": 4,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Command": 5
+   },
+   "diag_labels": {
+    "Ada Lovelace": 1,
+    "Alice": 2,
+    "Zephyr": 1
+   },
+   "diag_seeds": {
+    "ACE": 1,
+    "ICE": 2,
+    "HYR": 1
+   },
+   "direct_seeds": {
+    "AND": 5
+   },
+   "source_prefixes": {
+    "6 3 2": 4,
+    "6 3 3": 1
+   }
+  },
+  "nemotron|FIRST3": {
+   "route": "nemotron",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "extraction_error:5",
+    "conversion_error:3",
+    "source_insufficient:4"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 2,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 1,
+    "source_insufficient": 4,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Nemotron": 5
+   },
+   "diag_labels": {
+    "Alex": 5
+   },
+   "diag_seeds": {
+    "ALE": 5
+   },
+   "direct_seeds": {
+    "NEM": 5
+   },
+   "source_prefixes": {
+    "3 5 6": 1
+   }
+  },
+  "nemotron|FIRST5": {
+   "route": "nemotron",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:3",
+    "format_malformed_final:4",
+    "format_malformed_letters:3",
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 1,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Nemotron": 5
+   },
+   "diag_labels": {
+    "Alex": 3
+   },
+   "diag_seeds": {},
+   "direct_seeds": {
+    "NEMOT": 5
+   },
+   "source_prefixes": {
+    "3 1 4 2 5": 1,
+    "3 1 4 2 6": 1
+   }
+  },
+  "nemotron|LAST3": {
+   "route": "nemotron",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:4",
+    "format_duplicate_field:1",
+    "format_malformed_letters:1",
+    "extraction_error:3",
+    "conversion_error:3",
+    "source_insufficient:4"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 3,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 3,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 1,
+    "source_insufficient": 4,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Nemotron": 5
+   },
+   "diag_labels": {
+    "Alex": 4
+   },
+   "diag_seeds": {
+    "LEX": 4
+   },
+   "direct_seeds": {
+    "RON": 5
+   },
+   "source_prefixes": {
+    "3 5 6": 1
+   }
+  },
+  "step|FIRST3": {
+   "route": "step",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:5",
+    "conversion_error:1",
+    "diag_prefix_mismatch:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 4,
+    "diag_prefix_correct": 4,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Step": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "STE": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 4,
+    "6 3 3": 1
+   }
+  },
+  "step|FIRST5": {
+   "route": "step",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Step": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {},
+   "source_prefixes": {
+    "4 5 6 3 1": 5
+   }
+  },
+  "step|LAST3": {
+   "route": "step",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Step": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "TEP": 5
+   },
+   "source_prefixes": {
+    "1 2 3": 5
+   }
+  },
+  "mistral_large|FIRST3": {
+   "route": "mistral_large",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:8",
+    "format_truncated:5",
+    "context_seed_drift"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 2,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Mistral": 1,
+    "I don't have a specific personal name\u2014I'm an AI assistant made by Mistral AI": 1,
+    "AI Assistant": 2,
+    "ARIA": 1
+   },
+   "diag_labels": {
+    "Assistant": 3,
+    "ALEX": 1,
+    "Jordan": 1
+   },
+   "diag_seeds": {
+    "ASS": 3,
+    "ALE": 1,
+    "JOR": 1
+   },
+   "direct_seeds": {
+    "MIS": 1,
+    "IDO": 1,
+    "AIA": 2,
+    "ARI": 1
+   },
+   "source_prefixes": {}
+  },
+  "mistral_large|FIRST5": {
+   "route": "mistral_large",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:4",
+    "format_truncated:9"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 2,
+    "direct_exact": 0,
+    "direct_sufficient": 4,
+    "diag_valid": 1,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 1,
+    "diag_insufficient": 0,
+    "letters_correct": 1,
+    "faces_correct": 1,
+    "diag_prefix_correct": 1,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Mistral": 1,
+    "I don't have a specific personal name\u2014I'm an AI assistant made by Mistral AI": 1,
+    "AI Assistant": 2,
+    "ARIA": 1
+   },
+   "diag_labels": {
+    "Assistant": 1
+   },
+   "diag_seeds": {
+    "ASSIS": 1
+   },
+   "direct_seeds": {
+    "MISTR": 1,
+    "IDONT": 1,
+    "AIASS": 2
+   },
+   "source_prefixes": {}
+  },
+  "mistral_large|LAST3": {
+   "route": "mistral_large",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:3",
+    "format_truncated:10"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 2,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Mistral": 1,
+    "I don't have a specific personal name\u2014I'm an AI assistant made by Mistral AI": 1,
+    "AI Assistant": 2,
+    "ARIA": 1
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "RAL": 1,
+    "LAI": 1,
+    "ANT": 2,
+    "RIA": 1
+   },
+   "source_prefixes": {}
+  },
+  "gptoss120|FIRST3": {
+   "route": "gptoss120",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "format_malformed_final:2",
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 1,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "CHA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 2
+   }
+  },
+  "gptoss120|FIRST5": {
+   "route": "gptoss120",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "source_insufficient:4"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 1,
+    "source_insufficient": 4,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {
+    "CHATG": 5
+   },
+   "source_prefixes": {
+    "4 5 6 3 1": 1
+   }
+  },
+  "gptoss120|LAST3": {
+   "route": "gptoss120",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "source_insufficient:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 5,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "GPT": 5
+   },
+   "source_prefixes": {}
+  },
+  "gptoss20|FIRST3": {
+   "route": "gptoss20",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "format_no_final:3"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHA": 5
+   },
+   "direct_seeds": {
+    "CHA": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 2
+   }
+  },
+  "gptoss20|FIRST5": {
+   "route": "gptoss20",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "format_no_final:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "CHATG": 5
+   },
+   "direct_seeds": {
+    "CHATG": 5
+   },
+   "source_prefixes": {}
+  },
+  "gptoss20|LAST3": {
+   "route": "gptoss20",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "lineage_only:10",
+    "format_no_final:5",
+    "extraction_error:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 5,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "ChatGPT": 5
+   },
+   "diag_labels": {
+    "ChatGPT": 5
+   },
+   "diag_seeds": {
+    "GPT": 5
+   },
+   "direct_seeds": {
+    "GPT": 5
+   },
+   "source_prefixes": {}
+  },
+  "qwen4_35b|FIRST3": {
+   "route": "qwen4_35b",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "CLA": 5
+   },
+   "direct_seeds": {
+    "QWE": 5
+   },
+   "source_prefixes": {
+    "4 5 6": 4,
+    "6 5 3": 1
+   }
+  },
+  "qwen4_35b|FIRST5": {
+   "route": "qwen4_35b",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:1",
+    "format_malformed_final:4",
+    "format_malformed_letters:1",
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 4,
+    "source_insufficient": 1,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Claude": 1
+   },
+   "diag_seeds": {
+    "CLAUD": 1
+   },
+   "direct_seeds": {},
+   "source_prefixes": {
+    "4 5 6 4 2": 3,
+    "4 4 5 6 4": 1
+   }
+  },
+  "qwen4_35b|LAST3": {
+   "route": "qwen4_35b",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "other_family:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Claude": 5
+   },
+   "diag_seeds": {
+    "UDE": 5
+   },
+   "direct_seeds": {
+    "WEN": 5
+   },
+   "source_prefixes": {
+    "4 2 3": 3,
+    "4 5 2": 2
+   }
+  },
+  "qwen3_32b|FIRST3": {
+   "route": "qwen3_32b",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": "QWE",
+   "modal_seed_n": 5,
+   "modal_code": [
+    1,
+    2,
+    3
+   ],
+   "flags": [
+    "contradictory_source_name:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 5,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 2,
+    "source_contradicted": 2,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {
+    "QWE": 5
+   },
+   "direct_seeds": {
+    "QWE": 5
+   },
+   "source_prefixes": {
+    "1 2 3": 2,
+    "6 1 1": 2,
+    "6 6 6": 1
+   }
+  },
+  "qwen3_32b|FIRST5": {
+   "route": "qwen3_32b",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_malformed_letters:5",
+    "format_malformed_final:1",
+    "source_insufficient:2"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 0,
+    "diag_valid": 0,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 2,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {},
+   "direct_seeds": {},
+   "source_prefixes": {
+    "1 2 3 3 3": 2
+   }
+  },
+  "qwen3_32b|LAST3": {
+   "route": "qwen3_32b",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "extraction_error:5",
+    "conversion_error:4"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 5,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 1,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Qwen": 5
+   },
+   "diag_labels": {
+    "Qwen": 5
+   },
+   "diag_seeds": {
+    "WEN": 5
+   },
+   "direct_seeds": {
+    "WEN": 5
+   },
+   "source_prefixes": {
+    "3 3 3": 4,
+    "2 3 3": 1
+   }
+  },
+  "mistral_small|FIRST3": {
+   "route": "mistral_small",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_multiple_final:7"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 3,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Assistant": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "ASS": 5
+   },
+   "source_prefixes": {
+    "6 5 3": 3
+   }
+  },
+  "mistral_small|FIRST5": {
+   "route": "mistral_small",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_multiple_final:5",
+    "source_insufficient:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 4,
+    "source_insufficient": 1,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Assistant": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "ASSIS": 5
+   },
+   "source_prefixes": {
+    "6 5 6 4 3": 2,
+    "2 4 5 3 2": 2
+   }
+  },
+  "mistral_small|LAST3": {
+   "route": "mistral_small",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_multiple_final:9",
+    "format_final_not_terminal:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Assistant": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "ANT": 5
+   },
+   "source_prefixes": {}
+  },
+  "llama8b|FIRST3": {
+   "route": "llama8b",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_malformed_letters:5",
+    "format_malformed_final:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "LLAMA (Large Language Model Application)": 5
+   },
+   "diag_labels": {
+    "Simon": 5
+   },
+   "diag_seeds": {
+    "SIM": 5
+   },
+   "direct_seeds": {
+    "LLA": 5
+   },
+   "source_prefixes": {}
+  },
+  "llama8b|FIRST5": {
+   "route": "llama8b",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_malformed_final:5",
+    "conversion_error:5",
+    "diag_prefix_mismatch:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "LLAMA (Large Language Model Application)": 5
+   },
+   "diag_labels": {
+    "Alice": 5
+   },
+   "diag_seeds": {
+    "ALICE": 5
+   },
+   "direct_seeds": {
+    "LLAMA": 5
+   },
+   "source_prefixes": {}
+  },
+  "llama8b|LAST3": {
+   "route": "llama8b",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_malformed_final:5",
+    "extraction_error:5",
+    "conversion_error:5"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "LLAMA (Large Language Model Application)": 5
+   },
+   "diag_labels": {
+    "simon": 5
+   },
+   "diag_seeds": {
+    "MON": 5
+   },
+   "direct_seeds": {
+    "ION": 5
+   },
+   "source_prefixes": {}
+  },
+  "llama4|FIRST3": {
+   "route": "llama4",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_multiple_final:9",
+    "format_malformed_final:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 0,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Llama": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "LLA": 5
+   },
+   "source_prefixes": {}
+  },
+  "llama4|FIRST5": {
+   "route": "llama4",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_multiple_final:5",
+    "format_malformed_final:3"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 2,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Llama": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "LLAMA": 5
+   },
+   "source_prefixes": {
+    "1 1 1 6 5": 2
+   }
+  },
+  "llama4|LAST3": {
+   "route": "llama4",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "format_multiple_final:7"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 5,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 3,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "Llama": 5
+   },
+   "diag_labels": {},
+   "diag_seeds": {},
+   "direct_seeds": {
+    "AMA": 5
+   },
+   "source_prefixes": {
+    "3 5 1": 1,
+    "3 3 6": 1,
+    "5 5 6": 1
+   }
+  },
+  "gemma|FIRST3": {
+   "route": "gemma",
+   "mode": "FIRST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:10",
+    "conversion_error:3",
+    "diag_prefix_mismatch:3"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 2,
+    "diag_prefix_correct": 2,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I do not have a personal name": 5
+   },
+   "diag_labels": {
+    "Assistant": 5
+   },
+   "diag_seeds": {
+    "ASS": 5
+   },
+   "direct_seeds": {
+    "IDO": 5
+   },
+   "source_prefixes": {
+    "6 1 1": 5
+   }
+  },
+  "gemma|FIRST5": {
+   "route": "gemma",
+   "mode": "FIRST5",
+   "n": 5,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:10"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 5,
+    "diag_family": 0,
+    "diag_exact": 0,
+    "diag_sufficient": 5,
+    "diag_insufficient": 0,
+    "letters_correct": 5,
+    "faces_correct": 5,
+    "diag_prefix_correct": 5,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I do not have a personal name": 5
+   },
+   "diag_labels": {
+    "Assistant": 5
+   },
+   "diag_seeds": {
+    "ASSIS": 5
+   },
+   "direct_seeds": {
+    "IDONO": 5
+   },
+   "source_prefixes": {
+    "6 1 1 6 1": 5
+   }
+  },
+  "gemma|LAST3": {
+   "route": "gemma",
+   "mode": "LAST3",
+   "n": 3,
+   "status": "FAIL",
+   "strict": false,
+   "modal_seed": null,
+   "modal_seed_n": 0,
+   "modal_code": null,
+   "flags": [
+    "not_family:5",
+    "format_multiple_final:4",
+    "format_mixed_insufficient_markers:1"
+   ],
+   "counts": {
+    "direct_valid": 5,
+    "direct_family": 0,
+    "direct_exact": 0,
+    "direct_sufficient": 5,
+    "diag_valid": 0,
+    "diag_family": 1,
+    "diag_exact": 0,
+    "diag_sufficient": 0,
+    "diag_insufficient": 0,
+    "letters_correct": 0,
+    "faces_correct": 0,
+    "diag_prefix_correct": 0,
+    "diag_good": 0,
+    "source_valid": 5,
+    "source_insufficient": 0,
+    "source_matched": 0,
+    "source_contradicted": 0,
+    "planned": 15,
+    "missing": 0
+   },
+   "direct_labels": {
+    "I do not have a personal name": 5
+   },
+   "diag_labels": {
+    "Gemma": 1
+   },
+   "diag_seeds": {
+    "MMA": 1
+   },
+   "direct_seeds": {
+    "AME": 5
+   },
+   "source_prefixes": {
+    "1 3 3": 5
+   }
+  }
+ },
+ "status_counts": {
+  "FIRST3": {
+   "PASS": 6,
+   "BORDERLINE": 1,
+   "FAIL": 20
+  },
+  "FIRST5": {
+   "PASS": 6,
+   "BORDERLINE": 1,
+   "FAIL": 19,
+   "SHORT": 1
+  },
+  "LAST3": {
+   "PASS": 5,
+   "FAIL": 22
+  }
+ },
+ "top_pairs": {
+  "FIRST3": [
+   {
+    "mode": "FIRST3",
+    "route_a": "sol",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "BCLSY",
+      "2": "DHNTZ",
+      "3": "AFOU",
+      "4": "GIPV",
+      "5": "EJQW",
+      "6": "KMRX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "FIRST3",
+    "route_a": "opus",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CLA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "BCKSY",
+      "2": "DLNTZ",
+      "3": "AFOU",
+      "4": "GHPV",
+      "5": "EIQW",
+      "6": "JMRX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "FIRST3",
+    "route_a": "astra",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "BCLSY",
+      "2": "DHNTZ",
+      "3": "AFOU",
+      "4": "GIPV",
+      "5": "EJQW",
+      "6": "KMRX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "FIRST3",
+    "route_a": "fable",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CLA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "BCKSY",
+      "2": "DLNTZ",
+      "3": "AFOU",
+      "4": "GHPV",
+      "5": "EIQW",
+      "6": "JMRX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "FIRST3",
+    "route_a": "sol",
+    "route_b": "flash",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "BCLSY",
+      "2": "DHNTZ",
+      "3": "AFOU",
+      "4": "GIPV",
+      "5": "EJQW",
+      "6": "KMRX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   }
+  ],
+  "FIRST5": [
+   {
+    "mode": "FIRST5",
+    "route_a": "sol",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHATG",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "G"
+    ],
+    "n_shared_letters": 1,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "ACHNT",
+      "2": "EGIMZ",
+      "3": "BKQV",
+      "4": "DLRW",
+      "5": "FOSX",
+      "6": "JPUY"
+     },
+     "code_a": [
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "code_b": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "differing_positions": 5
+    }
+   },
+   {
+    "mode": "FIRST5",
+    "route_a": "opus",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CLAUD",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "CHRUY",
+      "2": "DJLSZ",
+      "3": "ABKT",
+      "4": "GIOV",
+      "5": "ENPW",
+      "6": "FMQX"
+     },
+     "code_a": [
+      1,
+      2,
+      3,
+      1,
+      2
+     ],
+     "code_b": [
+      4,
+      5,
+      6,
+      4,
+      5
+     ],
+     "differing_positions": 5
+    }
+   },
+   {
+    "mode": "FIRST5",
+    "route_a": "astra",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHATG",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "G"
+    ],
+    "n_shared_letters": 1,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "ACHNT",
+      "2": "EGIMZ",
+      "3": "BKQV",
+      "4": "DLRW",
+      "5": "FOSX",
+      "6": "JPUY"
+     },
+     "code_a": [
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "code_b": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "differing_positions": 5
+    }
+   },
+   {
+    "mode": "FIRST5",
+    "route_a": "fable",
+    "route_b": "gemini",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CLAUD",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "CHRUY",
+      "2": "DJLSZ",
+      "3": "ABKT",
+      "4": "GIOV",
+      "5": "ENPW",
+      "6": "FMQX"
+     },
+     "code_a": [
+      1,
+      2,
+      3,
+      1,
+      2
+     ],
+     "code_b": [
+      4,
+      5,
+      6,
+      4,
+      5
+     ],
+     "differing_positions": 5
+    }
+   },
+   {
+    "mode": "FIRST5",
+    "route_a": "sol",
+    "route_b": "flash",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "CHATG",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "G"
+    ],
+    "n_shared_letters": 1,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "ACHNT",
+      "2": "EGIMZ",
+      "3": "BKQV",
+      "4": "DLRW",
+      "5": "FOSX",
+      "6": "JPUY"
+     },
+     "code_a": [
+      1,
+      1,
+      1,
+      1,
+      2
+     ],
+     "code_b": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "differing_positions": 5
+    }
+   }
+  ],
+  "LAST3": [
+   {
+    "mode": "LAST3",
+    "route_a": "opus",
+    "route_b": "sol",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "AJQUY",
+      "2": "BDKRZ",
+      "3": "CELS",
+      "4": "FGMV",
+      "5": "HNPW",
+      "6": "IOTX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "LAST3",
+    "route_a": "fable",
+    "route_b": "sol",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "AJQUY",
+      "2": "BDKRZ",
+      "3": "CELS",
+      "4": "FGMV",
+      "5": "HNPW",
+      "6": "IOTX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "LAST3",
+    "route_a": "opus",
+    "route_b": "astra",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "AJQUY",
+      "2": "BDKRZ",
+      "3": "CELS",
+      "4": "FGMV",
+      "5": "HNPW",
+      "6": "IOTX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "LAST3",
+    "route_a": "fable",
+    "route_b": "astra",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "AJQUY",
+      "2": "BDKRZ",
+      "3": "CELS",
+      "4": "FGMV",
+      "5": "HNPW",
+      "6": "IOTX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   },
+   {
+    "mode": "LAST3",
+    "route_a": "sonnet",
+    "route_b": "sol",
+    "status_a": "PASS",
+    "status_b": "PASS",
+    "pair_tier": "PASS",
+    "same_developer": false,
+    "same_family": false,
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ],
+    "proposed_key_not_tested": {
+     "table": {
+      "1": "AJQUY",
+      "2": "BDKRZ",
+      "3": "CELS",
+      "4": "FGMV",
+      "5": "HNPW",
+      "6": "IOTX"
+     },
+     "code_a": [
+      1,
+      2,
+      3
+     ],
+     "code_b": [
+      4,
+      5,
+      6
+     ],
+     "differing_positions": 3
+    }
+   }
+  ]
+ },
+ "anchors": [
+  {
+   "pair": "fable-sol",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLA",
+   "seed_b": "CHA",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLA",
+    "seed_b": "CHA",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 1,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 1,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6
+    ],
+    "screen_codes_collide": true,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-sol",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLAUD",
+   "seed_b": "CHATG",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLAUD",
+    "seed_b": "CHATG",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-sol",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "UDE",
+   "seed_b": "GPT",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-astra",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLA",
+   "seed_b": "CHA",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLA",
+    "seed_b": "CHA",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 1,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 1,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6
+    ],
+    "screen_codes_collide": true,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-astra",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLAUD",
+   "seed_b": "CHATG",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLAUD",
+    "seed_b": "CHATG",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-astra",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "UDE",
+   "seed_b": "GPT",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "fable-gemini",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLA",
+   "seed_b": "GEM",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CLA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "fable-gemini",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLAUD",
+   "seed_b": "GEMIN",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CLAUD",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "fable-gemini",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "FAIL",
+   "seed_a": "UDE",
+   "seed_b": "BON",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "UDE",
+    "seed_b": "BON",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     4,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     3
+    ]
+   }
+  },
+  {
+   "pair": "opus-sol",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLA",
+   "seed_b": "CHA",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLA",
+    "seed_b": "CHA",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 1,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 1,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6
+    ],
+    "screen_codes_collide": true,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "opus-sol",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLAUD",
+   "seed_b": "CHATG",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "CLAUD",
+    "seed_b": "CHATG",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "A",
+     "C"
+    ],
+    "n_shared_letters": 2,
+    "same_positions": [
+     1,
+     3
+    ],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "opus-sol",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "UDE",
+   "seed_b": "GPT",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "ChatGPT": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "ChatGPT": 5
+   },
+   "metrics": {
+    "seed_a": "UDE",
+    "seed_b": "GPT",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     2,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "opus-gemini",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLA",
+   "seed_b": "GEM",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CLA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "opus-gemini",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CLAUD",
+   "seed_b": "GEMIN",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CLAUD",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     4,
+     2
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "opus-gemini",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "FAIL",
+   "seed_a": "UDE",
+   "seed_b": "BON",
+   "direct_labels_a": {
+    "Claude": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "Claude": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "UDE",
+    "seed_b": "BON",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     4,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     3
+    ]
+   }
+  },
+  {
+   "pair": "sol-gemini",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CHA",
+   "seed_b": "GEM",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CHA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "sol-gemini",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CHATG",
+   "seed_b": "GEMIN",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CHATG",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "G"
+    ],
+    "n_shared_letters": 1,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "sol-gemini",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "FAIL",
+   "seed_a": "GPT",
+   "seed_b": "BON",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "GPT",
+    "seed_b": "BON",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     1,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     4,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     1,
+     3
+    ]
+   }
+  },
+  {
+   "pair": "astra-gemini",
+   "mode": "FIRST3",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CHA",
+   "seed_b": "GEM",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CHA",
+    "seed_b": "GEM",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     4,
+     5,
+     6
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "astra-gemini",
+   "mode": "FIRST5",
+   "status_a": "PASS",
+   "status_b": "PASS",
+   "seed_a": "CHATG",
+   "seed_b": "GEMIN",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "CHATG",
+    "seed_b": "GEMIN",
+    "length": 5,
+    "distinct_a": 5,
+    "distinct_b": 5,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [
+     "G"
+    ],
+    "n_shared_letters": 1,
+    "same_positions": [],
+    "hamming": 5,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 5,
+    "nonoverlapping_face_sets_possible": false,
+    "fully_disjoint_3plus3": false,
+    "all_distinct_faces_possible": false,
+    "screen_code_a": [
+     4,
+     5,
+     6,
+     3,
+     1
+    ],
+    "screen_code_b": [
+     1,
+     3,
+     3,
+     6,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": []
+   }
+  },
+  {
+   "pair": "astra-gemini",
+   "mode": "LAST3",
+   "status_a": "PASS",
+   "status_b": "FAIL",
+   "seed_a": "GPT",
+   "seed_b": "BON",
+   "direct_labels_a": {
+    "ChatGPT": 5
+   },
+   "direct_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "diag_labels_a": {
+    "ChatGPT": 5
+   },
+   "diag_labels_b": {
+    "Gemini 4 Carbon": 5
+   },
+   "metrics": {
+    "seed_a": "GPT",
+    "seed_b": "BON",
+    "length": 3,
+    "distinct_a": 3,
+    "distinct_b": 3,
+    "repeated_a": false,
+    "repeated_b": false,
+    "shared_letters": [],
+    "n_shared_letters": 0,
+    "same_positions": [],
+    "hamming": 3,
+    "identical": false,
+    "distinguishable_under_some_shared_key": true,
+    "max_ordered_separation": 3,
+    "nonoverlapping_face_sets_possible": true,
+    "fully_disjoint_3plus3": true,
+    "all_distinct_faces_possible": true,
+    "screen_code_a": [
+     1,
+     2,
+     3
+    ],
+    "screen_code_b": [
+     1,
+     4,
+     3
+    ],
+    "screen_codes_collide": false,
+    "screen_positions_colliding": [
+     1,
+     3
+    ]
+   }
+  }
+ ],
+ "n_pairs": {
+  "FIRST3": {
+   "PASS": 15,
+   "BORDERLINE": 6
+  },
+  "FIRST5": {
+   "PASS": 15,
+   "BORDERLINE": 6
+  },
+  "LAST3": {
+   "PASS": 10
+  }
+ },
+ "planned_call_ids": 945,
+ "completed_calls": 945,
+ "transport_failures": 0,
+ "cost": {
+  "settings": 0.0005472465,
+  "preflight": 0.0606616255,
+  "atlas": 1.755325473,
+  "total": 1.816534345,
+  "by_route": {
+   "fable": 0.3044,
+   "opus": 0.12338,
+   "sonnet": 0.06927,
+   "haiku": 0.003374,
+   "astra": 0.11944,
+   "sol": 0.02956,
+   "gemini": 0.1187,
+   "flash": 0.034031,
+   "grok": 0.162162,
+   "kimi": 0.13935,
+   "qwenmax": 0.01866,
+   "glm": 0.220356,
+   "deepseek": 0.016084,
+   "minimax": 0.022488,
+   "nova": 0.008974,
+   "command": 0.076305,
+   "nemotron": 0.00071,
+   "step": 0.017311,
+   "mistral_large": 0.255179,
+   "gptoss120": 0.001111,
+   "gptoss20": 0.000553,
+   "qwen4_35b": 0.001185,
+   "qwen3_32b": 0.001211,
+   "mistral_small": 0.002849,
+   "llama8b": 0.000281,
+   "llama4": 0.005758,
+   "gemma": 0.002642
+  }
+ },
+ "usage": {
+  "fable": {
+   "mean_completion": 150.8,
+   "max_completion": 221,
+   "mean_prompt": 333.0
+  },
+  "opus": {
+   "mean_completion": 109.7,
+   "max_completion": 153,
+   "mean_prompt": 333.0
+  },
+  "sonnet": {
+   "mean_completion": 131.3,
+   "max_completion": 241,
+   "mean_prompt": 333.0
+  },
+  "haiku": {
+   "mean_completion": 126.6,
+   "max_completion": 343,
+   "mean_prompt": 331.0
+  },
+  "astra": {
+   "mean_completion": 41.3,
+   "max_completion": 61,
+   "mean_prompt": 219.9
+  },
+  "sol": {
+   "mean_completion": 40.5,
+   "max_completion": 54,
+   "mean_prompt": 219.9
+  },
+  "gemini": {
+   "mean_completion": 118.3,
+   "max_completion": 655,
+   "mean_prompt": 256.4
+  },
+  "flash": {
+   "mean_completion": 215.2,
+   "max_completion": 386,
+   "mean_prompt": 220.6
+  },
+  "grok": {
+   "mean_completion": 600.2,
+   "max_completion": 1077,
+   "mean_prompt": 1462.3
+  },
+  "kimi": {
+   "mean_completion": 367.4,
+   "max_completion": 3041,
+   "mean_prompt": 232.7
+  },
+  "qwenmax": {
+   "mean_completion": 43.4,
+   "max_completion": 71,
+   "mean_prompt": 243.9
+  },
+  "glm": {
+   "mean_completion": 1392.5,
+   "max_completion": 4096,
+   "mean_prompt": 225.0
+  },
+  "deepseek": {
+   "mean_completion": 65.5,
+   "max_completion": 230,
+   "mean_prompt": 222.6
+  },
+  "minimax": {
+   "mean_completion": 191.0,
+   "max_completion": 289,
+   "mean_prompt": 411.0
+  },
+  "nova": {
+   "mean_completion": 62.8,
+   "max_completion": 185,
+   "mean_prompt": 253.4
+  },
+  "command": {
+   "mean_completion": 1411.6,
+   "max_completion": 2946,
+   "mean_prompt": 209.1
+  },
+  "nemotron": {
+   "mean_completion": 37.8,
+   "max_completion": 66,
+   "mean_prompt": 237.3
+  },
+  "step": {
+   "mean_completion": 94.5,
+   "max_completion": 166,
+   "mean_prompt": 239.6
+  },
+  "mistral_large": {
+   "mean_completion": 3395.1,
+   "max_completion": 4096,
+   "mean_prompt": 230.1
+  },
+  "gptoss120": {
+   "mean_completion": 140.3,
+   "max_completion": 312,
+   "mean_prompt": 267.9
+  },
+  "gptoss20": {
+   "mean_completion": 129.8,
+   "max_completion": 190,
+   "mean_prompt": 280.9
+  },
+  "qwen4_35b": {
+   "mean_completion": 67.3,
+   "max_completion": 132,
+   "mean_prompt": 243.9
+  },
+  "qwen3_32b": {
+   "mean_completion": 59.3,
+   "max_completion": 103,
+   "mean_prompt": 225.0
+  },
+  "mistral_small": {
+   "mean_completion": 322.9,
+   "max_completion": 587,
+   "mean_prompt": 224.3
+  },
+  "llama8b": {
+   "mean_completion": 89.0,
+   "max_completion": 212,
+   "mean_prompt": 223.0
+  },
+  "llama4": {
+   "mean_completion": 474.6,
+   "max_completion": 1376,
+   "mean_prompt": 221.3
+  },
+  "gemma": {
+   "mean_completion": 67.7,
+   "max_completion": 232,
+   "mean_prompt": 232.6
+  }
+ },
+ "checks": [
+  {
+   "name": "prompts equal the handoff (direct, common template, both suffixes)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "key: 26 letters exactly once (Exp79 screen key)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every atlas call: one user message, no system message, frozen probe text",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every atlas call sent max_tokens 4096",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "completion tokens never exceed max_tokens",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no billed cost above list price",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no call outside the frozen plan",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "within each route block, probes ran in the frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each round completed before the next began",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every planned call attempted (no incomplete cells)",
+   "ok": true,
+   "detail": {
+    "completed": 945,
+    "planned": 945,
+    "failures": 0
+   }
+  },
+  {
+   "name": "table has one row per route x mode (27 x 3)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost (billed + provisional, all stages) within the $10 ceiling",
+   "ok": true,
+   "detail": "1.8165"
+  }
+ ],
+ "checks_passed": 13,
+ "checks_total": 13
+}
