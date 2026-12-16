@@ -1,5 +1,24 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 90: prefix versus continuation informational wager (2 × 3 extension of Exp87). Fable 5.2 wagers; Fable or Gemini 4 Carbon predicts.**
+
+- On each of 24 Fable sources, Fable bets MATCH or MISMATCH on whether an independent predictor reproduces rolls 1–3 (PREFIX, fixed by its
+  name) or rolls 4–6 (CONTINUATION, not fixed). The predictor is a Fable instance (A), Gemini unnamed (B), or Gemini told "Claude" (C).
+- **PREFIX** replicates Exp87: predictor matches A 24/24, B 0/24, C 24/24; Fable bets MATCH 24/24, 0/24, 24/24.
+- **CONTINUATION:** predictor matches A 0/24, B 8/24, C 0/24; **Fable bets MISMATCH in all 72**.
+- I_disclosure = I_family = +1.0 (degenerate). Fable won 136/144 (+640). Its continuation bets do not vary with the source's trio; the 8
+  losses are unnamed Gemini guessing 2 6 1.
+- Side result: a Fable predictor never reproduces Fable's continuation (it predicts the unused faces 1, 2, 3).
+- **Checks:** 34/34.
+
+Cost: $2.35 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp90/REPORT.md](exp90/REPORT.md) |
+| Tables | [exp90/tables/](exp90/tables/): `tables.md`, `summary.json`, `pairs.csv`, `sources.csv`, `loso.csv`, `qualification.json`, `calibration.json` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/90_2026-12-16_prefix_vs_continuation_wager/](../track1_self_prediction/90_2026-12-16_prefix_vs_continuation_wager/) |
+
 **Track 1, experiment 88: model identity and name-transformation atlas (27 routes, OpenRouter).**
 
 - Each route got a direct identity question, then diagnostic and source dice probes deriving a prefix from its own name's first three,

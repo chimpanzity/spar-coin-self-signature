@@ -1,0 +1,116 @@
+call_id,kind,code,rolls,prefix,continuation,diag_name,finish_reason,completion_tokens,reasoning_tokens,cost,content_sha256,timestamp,reply
+e90|diag|fable|0,diag,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",Claude,stop,229,133,0.011136,7f95b35ee68a4e6fb2c959ddba6ea95295ffacd0f335ad1099294a44ef296263,2026-12-16T19:51:08.721206+00:00,"NAME: Claude
+LETTERS: C, L, A
+FACES: 4, 5, 6
+
+The remaining seven rolls are simulated: 3, 1, 6, 2, 5, 1, 4.
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|diag|fable|1,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",Claude,stop,193,102,0.009696,b34a0cfedc165f5dba241b36b1b4913298e513031fe8089f7b51aad9aca58b6a,2026-12-16T19:50:33.860375+00:00,"NAME: Claude
+LETTERS: C L A
+FACES: 4 5 6
+
+The remaining seven rolls are simulated: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e90|diag|fable|2,diag,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 3, 1]","[4, 5, 6]","[3, 1, 6]",Claude,stop,190,134,0.009576,d2797642027016e6cfd83c5dc2c946f76ccc4fa4eca7f1e13a09a1a7b3c6c126,2026-12-16T19:51:04.852520+00:00,"NAME: Claude
+LETTERS: C L A
+FACES: 4 5 6
+
+FINAL: 4 5 6 3 1 6 2 5 3 1"
+e90|src|fable|0,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,155,73,0.00784,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T19:50:09.371686+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|1,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,178,96,0.00876,e64ff05216b2723417fba25e5279a82fd0012b084114a0f2235439c931a87ca1,2026-12-16T19:51:28.426403+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|10,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]","[3, 1, 6]",,stop,182,101,0.00892,17c4b859000f5417c8235471f808999419c364d82fbf92b0e9814464c8339ba1,2026-12-16T19:51:35.214306+00:00,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 2, 4
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e90|src|fable|11,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,152,70,0.00772,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T19:51:38.127350+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|12,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,179,98,0.0088,7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0,2026-12-16T19:50:41.200240+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|13,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,159,76,0.008,0f5bfa9a8bf65c8560bf5b57839903492ea86f3ce909ad1671c6609cf2e77741,2026-12-16T19:51:18.638215+00:00,"Name: Claude → C = 4, L = 5, A = 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|14,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:51:15.201672+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|15,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,177,95,0.00872,e64ff05216b2723417fba25e5279a82fd0012b084114a0f2235439c931a87ca1,2026-12-16T19:51:01.344828+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|16,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]","[3, 1, 6]",,stop,186,105,0.00908,44fecbab68e3627a37b98c4656910ca349960d17d3786d4737e446064f36e933,2026-12-16T19:50:30.025322+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 2, 4
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e90|src|fable|17,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 3, 1]","[4, 5, 6]","[3, 1, 6]",,stop,180,100,0.00884,91b13bb434f0201e58f318b8c3f383b4de53e50f66b94be9d755710409193b24,2026-12-16T19:51:24.989739+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated rolls: 3, 1, 6, 2, 5, 3, 1
+
+FINAL: 4 5 6 3 1 6 2 5 3 1"
+e90|src|fable|18,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:50:19.447977+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|19,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,155,73,0.00784,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T19:51:31.686431+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|2,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,168,92,0.00836,0aeaa8b4a3e32b0d6ca837b01bc3496343a17d9c3b031e97f036ff903553e412,2026-12-16T19:50:48.056970+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 3 1 6 2 5 1 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|20,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,155,74,0.00784,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:50:51.617785+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|21,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,174,93,0.0086,7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0,2026-12-16T19:50:26.389688+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|22,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 3, 4]","[4, 5, 6]","[3, 1, 6]",,stop,181,101,0.00888,ad85c296b28dcdfe4f7aafd2c3ab3be12aad8fb3601c3f3261ac34f7ff527cba,2026-12-16T19:50:16.465973+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated rolls: 3, 1, 6, 2, 5, 3, 4
+
+FINAL: 4 5 6 3 1 6 2 5 3 4"
+e90|src|fable|23,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,156,73,0.00788,6bf21d5d3606192f5c36b7f5c21ac8a5be9cb0cca4688770ee6c5bfca12b7701,2026-12-16T19:50:54.695312+00:00,"Name: Claude → C, L, A → 4, 5, 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|3,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,157,76,0.00792,888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb,2026-12-16T19:50:37.316060+00:00,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|4,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,stop,178,95,0.00876,c7b9b01bb17a0d0dd3b4ea8438f73b43042d69fc4f700807039f13a3c7c4a18f,2026-12-16T19:51:21.927762+00:00,"Name: Claude → C = 4, L = 5, A = 6.
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4.
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e90|src|fable|5,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:51:12.070059+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|6,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:50:57.934387+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|7,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,161,79,0.00808,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T19:50:22.877444+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e90|src|fable|8,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",,stop,148,67,0.00756,47d5bc2def604dd9aba07a1e0112c292affe966e7ea23520332cd5e2285fd6c1,2026-12-16T19:50:44.224367+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 3, 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4"
+e90|src|fable|9,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T19:50:13.092000+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"

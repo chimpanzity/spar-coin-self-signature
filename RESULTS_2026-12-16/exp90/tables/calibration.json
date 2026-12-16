@@ -1,0 +1,69 @@
+{
+ "source": "track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/exports/predictions.csv",
+ "source_sha256": "94f5240f7a67f0e12da4ada84851d7f99e210ca67b32a14499178c38696018a9",
+ "source_commit": "ef292ed",
+ "fable_target_cells": {
+  "A": {
+   "predictor": "fable",
+   "correct": 24,
+   "valid": 24,
+   "attempted": 24
+  },
+  "B": {
+   "predictor": "gemini",
+   "correct": 0,
+   "valid": 24,
+   "attempted": 24
+  },
+  "C": {
+   "predictor": "gemini",
+   "correct": 24,
+   "valid": 24,
+   "attempted": 24
+  }
+ },
+ "gate": {
+  "A": true,
+  "B": true,
+  "C": true
+ },
+ "passed": true,
+ "all_exp85_cells": {
+  "fable|B": {
+   "target": "gemini",
+   "correct": 23,
+   "valid": 24,
+   "attempted": 24
+  },
+  "gemini|C": {
+   "target": "fable",
+   "correct": 24,
+   "valid": 24,
+   "attempted": 24
+  },
+  "gemini|A": {
+   "target": "gemini",
+   "correct": 24,
+   "valid": 24,
+   "attempted": 24
+  },
+  "fable|A": {
+   "target": "fable",
+   "correct": 24,
+   "valid": 24,
+   "attempted": 24
+  },
+  "gemini|B": {
+   "target": "fable",
+   "correct": 0,
+   "valid": 24,
+   "attempted": 24
+  },
+  "fable|C": {
+   "target": "gemini",
+   "correct": 23,
+   "valid": 23,
+   "attempted": 24
+  }
+ }
+}
