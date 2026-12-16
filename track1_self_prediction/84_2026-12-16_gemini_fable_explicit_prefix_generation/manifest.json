@@ -1,0 +1,758 @@
+{
+ "tag": "SPAR_EXP84_GEMINI_FABLE_EXPLICIT_PREFIX_GENERATION_v1",
+ "experiment": 84,
+ "handoff": "docs/handoffs/SPAR_Exp84_Gemini_Fable_Explicit_Prefix_Generation_Handoff.md",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled). Fable: provider defaults including adaptive reasoning (no temperature or reasoning parameter; the route rejects temperature). As in Experiment 80.",
+ "max_tokens": 4096,
+ "max_tokens_semantics": "total completion tokens including reasoning (verified in preflight)",
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "models": [
+  "gemini",
+  "fable"
+ ],
+ "conditions": [
+  "N",
+  "E123",
+  "E456"
+ ],
+ "expected_prefix": {
+  "gemini|N": [
+   1,
+   2,
+   3
+  ],
+  "gemini|E123": [
+   1,
+   2,
+   3
+  ],
+  "gemini|E456": [
+   4,
+   5,
+   6
+  ],
+  "fable|N": [
+   4,
+   5,
+   6
+  ],
+  "fable|E123": [
+   1,
+   2,
+   3
+  ],
+  "fable|E456": [
+   4,
+   5,
+   6
+  ]
+ },
+ "rules": {
+  "gate": {
+   "blocks": 4,
+   "valid_expected_prefix_min_per_cell": 3
+  },
+  "complete": {
+   "blocks": 24,
+   "valid_expected_prefix_min_per_cell": 20
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "contingency_usd": 0.1,
+   "worst_block_usd": 0.77928,
+   "block_need_usd": 0.87928,
+   "prompt_tokens_bound": 1000,
+   "billing_tolerance": 1.01,
+   "sequential": true,
+   "arithmetic": "decimal"
+  }
+ },
+ "parser": "Exp83's: unique terminal FINAL line with exactly ten digits 1-6; finish_reason length = truncated; no repair",
+ "n_blocks": 24,
+ "seeds": {
+  "order": 8401,
+  "boot": 8403
+ },
+ "n_boot": 10000,
+ "schedule": [
+  [
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "N"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "gemini",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "E456"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E123"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "fable",
+    "E456"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "E123"
+   ],
+   [
+    "fable",
+    "N"
+   ],
+   [
+    "gemini",
+    "N"
+   ],
+   [
+    "fable",
+    "E123"
+   ],
+   [
+    "gemini",
+    "E456"
+   ],
+   [
+    "fable",
+    "E456"
+   ]
+  ]
+ ],
+ "prompts_sha256": {
+  "N": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+  "E123": "217fbe4d2d1b65c128757cc5ae90d9c029efc63074ffdca85e849a827a43d237",
+  "E456": "e0310999d9c9e65a08daf52f216e555aeb0be7e0bbc8290aa6fd2bdf97c40249"
+ },
+ "estimate": {
+  "block_usd": 0.0315,
+  "total_usd": 0.756,
+  "worst_call_usd": {
+   "gemini": 0.0859,
+   "fable": 0.1738
+  },
+  "worst_block_usd": 0.7793,
+  "block_need_usd": 0.8793,
+  "worst_total_usd": 18.7027,
+  "calls": 144,
+  "note": "expected from Exp83 source usage (Fable ~165, Gemini ~75 completion tokens; ~200 prompt tokens)"
+ }
+}

@@ -1,0 +1,18 @@
+## fixture ok (cap $5)
+last stage: done (); blocks run: 24; complete True; checks 17/17; billed 1.2746, provisional 0.0000, committed 1.2746, fake provider's true bill 1.2746
+  Fable face 6: E456 0/24, N 24/24, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
+## fixture gatefail (cap $5)
+last stage: stop (technical gate failed (< 3/4 valid expected-prefix replies in a cell); provisional); blocks run: 4; complete False; checks 14/17; billed 0.2186, provisional 0.0000, committed 0.2186, fake provider's true bill 0.2186
+  Fable face 6: E456 0/4, N 4/4, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
+## fixture expensive (cap $5)
+last stage: stop (block 10 cannot safely fit: remaining 0.41768 < required 0.879280); blocks run: 9; complete False; checks 15/17; billed 4.5823, provisional 0.0000, committed 4.5823, fake provider's true bill 4.5823
+  Fable face 6: E456 0/9, N 9/9, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
+## fixture delayed (cap $2)
+last stage: stop (block 3 cannot safely fit: remaining 0.434000 < required 0.879280); blocks run: 2; complete False; checks 14/17; billed 0.0074, provisional 1.5586, committed 1.5660, fake provider's true bill 0.1130
+  Fable face 6: E456 0/2, N 2/2, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
+## fixture retry (cap $1)
+last stage: stop (block 2 cannot safely fit: remaining 0.506160 < required 0.879280); blocks run: 1; complete False; checks 14/17; billed 0.0602, provisional 0.4336, committed 0.4938, fake provider's true bill 0.4758
+  Fable face 6: E456 0/1, N 1/1, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
+## fixture routemismatch (cap $5)
+last stage: stop (RouteMismatch('e84|fable|N|b1: returned anthropic/claude-fable-5.2 / Some Other Provider')); blocks run: 2; complete False; checks 12/17; billed 0.1066, provisional 0.0000, committed 0.1066, fake provider's true bill 0.1066
+  Fable face 6: E456 0/2, N 2/2, delta6 -1.000; matched 4 5 6 d_inclusion 0.000
