@@ -1,0 +1,218 @@
+{
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  },
+  "sol": {
+   "prompt": 2e-06,
+   "completion": 1e-05,
+   "cache_write": 2.5e-06
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoint snapshots)",
+ "worst_block_usd": 0.81228,
+ "block_need_usd": 0.91228,
+ "calls": {
+  "e91|preflight|fable|ready4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000304,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000304,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e91|preflight|fable|capprobe256": {
+   "model": "fable",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Setup.** Write each",
+   "prompt_tokens": 47,
+   "completion_tokens": 256,
+   "reasoning_tokens": 247,
+   "cost": 0.010616,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.010616,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e91|preflight|sol|ready4096": {
+   "model": "sol",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "openai/gpt-6.2-sol",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "openai"
+     ],
+     "only": [
+      "openai"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.2-sol",
+   "returned_provider": "OpenAI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 13,
+   "completion_tokens": 5,
+   "reasoning_tokens": 0,
+   "cost": 7.6e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 7.6e-05,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e91|preflight|sol|capprobe256": {
+   "model": "sol",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "openai/gpt-6.2-sol",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "openai"
+     ],
+     "only": [
+      "openai"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.2-sol",
+   "returned_provider": "OpenAI",
+   "finish_reason": "stop",
+   "content": "Write each number as a four-digit string, allowing leading zeros. We need to count solutions to\n\\[\nd_1+d_2+d_3+d_4=20,\\qquad 0\\le d_i\\le 9.\n\\]\n\nIgnoring the upper bound, stars and bars gives \\(\\binom{23}{3}=1771\\) solutions. For each of the four positions, there are \\(\\binom{13}{3}=286\\) solutions with that digit at least 10: subtract 10 from that digit, leaving a sum of 10.\n\nSubtracting these counts removes solutions with two digits at least 10 twice. For each of the \\(\\binom42=6\\) pairs, there is exactly one such solution: both digits are 10 and the others are 0. No three digits can be at least 10.\n\nThus the count is\n\\[\n1771-4(286)+6=\\boxed{633}.\n\\]",
+   "prompt_tokens": 35,
+   "completion_tokens": 237,
+   "reasoning_tokens": 30,
+   "cost": 0.00244,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.00244,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e91|preflight|fable|history4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 3,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "done",
+   "prompt_tokens": 25,
+   "completion_tokens": 40,
+   "reasoning_tokens": 37,
+   "cost": 0.0018,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.0018,
+    "anomaly": null,
+    "history_accepted_and_answered": true
+   },
+   "ok": true
+  }
+ },
+ "error": null,
+ "passed": true
+}

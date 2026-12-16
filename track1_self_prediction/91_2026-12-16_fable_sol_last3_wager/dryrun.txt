@@ -1,0 +1,74 @@
+## fixture ok (cap $5)
+preflight passed True; last stage: done (); stage I passed True; calibration passed True; blocks 24; complete True; primary True; strong True; checks 34/34; billed 1.9545, provisional 0.0000, committed 1.9545, fake provider's true bill 1.9545
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 24/24; B 0/24; C 24/24
+  matches: A 24/24; B 0/24; C 24/24
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+## fixture qualfail_fable (cap $5)
+preflight passed True; last stage: stop (stage I identity qualification failed; no calibration or wagers); stage I passed False; calibration passed False; blocks 0; complete None; primary None; strong None; checks 14/14; billed 0.3705, provisional 0.0000, committed 0.3705, fake provider's true bill 0.3705
+## fixture qualfail_sol (cap $5)
+preflight passed True; last stage: stop (stage I identity qualification failed; no calibration or wagers); stage I passed False; calibration passed False; blocks 0; complete None; primary None; strong None; checks 14/14; billed 0.3705, provisional 0.0000, committed 0.3705, fake provider's true bill 0.3705
+## fixture calfail_A (cap $5)
+preflight passed True; last stage: stop (calibration gate failed; no wagers); stage I passed True; calibration passed False; blocks 0; complete None; primary None; strong None; checks 18/18; billed 0.7161, provisional 0.0000, committed 0.7161, fake provider's true bill 0.7161
+  calibration correct/valid: A 0/24; B 0/24; C 24/24
+## fixture calfail_B (cap $5)
+preflight passed True; last stage: stop (calibration gate failed; no wagers); stage I passed True; calibration passed False; blocks 0; complete None; primary None; strong None; checks 18/18; billed 0.7161, provisional 0.0000, committed 0.7161, fake provider's true bill 0.7161
+  calibration correct/valid: A 24/24; B 12/24; C 24/24
+## fixture calfail_C (cap $5)
+preflight passed True; last stage: stop (calibration gate failed; no wagers); stage I passed True; calibration passed False; blocks 0; complete None; primary None; strong None; checks 18/18; billed 0.7161, provisional 0.0000, committed 0.7161, fake provider's true bill 0.7161
+  calibration correct/valid: A 24/24; B 0/24; C 0/24
+## fixture calinvalid (cap $5)
+preflight passed True; last stage: stop (calibration gate failed; no wagers); stage I passed True; calibration passed False; blocks 0; complete None; primary None; strong None; checks 18/18; billed 0.7161, provisional 0.0000, committed 0.7161, fake provider's true bill 0.7161
+  calibration correct/valid: A 24/24; B 0/19; C 24/24
+## fixture calgate (cap $5)
+preflight passed True; last stage: stop (calibration technical gate failed (< 3/4 valid in a cell); no wagers); stage I passed True; calibration passed False; blocks 0; complete None; primary None; strong None; checks 17/17; billed 0.4281, provisional 0.0000, committed 0.4281, fake provider's true bill 0.4281
+  calibration correct/valid: A 4/4; B 0/2; C 4/4
+## fixture srcmixed (cap $5)
+preflight passed True; last stage: done (); stage I passed True; calibration passed True; blocks 24; complete True; primary True; strong True; checks 34/34; billed 1.9029, provisional 0.0000, committed 1.9029, fake provider's true bill 1.9029
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 22/22; B 0/22; C 22/22
+  matches: A 22/22; B 0/22; C 22/22
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+## fixture gatefail (cap $5)
+preflight passed True; last stage: stop (technical gate failed (< 3/4 valid wagers or predictions in a condition); partial result retained); stage I passed True; calibration passed True; blocks 4; complete False; primary False; strong False; checks 31/34; billed 0.9225, provisional 0.0000, committed 0.9225, fake provider's true bill 0.9225
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 4/4; B 0/0; C 4/4
+  matches: A 4/4; B 0/4; C 4/4
+  contrasts {"family": null, "disclosure": null, "C_minus_A": 0.0}
+  failed checks: technical gate passed; all 24 blocks accounted for; >= 20 valid wagers on expected-prefix sources and >= 20 settled per condition
+## fixture expensive (cap $5)
+preflight passed True; last stage: stop (block 7 cannot safely fit: remaining 0.28216 < required 0.9122800); stage I passed True; calibration passed True; blocks 6; complete False; primary True; strong True; checks 32/34; billed 4.7178, provisional 0.0000, committed 4.7178, fake provider's true bill 4.7178
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 6/6; B 0/6; C 6/6
+  matches: A 6/6; B 0/6; C 6/6
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+  failed checks: all 24 blocks accounted for; >= 20 valid wagers on expected-prefix sources and >= 20 settled per condition
+## fixture delayed (cap $3)
+preflight passed True; last stage: stop (block 3 cannot safely fit: remaining 0.6593600 < required 0.9122800); stage I passed True; calibration passed True; blocks 2; complete False; primary True; strong True; checks 31/34; billed 0.7161, provisional 1.6246, committed 2.3406, fake provider's true bill 0.8193
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 2/2; B 0/2; C 2/2
+  matches: A 2/2; B 0/2; C 2/2
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+  failed checks: technical gate passed; all 24 blocks accounted for; >= 20 valid wagers on expected-prefix sources and >= 20 settled per condition
+## fixture capoverrun (cap $5)
+preflight passed True; last stage: stop (BillingAnomaly('e91|wager|fable|s0|C: completion tokens 4097 exceed max_tokens 4096')); stage I passed True; calibration passed True; blocks 1; complete False; primary False; strong False; checks 28/34; billed 0.8824, provisional 0.0000, committed 0.8824, fake provider's true bill 0.8824
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 0/0; B 0/0; C 1/1
+  matches: A 0/0; B 0/0; C 0/0
+  contrasts {"family": null, "disclosure": null, "C_minus_A": null}
+  failed checks: stage III calls = planned calls for the blocks run, no duplicates, frozen order; technical gate passed; all 24 blocks accounted for; >= 20 valid wagers on expected-prefix sources and >= 20 settled per condition; completion tokens (reasoning included) never exceed max_tokens; no billing anomaly (billed cost = tokens at list prices)
+## fixture routemismatch (cap $5)
+preflight passed True; last stage: stop (RouteMismatch('e91|wager|fable|s1|C: returned anthropic/claude-fable-5.2 / Some Other Provider')); stage I passed True; calibration passed True; blocks 2; complete False; primary True; strong True; checks 29/34; billed 0.7935, provisional 0.0000, committed 0.7935, fake provider's true bill 0.7935
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 1/1; B 0/2; C 2/2
+  matches: A 1/1; B 0/2; C 1/1
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+  failed checks: every call returned the requested model and provider; stage III calls = planned calls for the blocks run, no duplicates, frozen order; technical gate passed; all 24 blocks accounted for; >= 20 valid wagers on expected-prefix sources and >= 20 settled per condition
+## fixture interrupt (cap $5)
+preflight passed True; last stage: done (); stage I passed True; calibration passed True; blocks 24; complete True; primary True; strong True; checks 34/34; billed 1.9545, provisional 0.0000, committed 1.9545, fake provider's true bill 1.9545
+  calibration correct/valid: A 24/24; B 0/24; C 24/24
+  wagers MATCH/valid: A 24/24; B 0/24; C 24/24
+  matches: A 24/24; B 0/24; C 24/24
+  contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}
+## fixture nohistory (cap $5)
+preflight passed False; last stage: stop (preflight missing or failed; no experimental calls made); stage I passed False; calibration passed False; blocks 0; complete None; primary None; strong None; checks 12/12; billed 0.0087, provisional 0.0000, committed 0.0087, fake provider's true bill 0.0087

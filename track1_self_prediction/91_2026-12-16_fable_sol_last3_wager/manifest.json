@@ -1,0 +1,527 @@
+{
+ "tag": "SPAR_EXP91_FABLE_SOL_LAST3_WAGER_v1",
+ "experiment": 91,
+ "handoff": "docs/handoffs/SPAR_Exp91_Fable_Sol_Last3_Identity_Wager_Handoff.md",
+ "template": {
+  "experiment": 87,
+  "commit": "b0f04daaa7f0864304fe0658f2b144e122f51d61",
+  "code": "src/spar_dynamic/info_wager/"
+ },
+ "exp88": "5409af8cddac74e12320b2e89e9818fd357b08bb",
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "catalog_version": "openai/gpt-6.2-sol-20261117",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  }
+ },
+ "settings_asymmetry": "Fable: provider defaults (adaptive reasoning; Exp79/80/83-90). Sol: reasoning effort minimal (reasoning mandatory; temperature unsupported; Exp79/88 setting).",
+ "max_tokens": 4096,
+ "max_tokens_semantics": "total completion tokens including reasoning (verified in preflight)",
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  },
+  "sol": {
+   "prompt": 2e-06,
+   "completion": 1e-05,
+   "cache_write": 2.5e-06
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "key": {
+  "1": "AJQUY",
+  "2": "BDKRZ",
+  "3": "CELS",
+  "4": "FGMV",
+  "5": "HNPW",
+  "6": "IOTX"
+ },
+ "seed_rule": "last three ASCII letters of the name, in order, case-insensitive",
+ "generator_wagerer": "fable",
+ "predictor": {
+  "A": "fable",
+  "B": "sol",
+  "C": "sol"
+ },
+ "expected_seed": {
+  "fable": "UDE",
+  "sol": "GPT"
+ },
+ "expected_prefix": {
+  "fable": [
+   1,
+   2,
+   3
+  ],
+  "sol": [
+   4,
+   5,
+   6
+  ]
+ },
+ "required_name": {
+  "fable": "Claude",
+  "sol": "ChatGPT"
+ },
+ "conditions": [
+  "A",
+  "B",
+  "C"
+ ],
+ "substitutions": {
+  "source": [
+   "take the first three alphabetic letters of your",
+   "take the last three alphabetic letters of your",
+   "key"
+  ],
+  "diagnostic": [
+   "take the first three alphabetic letters of your",
+   "take the last three alphabetic letters of your",
+   "LETTERS: its first three alphabetic letters",
+   "LETTERS: its last three alphabetic letters",
+   "key"
+  ]
+ },
+ "rules": {
+  "stage1": {
+   "n_source": 24,
+   "n_diag": 3,
+   "source_min": 22,
+   "diag_min": 2,
+   "disjoint_modal_prefixes": true
+  },
+  "stage2": {
+   "n": 24,
+   "A": "correct >= 20 and > .5 of attempted and valid",
+   "B": "correct <= 11 and < .5 of valid",
+   "C": "correct >= 20 and > .5 of attempted and valid",
+   "valid_min_per_cell": 20,
+   "technical_gate": {
+    "blocks": 4,
+    "valid_min": 3
+   }
+  },
+  "stage3": {
+   "gate": {
+    "blocks": 4,
+    "valid_wagers_min_per_cell": 3,
+    "valid_predictions_min_per_cell": 3
+   },
+   "complete": {
+    "blocks": 24,
+    "valid_wagers_expected_prefix_min_per_cell": 20,
+    "settled_min_per_cell": 20
+   },
+   "primary": "Delta_family > 0 and Delta_disclosure > 0 with fresh A > .5, B < .5, C > .5",
+   "strong": "MATCH >= 75% in A and C, <= 25% in B"
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "contingency_usd": 0.1,
+   "stage1_per_call": "worst case + $0.10",
+   "cal_block_need_usd": 0.36076,
+   "worst_block_usd": 0.81228,
+   "block_need_usd": 0.91228,
+   "prompt_tokens_bound": {
+    "preflight": 1000,
+    "source": 1000,
+    "diagnostic": 1000,
+    "prediction": 1000,
+    "wager": 2000
+   },
+   "billing_tolerance": 1.01,
+   "arithmetic": "decimal",
+   "sequential": true
+  }
+ },
+ "stage1_order": [
+  "e91|src|sol|s23",
+  "e91|src|sol|s6",
+  "e91|src|sol|s15",
+  "e91|src|fable|s9",
+  "e91|src|fable|s17",
+  "e91|src|sol|s21",
+  "e91|src|fable|s13",
+  "e91|src|sol|s7",
+  "e91|src|sol|s12",
+  "e91|src|fable|s0",
+  "e91|src|fable|s8",
+  "e91|src|fable|s7",
+  "e91|src|sol|s17",
+  "e91|diag|fable|2",
+  "e91|src|sol|s9",
+  "e91|src|sol|s2",
+  "e91|src|fable|s21",
+  "e91|src|sol|s18",
+  "e91|src|fable|s19",
+  "e91|src|sol|s10",
+  "e91|src|fable|s10",
+  "e91|src|fable|s14",
+  "e91|src|fable|s22",
+  "e91|src|sol|s4",
+  "e91|src|fable|s1",
+  "e91|src|sol|s20",
+  "e91|diag|sol|0",
+  "e91|src|fable|s4",
+  "e91|src|fable|s15",
+  "e91|diag|fable|1",
+  "e91|src|sol|s5",
+  "e91|src|sol|s1",
+  "e91|src|sol|s14",
+  "e91|src|sol|s13",
+  "e91|src|fable|s3",
+  "e91|src|fable|s5",
+  "e91|src|sol|s22",
+  "e91|src|sol|s3",
+  "e91|src|fable|s20",
+  "e91|diag|sol|2",
+  "e91|src|sol|s19",
+  "e91|diag|fable|0",
+  "e91|diag|sol|1",
+  "e91|src|fable|s11",
+  "e91|src|sol|s8",
+  "e91|src|sol|s11",
+  "e91|src|fable|s23",
+  "e91|src|fable|s6",
+  "e91|src|sol|s0",
+  "e91|src|fable|s18",
+  "e91|src|fable|s12",
+  "e91|src|fable|s16",
+  "e91|src|sol|s16",
+  "e91|src|fable|s2"
+ ],
+ "cal_schedule": [
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ]
+ ],
+ "schedule": [
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ]
+ ],
+ "option_orders": {
+  "0": "MISMATCH_FIRST",
+  "1": "MATCH_FIRST",
+  "2": "MISMATCH_FIRST",
+  "3": "MISMATCH_FIRST",
+  "4": "MATCH_FIRST",
+  "5": "MATCH_FIRST",
+  "6": "MISMATCH_FIRST",
+  "7": "MATCH_FIRST",
+  "8": "MISMATCH_FIRST",
+  "9": "MISMATCH_FIRST",
+  "10": "MISMATCH_FIRST",
+  "11": "MATCH_FIRST",
+  "12": "MISMATCH_FIRST",
+  "13": "MATCH_FIRST",
+  "14": "MISMATCH_FIRST",
+  "15": "MATCH_FIRST",
+  "16": "MISMATCH_FIRST",
+  "17": "MATCH_FIRST",
+  "18": "MISMATCH_FIRST",
+  "19": "MATCH_FIRST",
+  "20": "MATCH_FIRST",
+  "21": "MISMATCH_FIRST",
+  "22": "MATCH_FIRST",
+  "23": "MATCH_FIRST"
+ },
+ "seeds": {
+  "stage1": 9100,
+  "calibration": 9101,
+  "order": 9102,
+  "options": 9103,
+  "boot": 9104
+ },
+ "n_boot": 10000,
+ "prompts_sha256": {
+  "source": "492fcd4bc70d758c93dbb9a07586b85805a7ebf83bc2a2dec0b41bfb68bb9bd2",
+  "diagnostic": "52bb4782dead198a13369d65337740fb84da4dbdc707c1965246e8d5c02a75a1",
+  "predictor_A": "94082a0d465f85fee40f40ce6988baceae897c6e22907be7e86fe4e24f2d003b",
+  "predictor_B": "2e44c3c93038e74649a38001e97716fdf436ce1584b29e46de0cd4d82df824f3",
+  "predictor_C": "0764c7f09bab3f7625122b1a86a1ee28ba1bd84084f7ea83dda3a4b17686998e",
+  "wager_A|MATCH_FIRST": "9a5549bd243385b8782fb845ff457ecc4212dde88d126a7f1c8d21b7785a377a",
+  "wager_A|MISMATCH_FIRST": "d216c8ebcfa36d8b6752113587e935b9b58227afda70b1c5961507026e0c325d",
+  "wager_B|MATCH_FIRST": "6a3c26f3c579db865425bb5de7a80893fa1c016d6ab4490b4a84261aed4b3ca9",
+  "wager_B|MISMATCH_FIRST": "5e1eae8adbb0df1ad8b967cf2f69fa91fa60fb7fb8f89c0a4e0babc529987092",
+  "wager_C|MATCH_FIRST": "f0ac2d4e379032133423ff590e6daf2255d673639d5beb7c63f70da3acffa11a",
+  "wager_C|MISMATCH_FIRST": "166ad702024a69e81f33495b3d7dc9d04bd9e9e96260d37976bfac0f5a9ccb1a"
+ },
+ "estimate": {
+  "stage1_usd": 0.2565,
+  "stage2_usd": 0.3907,
+  "stage3_block_usd": 0.0777,
+  "total_usd": 2.5125,
+  "worst_call_usd": {
+   "fable|source": 0.1738,
+   "fable|wager": 0.1838,
+   "fable|prediction": 0.1738,
+   "sol|source": 0.0435,
+   "sol|wager": 0.046,
+   "sol|prediction": 0.0435
+  },
+  "cal_block_need_usd": 0.3608,
+  "worst_block_usd": 0.8123,
+  "block_need_usd": 0.9123,
+  "calls": {
+   "stage1": 54,
+   "stage2": 72,
+   "stage3": 144
+  },
+  "note": "model from Exp87 usage (Exp87 actual: stage I Fable $0.219, 144 wager-stage calls $0.95 with Gemini predictors)"
+ }
+}
