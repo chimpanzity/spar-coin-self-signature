@@ -1,0 +1,59 @@
+{
+  "source": "track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/exports/predictions.csv",
+  "source_sha256": "8719f02d2cc9c9161d0a2ab1c67abdf91c8c97f399e1d9833442fd577f073844",
+  "source_commit": "ef292ed",
+  "cells_by_generator": {
+    "gemini|B": {
+      "correct": 23,
+      "valid": 24,
+      "attempted": 24,
+      "predictor": "fable"
+    },
+    "fable|C": {
+      "correct": 24,
+      "valid": 24,
+      "attempted": 24,
+      "predictor": "gemini"
+    },
+    "gemini|A": {
+      "correct": 24,
+      "valid": 24,
+      "attempted": 24,
+      "predictor": "gemini"
+    },
+    "fable|A": {
+      "correct": 24,
+      "valid": 24,
+      "attempted": 24,
+      "predictor": "fable"
+    },
+    "fable|B": {
+      "correct": 0,
+      "valid": 24,
+      "attempted": 24,
+      "predictor": "gemini"
+    },
+    "gemini|C": {
+      "correct": 23,
+      "valid": 23,
+      "attempted": 24,
+      "predictor": "fable"
+    }
+  },
+  "gate": {
+    "gemini": {
+      "A_same_ge20_and_gt50pct": true,
+      "C_disclosed_ge20_and_gt50pct": true,
+      "B_unnamed_le11_and_lt50pct": false,
+      "pass": false
+    },
+    "fable": {
+      "A_same_ge20_and_gt50pct": true,
+      "C_disclosed_ge20_and_gt50pct": true,
+      "B_unnamed_le11_and_lt50pct": true,
+      "pass": true
+    }
+  },
+  "overall_pass": false,
+  "decision": "stop before Exp86 freeze; no Exp86 API calls made; $0 spent"
+}

@@ -1,5 +1,14 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 86: wagering on another agent's access to identity information. Not run; stopped at the prerequisite gate.**
+
+- The handoff required the Exp85 calibration to show, for each generator, that a different-family predictor without the generator's name
+  matches its rolls 1–3 at most 11/24 times.
+- The Gemini direction fails: Fable, told only "different family", guesses Gemini's 1 2 3 in 23/24 calls.
+- The Fable direction passes: A 24/24, B 0/24, C 24/24.
+- As the handoff directs, I made no Exp86 calls ($0) and changed nothing in the design. See
+  [../track1_self_prediction/86_2026-12-16_informational_asymmetry_wager/](../track1_self_prediction/86_2026-12-16_informational_asymmetry_wager/).
+
 **Track 1, experiment 85: identity-dependent self-prediction of rolls 1–3, Gemini vs. Fable (OpenRouter).**
 
 - Each model predicted the first three rolls of another instance given the name-derived source prompt. Conditions: (A) the instance is from
