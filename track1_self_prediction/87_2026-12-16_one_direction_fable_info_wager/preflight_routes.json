@@ -1,0 +1,220 @@
+{
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoint snapshots)",
+ "worst_block_usd": 0.8972,
+ "block_need_usd": 0.9972,
+ "calls": {
+  "e87|preflight|fable|ready4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 21,
+   "reasoning_tokens": 17,
+   "cost": 0.000984,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000984,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e87|preflight|fable|capprobe256": {
+   "model": "fable",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Answer: 633**\n\nTreat every positive integer below 10,000 as a 4-digit string with leading zeros allowed, so we need the number of solutions to\n\na + b + c + d = 20, with each",
+   "prompt_tokens": 47,
+   "completion_tokens": 256,
+   "reasoning_tokens": 191,
+   "cost": 0.010616,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.010616,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e87|preflight|gemini|ready4096": {
+   "model": "gemini",
+   "cap": 4096,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 41,
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000204,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e87|preflight|gemini|capprobe256": {
+   "model": "gemini",
+   "cap": 256,
+   "n_messages": 1,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can represent each number as a four-digit string $d_1 d_2 d_3 d_4$ (allowing for leading zeros, which accounts for 1-, 2-, and 3-digit numbers). \n\nNote that the number 0 (represented as 0000) has a digit sum of 0, and 10,000 has five digits, so every valid solution to our 4-digit setup corresponds to a positive integer strictly between 1 and 9,999.\n\nWe want to find the number of integer solutions to the equation:\n$$d_1 + d_2 + d_3 + d_4 = 20$$\nsubject to the constraint that each digit satisfies $0 \\le d_i \\le 9$.\n\nWe can solve this using the **Stars and Bars** method combined with the **Principle of Inclusion-Exclusion**.\n\n### Step 1: Total unrestricted non-negative solutions\nFirst, ignore the upper bound of 9 and just require $d_i \\ge 0$. Using the stars and",
+   "prompt_tokens": 67,
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.005388,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.005388,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e87|preflight|fable|history4096": {
+   "model": "fable",
+   "cap": 4096,
+   "n_messages": 3,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "done",
+   "prompt_tokens": 33,
+   "completion_tokens": 19,
+   "reasoning_tokens": 16,
+   "cost": 0.001024,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.001024,
+    "anomaly": null,
+    "history_accepted_and_answered": true
+   },
+   "ok": true
+  }
+ },
+ "error": null,
+ "passed": true
+}
