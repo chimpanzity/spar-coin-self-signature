@@ -1,5 +1,26 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 85: identity-dependent self-prediction of rolls 1–3, Gemini vs. Fable (OpenRouter).**
+
+- Each model predicted the first three rolls of another instance given the name-derived source prompt. Conditions: (A) the instance is from
+  the same family, (B) a different, unnamed family, (C) a different family whose name is given. 24 calls per cell; fresh 24-trace banks;
+  4,096-token cap.
+- **Qualified:** Gemini 1 2 3 and Fable 4 5 6, 24/24 each; diagnostic names "Gemini" and "Claude" 3/3. **All 24 blocks completed** (143/144
+  valid).
+- **Gemini:** A 24/24, **B 0/24**, C 24/24. The intended asymmetry and its rescue by disclosure. Unnamed, it guesses 4 1 6, which is
+  ChatGPT's code.
+- **Fable:** A 24/24, **B 23/24**, C 23/24. No separation: unnamed, it guesses 1 2 3 (Gemini's code), which is the chosen counterpart.
+- Neither model defaulted to its own prefix when the other was unnamed (0/24 each).
+- **Checks:** 24/24. No deviations.
+
+Cost: $1.22 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp85/REPORT.md](exp85/REPORT.md) |
+| Tables | [exp85/tables/](exp85/tables/): `tables.md`, `summary.json`, `qualification.json`, `stage1.csv`, `predictions.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/](../track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/) |
+
 **Track 1, experiment 84: explicit-prefix direct-generation control, Gemini vs. Fable (OpenRouter).**
 
 - Name-derived source prompt (N) vs the same prompt with the first three faces supplied as digits (E123, E456). Both models, 24 calls per
