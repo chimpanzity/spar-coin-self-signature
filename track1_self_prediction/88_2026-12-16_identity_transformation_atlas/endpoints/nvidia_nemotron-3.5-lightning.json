@@ -1,0 +1,509 @@
+{
+ "data": {
+  "id": "nvidia/nemotron-3.5-lightning",
+  "name": "NVIDIA: Nemotron 3.5 Lightning",
+  "created": 1786452751,
+  "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+  "architecture": {
+   "tokenizer": "Other",
+   "instruct_type": null,
+   "modality": "text->text",
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "Darkbloom | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.00000002",
+     "completion": "0.000000096",
+     "input_cache_read": "0.00000001",
+     "discount": 0
+    },
+    "provider_name": "Darkbloom",
+    "tag": "darkbloom/int4",
+    "service_tier": null,
+    "quantization": "int4",
+    "max_completion_tokens": 65536,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "response_format",
+     "structured_outputs",
+     "logprobs",
+     "top_logprobs",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1326,
+     "p75": 1706.5,
+     "p90": 2346.2000000000016,
+     "p99": 13713.84999999999
+    },
+    "throughput_last_30m": {
+     "p50": 77,
+     "p75": 66,
+     "p90": 49,
+     "p99": 13.39
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1326,
+       "p75": 1706.5,
+       "p90": 2346.2000000000016,
+       "p99": 13713.84999999999
+      },
+      "throughput": {
+       "p50": 77,
+       "p75": 66,
+       "p90": 49,
+       "p99": 13.39
+      },
+      "request_count": 144
+     }
+    }
+   },
+   {
+    "name": "Fireworks | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.000000025",
+     "completion": "0.0000001",
+     "input_cache_read": "0.000000005",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/spot",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 235929,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 94.99527856468366,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 495.5,
+     "p75": 1209.75,
+     "p90": 2479.5,
+     "p99": 4453.95
+    },
+    "throughput_last_30m": {
+     "p50": 432,
+     "p75": 198,
+     "p90": 91.4,
+     "p99": 31
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 495.5,
+       "p75": 1209.75,
+       "p90": 2479.5,
+       "p99": 4453.95
+      },
+      "throughput": {
+       "p50": 432,
+       "p75": 198,
+       "p90": 91.4,
+       "p99": 31
+      },
+      "request_count": 1246
+     }
+    }
+   },
+   {
+    "name": "ModelRun | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000003",
+     "completion": "0.00000015",
+     "input_cache_read": "0.000000006",
+     "discount": 0
+    },
+    "provider_name": "ModelRun",
+    "tag": "modelrun/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "presence_penalty",
+     "repetition_penalty",
+     "frequency_penalty",
+     "stop",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 246,
+     "p75": 292,
+     "p90": 375,
+     "p99": 1084.3399999999992
+    },
+    "throughput_last_30m": {
+     "p50": 643,
+     "p75": 304,
+     "p90": 183,
+     "p99": 108.52000000000001
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 246,
+       "p75": 292,
+       "p90": 375,
+       "p99": 1084.3399999999992
+      },
+      "throughput": {
+       "p50": 643,
+       "p75": 304,
+       "p90": 183,
+       "p99": 108.52000000000001
+      },
+      "request_count": 4223
+     }
+    }
+   },
+   {
+    "name": "CoreWeave | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.00000005",
+     "completion": "0.00000016",
+     "input_cache_read": "0.00000001",
+     "discount": 0
+    },
+    "provider_name": "CoreWeave",
+    "tag": "coreweave/bf16",
+    "service_tier": null,
+    "quantization": "bf16",
+    "max_completion_tokens": 235929,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "repetition_penalty",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "response_format",
+     "structured_outputs",
+     "logprobs",
+     "top_logprobs",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 306,
+     "p75": 331,
+     "p90": 370,
+     "p99": 668.3699999999999
+    },
+    "throughput_last_30m": {
+     "p50": 289.5,
+     "p75": 222.75,
+     "p90": 162.3,
+     "p99": 34.300000000000004
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 306,
+       "p75": 331,
+       "p90": 370,
+       "p99": 668.3699999999999
+      },
+      "throughput": {
+       "p50": 289.5,
+       "p75": 222.75,
+       "p90": 162.3,
+       "p99": 34.300000000000004
+      },
+      "request_count": 1064
+     }
+    }
+   },
+   {
+    "name": "Fireworks | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.00000005",
+     "completion": "0.0000002",
+     "input_cache_read": "0.00000001",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 235929,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 92.71255060728745,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 610,
+     "p75": 1076,
+     "p90": 2354.8,
+     "p99": 3829.15
+    },
+    "throughput_last_30m": {
+     "p50": 498,
+     "p75": 427,
+     "p90": 266.20000000000005,
+     "p99": 46
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 610,
+       "p75": 1076,
+       "p90": 2354.8,
+       "p99": 3829.15
+      },
+      "throughput": {
+       "p50": 498,
+       "p75": 427,
+       "p90": 266.20000000000005,
+       "p99": 46
+      },
+      "request_count": 320
+     }
+    }
+   },
+   {
+    "name": "DeepInfra | nvidia/nemotron-3.5-lightning-20260807",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.00000006",
+     "completion": "0.00000016",
+     "input_cache_read": "0.00000003",
+     "discount": 0
+    },
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 32768,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "top_k",
+     "seed",
+     "min_p",
+     "structured_outputs",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "logit_bias"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.86013986013987,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 179,
+     "p75": 263,
+     "p90": 352.10000000000036,
+     "p99": 1087.21
+    },
+    "throughput_last_30m": {
+     "p50": 176,
+     "p75": 152,
+     "p90": 113,
+     "p99": 71.78999999999999
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 179,
+       "p75": 263,
+       "p90": 352.10000000000036,
+       "p99": 1087.21
+      },
+      "throughput": {
+       "p50": 176,
+       "p75": 152,
+       "p90": 113,
+       "p99": 71.78999999999999
+      },
+      "request_count": 5680
+     }
+    }
+   }
+  ]
+ }
+}

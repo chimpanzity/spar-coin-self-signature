@@ -1,0 +1,4465 @@
+{
+ "data": {
+  "id": "z-ai/glm-5.3",
+  "name": "Z.ai: GLM 5.3",
+  "created": 1787086655,
+  "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+  "architecture": {
+   "tokenizer": "Other",
+   "instruct_type": null,
+   "modality": "text->text",
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "Wafer | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000000697",
+     "completion": "0.0000014",
+     "input_cache_read": "0.0000000689",
+     "discount": 0
+    },
+    "provider_name": "Wafer",
+    "tag": "wafer/us",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "min_p",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.65277777777779,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 285,
+     "p75": 565,
+     "p90": 1293.9000000000005,
+     "p99": 5445.320000000007
+    },
+    "throughput_last_30m": {
+     "p50": 86,
+     "p75": 67,
+     "p90": 47,
+     "p99": 16
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 285,
+       "p75": 565,
+       "p90": 1293.9000000000005,
+       "p99": 5445.320000000007
+      },
+      "throughput": {
+       "p50": 86,
+       "p75": 67,
+       "p90": 47,
+       "p99": 16
+      },
+      "request_count": 37020
+     }
+    }
+   },
+   {
+    "name": "Relace | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000000698",
+     "completion": "0.00000132",
+     "input_cache_read": "0.0000000703",
+     "discount": 0
+    },
+    "provider_name": "Relace",
+    "tag": "relace/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "top_k",
+     "repetition_penalty",
+     "tools",
+     "tool_choice",
+     "response_format",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.57356076759062,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1109,
+     "p75": 1355.25,
+     "p90": 1617.7000000000003,
+     "p99": 2674.760000000002
+    },
+    "throughput_last_30m": {
+     "p50": 47,
+     "p75": 36,
+     "p90": 27,
+     "p99": 17.37
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1109,
+       "p75": 1355.25,
+       "p90": 1617.7000000000003,
+       "p99": 2674.760000000002
+      },
+      "throughput": {
+       "p50": 47,
+       "p75": 36,
+       "p90": 27,
+       "p99": 17.37
+      },
+      "request_count": 2584
+     }
+    }
+   },
+   {
+    "name": "Wafer | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000000179",
+     "completion": "0.0000014",
+     "input_cache_read": "0.000000178",
+     "discount": 0
+    },
+    "provider_name": "Wafer",
+    "tag": "wafer/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "min_p",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.57924263674614,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 355,
+     "p75": 490,
+     "p90": 877.9000000000005,
+     "p99": 2717.230000000007
+    },
+    "throughput_last_30m": {
+     "p50": 106,
+     "p75": 87,
+     "p90": 68,
+     "p99": 25
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 355,
+       "p75": 490,
+       "p90": 877.9000000000005,
+       "p99": 2717.230000000007
+      },
+      "throughput": {
+       "p50": 106,
+       "p75": 87,
+       "p90": 68,
+       "p99": 25
+      },
+      "request_count": 27140
+     }
+    }
+   },
+   {
+    "name": "AkashML | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000019",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000019",
+     "discount": 0
+    },
+    "provider_name": "AkashML",
+    "tag": "akashml/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "temperature",
+     "top_p",
+     "top_k",
+     "repetition_penalty",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 99.85935302390999,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 588,
+     "p75": 751,
+     "p90": 1554.2000000000003,
+     "p99": 5501.170000000004
+    },
+    "throughput_last_30m": {
+     "p50": 170.5,
+     "p75": 93,
+     "p90": 75,
+     "p99": 69.25
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 588,
+       "p75": 751,
+       "p90": 1554.2000000000003,
+       "p99": 5501.170000000004
+      },
+      "throughput": {
+       "p50": 170.5,
+       "p75": 93,
+       "p90": 75,
+       "p99": 69.25
+      },
+      "request_count": 30
+     }
+    }
+   },
+   {
+    "name": "InferenceNet | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000032",
+     "completion": "0.0000028",
+     "input_cache_read": "0.000000064",
+     "discount": 0
+    },
+    "provider_name": "InferenceNet",
+    "tag": "inference-net/us",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "top_k",
+     "min_p",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "repetition_penalty",
+     "parallel_tool_calls",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 295,
+     "p75": 468.25,
+     "p90": 919,
+     "p99": 2921.580000000009
+    },
+    "throughput_last_30m": {
+     "p50": 76,
+     "p75": 63,
+     "p90": 51,
+     "p99": 23
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 295,
+       "p75": 468.25,
+       "p90": 919,
+       "p99": 2921.580000000009
+      },
+      "throughput": {
+       "p50": 76,
+       "p75": 63,
+       "p90": 51,
+       "p99": 23
+      },
+      "request_count": 8647
+     }
+    }
+   },
+   {
+    "name": "InferenceNet | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000032",
+     "completion": "0.0000028",
+     "input_cache_read": "0.000000064",
+     "discount": 0
+    },
+    "provider_name": "InferenceNet",
+    "tag": "inference-net/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "top_k",
+     "min_p",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "repetition_penalty",
+     "parallel_tool_calls",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 306,
+     "p75": 464,
+     "p90": 747,
+     "p99": 2770.5000000000073
+    },
+    "throughput_last_30m": {
+     "p50": 77,
+     "p75": 65,
+     "p90": 54,
+     "p99": 28
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 306,
+       "p75": 464,
+       "p90": 747,
+       "p99": 2770.5000000000073
+      },
+      "throughput": {
+       "p50": 77,
+       "p75": 65,
+       "p90": 54,
+       "p99": 28
+      },
+      "request_count": 8212
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000035",
+     "completion": "0.0000011",
+     "input_cache_read": "0.000000065",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/spot/flex",
+    "service_tier": "flex",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 99.86376021798365,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 574,
+     "p75": 846,
+     "p90": 3020.7000000000007,
+     "p99": 12182.35
+    },
+    "throughput_last_30m": {
+     "p50": 108,
+     "p75": 84.25,
+     "p90": 63.7,
+     "p99": 27.39
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 574,
+       "p75": 846,
+       "p90": 3020.7000000000007,
+       "p99": 12182.35
+      },
+      "throughput": {
+       "p50": 108,
+       "p75": 84.25,
+       "p90": 63.7,
+       "p99": 27.39
+      },
+      "request_count": 388
+     }
+    }
+   },
+   {
+    "name": "Doubleword | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000045",
+     "completion": "0.00000175",
+     "input_cache_read": "0.0000000675",
+     "discount": 0
+    },
+    "provider_name": "Doubleword",
+    "tag": "doubleword/nvfp4/eu",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "frequency_penalty",
+     "logit_bias",
+     "max_tokens",
+     "min_p",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 427,
+     "p75": 938,
+     "p90": 2062,
+     "p99": 4619
+    },
+    "throughput_last_30m": {
+     "p50": 75,
+     "p75": 58,
+     "p90": 34,
+     "p99": 17
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 427,
+       "p75": 938,
+       "p90": 2062,
+       "p99": 4619
+      },
+      "throughput": {
+       "p50": 75,
+       "p75": 58,
+       "p90": 34,
+       "p99": 17
+      },
+      "request_count": 7491
+     }
+    }
+   },
+   {
+    "name": "Doubleword | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000045",
+     "completion": "0.00000175",
+     "input_cache_read": "0.0000000675",
+     "discount": 0
+    },
+    "provider_name": "Doubleword",
+    "tag": "doubleword/nvfp4",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "frequency_penalty",
+     "logit_bias",
+     "max_tokens",
+     "min_p",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.92732558139535,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 381,
+     "p75": 748.5,
+     "p90": 1813.9999999999995,
+     "p99": 4149.259999999998
+    },
+    "throughput_last_30m": {
+     "p50": 72,
+     "p75": 56,
+     "p90": 34,
+     "p99": 15.64
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 381,
+       "p75": 748.5,
+       "p90": 1813.9999999999995,
+       "p99": 4149.259999999998
+      },
+      "throughput": {
+       "p50": 72,
+       "p75": 56,
+       "p90": 34,
+       "p99": 15.64
+      },
+      "request_count": 3035
+     }
+    }
+   },
+   {
+    "name": "DeepInfra | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000045",
+     "completion": "0.000002",
+     "input_cache_read": "0.0000001",
+     "discount": 0.375
+    },
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp4/flex",
+    "service_tier": "flex",
+    "quantization": "fp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "top_k",
+     "seed",
+     "min_p",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 2842,
+     "p75": 3432.5,
+     "p90": 4827.899999999998,
+     "p99": 9322.590000000002
+    },
+    "throughput_last_30m": {
+     "p50": 58,
+     "p75": 53,
+     "p90": 48.8,
+     "p99": 44.480000000000004
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 2842,
+       "p75": 3432.5,
+       "p90": 4827.899999999998,
+       "p99": 9322.590000000002
+      },
+      "throughput": {
+       "p50": 58,
+       "p75": 53,
+       "p90": 48.8,
+       "p99": 44.480000000000004
+      },
+      "request_count": 10
+     }
+    }
+   },
+   {
+    "name": "Nex AGI | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1024000,
+    "pricing": {
+     "prompt": "0.00000049",
+     "completion": "0.00000154",
+     "input_cache_read": "0.000000091",
+     "discount": 0.65
+    },
+    "provider_name": "Nex AGI",
+    "tag": "nex-agi/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "frequency_penalty",
+     "max_tokens",
+     "presence_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1596,
+     "p75": 1943,
+     "p90": 2778.2000000000007,
+     "p99": 4992.959999999996
+    },
+    "throughput_last_30m": {
+     "p50": 50,
+     "p75": 41,
+     "p90": 31,
+     "p99": 18.900000000000002
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1596,
+       "p75": 1943,
+       "p90": 2778.2000000000007,
+       "p99": 4992.959999999996
+      },
+      "throughput": {
+       "p50": 50,
+       "p75": 41,
+       "p90": 31,
+       "p99": 18.900000000000002
+      },
+      "request_count": 849
+     }
+    }
+   },
+   {
+    "name": "Pearl Research | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000005",
+     "completion": "0.0000015",
+     "input_cache_read": "0.00000003",
+     "discount": 0
+    },
+    "provider_name": "Pearl Research",
+    "tag": "pearl-research/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 633,
+     "p75": 753,
+     "p90": 1024.9000000000005,
+     "p99": 2381.3600000000006
+    },
+    "throughput_last_30m": {
+     "p50": 59,
+     "p75": 49,
+     "p90": 43,
+     "p99": 32
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 633,
+       "p75": 753,
+       "p90": 1024.9000000000005,
+       "p99": 2381.3600000000006
+      },
+      "throughput": {
+       "p50": 59,
+       "p75": 49,
+       "p90": 43,
+       "p99": 32
+      },
+      "request_count": 8199
+     }
+    }
+   },
+   {
+    "name": "Cohere | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000005",
+     "completion": "0.0000035",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "provider_name": "Cohere",
+    "tag": "cohere/nvfp4",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "seed",
+     "structured_outputs",
+     "response_format",
+     "parallel_tool_calls",
+     "repetition_penalty",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.91518235793045,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 899,
+     "p75": 1422,
+     "p90": 1756,
+     "p99": 3075.3999999999996
+    },
+    "throughput_last_30m": {
+     "p50": 137,
+     "p75": 119,
+     "p90": 85,
+     "p99": 44.65
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 899,
+       "p75": 1422,
+       "p90": 1756,
+       "p99": 3075.3999999999996
+      },
+      "throughput": {
+       "p50": 137,
+       "p75": 119,
+       "p90": 85,
+       "p99": 44.65
+      },
+      "request_count": 721
+     }
+    }
+   },
+   {
+    "name": "Cloudflare | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000056",
+     "completion": "0.00000176",
+     "input_cache_read": "0.000000104",
+     "discount": 0
+    },
+    "provider_name": "Cloudflare",
+    "tag": "cloudflare",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "seed",
+     "repetition_penalty",
+     "frequency_penalty",
+     "presence_penalty",
+     "min_p",
+     "stop",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 774.5,
+     "p75": 1062,
+     "p90": 1436.1,
+     "p99": 4144.129999999999
+    },
+    "throughput_last_30m": {
+     "p50": 60,
+     "p75": 44,
+     "p90": 37,
+     "p99": 24.43
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 774.5,
+       "p75": 1062,
+       "p90": 1436.1,
+       "p99": 4144.129999999999
+      },
+      "throughput": {
+       "p50": 60,
+       "p75": 44,
+       "p90": 37,
+       "p99": 24.43
+      },
+      "request_count": 4070
+     }
+    }
+   },
+   {
+    "name": "Decart | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000056",
+     "completion": "0.00000178",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "provider_name": "Decart",
+    "tag": "decart/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "min_p",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 585,
+     "p75": 880,
+     "p90": 1285,
+     "p99": 2881.1600000000035
+    },
+    "throughput_last_30m": {
+     "p50": 110,
+     "p75": 87,
+     "p90": 70,
+     "p99": 39
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 585,
+       "p75": 880,
+       "p90": 1285,
+       "p99": 2881.1600000000035
+      },
+      "throughput": {
+       "p50": 110,
+       "p75": 87,
+       "p90": 70,
+       "p99": 39
+      },
+      "request_count": 11844
+     }
+    }
+   },
+   {
+    "name": "DeepInfra | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000005625",
+     "completion": "0.0000025",
+     "input_cache_read": "0.000000125",
+     "discount": 0.375
+    },
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "top_k",
+     "seed",
+     "min_p",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 511.5,
+     "p75": 936,
+     "p90": 1876.5000000000002,
+     "p99": 6377.219999999953
+    },
+    "throughput_last_30m": {
+     "p50": 82,
+     "p75": 63,
+     "p90": 43,
+     "p99": 14.6
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 511.5,
+       "p75": 936,
+       "p90": 1876.5000000000002,
+       "p99": 6377.219999999953
+      },
+      "throughput": {
+       "p50": 82,
+       "p75": 63,
+       "p90": 43,
+       "p99": 14.6
+      },
+      "request_count": 994
+     }
+    }
+   },
+   {
+    "name": "ModelRun | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000006",
+     "completion": "0.0000018",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "provider_name": "ModelRun",
+    "tag": "modelrun/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 524288,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "presence_penalty",
+     "repetition_penalty",
+     "frequency_penalty",
+     "stop",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1119,
+     "p75": 1579,
+     "p90": 2425.7999999999997,
+     "p99": 9935.600000000002
+    },
+    "throughput_last_30m": {
+     "p50": 90,
+     "p75": 66,
+     "p90": 47,
+     "p99": 23
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1119,
+       "p75": 1579,
+       "p90": 2425.7999999999997,
+       "p99": 9935.600000000002
+      },
+      "throughput": {
+       "p50": 90,
+       "p75": 66,
+       "p90": 47,
+       "p99": 23
+      },
+      "request_count": 3955
+     }
+    }
+   },
+   {
+    "name": "Tenstorrent | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1044480,
+    "pricing": {
+     "prompt": "0.0000006",
+     "completion": "0.0000025",
+     "input_cache_read": "0.00000014",
+     "discount": 0
+    },
+    "provider_name": "Tenstorrent",
+    "tag": "tenstorrent/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "stop",
+     "seed",
+     "max_tokens",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 98.40277777777777,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 432,
+     "p75": 530,
+     "p90": 728,
+     "p99": 1631
+    },
+    "throughput_last_30m": {
+     "p50": 142,
+     "p75": 127,
+     "p90": 96,
+     "p99": 64.94
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 432,
+       "p75": 530,
+       "p90": 728,
+       "p99": 1631
+      },
+      "throughput": {
+       "p50": 142,
+       "p75": 127,
+       "p90": 96,
+       "p99": 64.94
+      },
+      "request_count": 2001
+     }
+    }
+   },
+   {
+    "name": "Ionstream | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000065",
+     "completion": "0.00000235",
+     "input_cache_read": "0.00000013",
+     "discount": 0
+    },
+    "provider_name": "Ionstream",
+    "tag": "ionstream/nvfp4",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "frequency_penalty",
+     "logit_bias",
+     "presence_penalty",
+     "seed",
+     "stop",
+     "top_k",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 96.80511182108627,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 280,
+     "p75": 373.25,
+     "p90": 710,
+     "p99": 2398.170000000002
+    },
+    "throughput_last_30m": {
+     "p50": 91,
+     "p75": 80,
+     "p90": 69,
+     "p99": 31
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 280,
+       "p75": 373.25,
+       "p90": 710,
+       "p99": 2398.170000000002
+      },
+      "throughput": {
+       "p50": 91,
+       "p75": 80,
+       "p90": 69,
+       "p99": 31
+      },
+      "request_count": 13932
+     }
+    }
+   },
+   {
+    "name": "SiliconFlow | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000007",
+     "completion": "0.0000019",
+     "input_cache_read": "0.00000013",
+     "discount": 0
+    },
+    "provider_name": "SiliconFlow",
+    "tag": "siliconflow/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "frequency_penalty",
+     "max_tokens",
+     "tools",
+     "tool_choice",
+     "response_format",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1138.5,
+     "p75": 1329.5,
+     "p90": 1584.1999999999998,
+     "p99": 2509.249999999999
+    },
+    "throughput_last_30m": {
+     "p50": 77,
+     "p75": 63,
+     "p90": 53,
+     "p99": 29
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1138.5,
+       "p75": 1329.5,
+       "p90": 1584.1999999999998,
+       "p99": 2509.249999999999
+      },
+      "throughput": {
+       "p50": 77,
+       "p75": 63,
+       "p90": 53,
+       "p99": 29
+      },
+      "request_count": 1248
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000007",
+     "completion": "0.0000022",
+     "input_cache_read": "0.00000013",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/flex",
+    "service_tier": "flex",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 2421,
+     "p75": 3297,
+     "p90": 5948.9999999999945,
+     "p99": 15820.159999999994
+    },
+    "throughput_last_30m": {
+     "p50": 85,
+     "p75": 45,
+     "p90": 27.800000000000004,
+     "p99": 10.2
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 2421,
+       "p75": 3297,
+       "p90": 5948.9999999999945,
+       "p99": 15820.159999999994
+      },
+      "throughput": {
+       "p50": 85,
+       "p75": 45,
+       "p90": 27.800000000000004,
+       "p99": 10.2
+      },
+      "request_count": 29
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000007",
+     "completion": "0.0000022",
+     "input_cache_read": "0.00000013",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/spot",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.47289156626506,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 635,
+     "p75": 880,
+     "p90": 1320,
+     "p99": 4145.330000000005
+    },
+    "throughput_last_30m": {
+     "p50": 70,
+     "p75": 54,
+     "p90": 47,
+     "p99": 27.260000000000005
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 635,
+       "p75": 880,
+       "p90": 1320,
+       "p99": 4145.330000000005
+      },
+      "throughput": {
+       "p50": 70,
+       "p75": 54,
+       "p90": 47,
+       "p99": 27.260000000000005
+      },
+      "request_count": 8781
+     }
+    }
+   },
+   {
+    "name": "CoreWeave | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000075",
+     "completion": "0.000003",
+     "input_cache_read": "0.00000019",
+     "discount": 0
+    },
+    "provider_name": "CoreWeave",
+    "tag": "coreweave/nvfp4",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "repetition_penalty",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 504,
+     "p75": 598,
+     "p90": 856.9000000000005,
+     "p99": 2616.540000000001
+    },
+    "throughput_last_30m": {
+     "p50": 93,
+     "p75": 77,
+     "p90": 66,
+     "p99": 42
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 504,
+       "p75": 598,
+       "p90": 856.9000000000005,
+       "p99": 2616.540000000001
+      },
+      "throughput": {
+       "p50": 93,
+       "p75": 77,
+       "p90": 66,
+       "p99": 42
+      },
+      "request_count": 8357
+     }
+    }
+   },
+   {
+    "name": "Sail Research | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000075",
+     "completion": "0.000003",
+     "input_cache_read": "0.00000012",
+     "discount": 0
+    },
+    "provider_name": "Sail Research",
+    "tag": "sail-research/us",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "frequency_penalty",
+     "max_tokens",
+     "presence_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.1236611489776,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 884,
+     "p75": 1440,
+     "p90": 2604.2000000000007,
+     "p99": 5118.28
+    },
+    "throughput_last_30m": {
+     "p50": 96,
+     "p75": 74,
+     "p90": 51,
+     "p99": 28.36
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 884,
+       "p75": 1440,
+       "p90": 2604.2000000000007,
+       "p99": 5118.28
+      },
+      "throughput": {
+       "p50": 96,
+       "p75": 74,
+       "p90": 51,
+       "p99": 28.36
+      },
+      "request_count": 457
+     }
+    }
+   },
+   {
+    "name": "Reka | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000075",
+     "completion": "0.000003",
+     "input_cache_read": "0.00000015",
+     "discount": 0
+    },
+    "provider_name": "Reka",
+    "tag": "reka",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "temperature",
+     "top_p",
+     "top_k",
+     "max_tokens",
+     "stop",
+     "seed",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 475,
+     "p75": 937.5,
+     "p90": 1716.8000000000004,
+     "p99": 5388.58
+    },
+    "throughput_last_30m": {
+     "p50": 60,
+     "p75": 51,
+     "p90": 42,
+     "p99": 14
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 475,
+       "p75": 937.5,
+       "p90": 1716.8000000000004,
+       "p99": 5388.58
+      },
+      "throughput": {
+       "p50": 60,
+       "p75": 51,
+       "p90": 42,
+       "p99": 14
+      },
+      "request_count": 623
+     }
+    }
+   },
+   {
+    "name": "Inceptron | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000008",
+     "completion": "0.000002665",
+     "input_cache_read": "0.0000000974",
+     "discount": 0
+    },
+    "provider_name": "Inceptron",
+    "tag": "inceptron/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "max_tokens",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "logit_bias",
+     "parallel_tool_calls",
+     "presence_penalty",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 586,
+     "p75": 1076.5,
+     "p90": 1848.7000000000003,
+     "p99": 11304.379999999992
+    },
+    "throughput_last_30m": {
+     "p50": 95,
+     "p75": 70,
+     "p90": 45,
+     "p99": 12
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 586,
+       "p75": 1076.5,
+       "p90": 1848.7000000000003,
+       "p99": 11304.379999999992
+      },
+      "throughput": {
+       "p50": 95,
+       "p75": 70,
+       "p90": 45,
+       "p99": 12
+      },
+      "request_count": 3114
+     }
+    }
+   },
+   {
+    "name": "DigitalOcean | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000091",
+     "completion": "0.00000286",
+     "input_cache_read": "0.000000169",
+     "discount": 0
+    },
+    "provider_name": "DigitalOcean",
+    "tag": "digitalocean",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "max_tokens",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.08386187455956,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 312,
+     "p75": 450,
+     "p90": 1582,
+     "p99": 9255.359999999993
+    },
+    "throughput_last_30m": {
+     "p50": 118,
+     "p75": 98,
+     "p90": 74.60000000000002,
+     "p99": 9
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 312,
+       "p75": 450,
+       "p90": 1582,
+       "p99": 9255.359999999993
+      },
+      "throughput": {
+       "p50": 118,
+       "p75": 98,
+       "p90": 74.60000000000002,
+       "p99": 9
+      },
+      "request_count": 5535
+     }
+    }
+   },
+   {
+    "name": "Makora | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001",
+     "completion": "0.0000018",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Makora",
+    "tag": "makora/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 128000,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "stop",
+     "max_tokens",
+     "seed",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1391.5,
+     "p75": 2468.75,
+     "p90": 4073.800000000001,
+     "p99": 12388.429999999998
+    },
+    "throughput_last_30m": {
+     "p50": 60,
+     "p75": 52,
+     "p90": 45,
+     "p99": 36
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1391.5,
+       "p75": 2468.75,
+       "p90": 4073.800000000001,
+       "p99": 12388.429999999998
+      },
+      "throughput": {
+       "p50": 60,
+       "p75": 52,
+       "p90": 45,
+       "p99": 36
+      },
+      "request_count": 2674
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000105",
+     "completion": "0.0000033",
+     "input_cache_read": "0.000000195",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/us/spot",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.83633387888707,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 415,
+     "p75": 812.5,
+     "p90": 1480.1000000000004,
+     "p99": 6279.469999999998
+    },
+    "throughput_last_30m": {
+     "p50": 80,
+     "p75": 68,
+     "p90": 52.60000000000001,
+     "p99": 15
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 415,
+       "p75": 812.5,
+       "p90": 1480.1000000000004,
+       "p99": 6279.469999999998
+      },
+      "throughput": {
+       "p50": 80,
+       "p75": 68,
+       "p90": 52.60000000000001,
+       "p99": 15
+      },
+      "request_count": 1098
+     }
+    }
+   },
+   {
+    "name": "Sail Research | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000105",
+     "completion": "0.0000042",
+     "input_cache_read": "0.000000168",
+     "discount": 0
+    },
+    "provider_name": "Sail Research",
+    "tag": "sail-research/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "top_k",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "max_tokens",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 491.5,
+     "p75": 753.75,
+     "p90": 1006.9999999999999,
+     "p99": 3428.340000000001
+    },
+    "throughput_last_30m": {
+     "p50": 110,
+     "p75": 70.75,
+     "p90": 54.5,
+     "p99": 42.55
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 491.5,
+       "p75": 753.75,
+       "p90": 1006.9999999999999,
+       "p99": 3428.340000000001
+      },
+      "throughput": {
+       "p50": 110,
+       "p75": 70.75,
+       "p90": 54.5,
+       "p99": 42.55
+      },
+      "request_count": 62
+     }
+    }
+   },
+   {
+    "name": "BaseTen | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001078",
+     "completion": "0.000003388",
+     "input_cache_read": "0.0000001078",
+     "discount": 0
+    },
+    "provider_name": "BaseTen",
+    "tag": "baseten/fp4/us",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 965,
+     "p75": 1457,
+     "p90": 2080.600000000001,
+     "p99": 4284.0599999999995
+    },
+    "throughput_last_30m": {
+     "p50": 91.5,
+     "p75": 62,
+     "p90": 45,
+     "p99": 26.330000000000002
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 965,
+       "p75": 1457,
+       "p90": 2080.600000000001,
+       "p99": 4284.0599999999995
+      },
+      "throughput": {
+       "p50": 91.5,
+       "p75": 62,
+       "p90": 45,
+       "p99": 26.330000000000002
+      },
+      "request_count": 2599
+     }
+    }
+   },
+   {
+    "name": "BaseTen | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001078",
+     "completion": "0.000003388",
+     "input_cache_read": "0.0000001078",
+     "discount": 0
+    },
+    "provider_name": "BaseTen",
+    "tag": "baseten/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 761,
+     "p75": 1251,
+     "p90": 1953,
+     "p99": 4549.099999999995
+    },
+    "throughput_last_30m": {
+     "p50": 70,
+     "p75": 54,
+     "p90": 40,
+     "p99": 20.14
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 761,
+       "p75": 1251,
+       "p90": 1953,
+       "p99": 4549.099999999995
+      },
+      "throughput": {
+       "p50": 70,
+       "p75": 54,
+       "p90": 40,
+       "p99": 20.14
+      },
+      "request_count": 671
+     }
+    }
+   },
+   {
+    "name": "Alibaba | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1000000,
+    "pricing": {
+     "prompt": "0.00000119",
+     "completion": "0.00000374",
+     "input_cache_read": "0.000000238",
+     "discount": 0
+    },
+    "provider_name": "Alibaba",
+    "tag": "alibaba",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "presence_penalty",
+     "response_format",
+     "top_k",
+     "frequency_penalty",
+     "stop",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1003,
+     "p75": 1334,
+     "p90": 1863.4000000000005,
+     "p99": 6058.279999999972
+    },
+    "throughput_last_30m": {
+     "p50": 44,
+     "p75": 34,
+     "p90": 28,
+     "p99": 9.82
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1003,
+       "p75": 1334,
+       "p90": 1863.4000000000005,
+       "p99": 6058.279999999972
+      },
+      "throughput": {
+       "p50": 44,
+       "p75": 34,
+       "p90": 28,
+       "p99": 9.82
+      },
+      "request_count": 585
+     }
+    }
+   },
+   {
+    "name": "Crusoe | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 786432,
+    "pricing": {
+     "prompt": "0.00000119",
+     "completion": "0.00000374",
+     "input_cache_read": "0.000000221",
+     "discount": 0.15
+    },
+    "provider_name": "Crusoe",
+    "tag": "crusoe/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 707788,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "min_p",
+     "repetition_penalty",
+     "top_k",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 2041,
+     "p75": 2844.5,
+     "p90": 3496,
+     "p99": 5747.5999999999985
+    },
+    "throughput_last_30m": {
+     "p50": 52,
+     "p75": 31,
+     "p90": 23.6,
+     "p99": 11.78
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 2041,
+       "p75": 2844.5,
+       "p90": 3496,
+       "p99": 5747.5999999999985
+      },
+      "throughput": {
+       "p50": 52,
+       "p75": 31,
+       "p90": 23.6,
+       "p99": 11.78
+      },
+      "request_count": 91
+     }
+    }
+   },
+   {
+    "name": "Together | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048575,
+    "pricing": {
+     "prompt": "0.00000126",
+     "completion": "0.00000396",
+     "input_cache_read": "0.000000234",
+     "discount": 0
+    },
+    "provider_name": "Together",
+    "tag": "together",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943717,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "min_p",
+     "response_format",
+     "structured_outputs",
+     "logprobs",
+     "top_logprobs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 418,
+     "p75": 637,
+     "p90": 1098.7999999999997,
+     "p99": 3475.9799999999996
+    },
+    "throughput_last_30m": {
+     "p50": 164,
+     "p75": 127,
+     "p90": 94,
+     "p99": 40
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 418,
+       "p75": 637,
+       "p90": 1098.7999999999997,
+       "p99": 3475.9799999999996
+      },
+      "throughput": {
+       "p50": 164,
+       "p75": 127,
+       "p90": 94,
+       "p99": 40
+      },
+      "request_count": 3235
+     }
+    }
+   },
+   {
+    "name": "Friendli | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000126",
+     "completion": "0.00000396",
+     "input_cache_read": "0.000000234",
+     "discount": 0.1
+    },
+    "provider_name": "Friendli",
+    "tag": "friendli",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "top_k",
+     "min_p",
+     "repetition_penalty",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 291,
+     "p75": 439,
+     "p90": 860.1999999999998,
+     "p99": 2446.6399999999962
+    },
+    "throughput_last_30m": {
+     "p50": 108,
+     "p75": 89,
+     "p90": 75,
+     "p99": 45.43
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 291,
+       "p75": 439,
+       "p90": 860.1999999999998,
+       "p99": 2446.6399999999962
+      },
+      "throughput": {
+       "p50": 108,
+       "p75": 89,
+       "p90": 75,
+       "p99": 45.43
+      },
+      "request_count": 3745
+     }
+    }
+   },
+   {
+    "name": "Featherless | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 262144,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Featherless",
+    "tag": "featherless",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 32768,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "top_k",
+     "min_p",
+     "seed",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "response_format",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 774,
+     "p75": 925,
+     "p90": 1577.1999999999998,
+     "p99": 2106.0400000000004
+    },
+    "throughput_last_30m": {
+     "p50": 139,
+     "p75": 97,
+     "p90": 46,
+     "p99": 36.2
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 774,
+       "p75": 925,
+       "p90": 1577.1999999999998,
+       "p99": 2106.0400000000004
+      },
+      "throughput": {
+       "p50": 139,
+       "p75": 97,
+       "p90": 46,
+       "p99": 36.2
+      },
+      "request_count": 37
+     }
+    }
+   },
+   {
+    "name": "SambaNova | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000007",
+     "discount": 0.5
+    },
+    "provider_name": "SambaNova",
+    "tag": "sambanova",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "stop",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 88.14814814814815,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1239,
+     "p75": 1809.25,
+     "p90": 4661.8,
+     "p99": 7578.5599999999995
+    },
+    "throughput_last_30m": {
+     "p50": 120,
+     "p75": 61,
+     "p90": 47,
+     "p99": 24.84
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1239,
+       "p75": 1809.25,
+       "p90": 4661.8,
+       "p99": 7578.5599999999995
+      },
+      "throughput": {
+       "p50": 120,
+       "p75": 61,
+       "p90": 47,
+       "p99": 24.84
+      },
+      "request_count": 40
+     }
+    }
+   },
+   {
+    "name": "Mistral | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000014",
+     "discount": 0
+    },
+    "provider_name": "Mistral",
+    "tag": "mistral/zdr",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "logprobs",
+     "top_logprobs",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.89224137931035,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 610,
+     "p75": 883,
+     "p90": 1457.9000000000021,
+     "p99": 3642.1800000000076
+    },
+    "throughput_last_30m": {
+     "p50": 163,
+     "p75": 117.5,
+     "p90": 74,
+     "p99": 21.62
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 610,
+       "p75": 883,
+       "p90": 1457.9000000000021,
+       "p99": 3642.1800000000076
+      },
+      "throughput": {
+       "p50": 163,
+       "p75": 117.5,
+       "p90": 74,
+       "p99": 21.62
+      },
+      "request_count": 290
+     }
+    }
+   },
+   {
+    "name": "Nebius | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Nebius",
+    "tag": "nebius/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "top_k",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "repetition_penalty",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1506.5,
+     "p75": 1968.75,
+     "p90": 4273.100000000005,
+     "p99": 21637.509999999573
+    },
+    "throughput_last_30m": {
+     "p50": 67,
+     "p75": 44,
+     "p90": 28,
+     "p99": 10.200000000000001
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1506.5,
+       "p75": 1968.75,
+       "p90": 4273.100000000005,
+       "p99": 21637.509999999573
+      },
+      "throughput": {
+       "p50": 67,
+       "p75": 44,
+       "p90": 28,
+       "p99": 10.200000000000001
+      },
+      "request_count": 94
+     }
+    }
+   },
+   {
+    "name": "Parasail | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Parasail",
+    "tag": "parasail/fp4",
+    "service_tier": null,
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "top_k",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 758.5,
+     "p75": 962,
+     "p90": 1320,
+     "p99": 2941.0999999999885
+    },
+    "throughput_last_30m": {
+     "p50": 149,
+     "p75": 101.75,
+     "p90": 77,
+     "p99": 35.8
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 758.5,
+       "p75": 962,
+       "p90": 1320,
+       "p99": 2941.0999999999885
+      },
+      "throughput": {
+       "p50": 149,
+       "p75": 101.75,
+       "p90": 77,
+       "p99": 35.8
+      },
+      "request_count": 920
+     }
+    }
+   },
+   {
+    "name": "Modal | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Modal",
+    "tag": "modal",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "top_p",
+     "stop",
+     "max_tokens",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 373.5,
+     "p75": 513,
+     "p90": 883.1,
+     "p99": 2420.1600000000008
+    },
+    "throughput_last_30m": {
+     "p50": 80,
+     "p75": 59,
+     "p90": 38,
+     "p99": 22.21
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 373.5,
+       "p75": 513,
+       "p90": 883.1,
+       "p99": 2420.1600000000008
+      },
+      "throughput": {
+       "p50": 80,
+       "p75": 59,
+       "p90": 38,
+       "p99": 22.21
+      },
+      "request_count": 370
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 2194.5,
+     "p75": 2903.75,
+     "p90": 3625.5,
+     "p99": 5033.950000000004
+    },
+    "throughput_last_30m": {
+     "p50": 67,
+     "p75": 41,
+     "p90": 25,
+     "p99": 18.72
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 2194.5,
+       "p75": 2903.75,
+       "p90": 3625.5,
+       "p99": 5033.950000000004
+      },
+      "throughput": {
+       "p50": 67,
+       "p75": 41,
+       "p90": 25,
+       "p99": 18.72
+      },
+      "request_count": 146
+     }
+    }
+   },
+   {
+    "name": "Z.AI | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Z.AI",
+    "tag": "z-ai/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "tools",
+     "tool_choice",
+     "top_k",
+     "response_format",
+     "structured_outputs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": false,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 891,
+     "p75": 1473.25,
+     "p90": 2427.9000000000005,
+     "p99": 7128.18
+    },
+    "throughput_last_30m": {
+     "p50": 57,
+     "p75": 42,
+     "p90": 34,
+     "p99": 21
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 891,
+       "p75": 1473.25,
+       "p90": 2427.9000000000005,
+       "p99": 7128.18
+      },
+      "throughput": {
+       "p50": 57,
+       "p75": 42,
+       "p90": 34,
+       "p99": 21
+      },
+      "request_count": 10819
+     }
+    }
+   },
+   {
+    "name": "Mistral | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000154",
+     "completion": "0.00000484",
+     "input_cache_read": "0.000000154",
+     "discount": 0
+    },
+    "provider_name": "Mistral",
+    "tag": "mistral/nvfp4",
+    "service_tier": null,
+    "quantization": "nvfp4",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "seed",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "logprobs",
+     "top_logprobs",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.8914223669924,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 410,
+     "p75": 576,
+     "p90": 880,
+     "p99": 3601.3999999999733
+    },
+    "throughput_last_30m": {
+     "p50": 127,
+     "p75": 92,
+     "p90": 68,
+     "p99": 26.92
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 410,
+       "p75": 576,
+       "p90": 880,
+       "p99": 3601.3999999999733
+      },
+      "throughput": {
+       "p50": 127,
+       "p75": 92,
+       "p90": 68,
+       "p99": 26.92
+      },
+      "request_count": 2281
+     }
+    }
+   },
+   {
+    "name": "Together | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048575,
+    "pricing": {
+     "prompt": "0.000001575",
+     "completion": "0.00000495",
+     "input_cache_read": "0.0000002925",
+     "discount": 0
+    },
+    "provider_name": "Together",
+    "tag": "together/us",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943717,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "min_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1165.5,
+     "p75": 1938.75,
+     "p90": 2779.9000000000005,
+     "p99": 8478.480000000003
+    },
+    "throughput_last_30m": {
+     "p50": 145,
+     "p75": 86,
+     "p90": 55,
+     "p99": 29
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1165.5,
+       "p75": 1938.75,
+       "p90": 2779.9000000000005,
+       "p99": 8478.480000000003
+      },
+      "throughput": {
+       "p50": 145,
+       "p75": 86,
+       "p90": 55,
+       "p99": 29
+      },
+      "request_count": 1534
+     }
+    }
+   },
+   {
+    "name": "BaseTen | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001617",
+     "completion": "0.000005082",
+     "input_cache_read": "0.0000001617",
+     "discount": 0
+    },
+    "provider_name": "BaseTen",
+    "tag": "baseten/us/fast",
+    "service_tier": "priority",
+    "quantization": "fp8",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 421.5,
+     "p75": 642.5,
+     "p90": 1509.6999999999998,
+     "p99": 5243.92
+    },
+    "throughput_last_30m": {
+     "p50": 289,
+     "p75": 187.25,
+     "p90": 110,
+     "p99": 36
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 421.5,
+       "p75": 642.5,
+       "p90": 1509.6999999999998,
+       "p99": 5243.92
+      },
+      "throughput": {
+       "p50": 289,
+       "p75": 187.25,
+       "p90": 110,
+       "p99": 36
+      },
+      "request_count": 1102
+     }
+    }
+   },
+   {
+    "name": "BaseTen | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001617",
+     "completion": "0.000005082",
+     "input_cache_read": "0.0000001617",
+     "discount": 0
+    },
+    "provider_name": "BaseTen",
+    "tag": "baseten/fast",
+    "service_tier": "priority",
+    "quantization": "fp8",
+    "max_completion_tokens": 262144,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 434,
+     "p75": 603.25,
+     "p90": 1078.4000000000005,
+     "p99": 3583.7399999999934
+    },
+    "throughput_last_30m": {
+     "p50": 253,
+     "p75": 173.25,
+     "p90": 107.5,
+     "p99": 43.55
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 434,
+       "p75": 603.25,
+       "p90": 1078.4000000000005,
+       "p99": 3583.7399999999934
+      },
+      "throughput": {
+       "p50": 253,
+       "p75": 173.25,
+       "p90": 107.5,
+       "p99": 43.55
+      },
+      "request_count": 710
+     }
+    }
+   },
+   {
+    "name": "Amazon Bedrock | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.00000168",
+     "completion": "0.00000528",
+     "input_cache_read": "0.000000312",
+     "input_cache_write": "0.0000021",
+     "discount": 0
+    },
+    "provider_name": "Amazon Bedrock",
+    "tag": "amazon-bedrock/us-east-1",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "stop",
+     "seed",
+     "tools",
+     "response_format",
+     "structured_outputs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.79338842975206,
+    "supports_implicit_caching": false,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 2086.5,
+     "p75": 3888.25,
+     "p90": 6513.5,
+     "p99": 11801.599999999971
+    },
+    "throughput_last_30m": {
+     "p50": 83,
+     "p75": 34,
+     "p90": 16,
+     "p99": 7
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 2086.5,
+       "p75": 3888.25,
+       "p90": 6513.5,
+       "p99": 11801.599999999971
+      },
+      "throughput": {
+       "p50": 83,
+       "p75": 34,
+       "p90": 16,
+       "p99": 7
+      },
+      "request_count": 586
+     }
+    }
+   },
+   {
+    "name": "Alibaba | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1000000,
+    "pricing": {
+     "prompt": "0.00000168",
+     "completion": "0.00000528",
+     "input_cache_read": "0.000000336",
+     "discount": 0
+    },
+    "provider_name": "Alibaba",
+    "tag": "alibaba/prime",
+    "service_tier": "priority",
+    "quantization": "unknown",
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "presence_penalty",
+     "response_format",
+     "top_k",
+     "frequency_penalty",
+     "stop",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1142.5,
+     "p75": 1607,
+     "p90": 1996.5,
+     "p99": 3044.9500000000007
+    },
+    "throughput_last_30m": {
+     "p50": 69,
+     "p75": 52.75,
+     "p90": 37,
+     "p99": 27.65
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1142.5,
+       "p75": 1607,
+       "p90": 1996.5,
+       "p99": 3044.9500000000007
+      },
+      "throughput": {
+       "p50": 69,
+       "p75": 52.75,
+       "p90": 37,
+       "p99": 27.65
+      },
+      "request_count": 196
+     }
+    }
+   },
+   {
+    "name": "Doubleword | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000021",
+     "completion": "0.0000066",
+     "input_cache_read": "0.00000021",
+     "discount": 0
+    },
+    "provider_name": "Doubleword",
+    "tag": "doubleword/eu/fast",
+    "service_tier": "priority",
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "frequency_penalty",
+     "logit_bias",
+     "max_tokens",
+     "min_p",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1172,
+     "p75": 2283,
+     "p90": 3927.800000000001,
+     "p99": 11475.98
+    },
+    "throughput_last_30m": {
+     "p50": 90.5,
+     "p75": 63.75,
+     "p90": 42.3,
+     "p99": 20
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1172,
+       "p75": 2283,
+       "p90": 3927.800000000001,
+       "p99": 11475.98
+      },
+      "throughput": {
+       "p50": 90.5,
+       "p75": 63.75,
+       "p90": 42.3,
+       "p99": 20
+      },
+      "request_count": 115
+     }
+    }
+   },
+   {
+    "name": "Doubleword | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000021",
+     "completion": "0.0000066",
+     "input_cache_read": "0.00000021",
+     "discount": 0
+    },
+    "provider_name": "Doubleword",
+    "tag": "doubleword/fast",
+    "service_tier": "priority",
+    "quantization": "nvfp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "frequency_penalty",
+     "logit_bias",
+     "max_tokens",
+     "min_p",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "temperature",
+     "top_k",
+     "top_p",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 646,
+     "p75": 1597,
+     "p90": 3353.8,
+     "p99": 11384.520000000071
+    },
+    "throughput_last_30m": {
+     "p50": 128,
+     "p75": 84,
+     "p90": 60,
+     "p99": 29.6
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 646,
+       "p75": 1597,
+       "p90": 3353.8,
+       "p99": 11384.520000000071
+      },
+      "throughput": {
+       "p50": 128,
+       "p75": 84,
+       "p90": 60,
+       "p99": 29.6
+      },
+      "request_count": 89
+     }
+    }
+   },
+   {
+    "name": "Parasail | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000021",
+     "completion": "0.0000066",
+     "input_cache_read": "0.00000026",
+     "discount": 0
+    },
+    "provider_name": "Parasail",
+    "tag": "parasail/fast",
+    "service_tier": "priority",
+    "quantization": "fp4",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "seed",
+     "stop",
+     "top_k",
+     "logit_bias",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": false,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.82110912343471,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 511.5,
+     "p75": 635.25,
+     "p90": 947.0999999999999,
+     "p99": 1976.9699999999998
+    },
+    "throughput_last_30m": {
+     "p50": 220,
+     "p75": 144.5,
+     "p90": 106,
+     "p99": 67.94
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 511.5,
+       "p75": 635.25,
+       "p90": 947.0999999999999,
+       "p99": 1976.9699999999998
+      },
+      "throughput": {
+       "p50": 220,
+       "p75": 144.5,
+       "p90": 106,
+       "p99": 67.94
+      },
+      "request_count": 374
+     }
+    }
+   },
+   {
+    "name": "Fireworks | z-ai/glm-5.3-20260816",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000021",
+     "completion": "0.0000066",
+     "input_cache_read": "0.00000039",
+     "discount": 0
+    },
+    "provider_name": "Fireworks",
+    "tag": "fireworks/fast",
+    "service_tier": "priority",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "tools",
+     "tool_choice",
+     "strict_tool_schemas",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.82608695652175,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 737.5,
+     "p75": 1296.5,
+     "p90": 2343,
+     "p99": 5585.950000000025
+    },
+    "throughput_last_30m": {
+     "p50": 175,
+     "p75": 114.5,
+     "p90": 70.2,
+     "p99": 23.380000000000003
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 737.5,
+       "p75": 1296.5,
+       "p90": 2343,
+       "p99": 5585.950000000025
+      },
+      "throughput": {
+       "p50": 175,
+       "p75": 114.5,
+       "p90": 70.2,
+       "p99": 23.380000000000003
+      },
+      "request_count": 146
+     }
+    }
+   }
+  ]
+ }
+}

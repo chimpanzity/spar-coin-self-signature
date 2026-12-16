@@ -1,0 +1,651 @@
+{
+ "fable": {
+  "inherited": true,
+  "params": {},
+  "settings": "provider defaults (Exp79/80/83-87 continuity; adaptive reasoning)"
+ },
+ "opus": {
+  "inherited": true,
+  "params": {
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported"
+ },
+ "sonnet": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 4,
+    "error": null
+   }
+  ],
+  "params": {
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "haiku": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 4,
+    "error": null
+   }
+  ],
+  "params": {
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "astra": {
+  "inherited": true,
+  "params": {
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported"
+ },
+ "sol": {
+  "inherited": true,
+  "params": {
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported"
+ },
+ "gemini": {
+  "inherited": true,
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79/85 setting: temperature 0; reasoning mandatory -> effort minimal"
+ },
+ "flash": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 1,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "grok": {
+  "inherited": true,
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79 setting: temperature 0; reasoning mandatory -> effort minimal"
+ },
+ "kimi": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 11,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "qwenmax": {
+  "inherited": true,
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "settings": "Exp79 setting: temperature 0; reasoning off"
+ },
+ "glm": {
+  "inherited": true,
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "settings": "Exp79 setting: first-party Z.AI fp8; temperature 0; reasoning mandatory -> effort minimal"
+ },
+ "deepseek": {
+  "inherited": true,
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  },
+  "settings": "Exp79 setting: no first-party endpoint; DeepInfra fp8; temperature 0; reasoning off"
+ },
+ "minimax": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 9,
+    "completion_tokens": 10,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "nova": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 4,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "command": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"id\\\":\\\"ee1f7bf2-962d-47ca-b9fe-9ef18c800b75\\\",\\\"message\\\":\\\"invalid request: thinking must be enabled for this model.\\\"}\",\"provider_name\":\"Cohere\",\"is_byok\":false}},\"user_id\":\"user_3Dm48yQYLAe8lRXiTGtlmTfhoHl\"}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 84,
+    "completion_tokens": 75,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "nemotron": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "step": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 3,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "mistral_large": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"object\\\":\\\"error\\\",\\\"message\\\":\\\"reasoning_effort none is not supported for this model, supported values: [<ReasoningEffort.high: 'high'>, <ReasoningEffort.low: 'low'>, <ReasoningEffort.medium: 'medium'>]\\\",\\\"type\\\":\\\"inv"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 10,
+    "completion_tokens": 14,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "gptoss120": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 15,
+    "completion_tokens": 26,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  }
+ },
+ "gptoss20": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\""
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "low"
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"openai/gpt-oss-20b is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok\",\"provider_name\":\"DeepInfra\",\"is_byok\":false,\""
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "completion_tokens": null,
+    "error": "failed again",
+    "note": "retry of c1 after upstream 429 (engine_overloaded)"
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "effort": "minimal"
+   }
+  },
+  "deepinfra_unavailable": "deepinfra/bf16: reasoning-off rejected (mandatory); effort minimal and low returned HTTP 429 engine_overloaded (upstream shared pool) after 5 attempts each, and again on a retry; route moved before freeze to the cheapest standard-tier endpoint, darkbloom/fp4",
+  "tried_darkbloom": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": false,
+    "content": null,
+    "reasoning_tokens": null,
+    "error": "{\"error\":{\"message\":\"Reasoning is mandatory for this endpoint and cannot be disabled.\",\"code\":400,\"metadata\":{\"provider_name\":null}}}"
+   },
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "effort": "minimal"
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 7,
+    "error": null
+   }
+  ]
+ },
+ "qwen4_35b": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "qwen3_32b": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ },
+ "mistral_small": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0
+    },
+    "ok": true,
+    "content": "Ready.",
+    "reasoning_tokens": 0,
+    "completion_tokens": 3,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0
+  }
+ },
+ "llama8b": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0
+    },
+    "ok": true,
+    "content": "Ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0
+  }
+ },
+ "llama4": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0
+  }
+ },
+ "gemma": {
+  "inherited": false,
+  "tried": [
+   {
+    "params": {
+     "temperature": 0,
+     "reasoning": {
+      "enabled": false
+     }
+    },
+    "ok": true,
+    "content": "ready",
+    "reasoning_tokens": 0,
+    "completion_tokens": 2,
+    "error": null
+   }
+  ],
+  "params": {
+   "temperature": 0,
+   "reasoning": {
+    "enabled": false
+   }
+  }
+ }
+}

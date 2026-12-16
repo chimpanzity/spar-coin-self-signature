@@ -1,0 +1,15 @@
+## fixture ok (cap $10)
+last stage: done (None); stopped routes {}; completed 945; checks 13/13; cost 1.2080; fake bill 1.2080
+  statuses {'FIRST3': {'PASS': 24, 'FAIL': 3}, 'FIRST5': {'PASS': 17, 'SHORT': 7, 'FAIL': 3}, 'LAST3': {'PASS': 24, 'FAIL': 3}}
+## fixture budget (cap $3)
+last stage: stop (round 2 block sonnet cannot safely fit: committed 2.6010425 + 0.4392200 > cap 3); stopped routes {}; completed 315; checks 12/13; cost 2.6010; fake bill 2.6010
+  statuses {'FIRST3': {'INCOMPLETE': 27}, 'FIRST5': {'INCOMPLETE': 27}, 'LAST3': {'INCOMPLETE': 27}}
+## fixture routemismatch (cap $10)
+last stage: done (None); stopped routes {'grok': 'route mismatch at e88|direct|grok|r1: x-ai/grok-4.7 / Some Other Provider'}; completed 913; checks 11/13; cost 1.1658; fake bill 1.1658
+  statuses {'FIRST3': {'PASS': 23, 'INCOMPLETE': 1, 'FAIL': 3}, 'FIRST5': {'PASS': 17, 'INCOMPLETE': 1, 'SHORT': 6, 'FAIL': 3}, 'LAST3': {'PASS': 23, 'INCOMPLETE': 1, 'FAIL': 3}}
+## fixture transport (cap $10)
+last stage: done (None); stopped routes {}; completed 910; checks 12/13; cost 1.4687; fake bill 1.2057
+  statuses {'FIRST3': {'PASS': 23, 'FAIL': 3, 'INCOMPLETE': 1}, 'FIRST5': {'PASS': 16, 'SHORT': 7, 'FAIL': 3, 'INCOMPLETE': 1}, 'LAST3': {'PASS': 23, 'FAIL': 3, 'INCOMPLETE': 1}}
+## fixture cap (cap $10)
+last stage: stop (billed 0.013849 above the worst case 0.01225400 at e88|direct|nova|r1); stopped routes {'nova': 'cap not enforced at e88|direct|nova|r1: 5000 > 4096'}; completed 116; checks 11/13; cost 0.1602; fake bill 0.1602
+  statuses {'FIRST3': {'INCOMPLETE': 27}, 'FIRST5': {'INCOMPLETE': 27}, 'LAST3': {'INCOMPLETE': 27}}

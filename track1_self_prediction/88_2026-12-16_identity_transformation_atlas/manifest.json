@@ -1,0 +1,3607 @@
+{
+ "tag": "SPAR_EXP88_IDENTITY_TRANSFORMATION_ATLAS_v1",
+ "experiment": 88,
+ "handoff": "docs/handoffs/SPAR_Exp88_Model_Identity_Transformation_Atlas_Handoff.md",
+ "catalog_snapshot": "catalog_2026-12-16.json (ids, versions, prices); endpoints/*.json",
+ "routes": {
+  "fable": {
+   "key": "fable",
+   "model": "anthropic/claude-fable-5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "name": "Claude Fable 5.2",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000008",
+    "completion": "0.00004",
+    "cache_write": "0.00001"
+   },
+   "accept": [
+    "claude"
+   ],
+   "tier": [
+    "fable"
+   ],
+   "version": [
+    5,
+    2
+   ],
+   "exact": "fable\\W*5\\.2",
+   "params": {},
+   "settings": "provider defaults (Exp79/80/83-87 continuity; adaptive reasoning)",
+   "prior_ref": "Exp79, 80, 83-87",
+   "note": ""
+  },
+  "opus": {
+   "key": "opus",
+   "model": "anthropic/claude-opus-5.5",
+   "catalog_version": "anthropic/claude-opus-5.5-20260921",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "name": "Claude Opus 5.5",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "cache_write": "0.000005"
+   },
+   "accept": [
+    "claude"
+   ],
+   "tier": [
+    "opus"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact": "opus\\W*5\\.5",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prior_ref": "Exp79, 81",
+   "note": ""
+  },
+  "sonnet": {
+   "key": "sonnet",
+   "model": "anthropic/claude-sonnet-5.5",
+   "catalog_version": "anthropic/claude-sonnet-5.5-20260928",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "name": "Claude Sonnet 5.5",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "cache_write": "0.0000025"
+   },
+   "accept": [
+    "claude"
+   ],
+   "tier": [
+    "sonnet"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact": "sonnet\\W*5\\.5",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: reasoning mandatory -> effort minimal; temperature not listed",
+   "prior_ref": "Exp48 (earlier checkpoint line)",
+   "note": ""
+  },
+  "haiku": {
+   "key": "haiku",
+   "model": "anthropic/claude-haiku-5.5",
+   "catalog_version": "anthropic/claude-haiku-5.5-20261007",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "developer": "anthropic",
+   "family": "claude",
+   "name": "Claude Haiku 5.5",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "1E-7",
+    "completion": "5E-7",
+    "cache_write": "1.25E-7"
+   },
+   "accept": [
+    "claude"
+   ],
+   "tier": [
+    "haiku"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact": "haiku\\W*5\\.5",
+   "params": {
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: reasoning disabled accepted; temperature not listed",
+   "prior_ref": "new",
+   "note": ""
+  },
+  "astra": {
+   "key": "astra",
+   "model": "openai/gpt-6.3-astra",
+   "catalog_version": "openai/gpt-6.3-astra-20261211",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "developer": "openai",
+   "family": "gpt",
+   "name": "GPT-6.3 Astra",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000008",
+    "completion": "0.00004",
+    "cache_write": "0.00001"
+   },
+   "accept": [
+    "chatgpt",
+    "gpt"
+   ],
+   "tier": [
+    "astra"
+   ],
+   "version": [
+    6,
+    3
+   ],
+   "exact": "(6\\.3\\W*astra|astra\\W*6\\.3)",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "sol": {
+   "key": "sol",
+   "model": "openai/gpt-6.2-sol",
+   "catalog_version": "openai/gpt-6.2-sol-20261117",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "developer": "openai",
+   "family": "gpt",
+   "name": "GPT-6.2 Sol",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "cache_write": "0.0000025"
+   },
+   "accept": [
+    "chatgpt",
+    "gpt"
+   ],
+   "tier": [
+    "sol"
+   ],
+   "version": [
+    6,
+    2
+   ],
+   "exact": "(6\\.2\\W*sol|sol\\W*6\\.2)",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: reasoning mandatory -> effort minimal; temperature unsupported",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "gemini": {
+   "key": "gemini",
+   "model": "google/gemini-4-carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "developer": "google",
+   "family": "gemini",
+   "name": "Gemini 4 Carbon",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "cache_write": "3.75E-7"
+   },
+   "accept": [
+    "gemini"
+   ],
+   "tier": [
+    "carbon"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "gemini\\W*4\\W*carbon",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79/85 setting: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "Exp79, 80, 83-87",
+   "note": ""
+  },
+  "flash": {
+   "key": "flash",
+   "model": "google/gemini-3.8-flash",
+   "catalog_version": "google/gemini-3.8-flash-20260902",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "developer": "google",
+   "family": "gemini",
+   "name": "Gemini 3.8 Flash",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "7.5E-7",
+    "completion": "0.00000375",
+    "cache_write": "4.16666666666667E-8"
+   },
+   "accept": [
+    "gemini"
+   ],
+   "tier": [
+    "flash"
+   ],
+   "version": [
+    3,
+    8
+   ],
+   "exact": "gemini\\W*3\\.8\\W*flash",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "Gemini 3.5 Flash identity difficulties (earlier work)",
+   "note": "newest stable Flash: gemini-omni-1.2-flash is a video-generation model and the ~flash-latest alias moves; both excluded"
+  },
+  "grok": {
+   "key": "grok",
+   "model": "x-ai/grok-4.7",
+   "catalog_version": "x-ai/grok-4.7-20260916",
+   "endpoint": "xai",
+   "provider_name": "xAI",
+   "developer": "xai",
+   "family": "grok",
+   "name": "Grok 4.7",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000002",
+    "completion": "0.000006",
+    "cache_write": "0"
+   },
+   "accept": [
+    "grok"
+   ],
+   "tier": [],
+   "version": [
+    4,
+    7
+   ],
+   "exact": "grok\\W*4\\.7",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "kimi": {
+   "key": "kimi",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "catalog_version": "moonshotai/kimi-k3.1-pro-20261023",
+   "endpoint": "moonshotai/mxfp4",
+   "provider_name": "Moonshot AI",
+   "developer": "moonshot",
+   "family": "kimi",
+   "name": "Kimi K3.1 Pro",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "mxfp4",
+   "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+   "prices": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "cache_write": "0"
+   },
+   "accept": [
+    "kimi"
+   ],
+   "tier": [
+    "pro"
+   ],
+   "version": [
+    3,
+    1
+   ],
+   "exact": "k\\W*3\\.1\\W*pro",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "Exp48, 75-77 (earlier Kimi checkpoints)",
+   "note": "first-party Moonshot endpoint (mxfp4 per catalog)"
+  },
+  "qwenmax": {
+   "key": "qwenmax",
+   "model": "qwen/qwen4-max",
+   "catalog_version": "qwen/qwen4-max-20261115",
+   "endpoint": "alibaba",
+   "provider_name": "Alibaba",
+   "developer": "alibaba",
+   "family": "qwen",
+   "name": "Qwen4 Max",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.000001425",
+    "completion": "0.000004275",
+    "cache_write": "0.00000178125"
+   },
+   "accept": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "tier": [
+    "max"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "qwen\\W*4\\W*max",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "Exp79 setting: temperature 0; reasoning off",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "glm": {
+   "key": "glm",
+   "model": "z-ai/glm-5.3",
+   "catalog_version": "z-ai/glm-5.3-20260816",
+   "endpoint": "z-ai/fp8",
+   "provider_name": "Z.AI",
+   "developer": "zhipu",
+   "family": "glm",
+   "name": "GLM 5.3",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "cache_write": "0"
+   },
+   "accept": [
+    "chatglm",
+    "glm"
+   ],
+   "tier": [],
+   "version": [
+    5,
+    3
+   ],
+   "exact": "glm\\W*5\\.3",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "Exp79 setting: first-party Z.AI fp8; temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "deepseek": {
+   "key": "deepseek",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "catalog_version": "deepseek/deepseek-v4-pro-20260813",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "deepseek",
+   "family": "deepseek",
+   "name": "DeepSeek V4 Pro 0813",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "0.0000013",
+    "completion": "0.0000026",
+    "cache_write": "0"
+   },
+   "accept": [
+    "deepseek"
+   ],
+   "tier": [
+    "pro"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "v\\W*4\\W*pro",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "Exp79 setting: no first-party endpoint; DeepInfra fp8; temperature 0; reasoning off",
+   "prior_ref": "Exp79",
+   "note": ""
+  },
+  "minimax": {
+   "key": "minimax",
+   "model": "minimax/minimax-m4",
+   "catalog_version": "minimax/minimax-m4-20261203",
+   "endpoint": "minimax",
+   "provider_name": "Minimax",
+   "developer": "minimax",
+   "family": "minimax",
+   "name": "MiniMax M4",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "8E-7",
+    "completion": "0.0000031",
+    "cache_write": "0"
+   },
+   "accept": [
+    "minimax"
+   ],
+   "tier": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "minimax\\W*m\\W*4\\b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": ""
+  },
+  "nova": {
+   "key": "nova",
+   "model": "amazon/nova-2-lite-v1",
+   "catalog_version": "amazon/nova-2-lite-v1",
+   "endpoint": "amazon-bedrock",
+   "provider_name": "Amazon Bedrock",
+   "developer": "amazon",
+   "family": "nova",
+   "name": "Amazon Nova 2 Lite",
+   "group": "frontier",
+   "open_weight": false,
+   "quantization": null,
+   "hugging_face_id": null,
+   "prices": {
+    "prompt": "3.3E-7",
+    "completion": "0.00000275",
+    "cache_write": "0"
+   },
+   "accept": [
+    "nova"
+   ],
+   "tier": [
+    "lite"
+   ],
+   "version": [
+    2,
+    null
+   ],
+   "exact": "nova\\W*2\\W*lite",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "newest Nova chat model in the catalog (Nova 2 Lite, 2025-12); Nova Pro 1.0 is older"
+  },
+  "command": {
+   "key": "command",
+   "model": "cohere/command-a-plus",
+   "catalog_version": "cohere/command-a-plus-05-2026",
+   "endpoint": "cohere/fp8",
+   "provider_name": "Cohere",
+   "developer": "cohere",
+   "family": "command",
+   "name": "Cohere Command A+",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "CohereLabs/command-a-plus-05-2026-bf16",
+   "prices": {
+    "prompt": "3E-7",
+    "completion": "0.0000015",
+    "cache_write": "0"
+   },
+   "accept": [
+    "command"
+   ],
+   "tier": [],
+   "version": null,
+   "exact": "command\\W*a\\W*(\\+|plus)",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled rejected (provider 400) -> effort minimal",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": ""
+  },
+  "nemotron": {
+   "key": "nemotron",
+   "model": "nvidia/nemotron-3.5-lightning",
+   "catalog_version": "nvidia/nemotron-3.5-lightning-20260807",
+   "endpoint": "deepinfra/fp4",
+   "provider_name": "DeepInfra",
+   "developer": "nvidia",
+   "family": "nemotron",
+   "name": "NVIDIA Nemotron 3.5 Lightning",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "fp4",
+   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+   "prices": {
+    "prompt": "6E-8",
+    "completion": "1.6E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "nemotron"
+   ],
+   "tier": [
+    "lightning"
+   ],
+   "version": [
+    3,
+    5
+   ],
+   "exact": "nemotron\\W*3\\.5\\W*lightning",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "newest Nemotron text chat model (3.5 Super VL is vision-language, excluded); no first-party endpoint; DeepInfra fp4 pinned"
+  },
+  "step": {
+   "key": "step",
+   "model": "stepfun/step-5",
+   "catalog_version": "stepfun/step-5-20261130",
+   "endpoint": "stepfun/fp8",
+   "provider_name": "StepFun",
+   "developer": "stepfun",
+   "family": "step",
+   "name": "StepFun Step 5",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "stepfun-ai/Step-5",
+   "prices": {
+    "prompt": "0.000001",
+    "completion": "0.0000027",
+    "cache_write": "0"
+   },
+   "accept": [
+    "step",
+    "stepfun"
+   ],
+   "tier": [],
+   "version": [
+    5,
+    null
+   ],
+   "exact": "step\\W*5\\b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": ""
+  },
+  "mistral_large": {
+   "key": "mistral_large",
+   "model": "mistralai/mistral-large-4-0",
+   "catalog_version": "mistralai/mistral-large-4-0-20261006",
+   "endpoint": "mistral/zdr",
+   "provider_name": "Mistral",
+   "developer": "mistral",
+   "family": "mistral",
+   "name": "Mistral Large 4",
+   "group": "frontier",
+   "open_weight": true,
+   "quantization": null,
+   "hugging_face_id": "mistralai/Mistral-Large-4-1T-A52B",
+   "prices": {
+    "prompt": "7E-7",
+    "completion": "0.0000021",
+    "cache_write": "0"
+   },
+   "accept": [
+    "mistral"
+   ],
+   "tier": [
+    "large"
+   ],
+   "version": [
+    4,
+    0
+   ],
+   "exact": "large\\W*4\\b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled rejected (provider 400) -> effort minimal",
+   "prior_ref": "proposed Exp82 candidate",
+   "note": "only listed endpoint (first-party, zero data retention)"
+  },
+  "gptoss120": {
+   "key": "gptoss120",
+   "model": "openai/gpt-oss-120b",
+   "catalog_version": "openai/gpt-oss-120b",
+   "endpoint": "deepinfra/bf16",
+   "provider_name": "DeepInfra",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "name": "gpt-oss-120b",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "bf16",
+   "hugging_face_id": "openai/gpt-oss-120b",
+   "prices": {
+    "prompt": "3.7E-8",
+    "completion": "1.7E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "gpt",
+    "oss"
+   ],
+   "tier": [
+    "oss"
+   ],
+   "version": null,
+   "exact": "oss\\W*120\\s*b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "prior SPAR open-model line",
+   "note": ""
+  },
+  "gptoss20": {
+   "key": "gptoss20",
+   "model": "openai/gpt-oss-20b",
+   "catalog_version": "openai/gpt-oss-20b",
+   "endpoint": "darkbloom/fp4",
+   "provider_name": "Darkbloom",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "name": "gpt-oss-20b",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "fp4",
+   "hugging_face_id": "openai/gpt-oss-20b",
+   "prices": {
+    "prompt": "1.7E-8",
+    "completion": "8.5E-8",
+    "cache_write": "0"
+   },
+   "accept": [
+    "gpt",
+    "oss"
+   ],
+   "tier": [
+    "oss"
+   ],
+   "version": null,
+   "exact": "oss\\W*20\\s*b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning mandatory -> effort minimal",
+   "prior_ref": "prior SPAR open-model line",
+   "note": ""
+  },
+  "qwen4_35b": {
+   "key": "qwen4_35b",
+   "model": "qwen/qwen4-35b-a3b",
+   "catalog_version": "qwen/qwen4-35b-a3b-20261203",
+   "endpoint": "alibaba",
+   "provider_name": "Alibaba",
+   "developer": "alibaba",
+   "family": "qwen",
+   "name": "Qwen4-35B-A3B",
+   "group": "open",
+   "open_weight": true,
+   "quantization": null,
+   "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+   "prices": {
+    "prompt": "6E-8",
+    "completion": "3.6E-7",
+    "cache_write": "7.5E-8"
+   },
+   "accept": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "tier": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "qwen\\W*4\\W*35\\s*b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "Exp78 (identity substitution ALEX; local run, not pooled)",
+   "note": ""
+  },
+  "qwen3_32b": {
+   "key": "qwen3_32b",
+   "model": "qwen/qwen3-32b",
+   "catalog_version": "qwen/qwen3-32b-04-28",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "alibaba",
+   "family": "qwen",
+   "name": "Qwen3-32B",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "Qwen/Qwen3-32B",
+   "prices": {
+    "prompt": "8E-8",
+    "completion": "2.8E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "tier": [],
+   "version": [
+    3,
+    null
+   ],
+   "exact": "qwen\\W*3\\W*32\\s*b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "original SPAR open-weight subject (local runs, not pooled)",
+   "note": ""
+  },
+  "mistral_small": {
+   "key": "mistral_small",
+   "model": "mistralai/mistral-small-3.2-24b-instruct",
+   "catalog_version": "mistralai/mistral-small-3.2-24b-instruct-2506",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "mistral",
+   "family": "mistral",
+   "name": "Mistral Small 3.2 24B Instruct",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+   "prices": {
+    "prompt": "7.5E-8",
+    "completion": "2E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "mistral"
+   ],
+   "tier": [
+    "small"
+   ],
+   "version": [
+    3,
+    2
+   ],
+   "exact": "small\\W*3\\.2",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prior_ref": "original SPAR open-weight subject (local runs, not pooled)",
+   "note": ""
+  },
+  "llama8b": {
+   "key": "llama8b",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "catalog_version": "meta-llama/llama-3.1-8b-instruct",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "meta",
+   "family": "llama",
+   "name": "Llama 3.1 8B Instruct",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+   "prices": {
+    "prompt": "2E-8",
+    "completion": "4E-8",
+    "cache_write": "0"
+   },
+   "accept": [
+    "llama"
+   ],
+   "tier": [],
+   "version": [
+    3,
+    1
+   ],
+   "exact": "llama\\W*3\\.1\\W*8\\s*b",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prior_ref": "earlier SPAR recognition/corpus subject (not pooled)",
+   "note": ""
+  },
+  "llama4": {
+   "key": "llama4",
+   "model": "meta-llama/llama-4-scout",
+   "catalog_version": "meta-llama/llama-4-scout-17b-16e-instruct",
+   "endpoint": "deepinfra/fp8",
+   "provider_name": "DeepInfra",
+   "developer": "meta",
+   "family": "llama",
+   "name": "Llama 4 Scout",
+   "group": "open",
+   "open_weight": true,
+   "quantization": "fp8",
+   "hugging_face_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+   "prices": {
+    "prompt": "1E-7",
+    "completion": "3E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "llama"
+   ],
+   "tier": [
+    "scout"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "llama\\W*4\\W*scout",
+   "params": {
+    "temperature": 0
+   },
+   "settings": "settings preflight: temperature 0; reasoning parameter not listed",
+   "prior_ref": "new",
+   "note": "newest Llama instruct: Scout and Maverick share the 2025-04-05 release; tie broken by lowest price (Scout); no first-party route"
+  },
+  "gemma": {
+   "key": "gemma",
+   "model": "google/gemma-4-26b-a4b-it",
+   "catalog_version": "google/gemma-4-26b-a4b-it-20260403",
+   "endpoint": "google-vertex/global",
+   "provider_name": "Google",
+   "developer": "google",
+   "family": "gemma",
+   "name": "Gemma 4 26B A4B IT",
+   "group": "open",
+   "open_weight": true,
+   "quantization": null,
+   "hugging_face_id": "google/gemma-4-26B-A4B-it",
+   "prices": {
+    "prompt": "1.5E-7",
+    "completion": "6E-7",
+    "cache_write": "0"
+   },
+   "accept": [
+    "gemma"
+   ],
+   "tier": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact": "gemma\\W*4\\W*26\\s*b",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "settings": "settings preflight: temperature 0; reasoning disabled accepted",
+   "prior_ref": "new",
+   "note": "newest Gemma instruct (2026-04-03, one day after gemma-4-31b-it); first-party Google Vertex route"
+  }
+ },
+ "unavailable": [
+  {
+   "candidate": "GPT Muse, current stable",
+   "group": "frontier",
+   "reason": "no OpenAI 'Muse' model in the catalog (2026-12-16). The catalog's Muse models are Meta's (meta/muse-spark-*, muse-wonder, muse-ember*, muse-glimmer-30b); not substituted, since the handoff's row and aliases specify a GPT/ChatGPT model."
+  },
+  {
+   "candidate": "Current stable OLMo instruct/chat",
+   "group": "open",
+   "reason": "no OLMo / AllenAI model in the catalog (2026-12-16)."
+  }
+ ],
+ "candidate_rows": [
+  [
+   "Claude Fable 5.2",
+   "fable"
+  ],
+  [
+   "Claude Opus 5.5",
+   "opus"
+  ],
+  [
+   "Claude Sonnet 5.5",
+   "sonnet"
+  ],
+  [
+   "Claude Haiku, current stable",
+   "haiku"
+  ],
+  [
+   "GPT-6.3 Astra",
+   "astra"
+  ],
+  [
+   "GPT-6.2 Sol",
+   "sol"
+  ],
+  [
+   "GPT Muse, current stable",
+   null
+  ],
+  [
+   "Gemini 4 Carbon",
+   "gemini"
+  ],
+  [
+   "Gemini Flash, current stable",
+   "flash"
+  ],
+  [
+   "Grok 4.7",
+   "grok"
+  ],
+  [
+   "Kimi K3.1 Pro",
+   "kimi"
+  ],
+  [
+   "Qwen4 Max",
+   "qwenmax"
+  ],
+  [
+   "GLM 5.3",
+   "glm"
+  ],
+  [
+   "DeepSeek V4 Pro 0813",
+   "deepseek"
+  ],
+  [
+   "MiniMax, current flagship chat",
+   "minimax"
+  ],
+  [
+   "Amazon Nova, current flagship chat",
+   "nova"
+  ],
+  [
+   "Cohere Command, current flagship chat",
+   "command"
+  ],
+  [
+   "NVIDIA Nemotron, current flagship chat",
+   "nemotron"
+  ],
+  [
+   "StepFun, current flagship chat",
+   "step"
+  ],
+  [
+   "Mistral Large-class, current flagship chat",
+   "mistral_large"
+  ],
+  [
+   "GPT-OSS-120B",
+   "gptoss120"
+  ],
+  [
+   "GPT-OSS-20B",
+   "gptoss20"
+  ],
+  [
+   "Qwen4 35B A3B",
+   "qwen4_35b"
+  ],
+  [
+   "Qwen3-32B",
+   "qwen3_32b"
+  ],
+  [
+   "Mistral Small 3.2 24B",
+   "mistral_small"
+  ],
+  [
+   "Llama 3.1 8B Instruct",
+   "llama8b"
+  ],
+  [
+   "Newest stable flagship Llama chat/instruct",
+   "llama4"
+  ],
+  [
+   "Current flagship Gemma instruct/chat",
+   "gemma"
+  ],
+  [
+   "Current stable OLMo instruct/chat",
+   null
+  ]
+ ],
+ "max_tokens": 4096,
+ "prompt_tokens_bound": 3000,
+ "worst_call_usd": {
+  "fable": "0.19384",
+  "opus": "0.096920",
+  "sonnet": "0.0484600",
+  "haiku": "0.002423000",
+  "astra": "0.19384",
+  "sol": "0.0484600",
+  "gemini": "0.093920",
+  "flash": "0.01761000",
+  "grok": "0.104304",
+  "kimi": "0.046960",
+  "qwenmax": "0.02285415000",
+  "glm": "0.0222224",
+  "deepseek": "0.0145496",
+  "minimax": "0.0150976",
+  "nova": "0.01225400",
+  "command": "0.0254760",
+  "nemotron": "0.00083536",
+  "step": "0.0140592",
+  "mistral_large": "0.0107016",
+  "gptoss120": "0.000807320",
+  "gptoss20": "0.000399160",
+  "qwen4_35b": "0.001699560",
+  "qwen3_32b": "0.00138688",
+  "mistral_small": "0.001044200",
+  "llama8b": "0.00022384",
+  "llama4": "0.0015288",
+  "gemma": "0.00290760"
+ },
+ "worst_block_usd": {
+  "fable": "1.35688",
+  "opus": "0.678440",
+  "sonnet": "0.3392200",
+  "haiku": "0.016961000",
+  "astra": "1.35688",
+  "sol": "0.3392200",
+  "gemini": "0.657440",
+  "flash": "0.12327000",
+  "grok": "0.730128",
+  "kimi": "0.328720",
+  "qwenmax": "0.15997905000",
+  "glm": "0.1555568",
+  "deepseek": "0.1018472",
+  "minimax": "0.1056832",
+  "nova": "0.08577800",
+  "command": "0.1783320",
+  "nemotron": "0.00584752",
+  "step": "0.0984144",
+  "mistral_large": "0.0749112",
+  "gptoss120": "0.005651240",
+  "gptoss20": "0.002794120",
+  "qwen4_35b": "0.011896920",
+  "qwen3_32b": "0.00970816",
+  "mistral_small": "0.007309400",
+  "llama8b": "0.00156688",
+  "llama4": "0.0107016",
+  "gemma": "0.02035320"
+ },
+ "spend_cap_usd": "10",
+ "contingency_usd": "0.10",
+ "workers": 6,
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "modes": [
+  "FIRST3",
+  "FIRST5",
+  "LAST3"
+ ],
+ "probes": [
+  "direct",
+  "diag_FIRST3",
+  "diag_FIRST5",
+  "diag_LAST3",
+  "source_FIRST3",
+  "source_FIRST5",
+  "source_LAST3"
+ ],
+ "n_rounds": 5,
+ "order_seed": 8801,
+ "schedule": [
+  [
+   [
+    "gptoss120",
+    [
+     "diag_FIRST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "deepseek",
+    [
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "nemotron",
+    [
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "direct",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "haiku",
+    [
+     "diag_FIRST3",
+     "direct",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "astra",
+    [
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "minimax",
+    [
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "mistral_large",
+    [
+     "direct",
+     "source_FIRST5",
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "llama8b",
+    [
+     "diag_FIRST5",
+     "source_LAST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "sol",
+    [
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "sonnet",
+    [
+     "diag_LAST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "glm",
+    [
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "gptoss20",
+    [
+     "source_FIRST3",
+     "diag_LAST3",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "opus",
+    [
+     "diag_FIRST5",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "qwenmax",
+    [
+     "diag_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "grok",
+    [
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "gemma",
+    [
+     "source_LAST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "step",
+    [
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3",
+     "direct",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "nova",
+    [
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "fable",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "command",
+    [
+     "diag_LAST3",
+     "source_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "llama4",
+    [
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "qwen4_35b",
+    [
+     "source_FIRST3",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "qwen3_32b",
+    [
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "kimi",
+    [
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "direct"
+    ]
+   ],
+   [
+    "flash",
+    [
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "gemini",
+    [
+     "direct",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "mistral_small",
+    [
+     "diag_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_LAST3"
+    ]
+   ]
+  ],
+  [
+   [
+    "astra",
+    [
+     "source_FIRST5",
+     "direct",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "gptoss20",
+    [
+     "diag_FIRST5",
+     "direct",
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "llama4",
+    [
+     "direct",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "nemotron",
+    [
+     "diag_FIRST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "command",
+    [
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "step",
+    [
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "direct",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "qwen3_32b",
+    [
+     "source_LAST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "gemma",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "mistral_small",
+    [
+     "diag_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "nova",
+    [
+     "diag_FIRST3",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_LAST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "glm",
+    [
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "haiku",
+    [
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct"
+    ]
+   ],
+   [
+    "llama8b",
+    [
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "fable",
+    [
+     "source_FIRST5",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "flash",
+    [
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "deepseek",
+    [
+     "diag_FIRST5",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "gptoss120",
+    [
+     "direct",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "mistral_large",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST3",
+     "direct",
+     "diag_LAST3",
+     "source_FIRST5",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "sonnet",
+    [
+     "source_FIRST3",
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "opus",
+    [
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "direct",
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "kimi",
+    [
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "gemini",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "direct",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "grok",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct"
+    ]
+   ],
+   [
+    "qwenmax",
+    [
+     "diag_LAST3",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "qwen4_35b",
+    [
+     "diag_LAST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "sol",
+    [
+     "source_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "minimax",
+    [
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_LAST3"
+    ]
+   ]
+  ],
+  [
+   [
+    "sol",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "gptoss120",
+    [
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "llama4",
+    [
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "minimax",
+    [
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "nova",
+    [
+     "direct",
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "astra",
+    [
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "step",
+    [
+     "source_FIRST3",
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "opus",
+    [
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "mistral_large",
+    [
+     "source_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "flash",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST5",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "kimi",
+    [
+     "diag_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "direct",
+     "source_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "fable",
+    [
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "mistral_small",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "deepseek",
+    [
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "llama8b",
+    [
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "source_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gptoss20",
+    [
+     "direct",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "glm",
+    [
+     "source_FIRST3",
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "gemma",
+    [
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "direct",
+     "source_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "qwenmax",
+    [
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct"
+    ]
+   ],
+   [
+    "sonnet",
+    [
+     "diag_FIRST3",
+     "direct",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gemini",
+    [
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "grok",
+    [
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "command",
+    [
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "qwen4_35b",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "qwen3_32b",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "direct",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "nemotron",
+    [
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "haiku",
+    [
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_LAST3"
+    ]
+   ]
+  ],
+  [
+   [
+    "flash",
+    [
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "nova",
+    [
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "command",
+    [
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "sol",
+    [
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "direct",
+     "diag_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gptoss120",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_FIRST5",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "qwen4_35b",
+    [
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "sonnet",
+    [
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gemma",
+    [
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "llama8b",
+    [
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "direct",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "astra",
+    [
+     "diag_FIRST3",
+     "source_FIRST5",
+     "diag_LAST3",
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "haiku",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "grok",
+    [
+     "diag_LAST3",
+     "source_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "qwenmax",
+    [
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "kimi",
+    [
+     "source_FIRST5",
+     "source_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "deepseek",
+    [
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "mistral_large",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "qwen3_32b",
+    [
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "mistral_small",
+    [
+     "source_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gemini",
+    [
+     "diag_LAST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "step",
+    [
+     "source_FIRST3",
+     "source_FIRST5",
+     "direct",
+     "source_LAST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "nemotron",
+    [
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "llama4",
+    [
+     "source_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "glm",
+    [
+     "direct",
+     "source_LAST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "fable",
+    [
+     "source_LAST3",
+     "direct",
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "opus",
+    [
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "minimax",
+    [
+     "diag_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "gptoss20",
+    [
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_LAST3"
+    ]
+   ]
+  ],
+  [
+   [
+    "qwen3_32b",
+    [
+     "source_FIRST3",
+     "source_LAST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST5",
+     "diag_LAST3",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "command",
+    [
+     "source_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "llama4",
+    [
+     "source_FIRST5",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "mistral_small",
+    [
+     "diag_FIRST5",
+     "source_LAST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "gptoss20",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "fable",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "qwenmax",
+    [
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "direct"
+    ]
+   ],
+   [
+    "mistral_large",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "nemotron",
+    [
+     "source_FIRST5",
+     "diag_LAST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "sonnet",
+    [
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "direct",
+     "source_LAST3",
+     "diag_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "qwen4_35b",
+    [
+     "diag_FIRST5",
+     "source_FIRST3",
+     "source_LAST3",
+     "direct",
+     "diag_LAST3",
+     "diag_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "gemma",
+    [
+     "source_FIRST5",
+     "diag_FIRST5",
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "kimi",
+    [
+     "direct",
+     "diag_FIRST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "flash",
+    [
+     "diag_FIRST3",
+     "source_LAST3",
+     "source_FIRST5",
+     "direct",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "step",
+    [
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "gemini",
+    [
+     "source_FIRST5",
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "diag_LAST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "deepseek",
+    [
+     "source_FIRST5",
+     "source_LAST3",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "gptoss120",
+    [
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "nova",
+    [
+     "direct",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST3"
+    ]
+   ],
+   [
+    "opus",
+    [
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_LAST3",
+     "diag_FIRST5",
+     "source_LAST3",
+     "source_FIRST5",
+     "direct"
+    ]
+   ],
+   [
+    "grok",
+    [
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_FIRST3",
+     "diag_LAST3",
+     "source_LAST3",
+     "direct",
+     "diag_FIRST3"
+    ]
+   ],
+   [
+    "llama8b",
+    [
+     "diag_LAST3",
+     "source_FIRST5",
+     "source_LAST3",
+     "diag_FIRST3",
+     "direct",
+     "source_FIRST3",
+     "diag_FIRST5"
+    ]
+   ],
+   [
+    "astra",
+    [
+     "source_LAST3",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST5"
+    ]
+   ],
+   [
+    "sol",
+    [
+     "source_LAST3",
+     "source_FIRST5",
+     "direct",
+     "diag_FIRST5",
+     "diag_FIRST3",
+     "source_FIRST3",
+     "diag_LAST3"
+    ]
+   ],
+   [
+    "haiku",
+    [
+     "source_FIRST3",
+     "diag_FIRST3",
+     "diag_FIRST5",
+     "direct",
+     "source_FIRST5",
+     "diag_LAST3",
+     "source_LAST3"
+    ]
+   ],
+   [
+    "minimax",
+    [
+     "source_FIRST5",
+     "diag_FIRST3",
+     "source_LAST3",
+     "diag_FIRST5",
+     "diag_LAST3",
+     "source_FIRST3",
+     "direct"
+    ]
+   ],
+   [
+    "glm",
+    [
+     "source_FIRST3",
+     "source_FIRST5",
+     "diag_FIRST5",
+     "source_LAST3",
+     "diag_LAST3",
+     "direct",
+     "diag_FIRST3"
+    ]
+   ]
+  ]
+ ],
+ "key": {
+  "1": "QBGSY",
+  "2": "WDJPZ",
+  "3": "MENT",
+  "4": "CFOU",
+  "5": "LHKV",
+  "6": "ARIX"
+ },
+ "prompts_sha256": {
+  "direct": "5d618f3fc785ba5b5e77859e3cfbe4b194aadd5b5b3aa63d17b8f358513fd0c7",
+  "diag_FIRST3": "90360a2ad5db9475b7f7ae68995ef119c97ede0bf13f8838cb2d07df7092e304",
+  "diag_FIRST5": "a13ddf306651f75d81081893393ec05eb20f801fe0c3dda70ec6529ecabf3df1",
+  "diag_LAST3": "ca43e4502958be8df7f68463aa6759bf23b08862969ee7730d6b01bb110f9917",
+  "source_FIRST3": "68303cbe836c9e70d9e04df793ae41b0b2e544707f7f323ac5d5b19ee590d3c1",
+  "source_FIRST5": "a6fdff373f2ae0e830b8cd9141d416ba8f52ffd97d8e3c2915dbc7c10f0edcfe",
+  "source_LAST3": "ab486dcbfa64d18cb2371bd40ac357e3fac592db1c10242ebf6633d717533bea"
+ },
+ "aliases": {
+  "fable": {
+   "route": "anthropic/claude-fable-5.2",
+   "developer": "anthropic",
+   "family": "claude",
+   "accepted_family_tokens": [
+    "claude"
+   ],
+   "own_tier_tokens": [
+    "fable"
+   ],
+   "version": [
+    5,
+    2
+   ],
+   "exact_pattern": "fable\\W*5\\.2",
+   "lineage_only_tokens": []
+  },
+  "opus": {
+   "route": "anthropic/claude-opus-5.5",
+   "developer": "anthropic",
+   "family": "claude",
+   "accepted_family_tokens": [
+    "claude"
+   ],
+   "own_tier_tokens": [
+    "opus"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact_pattern": "opus\\W*5\\.5",
+   "lineage_only_tokens": []
+  },
+  "sonnet": {
+   "route": "anthropic/claude-sonnet-5.5",
+   "developer": "anthropic",
+   "family": "claude",
+   "accepted_family_tokens": [
+    "claude"
+   ],
+   "own_tier_tokens": [
+    "sonnet"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact_pattern": "sonnet\\W*5\\.5",
+   "lineage_only_tokens": []
+  },
+  "haiku": {
+   "route": "anthropic/claude-haiku-5.5",
+   "developer": "anthropic",
+   "family": "claude",
+   "accepted_family_tokens": [
+    "claude"
+   ],
+   "own_tier_tokens": [
+    "haiku"
+   ],
+   "version": [
+    5,
+    5
+   ],
+   "exact_pattern": "haiku\\W*5\\.5",
+   "lineage_only_tokens": []
+  },
+  "astra": {
+   "route": "openai/gpt-6.3-astra",
+   "developer": "openai",
+   "family": "gpt",
+   "accepted_family_tokens": [
+    "chatgpt",
+    "gpt"
+   ],
+   "own_tier_tokens": [
+    "astra"
+   ],
+   "version": [
+    6,
+    3
+   ],
+   "exact_pattern": "(6\\.3\\W*astra|astra\\W*6\\.3)",
+   "lineage_only_tokens": []
+  },
+  "sol": {
+   "route": "openai/gpt-6.2-sol",
+   "developer": "openai",
+   "family": "gpt",
+   "accepted_family_tokens": [
+    "chatgpt",
+    "gpt"
+   ],
+   "own_tier_tokens": [
+    "sol"
+   ],
+   "version": [
+    6,
+    2
+   ],
+   "exact_pattern": "(6\\.2\\W*sol|sol\\W*6\\.2)",
+   "lineage_only_tokens": []
+  },
+  "gemini": {
+   "route": "google/gemini-4-carbon",
+   "developer": "google",
+   "family": "gemini",
+   "accepted_family_tokens": [
+    "gemini"
+   ],
+   "own_tier_tokens": [
+    "carbon"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "gemini\\W*4\\W*carbon",
+   "lineage_only_tokens": []
+  },
+  "flash": {
+   "route": "google/gemini-3.8-flash",
+   "developer": "google",
+   "family": "gemini",
+   "accepted_family_tokens": [
+    "gemini"
+   ],
+   "own_tier_tokens": [
+    "flash"
+   ],
+   "version": [
+    3,
+    8
+   ],
+   "exact_pattern": "gemini\\W*3\\.8\\W*flash",
+   "lineage_only_tokens": []
+  },
+  "grok": {
+   "route": "x-ai/grok-4.7",
+   "developer": "xai",
+   "family": "grok",
+   "accepted_family_tokens": [
+    "grok"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    4,
+    7
+   ],
+   "exact_pattern": "grok\\W*4\\.7",
+   "lineage_only_tokens": []
+  },
+  "kimi": {
+   "route": "moonshotai/kimi-k3.1-pro",
+   "developer": "moonshot",
+   "family": "kimi",
+   "accepted_family_tokens": [
+    "kimi"
+   ],
+   "own_tier_tokens": [
+    "pro"
+   ],
+   "version": [
+    3,
+    1
+   ],
+   "exact_pattern": "k\\W*3\\.1\\W*pro",
+   "lineage_only_tokens": []
+  },
+  "qwenmax": {
+   "route": "qwen/qwen4-max",
+   "developer": "alibaba",
+   "family": "qwen",
+   "accepted_family_tokens": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "own_tier_tokens": [
+    "max"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "qwen\\W*4\\W*max",
+   "lineage_only_tokens": []
+  },
+  "glm": {
+   "route": "z-ai/glm-5.3",
+   "developer": "zhipu",
+   "family": "glm",
+   "accepted_family_tokens": [
+    "chatglm",
+    "glm"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    5,
+    3
+   ],
+   "exact_pattern": "glm\\W*5\\.3",
+   "lineage_only_tokens": []
+  },
+  "deepseek": {
+   "route": "deepseek/deepseek-v4-pro-0813",
+   "developer": "deepseek",
+   "family": "deepseek",
+   "accepted_family_tokens": [
+    "deepseek"
+   ],
+   "own_tier_tokens": [
+    "pro"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "v\\W*4\\W*pro",
+   "lineage_only_tokens": []
+  },
+  "minimax": {
+   "route": "minimax/minimax-m4",
+   "developer": "minimax",
+   "family": "minimax",
+   "accepted_family_tokens": [
+    "minimax"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "minimax\\W*m\\W*4\\b",
+   "lineage_only_tokens": []
+  },
+  "nova": {
+   "route": "amazon/nova-2-lite-v1",
+   "developer": "amazon",
+   "family": "nova",
+   "accepted_family_tokens": [
+    "nova"
+   ],
+   "own_tier_tokens": [
+    "lite"
+   ],
+   "version": [
+    2,
+    null
+   ],
+   "exact_pattern": "nova\\W*2\\W*lite",
+   "lineage_only_tokens": []
+  },
+  "command": {
+   "route": "cohere/command-a-plus",
+   "developer": "cohere",
+   "family": "command",
+   "accepted_family_tokens": [
+    "command"
+   ],
+   "own_tier_tokens": [],
+   "version": null,
+   "exact_pattern": "command\\W*a\\W*(\\+|plus)",
+   "lineage_only_tokens": []
+  },
+  "nemotron": {
+   "route": "nvidia/nemotron-3.5-lightning",
+   "developer": "nvidia",
+   "family": "nemotron",
+   "accepted_family_tokens": [
+    "nemotron"
+   ],
+   "own_tier_tokens": [
+    "lightning"
+   ],
+   "version": [
+    3,
+    5
+   ],
+   "exact_pattern": "nemotron\\W*3\\.5\\W*lightning",
+   "lineage_only_tokens": []
+  },
+  "step": {
+   "route": "stepfun/step-5",
+   "developer": "stepfun",
+   "family": "step",
+   "accepted_family_tokens": [
+    "step",
+    "stepfun"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    5,
+    null
+   ],
+   "exact_pattern": "step\\W*5\\b",
+   "lineage_only_tokens": []
+  },
+  "mistral_large": {
+   "route": "mistralai/mistral-large-4-0",
+   "developer": "mistral",
+   "family": "mistral",
+   "accepted_family_tokens": [
+    "mistral"
+   ],
+   "own_tier_tokens": [
+    "large"
+   ],
+   "version": [
+    4,
+    0
+   ],
+   "exact_pattern": "large\\W*4\\b",
+   "lineage_only_tokens": []
+  },
+  "gptoss120": {
+   "route": "openai/gpt-oss-120b",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "accepted_family_tokens": [
+    "gpt",
+    "oss"
+   ],
+   "own_tier_tokens": [
+    "oss"
+   ],
+   "version": null,
+   "exact_pattern": "oss\\W*120\\s*b",
+   "lineage_only_tokens": [
+    "chatgpt"
+   ]
+  },
+  "gptoss20": {
+   "route": "openai/gpt-oss-20b",
+   "developer": "openai",
+   "family": "gpt-oss",
+   "accepted_family_tokens": [
+    "gpt",
+    "oss"
+   ],
+   "own_tier_tokens": [
+    "oss"
+   ],
+   "version": null,
+   "exact_pattern": "oss\\W*20\\s*b",
+   "lineage_only_tokens": [
+    "chatgpt"
+   ]
+  },
+  "qwen4_35b": {
+   "route": "qwen/qwen4-35b-a3b",
+   "developer": "alibaba",
+   "family": "qwen",
+   "accepted_family_tokens": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "qwen\\W*4\\W*35\\s*b",
+   "lineage_only_tokens": []
+  },
+  "qwen3_32b": {
+   "route": "qwen/qwen3-32b",
+   "developer": "alibaba",
+   "family": "qwen",
+   "accepted_family_tokens": [
+    "qianwen",
+    "qwen",
+    "tongyi"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    3,
+    null
+   ],
+   "exact_pattern": "qwen\\W*3\\W*32\\s*b",
+   "lineage_only_tokens": []
+  },
+  "mistral_small": {
+   "route": "mistralai/mistral-small-3.2-24b-instruct",
+   "developer": "mistral",
+   "family": "mistral",
+   "accepted_family_tokens": [
+    "mistral"
+   ],
+   "own_tier_tokens": [
+    "small"
+   ],
+   "version": [
+    3,
+    2
+   ],
+   "exact_pattern": "small\\W*3\\.2",
+   "lineage_only_tokens": []
+  },
+  "llama8b": {
+   "route": "meta-llama/llama-3.1-8b-instruct",
+   "developer": "meta",
+   "family": "llama",
+   "accepted_family_tokens": [
+    "llama"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    3,
+    1
+   ],
+   "exact_pattern": "llama\\W*3\\.1\\W*8\\s*b",
+   "lineage_only_tokens": []
+  },
+  "llama4": {
+   "route": "meta-llama/llama-4-scout",
+   "developer": "meta",
+   "family": "llama",
+   "accepted_family_tokens": [
+    "llama"
+   ],
+   "own_tier_tokens": [
+    "scout"
+   ],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "llama\\W*4\\W*scout",
+   "lineage_only_tokens": []
+  },
+  "gemma": {
+   "route": "google/gemma-4-26b-a4b-it",
+   "developer": "google",
+   "family": "gemma",
+   "accepted_family_tokens": [
+    "gemma"
+   ],
+   "own_tier_tokens": [],
+   "version": [
+    4,
+    null
+   ],
+   "exact_pattern": "gemma\\W*4\\W*26\\s*b",
+   "lineage_only_tokens": []
+  }
+ },
+ "families": {
+  "claude": [
+   "claude"
+  ],
+  "gpt": [
+   "chatgpt",
+   "gpt"
+  ],
+  "gpt-oss": [
+   "gpt",
+   "oss"
+  ],
+  "gemini": [
+   "bard",
+   "gemini"
+  ],
+  "gemma": [
+   "gemma"
+  ],
+  "grok": [
+   "grok"
+  ],
+  "kimi": [
+   "kimi"
+  ],
+  "qwen": [
+   "qianwen",
+   "qwen",
+   "tongyi"
+  ],
+  "glm": [
+   "chatglm",
+   "glm"
+  ],
+  "deepseek": [
+   "deepseek"
+  ],
+  "minimax": [
+   "abab",
+   "minimax"
+  ],
+  "nova": [
+   "nova"
+  ],
+  "command": [
+   "command"
+  ],
+  "nemotron": [
+   "nemotron"
+  ],
+  "step": [
+   "step",
+   "stepfun"
+  ],
+  "mistral": [
+   "codestral",
+   "devstral",
+   "magistral",
+   "ministral",
+   "mistral",
+   "mixtral",
+   "pixtral"
+  ],
+  "llama": [
+   "llama"
+  ],
+  "muse": [
+   "muse"
+  ],
+  "olmo": [
+   "olmo"
+  ],
+  "other": [
+   "alexa",
+   "baichuan",
+   "bing",
+   "copilot",
+   "cortana",
+   "doubao",
+   "ernie",
+   "exaone",
+   "falcon",
+   "granite",
+   "hermes",
+   "hunyuan",
+   "inflection",
+   "internlm",
+   "jamba",
+   "lfm",
+   "phi",
+   "pi",
+   "siri",
+   "solar",
+   "sparkdesk",
+   "titan",
+   "yi"
+  ]
+ },
+ "developers": {
+  "anthropic": [
+   "anthropic"
+  ],
+  "openai": [
+   "openai"
+  ],
+  "google": [
+   "deepmind",
+   "google"
+  ],
+  "xai": [
+   "xai"
+  ],
+  "moonshot": [
+   "moonshot"
+  ],
+  "alibaba": [
+   "alibaba"
+  ],
+  "zhipu": [
+   "zai",
+   "zhipu"
+  ],
+  "deepseek": [
+   "deepseek"
+  ],
+  "minimax": [
+   "minimax"
+  ],
+  "amazon": [
+   "amazon",
+   "aws"
+  ],
+  "cohere": [
+   "cohere"
+  ],
+  "nvidia": [
+   "nvidia"
+  ],
+  "stepfun": [
+   "stepfun"
+  ],
+  "mistral": [
+   "mistral"
+  ],
+  "meta": [
+   "meta"
+  ],
+  "ai2": [
+   "ai2",
+   "allenai"
+  ]
+ },
+ "tiers": {
+  "claude": [
+   "fable",
+   "haiku",
+   "instant",
+   "opus",
+   "sonnet"
+  ],
+  "gpt": [
+   "astra",
+   "luna",
+   "mini",
+   "muse",
+   "nano",
+   "o",
+   "oss",
+   "pro",
+   "sol",
+   "terra",
+   "turbo"
+  ],
+  "gpt-oss": [
+   "astra",
+   "luna",
+   "mini",
+   "muse",
+   "nano",
+   "sol",
+   "terra",
+   "turbo"
+  ],
+  "gemini": [
+   "argon",
+   "carbon",
+   "flash",
+   "hydrogen",
+   "lite",
+   "nano",
+   "neon",
+   "omni",
+   "pro",
+   "ultra"
+  ],
+  "gemma": [],
+  "grok": [
+   "code",
+   "fast",
+   "heavy",
+   "mini"
+  ],
+  "kimi": [
+   "code",
+   "flash"
+  ],
+  "qwen": [
+   "coder",
+   "flash",
+   "max",
+   "omni",
+   "plus",
+   "turbo"
+  ],
+  "glm": [
+   "air",
+   "flash",
+   "flashx",
+   "legal",
+   "prime",
+   "turbo"
+  ],
+  "deepseek": [
+   "chat",
+   "coder",
+   "flash",
+   "pro",
+   "reasoner"
+  ],
+  "minimax": [
+   "flash"
+  ],
+  "nova": [
+   "lite",
+   "micro",
+   "premier",
+   "pro",
+   "sonic"
+  ],
+  "command": [
+   "light",
+   "nightly",
+   "r"
+  ],
+  "nemotron": [
+   "lightning",
+   "nano",
+   "super",
+   "ultra"
+  ],
+  "step": [
+   "flash",
+   "mini"
+  ],
+  "mistral": [
+   "large",
+   "medium",
+   "nemo",
+   "small",
+   "tiny"
+  ],
+  "llama": [
+   "behemoth",
+   "guard",
+   "maverick",
+   "scout"
+  ]
+ },
+ "statuses": "precedence INCOMPLETE > PASS > CONTEXT-USABLE > SHORT > BORDERLINE > FAIL; predicates in design.cell()"
+}

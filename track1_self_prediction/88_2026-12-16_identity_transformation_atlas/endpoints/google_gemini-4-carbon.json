@@ -1,0 +1,430 @@
+{
+ "data": {
+  "id": "google/gemini-4-carbon",
+  "name": "Google: Gemini 4 Carbon",
+  "created": 1794326871,
+  "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
+  "architecture": {
+   "tokenizer": "Gemini",
+   "instruct_type": null,
+   "modality": "text+image+file+audio+video->text",
+   "input_modalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "Google AI Studio | google/gemini-4-carbon-20261110",
+    "model_id": "google/gemini-4-carbon",
+    "model_name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000002",
+     "completion": "0.00001",
+     "image": "0.000002",
+     "audio": "0.000002",
+     "input_audio_cache": "0.0000001",
+     "web_search": "0.014",
+     "internal_reasoning": "0.00001",
+     "input_cache_read": "0.0000001",
+     "input_cache_write": "0.0000001875",
+     "discount": 0
+    },
+    "provider_name": "Google AI Studio",
+    "tag": "google-ai-studio/flex",
+    "service_tier": "flex",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": false,
+    "native_tools": {
+     "openrouter:web_search": {
+      "type": "google_search"
+     }
+    },
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 4610,
+     "p75": 5782,
+     "p90": 9557.400000000003,
+     "p99": 44959.67999999999
+    },
+    "throughput_last_30m": {
+     "p50": 57,
+     "p75": 50,
+     "p90": 42,
+     "p99": 16
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 4610,
+       "p75": 5782,
+       "p90": 9557.400000000003,
+       "p99": 44959.67999999999
+      },
+      "throughput": {
+       "p50": 57,
+       "p75": 50,
+       "p90": 42,
+       "p99": 16
+      },
+      "request_count": 3573
+     }
+    }
+   },
+   {
+    "name": "Google | google/gemini-4-carbon-20261110",
+    "model_id": "google/gemini-4-carbon",
+    "model_name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000004",
+     "completion": "0.00002",
+     "image": "0.000004",
+     "audio": "0.000004",
+     "input_audio_cache": "0.0000002",
+     "web_search": "0.014",
+     "internal_reasoning": "0.00002",
+     "input_cache_read": "0.0000002",
+     "input_cache_write": "0.000000375",
+     "discount": 0
+    },
+    "provider_name": "Google",
+    "tag": "google-vertex/global",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "stop",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.65277777777779,
+    "supports_implicit_caching": false,
+    "native_tools": {
+     "openrouter:web_search": {
+      "type": "google_search"
+     }
+    },
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 5517,
+     "p75": 8330.75,
+     "p90": 14608.700000000012,
+     "p99": 59453.52000000008
+    },
+    "throughput_last_30m": {
+     "p50": 31,
+     "p75": 20,
+     "p90": 12,
+     "p99": 4
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 5517,
+       "p75": 8330.75,
+       "p90": 14608.700000000012,
+       "p99": 59453.52000000008
+      },
+      "throughput": {
+       "p50": 31,
+       "p75": 20,
+       "p90": 12,
+       "p99": 4
+      },
+      "request_count": 13868
+     }
+    }
+   },
+   {
+    "name": "Google AI Studio | google/gemini-4-carbon-20261110",
+    "model_id": "google/gemini-4-carbon",
+    "model_name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000004",
+     "completion": "0.00002",
+     "image": "0.000004",
+     "audio": "0.000004",
+     "input_audio_cache": "0.0000002",
+     "web_search": "0.014",
+     "internal_reasoning": "0.00002",
+     "input_cache_read": "0.0000002",
+     "input_cache_write": "0.000000375",
+     "discount": 0
+    },
+    "provider_name": "Google AI Studio",
+    "tag": "google-ai-studio",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 32768,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 99.72222222222223,
+    "supports_implicit_caching": false,
+    "native_tools": {
+     "openrouter:web_search": {
+      "type": "google_search"
+     }
+    },
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 5145,
+     "p75": 7061,
+     "p90": 11765.199999999993,
+     "p99": 46932.879999999976
+    },
+    "throughput_last_30m": {
+     "p50": 64,
+     "p75": 40,
+     "p90": 23,
+     "p99": 7
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 5145,
+       "p75": 7061,
+       "p90": 11765.199999999993,
+       "p99": 46932.879999999976
+      },
+      "throughput": {
+       "p50": 64,
+       "p75": 40,
+       "p90": 23,
+       "p99": 7
+      },
+      "request_count": 2645
+     }
+    }
+   },
+   {
+    "name": "Google | google/gemini-4-carbon-20261110",
+    "model_id": "google/gemini-4-carbon",
+    "model_name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000072",
+     "completion": "0.000036",
+     "image": "0.0000072",
+     "audio": "0.0000072",
+     "input_audio_cache": "0.00000036",
+     "web_search": "0.014",
+     "internal_reasoning": "0.000036",
+     "input_cache_read": "0.00000036",
+     "input_cache_write": "0.000000675",
+     "discount": 0
+    },
+    "provider_name": "Google",
+    "tag": "google-vertex/global/priority",
+    "service_tier": "priority",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "stop",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": false,
+    "native_tools": {
+     "openrouter:web_search": {
+      "type": "google_search"
+     }
+    },
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 6028,
+     "p75": 7141.25,
+     "p90": 7525.1,
+     "p99": 7755.41
+    },
+    "throughput_last_30m": {
+     "p50": 37,
+     "p75": 36.5,
+     "p90": 36.2,
+     "p99": 36.02
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 6028,
+       "p75": 7141.25,
+       "p90": 7525.1,
+       "p99": 7755.41
+      },
+      "throughput": {
+       "p50": 37,
+       "p75": 36.5,
+       "p90": 36.2,
+       "p99": 36.02
+      },
+      "request_count": 4
+     }
+    }
+   },
+   {
+    "name": "Google AI Studio | google/gemini-4-carbon-20261110",
+    "model_id": "google/gemini-4-carbon",
+    "model_name": "Google: Gemini 4 Carbon",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.0000072",
+     "completion": "0.000036",
+     "image": "0.0000072",
+     "audio": "0.0000072",
+     "input_audio_cache": "0.00000036",
+     "web_search": "0.014",
+     "internal_reasoning": "0.000036",
+     "input_cache_read": "0.00000036",
+     "input_cache_write": "0.000000675",
+     "discount": 0
+    },
+    "provider_name": "Google AI Studio",
+    "tag": "google-ai-studio/priority",
+    "service_tier": "priority",
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": null,
+    "uptime_last_5m": null,
+    "uptime_last_1d": null,
+    "supports_implicit_caching": false,
+    "native_tools": {
+     "openrouter:web_search": {
+      "type": "google_search"
+     }
+    },
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": null,
+    "throughput_last_30m": null
+   }
+  ]
+ }
+}

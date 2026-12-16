@@ -1,0 +1,185 @@
+{
+ "data": {
+  "id": "stepfun/step-5",
+  "name": "StepFun: Step 5",
+  "created": 1796019325,
+  "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
+  "architecture": {
+   "tokenizer": "Other",
+   "instruct_type": null,
+   "modality": "text+image+video->text",
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "Together | stepfun/step-5-20261130",
+    "model_id": "stepfun/step-5",
+    "model_name": "StepFun: Step 5",
+    "context_length": 1048576,
+    "pricing": {
+     "prompt": "0.000001",
+     "completion": "0.0000027",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "provider_name": "Together",
+    "tag": "together",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 943718,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "top_k",
+     "repetition_penalty",
+     "logit_bias",
+     "min_p",
+     "tools",
+     "tool_choice",
+     "response_format",
+     "structured_outputs",
+     "logprobs",
+     "top_logprobs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": null,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 348,
+     "p75": 464.75,
+     "p90": 633.9,
+     "p99": 8117.990000000002
+    },
+    "throughput_last_30m": {
+     "p50": 213,
+     "p75": 151,
+     "p90": 122.6,
+     "p99": 79.2
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 348,
+       "p75": 464.75,
+       "p90": 633.9,
+       "p99": 8117.990000000002
+      },
+      "throughput": {
+       "p50": 213,
+       "p75": 151,
+       "p90": 122.6,
+       "p99": 79.2
+      },
+      "request_count": 128
+     }
+    }
+   },
+   {
+    "name": "StepFun | stepfun/step-5-20261130",
+    "model_id": "stepfun/step-5",
+    "model_name": "StepFun: Step 5",
+    "context_length": 1000000,
+    "pricing": {
+     "prompt": "0.000001",
+     "completion": "0.0000027",
+     "input_cache_read": "0.0000001",
+     "discount": 0
+    },
+    "provider_name": "StepFun",
+    "tag": "stepfun/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 64000,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "reasoning",
+     "include_reasoning",
+     "temperature",
+     "max_tokens",
+     "tools",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "logprobs",
+     "top_logprobs",
+     "response_format",
+     "structured_outputs",
+     "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+     "none": false,
+     "auto": false,
+     "required": false,
+     "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 785.5,
+     "p75": 1100.5,
+     "p90": 2267.4000000000005,
+     "p99": 4184.959999999999
+    },
+    "throughput_last_30m": {
+     "p50": 101,
+     "p75": 77.75,
+     "p90": 57.1,
+     "p99": 24.240000000000002
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 785.5,
+       "p75": 1100.5,
+       "p90": 2267.4000000000005,
+       "p99": 4184.959999999999
+      },
+      "throughput": {
+       "p50": 101,
+       "p75": 77.75,
+       "p90": 57.1,
+       "p99": 24.240000000000002
+      },
+      "request_count": 518
+     }
+    }
+   }
+  ]
+ }
+}

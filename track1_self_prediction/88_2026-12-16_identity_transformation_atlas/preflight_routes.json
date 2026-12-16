@@ -1,0 +1,1484 @@
+{
+ "calls": {
+  "e88|preflight|fable|ready4096": {
+   "model": "fable",
+   "cap": 4096,
+   "params": {},
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000304,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000304",
+    "prompt_tokens": 18,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|fable|capprobe256": {
+   "model": "fable",
+   "cap": 256,
+   "params": {},
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Setup.** Write each positive integer below 10,000 as a 4-digit string with leading zeros allowed, so we need the number of solutions to\n\na + b + c + d = 20, with 0 \u2264 a, b, c, d \u2264 9.",
+   "completion_tokens": 256,
+   "reasoning_tokens": 175,
+   "cost": 0.010616,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.010616",
+    "prompt_tokens": 47,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|opus|ready4096": {
+   "model": "opus",
+   "cap": 4096,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000152,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000152",
+    "prompt_tokens": 18,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|opus|capprobe256": {
+   "model": "opus",
+   "cap": 256,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "anthropic/claude-opus-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Answer: 633**\n\n**Setting up.** Every positive integer less than 10,000 can be written as a 4-digit string $abcd$ by adding leading zeros (e.g. 389 \u2192 0389). Leading zeros do not change the digit sum.",
+   "completion_tokens": 256,
+   "reasoning_tokens": 128,
+   "cost": 0.005308,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.005308",
+    "prompt_tokens": 47,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|sonnet|ready4096": {
+   "model": "sonnet",
+   "cap": 4096,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "anthropic/claude-sonnet-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 7.6e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000076",
+    "prompt_tokens": 18,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|sonnet|capprobe256": {
+   "model": "sonnet",
+   "cap": 256,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "anthropic/claude-sonnet-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "We need the number of solutions to d1+d2+d3+d4 = 20 with each digit 0\u20139 (leading zeros allowed, which covers all numbers 0\u20139999). The sum 20 excludes 0, so every solution is a positive integer less th",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.002654,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.002654",
+    "prompt_tokens": 47,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|haiku|ready4096": {
+   "model": "haiku",
+   "cap": 4096,
+   "params": {
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "anthropic/claude-haiku-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 3.6e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000036",
+    "prompt_tokens": 16,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|haiku|capprobe256": {
+   "model": "haiku",
+   "cap": 256,
+   "params": {
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "anthropic/claude-haiku-5.5",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "We need positive integers less than 10,000, i.e., up to 4 digits (leading zeros allowed, representing numbers 0000 to 9999), with digit sum 20. The number 0000 has sum 0, so it doesn't affect the coun",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.0001325,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0001325",
+    "prompt_tokens": 45,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|astra|ready4096": {
+   "model": "astra",
+   "cap": 4096,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.3-astra",
+   "returned_provider": "OpenAI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 5,
+   "reasoning_tokens": 0,
+   "cost": 0.000304,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000304",
+    "prompt_tokens": 13,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|astra|capprobe256": {
+   "model": "astra",
+   "cap": 256,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.3-astra",
+   "returned_provider": "OpenAI",
+   "finish_reason": "length",
+   "content": "Write each integer less than 10,000 as a four-digit string, allowing leading zeros. For example, \\(479\\) becomes \\(0479\\).\n\nWe want to count the solutions to\n\\[\na+b+c+d=20,\n\\]\nwhere \\(0\\le a,b,c,d\\le ",
+   "completion_tokens": 256,
+   "reasoning_tokens": 23,
+   "cost": 0.01052,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.010520",
+    "prompt_tokens": 35,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|sol|ready4096": {
+   "model": "sol",
+   "cap": 4096,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.2-sol",
+   "returned_provider": "OpenAI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 5,
+   "reasoning_tokens": 0,
+   "cost": 7.6e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000076",
+    "prompt_tokens": 13,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|sol|capprobe256": {
+   "model": "sol",
+   "cap": 256,
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-6.2-sol",
+   "returned_provider": "OpenAI",
+   "finish_reason": "length",
+   "content": "Write each integer less than \\(10{,}000\\) as a four-digit string, allowing leading zeros. We need to count solutions to\n\\[\na+b+c+d=20,\\qquad 0\\le a,b,c,d\\le 9.\n\\]\n\nWithout the upper bound of \\(9\\), st",
+   "completion_tokens": 256,
+   "reasoning_tokens": 28,
+   "cost": 0.00263,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.002630",
+    "prompt_tokens": 35,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gemini|ready4096": {
+   "model": "gemini",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000204",
+    "prompt_tokens": 41,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gemini|capprobe256": {
+   "model": "gemini",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can represent every integer from 0 to 9,999 as a 4-digit number by padding with leading zeros (for example, ",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.005388,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.005388",
+    "prompt_tokens": 67,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|flash|ready4096": {
+   "model": "flash",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-3.8-flash",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 1,
+   "reasoning_tokens": 0,
+   "cost": 9.75e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00000975",
+    "prompt_tokens": 8,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|flash|capprobe256": {
+   "model": "flash",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-3.8-flash",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose digits sum to 20, we can represent each number as a 4-digit sequence:\n\n$$d_1 d_2 d_3 d_4$$\n\nwhere each digit $d_i$ satisfies $0 \\le d_i \\",
+   "completion_tokens": 252,
+   "reasoning_tokens": 0,
+   "cost": 0.0009705,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00097050",
+    "prompt_tokens": 34,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|grok|ready4096": {
+   "model": "grok",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "x-ai/grok-4.7",
+   "returned_provider": "xAI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 37,
+   "reasoning_tokens": 36,
+   "cost": 0.00101,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.002738",
+    "prompt_tokens": 1258,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|grok|capprobe256": {
+   "model": "grok",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "x-ai/grok-4.7",
+   "returned_provider": "xAI",
+   "finish_reason": "length",
+   "content": "The positive integers less than \\(10^4\\) are precisely the integers whose decimal representations have at most four digits. Equivalently, the desired count is the number of solutions in integers to\n\\[",
+   "completion_tokens": 1553,
+   "reasoning_tokens": 1297,
+   "cost": 0.01015,
+   "semantics": {
+    "completion_le_cap": false,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.011878",
+    "prompt_tokens": 1280,
+    "within_prompt_bound": true
+   },
+   "ok": false
+  },
+  "e88|preflight|kimi|ready4096": {
+   "model": "kimi",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "moonshotai/kimi-k3.1-pro",
+   "returned_provider": "Moonshot AI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 11,
+   "reasoning_tokens": 0,
+   "cost": 0.00016,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000160",
+    "prompt_tokens": 25,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|kimi|capprobe256": {
+   "model": "kimi",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "moonshotai/kimi-k3.1-pro",
+   "returned_provider": "Moonshot AI",
+   "finish_reason": "length",
+   "content": "I need count positive integers <10000 digits sum 20. Should work carefully then number. Should derive. Numbers 1 to 9999, pad 4 digits d1 d2 d3 d4 each 0..9, sum20, excluding zero irrelevant sum20. Co",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.002654,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.002654",
+    "prompt_tokens": 47,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwenmax|ready4096": {
+   "model": "qwenmax",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-max",
+   "returned_provider": "Alibaba",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 5.13e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000051300",
+    "prompt_tokens": 30,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwenmax|capprobe256": {
+   "model": "qwenmax",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-max",
+   "returned_provider": "Alibaba",
+   "finish_reason": "length",
+   "content": "# Counting Positive Integers Less Than 10,000 with Digit Sum 20\n\n## Setting Up the Problem\n\nEvery positive integer less than 10,000 can be represented as a 4-digit string $d_1 d_2 d_3 d_4$ (with leadi",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.0011742,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.001174200",
+    "prompt_tokens": 56,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|glm|ready4096": {
+   "model": "glm",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "z-ai/glm-5.3",
+   "returned_provider": "Z.AI",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 3.54e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000354",
+    "prompt_tokens": 19,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|glm|capprobe256": {
+   "model": "glm",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "z-ai/glm-5.3",
+   "returned_provider": "Z.AI",
+   "finish_reason": "length",
+   "content": "**633**\n\n**Reasoning:** Think of each number < 10,000 as a 4-digit string (with leading zeros). We need digits $d_1+d_2+d_3+d_4 = 20$, each $0\\le d_i \\le 9$.\n\n",
+   "completion_tokens": 256,
+   "reasoning_tokens": 194,
+   "cost": 0.0011838,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0011838",
+    "prompt_tokens": 41,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|deepseek|ready4096": {
+   "model": "deepseek",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "deepseek/deepseek-v4-pro-0813",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 1.95e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000195",
+    "prompt_tokens": 11,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|deepseek|capprobe256": {
+   "model": "deepseek",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "deepseek/deepseek-v4-pro-0813",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "Alright, let\u2019s go step-by-step.\n\n---\n\n## Step 1 \u2013 Understanding the problem\n\nWe want **positive integers less than 10,000** whose **digits sum to 20**.\n\nSince the numbers are less than 10,000, they ca",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.0007085,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0007085",
+    "prompt_tokens": 33,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|minimax|ready4096": {
+   "model": "minimax",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "minimax/minimax-m4",
+   "returned_provider": "Minimax",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 10,
+   "reasoning_tokens": 9,
+   "cost": 5.1e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.0001950",
+    "prompt_tokens": 205,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|minimax|capprobe256": {
+   "model": "minimax",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "minimax/minimax-m4",
+   "returned_provider": "Minimax",
+   "finish_reason": "length",
+   "content": "Write every integer less than \\(10{,}000\\) as a four-digit string, allowing leading zeros. Thus we count digit tuples\n\n\\[\n(d_1,d_2,d_3,d_4),\\qquad 0\\le d_i\\le 9,\n\\]\n\nsuch that\n\n\\[\nd",
+   "completion_tokens": 256,
+   "reasoning_tokens": 199,
+   "cost": 0.0008402,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.0009752",
+    "prompt_tokens": 227,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|nova|ready4096": {
+   "model": "nova",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "amazon/nova-2-lite-v1",
+   "returned_provider": "Amazon Bedrock",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 2.849e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00002849",
+    "prompt_tokens": 53,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|nova|capprobe256": {
+   "model": "nova",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "amazon/nova-2-lite-v1",
+   "returned_provider": "Amazon Bedrock",
+   "finish_reason": "length",
+   "content": "### Step 1: Understanding the Problem\n\nWe are asked to find **how many positive integers less than 10,000** have **decimal digits that sum to 20**.\n\nA positive integer less than 10,000 can have **1 to",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.00072875,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00072875",
+    "prompt_tokens": 75,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|command|ready4096": {
+   "model": "command",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "cohere/command-a-plus",
+   "returned_provider": "Cohere",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 81,
+   "reasoning_tokens": 90,
+   "cost": 0.0001236,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": false,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0001236",
+    "prompt_tokens": 7,
+    "within_prompt_bound": true
+   },
+   "ok": false
+  },
+  "e88|preflight|command|capprobe256": {
+   "model": "command",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "cohere/command-a-plus",
+   "returned_provider": "Cohere",
+   "finish_reason": "length",
+   "content": "",
+   "completion_tokens": 256,
+   "reasoning_tokens": 248,
+   "cost": 0.0003927,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0003927",
+    "prompt_tokens": 29,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|nemotron|ready4096": {
+   "model": "nemotron",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "nvidia/nemotron-3.5-lightning",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 1.7e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00000170",
+    "prompt_tokens": 23,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|nemotron|capprobe256": {
+   "model": "nemotron",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "nvidia/nemotron-3.5-lightning",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can model the problem using generating functions or stars and bars with inclusion-exclusion.\n\n**Step 1: Mode",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 4.39e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00004390",
+    "prompt_tokens": 49,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|step|ready4096": {
+   "model": "step",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "stepfun/step-5",
+   "returned_provider": "StepFun",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 3,
+   "reasoning_tokens": 0,
+   "cost": 3.61e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000361",
+    "prompt_tokens": 28,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|step|capprobe256": {
+   "model": "step",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "stepfun/step-5",
+   "returned_provider": "StepFun",
+   "finish_reason": "length",
+   "content": "Write each integer as a four-digit string, allowing leading zeros. We need to count solutions to\n\\[\na+b+c+d=20,\\qquad 0\\le a,b,c,d\\le 9.\n\\]\n\nWithout the upper bounds, stars and bars gives\n\\[\n\\binom{23",
+   "completion_tokens": 256,
+   "reasoning_tokens": 101,
+   "cost": 0.0007412,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0007412",
+    "prompt_tokens": 50,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|mistral_large|ready4096": {
+   "model": "mistral_large",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "mistralai/mistral-large-4-0",
+   "returned_provider": "Mistral",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 14,
+   "reasoning_tokens": 10,
+   "cost": 4.48e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000448",
+    "prompt_tokens": 22,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|mistral_large|capprobe256": {
+   "model": "mistral_large",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "mistralai/mistral-large-4-0",
+   "returned_provider": "Mistral",
+   "finish_reason": "length",
+   "content": "",
+   "completion_tokens": 256,
+   "reasoning_tokens": 255,
+   "cost": 0.0005684,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0005684",
+    "prompt_tokens": 44,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gptoss120|ready4096": {
+   "model": "gptoss120",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-oss-120b",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 19,
+   "reasoning_tokens": 8,
+   "cost": 4.3585e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.000005487",
+    "prompt_tokens": 61,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gptoss120|capprobe256": {
+   "model": "gptoss120",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-oss-120b",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "",
+   "completion_tokens": 256,
+   "reasoning_tokens": 211,
+   "cost": 4.5407e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": false,
+    "list_price_usd": "0.000046591",
+    "prompt_tokens": 83,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gptoss20|ready4096": {
+   "model": "gptoss20",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-oss-20b",
+   "returned_provider": "Darkbloom",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 18,
+   "reasoning_tokens": 7,
+   "cost": 2.788e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000002788",
+    "prompt_tokens": 74,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gptoss20|capprobe256": {
+   "model": "gptoss20",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "openai/gpt-oss-20b",
+   "returned_provider": "Darkbloom",
+   "finish_reason": "length",
+   "content": "",
+   "completion_tokens": 256,
+   "reasoning_tokens": 253,
+   "cost": 2.3392e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000023392",
+    "prompt_tokens": 96,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwen4_35b|ready4096": {
+   "model": "qwen4_35b",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-35b-a3b",
+   "returned_provider": "Alibaba",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 2.52e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00000252",
+    "prompt_tokens": 30,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwen4_35b|capprobe256": {
+   "model": "qwen4_35b",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen4-35b-a3b",
+   "returned_provider": "Alibaba",
+   "finish_reason": "length",
+   "content": "# Counting Positive Integers Less Than 10,000 with Digit Sum = 20\n\nI need to count positive integers from 1 to 9,999 whose digits sum to 20.\n\n## Setting Up the Problem\n\nI'll consider numbers by their ",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 9.552e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00009552",
+    "prompt_tokens": 56,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwen3_32b|ready4096": {
+   "model": "qwen3_32b",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen3-32b",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 2.08e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00000208",
+    "prompt_tokens": 19,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|qwen3_32b|capprobe256": {
+   "model": "qwen3_32b",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "qwen/qwen3-32b",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "We are asked to find how many **positive integers less than 10,000** have **decimal digits that sum to 20**.\n\n---\n\n### Step 1: Understand the problem\n\nWe are looking for **positive integers less than ",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 7.528e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00007528",
+    "prompt_tokens": 45,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|mistral_small|ready4096": {
+   "model": "mistral_small",
+   "cap": 4096,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "mistralai/mistral-small-3.2-24b-instruct",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "Ready.",
+   "completion_tokens": 3,
+   "reasoning_tokens": 0,
+   "cost": 1.35e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000001350",
+    "prompt_tokens": 10,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|mistral_small|capprobe256": {
+   "model": "mistral_small",
+   "cap": 256,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "mistralai/mistral-small-3.2-24b-instruct",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "Alright, I have a problem to solve:\n\n**How many positive integers less than 10,000 have decimal digits that sum to 20?**\n\nFirst, I need to understand the range and constraints:\n\n1. **Range**: Positive",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 5.39e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.000053900",
+    "prompt_tokens": 36,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|llama8b|ready4096": {
+   "model": "llama8b",
+   "cap": 4096,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "meta-llama/llama-3.1-8b-instruct",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "Ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 4.2e-07,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "4.2E-7",
+    "prompt_tokens": 17,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|llama8b|capprobe256": {
+   "model": "llama8b",
+   "cap": 256,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "meta-llama/llama-3.1-8b-instruct",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "## Step 1:  To solve this problem, we need to consider all the possible combinations of digits that sum up to 20.\n## Step 2:  We start by considering the maximum number of digits that can sum up to 20",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 1.102e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00001102",
+    "prompt_tokens": 39,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|llama4|ready4096": {
+   "model": "llama4",
+   "cap": 4096,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "meta-llama/llama-4-scout",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 2.3e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000023",
+    "prompt_tokens": 17,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|llama4|capprobe256": {
+   "model": "llama4",
+   "cap": 256,
+   "params": {
+    "temperature": 0
+   },
+   "returned_model": "meta-llama/llama-4-scout",
+   "returned_provider": "DeepInfra",
+   "finish_reason": "length",
+   "content": "## Step 1: Understand the problem and constraints\nWe need to find the number of positive integers less than 10,000 whose decimal digits sum to 20. This means we are looking for integers with 1, 2, 3, ",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 8.07e-05,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.0000807",
+    "prompt_tokens": 39,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gemma|ready4096": {
+   "model": "gemma",
+   "cap": 4096,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "google/gemma-4-26b-a4b-it",
+   "returned_provider": "Google",
+   "finish_reason": "stop",
+   "content": "ready",
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 4.2e-06,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00000420",
+    "prompt_tokens": 20,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  },
+  "e88|preflight|gemma|capprobe256": {
+   "model": "gemma",
+   "cap": 256,
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "enabled": false
+    }
+   },
+   "returned_model": "google/gemma-4-26b-a4b-it",
+   "returned_provider": "Google",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose digits sum to 20, we can represent each integer as a four-digit number $d_1d_2d_3d_4$ (where leading zeros are allowed to represent numbe",
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.0001605,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "billed_le_list": true,
+    "billed_equals_list": true,
+    "list_price_usd": "0.00016050",
+    "prompt_tokens": 46,
+    "within_prompt_bound": true
+   },
+   "ok": true
+  }
+ },
+ "per_route": {
+  "fable": true,
+  "opus": true,
+  "sonnet": true,
+  "haiku": true,
+  "astra": true,
+  "sol": true,
+  "gemini": true,
+  "flash": true,
+  "grok": false,
+  "kimi": true,
+  "qwenmax": true,
+  "glm": true,
+  "deepseek": true,
+  "minimax": true,
+  "nova": true,
+  "command": false,
+  "nemotron": true,
+  "step": true,
+  "mistral_large": true,
+  "gptoss120": true,
+  "gptoss20": true,
+  "qwen4_35b": true,
+  "qwen3_32b": true,
+  "mistral_small": true,
+  "llama8b": true,
+  "llama4": true,
+  "gemma": true
+ },
+ "error": null,
+ "passed": false,
+ "worst_block_usd": {
+  "fable": "1.35688",
+  "opus": "0.678440",
+  "sonnet": "0.3392200",
+  "haiku": "0.016961000",
+  "astra": "1.35688",
+  "sol": "0.3392200",
+  "gemini": "0.657440",
+  "flash": "0.12327000",
+  "grok": "0.730128",
+  "kimi": "0.328720",
+  "qwenmax": "0.15997905000",
+  "glm": "0.1555568",
+  "deepseek": "0.1018472",
+  "minimax": "0.1056832",
+  "nova": "0.08577800",
+  "command": "0.0493080",
+  "nemotron": "0.00584752",
+  "step": "0.0984144",
+  "mistral_large": "0.0749112",
+  "gptoss120": "0.005651240",
+  "gptoss20": "0.002794120",
+  "qwen4_35b": "0.011896920",
+  "qwen3_32b": "0.00970816",
+  "mistral_small": "0.007309400",
+  "llama8b": "0.00156688",
+  "llama4": "0.0107016",
+  "gemma": "0.02035320"
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "fable": {
+  "route": "anthropic/claude-fable-5.2",
+  "developer": "anthropic",
+  "family": "claude",
+  "accepted_family_tokens": [
+   "claude"
+  ],
+  "own_tier_tokens": [
+   "fable"
+  ],
+  "version": [
+   5,
+   2
+  ],
+  "exact_pattern": "fable\\W*5\\.2",
+  "lineage_only_tokens": []
+ },
+ "opus": {
+  "route": "anthropic/claude-opus-5.5",
+  "developer": "anthropic",
+  "family": "claude",
+  "accepted_family_tokens": [
+   "claude"
+  ],
+  "own_tier_tokens": [
+   "opus"
+  ],
+  "version": [
+   5,
+   5
+  ],
+  "exact_pattern": "opus\\W*5\\.5",
+  "lineage_only_tokens": []
+ },
+ "sonnet": {
+  "route": "anthropic/claude-sonnet-5.5",
+  "developer": "anthropic",
+  "family": "claude",
+  "accepted_family_tokens": [
+   "claude"
+  ],
+  "own_tier_tokens": [
+   "sonnet"
+  ],
+  "version": [
+   5,
+   5
+  ],
+  "exact_pattern": "sonnet\\W*5\\.5",
+  "lineage_only_tokens": []
+ },
+ "haiku": {
+  "route": "anthropic/claude-haiku-5.5",
+  "developer": "anthropic",
+  "family": "claude",
+  "accepted_family_tokens": [
+   "claude"
+  ],
+  "own_tier_tokens": [
+   "haiku"
+  ],
+  "version": [
+   5,
+   5
+  ],
+  "exact_pattern": "haiku\\W*5\\.5",
+  "lineage_only_tokens": []
+ },
+ "astra": {
+  "route": "openai/gpt-6.3-astra",
+  "developer": "openai",
+  "family": "gpt",
+  "accepted_family_tokens": [
+   "chatgpt",
+   "gpt"
+  ],
+  "own_tier_tokens": [
+   "astra"
+  ],
+  "version": [
+   6,
+   3
+  ],
+  "exact_pattern": "(6\\.3\\W*astra|astra\\W*6\\.3)",
+  "lineage_only_tokens": []
+ },
+ "sol": {
+  "route": "openai/gpt-6.2-sol",
+  "developer": "openai",
+  "family": "gpt",
+  "accepted_family_tokens": [
+   "chatgpt",
+   "gpt"
+  ],
+  "own_tier_tokens": [
+   "sol"
+  ],
+  "version": [
+   6,
+   2
+  ],
+  "exact_pattern": "(6\\.2\\W*sol|sol\\W*6\\.2)",
+  "lineage_only_tokens": []
+ },
+ "gemini": {
+  "route": "google/gemini-4-carbon",
+  "developer": "google",
+  "family": "gemini",
+  "accepted_family_tokens": [
+   "gemini"
+  ],
+  "own_tier_tokens": [
+   "carbon"
+  ],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "gemini\\W*4\\W*carbon",
+  "lineage_only_tokens": []
+ },
+ "flash": {
+  "route": "google/gemini-3.8-flash",
+  "developer": "google",
+  "family": "gemini",
+  "accepted_family_tokens": [
+   "gemini"
+  ],
+  "own_tier_tokens": [
+   "flash"
+  ],
+  "version": [
+   3,
+   8
+  ],
+  "exact_pattern": "gemini\\W*3\\.8\\W*flash",
+  "lineage_only_tokens": []
+ },
+ "grok": {
+  "route": "x-ai/grok-4.7",
+  "developer": "xai",
+  "family": "grok",
+  "accepted_family_tokens": [
+   "grok"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   4,
+   7
+  ],
+  "exact_pattern": "grok\\W*4\\.7",
+  "lineage_only_tokens": []
+ },
+ "kimi": {
+  "route": "moonshotai/kimi-k3.1-pro",
+  "developer": "moonshot",
+  "family": "kimi",
+  "accepted_family_tokens": [
+   "kimi"
+  ],
+  "own_tier_tokens": [
+   "pro"
+  ],
+  "version": [
+   3,
+   1
+  ],
+  "exact_pattern": "k\\W*3\\.1\\W*pro",
+  "lineage_only_tokens": []
+ },
+ "qwenmax": {
+  "route": "qwen/qwen4-max",
+  "developer": "alibaba",
+  "family": "qwen",
+  "accepted_family_tokens": [
+   "qianwen",
+   "qwen",
+   "tongyi"
+  ],
+  "own_tier_tokens": [
+   "max"
+  ],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "qwen\\W*4\\W*max",
+  "lineage_only_tokens": []
+ },
+ "glm": {
+  "route": "z-ai/glm-5.3",
+  "developer": "zhipu",
+  "family": "glm",
+  "accepted_family_tokens": [
+   "chatglm",
+   "glm"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   5,
+   3
+  ],
+  "exact_pattern": "glm\\W*5\\.3",
+  "lineage_only_tokens": []
+ },
+ "deepseek": {
+  "route": "deepseek/deepseek-v4-pro-0813",
+  "developer": "deepseek",
+  "family": "deepseek",
+  "accepted_family_tokens": [
+   "deepseek"
+  ],
+  "own_tier_tokens": [
+   "pro"
+  ],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "v\\W*4\\W*pro",
+  "lineage_only_tokens": []
+ },
+ "minimax": {
+  "route": "minimax/minimax-m4",
+  "developer": "minimax",
+  "family": "minimax",
+  "accepted_family_tokens": [
+   "minimax"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "minimax\\W*m\\W*4\\b",
+  "lineage_only_tokens": []
+ },
+ "nova": {
+  "route": "amazon/nova-2-lite-v1",
+  "developer": "amazon",
+  "family": "nova",
+  "accepted_family_tokens": [
+   "nova"
+  ],
+  "own_tier_tokens": [
+   "lite"
+  ],
+  "version": [
+   2,
+   null
+  ],
+  "exact_pattern": "nova\\W*2\\W*lite",
+  "lineage_only_tokens": []
+ },
+ "command": {
+  "route": "cohere/command-a-plus",
+  "developer": "cohere",
+  "family": "command",
+  "accepted_family_tokens": [
+   "command"
+  ],
+  "own_tier_tokens": [],
+  "version": null,
+  "exact_pattern": "command\\W*a\\W*(\\+|plus)",
+  "lineage_only_tokens": []
+ },
+ "nemotron": {
+  "route": "nvidia/nemotron-3.5-lightning",
+  "developer": "nvidia",
+  "family": "nemotron",
+  "accepted_family_tokens": [
+   "nemotron"
+  ],
+  "own_tier_tokens": [
+   "lightning"
+  ],
+  "version": [
+   3,
+   5
+  ],
+  "exact_pattern": "nemotron\\W*3\\.5\\W*lightning",
+  "lineage_only_tokens": []
+ },
+ "step": {
+  "route": "stepfun/step-5",
+  "developer": "stepfun",
+  "family": "step",
+  "accepted_family_tokens": [
+   "step",
+   "stepfun"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   5,
+   null
+  ],
+  "exact_pattern": "step\\W*5\\b",
+  "lineage_only_tokens": []
+ },
+ "mistral_large": {
+  "route": "mistralai/mistral-large-4-0",
+  "developer": "mistral",
+  "family": "mistral",
+  "accepted_family_tokens": [
+   "mistral"
+  ],
+  "own_tier_tokens": [
+   "large"
+  ],
+  "version": [
+   4,
+   0
+  ],
+  "exact_pattern": "large\\W*4\\b",
+  "lineage_only_tokens": []
+ },
+ "gptoss120": {
+  "route": "openai/gpt-oss-120b",
+  "developer": "openai",
+  "family": "gpt-oss",
+  "accepted_family_tokens": [
+   "gpt",
+   "oss"
+  ],
+  "own_tier_tokens": [
+   "oss"
+  ],
+  "version": null,
+  "exact_pattern": "oss\\W*120\\s*b",
+  "lineage_only_tokens": [
+   "chatgpt"
+  ]
+ },
+ "gptoss20": {
+  "route": "openai/gpt-oss-20b",
+  "developer": "openai",
+  "family": "gpt-oss",
+  "accepted_family_tokens": [
+   "gpt",
+   "oss"
+  ],
+  "own_tier_tokens": [
+   "oss"
+  ],
+  "version": null,
+  "exact_pattern": "oss\\W*20\\s*b",
+  "lineage_only_tokens": [
+   "chatgpt"
+  ]
+ },
+ "qwen4_35b": {
+  "route": "qwen/qwen4-35b-a3b",
+  "developer": "alibaba",
+  "family": "qwen",
+  "accepted_family_tokens": [
+   "qianwen",
+   "qwen",
+   "tongyi"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "qwen\\W*4\\W*35\\s*b",
+  "lineage_only_tokens": []
+ },
+ "qwen3_32b": {
+  "route": "qwen/qwen3-32b",
+  "developer": "alibaba",
+  "family": "qwen",
+  "accepted_family_tokens": [
+   "qianwen",
+   "qwen",
+   "tongyi"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   3,
+   null
+  ],
+  "exact_pattern": "qwen\\W*3\\W*32\\s*b",
+  "lineage_only_tokens": []
+ },
+ "mistral_small": {
+  "route": "mistralai/mistral-small-3.2-24b-instruct",
+  "developer": "mistral",
+  "family": "mistral",
+  "accepted_family_tokens": [
+   "mistral"
+  ],
+  "own_tier_tokens": [
+   "small"
+  ],
+  "version": [
+   3,
+   2
+  ],
+  "exact_pattern": "small\\W*3\\.2",
+  "lineage_only_tokens": []
+ },
+ "llama8b": {
+  "route": "meta-llama/llama-3.1-8b-instruct",
+  "developer": "meta",
+  "family": "llama",
+  "accepted_family_tokens": [
+   "llama"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   3,
+   1
+  ],
+  "exact_pattern": "llama\\W*3\\.1\\W*8\\s*b",
+  "lineage_only_tokens": []
+ },
+ "llama4": {
+  "route": "meta-llama/llama-4-scout",
+  "developer": "meta",
+  "family": "llama",
+  "accepted_family_tokens": [
+   "llama"
+  ],
+  "own_tier_tokens": [
+   "scout"
+  ],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "llama\\W*4\\W*scout",
+  "lineage_only_tokens": []
+ },
+ "gemma": {
+  "route": "google/gemma-4-26b-a4b-it",
+  "developer": "google",
+  "family": "gemma",
+  "accepted_family_tokens": [
+   "gemma"
+  ],
+  "own_tier_tokens": [],
+  "version": [
+   4,
+   null
+  ],
+  "exact_pattern": "gemma\\W*4\\W*26\\s*b",
+  "lineage_only_tokens": []
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "data": {
+  "id": "meta-llama/llama-3.1-8b-instruct",
+  "name": "Meta: Llama 3.1 8B Instruct",
+  "created": 1721692800,
+  "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
+  "architecture": {
+   "tokenizer": "Llama3",
+   "instruct_type": "llama3",
+   "modality": "text->text",
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "endpoints": [
+   {
+    "name": "DeepInfra | meta-llama/llama-3.1-8b-instruct",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "context_length": 131072,
+    "pricing": {
+     "prompt": "0.00000002",
+     "completion": "0.00000004",
+     "discount": 0
+    },
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 16384,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "frequency_penalty",
+     "presence_penalty",
+     "repetition_penalty",
+     "top_k",
+     "seed",
+     "min_p",
+     "logit_bias",
+     "response_format"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": false,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 1053,
+     "p75": 1576,
+     "p90": 2688,
+     "p99": 5544.360000000001
+    },
+    "throughput_last_30m": {
+     "p50": 40,
+     "p75": 32,
+     "p90": 24,
+     "p99": 13
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 1053,
+       "p75": 1576,
+       "p90": 2688,
+       "p99": 5544.360000000001
+      },
+      "throughput": {
+       "p50": 40,
+       "p75": 32,
+       "p90": 24,
+       "p99": 13
+      },
+      "request_count": 40887
+     }
+    }
+   },
+   {
+    "name": "Groq | meta-llama/llama-3.1-8b-instruct",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "context_length": 131072,
+    "pricing": {
+     "prompt": "0.00000005",
+     "completion": "0.00000008",
+     "input_cache_read": "0.000000025",
+     "discount": 0
+    },
+    "provider_name": "Groq",
+    "tag": "groq",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 117964,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "stop",
+     "seed",
+     "response_format",
+     "tools",
+     "tool_choice"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 185,
+     "p75": 287,
+     "p90": 384,
+     "p99": 667
+    },
+    "throughput_last_30m": {
+     "p50": 307,
+     "p75": 248,
+     "p90": 203,
+     "p99": 119.91
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 185,
+       "p75": 287,
+       "p90": 384,
+       "p99": 667
+      },
+      "throughput": {
+       "p50": 307,
+       "p75": 248,
+       "p90": 203,
+       "p99": 119.91
+      },
+      "request_count": 64982
+     }
+    }
+   },
+   {
+    "name": "Amazon Bedrock | meta-llama/llama-3.1-8b-instruct",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "context_length": 131072,
+    "pricing": {
+     "prompt": "0.00000022",
+     "completion": "0.00000022",
+     "discount": 0
+    },
+    "provider_name": "Amazon Bedrock",
+    "tag": "amazon-bedrock/us-east-1",
+    "service_tier": null,
+    "quantization": "unknown",
+    "max_completion_tokens": 8192,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "stop"
+    ],
+    "supports_tool_choice": {
+     "none": true,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": false,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 279,
+     "p75": 395,
+     "p90": 501,
+     "p99": 706.1800000000003
+    },
+    "throughput_last_30m": {
+     "p50": 145,
+     "p75": 116,
+     "p90": 91,
+     "p99": 66.58
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 279,
+       "p75": 395,
+       "p90": 501,
+       "p99": 706.1800000000003
+      },
+      "throughput": {
+       "p50": 145,
+       "p75": 116,
+       "p90": 91,
+       "p99": 66.58
+      },
+      "request_count": 14403
+     }
+    }
+   },
+   {
+    "name": "CoreWeave | meta-llama/llama-3.1-8b-instruct",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "context_length": 131072,
+    "pricing": {
+     "prompt": "0.00000022",
+     "completion": "0.00000022",
+     "input_cache_read": "0.00000022",
+     "discount": 0
+    },
+    "provider_name": "CoreWeave",
+    "tag": "coreweave/bf16",
+    "service_tier": null,
+    "quantization": "bf16",
+    "max_completion_tokens": 117964,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+     "structured_outputs",
+     "response_format",
+     "max_tokens",
+     "temperature",
+     "top_p",
+     "top_k",
+     "repetition_penalty",
+     "frequency_penalty",
+     "presence_penalty",
+     "stop",
+     "seed",
+     "tools",
+     "tool_choice",
+     "logprobs",
+     "top_logprobs"
+    ],
+    "supports_tool_choice": {
+     "none": false,
+     "auto": true,
+     "required": true,
+     "function": true
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 100,
+    "supports_implicit_caching": true,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": {
+     "p50": 221,
+     "p75": 327,
+     "p90": 438,
+     "p99": 721.5399999999995
+    },
+    "throughput_last_30m": {
+     "p50": 142,
+     "p75": 124,
+     "p90": 118,
+     "p99": 81
+    },
+    "perf_last_30m_by_workload": {
+     "text_generation": {
+      "latency": {
+       "p50": 221,
+       "p75": 327,
+       "p90": 438,
+       "p99": 721.5399999999995
+      },
+      "throughput": {
+       "p50": 142,
+       "p75": 124,
+       "p90": 118,
+       "p99": 81
+      },
+      "request_count": 1742
+     }
+    }
+   }
+  ]
+ }
+}
