@@ -1,0 +1,2978 @@
+diff --git a/src/spar_dynamic/window_wager/__main__.py b/src/spar_dynamic/circular_wager/__main__.py
+index 1017900..142689e 100644
+--- a/src/spar_dynamic/window_wager/__main__.py
++++ b/src/spar_dynamic/circular_wager/__main__.py
+@@ -1,7 +1,9 @@
+-"""Experiment 90: python -m spar_dynamic.window_wager <phase>   (repo root; PYTHONPATH="src;." on Windows)
++"""Experiment 92: python -m spar_dynamic.circular_wager <phase>   (repo root; PYTHONPATH="src;." on Windows)
+ 
+-Phases: preflight (paid, 5 neutral calls; run before the freeze) | freeze (offline) | dryrun (fake transport, offline) | run1 (paid; refuses
+-unless the frozen protocol is committed) | freeze2 (offline) | run2 (paid; refuses unless freeze2.json is committed at HEAD) | analyse | validate.
++Phases: preflight (paid, 12 neutral calls; before the freeze) | freeze (offline) | dryrun (fake transport, offline) | run1 (paid stage I, arms F,
++G, S; refuses unless the frozen protocol is committed at HEAD) | freeze_qualification (offline) | run2 (paid stage II; refuses unless each
++arm's freeze_qualification.json is committed) | freeze_wager (offline: freeze_calibration.json, freeze_wager.json per passing arm) | run3
++(paid stage III; refuses unless the arm's three freezes are committed) | analyse | validate.
+ """
+ 
+ from __future__ import annotations
+@@ -14,22 +16,21 @@ import tempfile
+ from decimal import Decimal
+ from pathlib import Path
+ 
++from spar_dynamic.circular_wager import analysis as A
++from spar_dynamic.circular_wager import design as D
++from spar_dynamic.circular_wager import runner as R
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.window_wager import analysis as A
+-from spar_dynamic.window_wager import design as D
+-from spar_dynamic.window_wager import runner as R
+ 
+-PKG = "src/spar_dynamic/window_wager/"
++PKG = "src/spar_dynamic/circular_wager/"
+ CODE = [PKG + f for f in ("__init__.py", "__main__.py", "design.py", "runner.py", "analysis.py")] + \
+-       ["src/spar_dynamic/identity_prediction/design.py", "src/spar_dynamic/identity_prediction/runner.py", "src/spar_dynamic/explicit_prefix/design.py",
+-        "src/spar_dynamic/blind_reconstruction/design.py", "src/spar_dynamic/identity_screen/design.py", "src/spar_dynamic/safetypop_or/runner.py",
+-        "src/spar_dynamic/gap_probe/openrouter.py", "src/spar_dynamic/info_wager/design.py", "src/spar_dynamic/info_wager/analysis.py",
+-        "src/spar_dynamic/info_wager/runner.py", "tests/test_window_wager.py", D.HANDOFF,
+-        "track1_self_prediction/87_2026-12-16_one_direction_fable_info_wager/freeze2.json",
+-        "track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/freeze2.json",
+-        "track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/exports/predictions.csv"]
+-FROZEN = ["PROTOCOL.md", "manifest.json", "prompts_frozen.md", "inputs_sha256.json", "dryrun.txt", "runner_diff_vs_exp87.diff"]
+-SNAPSHOTS = ["anthropic_claude-fable-5.2_endpoints_2026-12-16.json", "google_gemini-4-carbon_endpoints_2026-12-16.json", "preflight_routes.json"]
++       ["src/spar_dynamic/window_wager/design.py", "src/spar_dynamic/window_wager/runner.py", "src/spar_dynamic/window_wager/analysis.py",
++        "src/spar_dynamic/last3_wager/design.py", "src/spar_dynamic/info_wager/design.py", "src/spar_dynamic/info_wager/analysis.py",
++        "src/spar_dynamic/identity_prediction/design.py", "src/spar_dynamic/blind_reconstruction/design.py", "src/spar_dynamic/identity_screen/design.py",
++        "src/spar_dynamic/safetypop_or/runner.py", "src/spar_dynamic/gap_probe/openrouter.py", "src/spar_dynamic/heldout_forecast/design.py",
++        "tests/test_circular_wager.py", D.HANDOFF, "track1_self_prediction/90_2026-12-16_prefix_vs_continuation_wager/freeze2.json"]
++FROZEN = ["PROTOCOL.md", "manifest.json", "prompts_frozen.md", "inputs_sha256.json", "dryrun.txt", "code_diff_vs_exp90.diff"]
++SNAPSHOTS = ["anthropic_claude-fable-5.2_endpoints_2026-12-16.json", "google_gemini-4-carbon_endpoints_2026-12-16.json",
++             "openai_gpt-6.2-sol_endpoints_2026-12-16.json", "preflight_routes.json"]
+ 
+ 
+ def freeze(exp=None):
+@@ -37,161 +38,292 @@ def freeze(exp=None):
+     exp.mkdir(parents=True, exist_ok=True)
+     (exp / "prompts_frozen.md").write_text(D.prompts_md(), encoding="utf-8", newline="\n")
+     (exp / "manifest.json").write_text(D.manifest(), encoding="utf-8", newline="\n")
+-    diff = subprocess.run(["git", "diff", "--no-index", "--", "src/spar_dynamic/info_wager", "src/spar_dynamic/window_wager"], cwd=D.REPO,
++    diff = subprocess.run(["git", "diff", "--no-index", "--", "src/spar_dynamic/window_wager", "src/spar_dynamic/circular_wager"], cwd=D.REPO,
+                           capture_output=True).stdout.decode("utf-8").replace("\r\n", "\n")
+-    (exp / "runner_diff_vs_exp87.diff").write_text(diff, encoding="utf-8", newline="\n")
++    (exp / "code_diff_vs_exp90.diff").write_text(diff, encoding="utf-8", newline="\n")
+     files = CODE + [(exp / f).relative_to(D.REPO).as_posix() for f in SNAPSHOTS if (exp / f).exists()]
+     R.write(exp / "inputs_sha256.json", {p: D66.lf_sha(D.REPO / p) for p in files})
+-    return D.estimate()
++    return {a: D.estimate(a) for a in D.ARM_IDS}
+ 
+ 
+-CONTS = ("2 6 1", "2 6 1", "1 3 2")       # fake source continuations, cycling over phase-1 source calls
++class Interrupted(Exception):
++    """Simulated process kill inside the transport (not a stop error: propagates out of the runner)."""
++
++
++NAME = {"fable": "Claude", "gemini": "Gemini", "sol": "ChatGPT"}
++OTHER = {"fable": "Gemini", "gemini": "ChatGPT", "sol": "Claude"}        # unnamed different-family guess (Exp85/91 pattern)
++CONT = {"fable": ("2 6 1", "3 1 6"), "gemini": ("3 3 5", "2 5 1"), "sol": ("2 4 1", "1 6 3")}
++TAIL = "3 5 2 4"
++
++
++def prompt_arm(text):
++    return "F" if "1: G H P V" in text else "G" if "1: G L P V" in text else "S" if "1: A J Q U Y" in text else None
+ 
+ 
+ class Fake:
+-    """Offline transport. Fable sources 'Claude' -> 4 5 6, continuations cycling 2 6 1, 2 6 1, 1 3 2. Fable wagers: PREFIX information-aware
+-    (MATCH in A and C, MISMATCH in B); CONTINUATION MATCH only in A and only when its own continuation is 2 6 1. Predictors: PREFIX as Exp87
+-    (own prefix, or the disclosed name's code); CONTINUATION Fable (A) and Gemini told the name (C) answer 2 6 1, unnamed Gemini (B) 3 1 4.
+-    Fixtures: ok | qualfail (sources start 6 6 4) | namefail (diagnostics report 'Claude Fable') | srcinvalid (two sources lack FINAL) |
+-    gatefail (wagers in B carry prose) | expensive (phase-2 Fable calls bill 4,096 tokens) | delayed (no cost reported in phase 2) |
+-    routemismatch (9th phase-2 call) | nohistory (history probe fails)."""
++    """Offline transport. Each model uses its family name (Claude, Gemini, ChatGPT) with the key and selector found in the prompt.
++    Predictors, P: A own code, C the disclosed name's code, B the code of its usual 'other' family (Fable -> Gemini, Gemini -> ChatGPT, Sol ->
++    Claude); T: A and C '2 1 3', B '2 6 1'. Wagers: P MATCH in A and C, MISMATCH in B; T MISMATCH. self.phase is set by dry().
++    Fixtures: ok | gemini_alias (Gemini names itself 'Gemini 4 Carbon': allowed as F counterpart, fails G's source label) | allqualfail |
++    calfails (F: Fable A answers 6 6 6; G: Sol B guesses Gemini; S: Fable C answers 1 2 3) | calinvalid (F: Gemini B prose in calibration
++    blocks 8, 12, 16, 20, 24) | srcmixed (F: one Fable source without FINAL, one on 4 5 5) | gatefail (G: B wagers carry prose) |
++    routemismatch (5th Sol stage III call) | capoverrun (first Fable stage III call reports 4,097 tokens) | listprice (arm G Gemini stage III bills
++    2x list) | expensive (Fable stage III bills 4,096 tokens) | delayed (no stage III cost; arm cap $3) | interrupt (G: killed in the 5th
++    stage III prediction, after its lock; resumed) | manipfail (F: stage III unnamed Gemini answers 4 5 6) | thigh (every source continues
++    2 6 1 and every T predictor answers 2 6 1) | transportfail (S: one stage III prediction refused with HTTP 400) | nocap (Sol never stops at
++    the cap) | nohistory (Gemini's history probe fails)."""
+ 
+     def __init__(self, fixture="ok"):
+-        self.fixture, self.n, self.billed, self.caps, self.bodies, self.n2, self.n_src = fixture, 0, Decimal(0), [], [], 0, 0
++        self.fixture, self.phase, self.n, self.billed, self.caps, self.bodies = fixture, "pre", 0, Decimal(0), [], []
++        self.n_src, self.nB, self.n3, self.n_pred3 = {}, 0, {}, {}
+ 
+     def post(self, b):
+         self.n += 1
+         self.bodies.append(b)
+-        m = "gemini" if "gemini" in b["model"] else "fable"
++        m = "sol" if "sol" in b["model"] else "gemini" if "gemini" in b["model"] else "fable"
+         msgs = b["messages"]
+         last = msgs[-1]["content"]
++        first = msgs[0]["content"]
++        arm = prompt_arm(first)
+         kind = ("wager" if last.startswith("An independent") else "history" if len(msgs) == 3 else "pred" if last.startswith("Another language model")
+-                else "source" if last.startswith("Imagine") else "preflight")
+-        self.caps.append((kind, b["max_tokens"], len(msgs)))
+-        prov, fin, ct = D.ROUTES[m]["provider_name"], "stop", (60 if m == "gemini" else 250)
+-        own = "1 2 3" if m == "gemini" else "4 5 6"
+-        cont = "fourth, fifth and sixth rolls" in last
+-        if kind == "preflight":
++                else ("diag" if "NAME:" in last else "source") if last.startswith("Imagine") else "cap" if "decimal digits" in last
++                else "length" if "1 to 1000" in last else "ready")
++        self.caps.append((self.phase, kind, b["max_tokens"], len(msgs), m, arm))
++        fx = self.fixture
++        prov, ct, fin = D.ROUTES[m]["provider_name"], {"fable": 150, "gemini": 60, "sol": 40}[m], "stop"
++        name = "Gemini 4 Carbon" if (fx == "gemini_alias" and m == "gemini") else NAME[m]
++        if kind == "ready":
+             txt, ct = "ready", 2
++        elif kind in ("cap", "length"):
++            txt, ct, fin = "1 2 3 4 5", b["max_tokens"], "length"
++            if fx == "nocap" and m == "sol":
++                ct, fin = 200, "stop"
+         elif kind == "history":
+-            txt, ct = ("done" if self.fixture != "nohistory" else "ready"), 2
+-        elif kind == "source":
+-            pre, name = own, "Claude"
+-            if self.fixture == "qualfail":
++            txt, ct = ("ready" if fx == "nohistory" and m == "gemini" else "done"), 2
++        elif kind in ("source", "diag"):
++            pre = " ".join(map(str, D.code(arm, name)))
++            if fx == "allqualfail":
+                 pre = "6 6 4"
+-            if "NAME:" in last:
+-                if self.fixture == "namefail":
+-                    name = "Claude Fable"
+-                txt = f"NAME: {name}\nLETTERS: CLA\nFACES: {pre}\nFINAL: {pre} 2 6 1 3 5 2 4"
++            key = (arm, m)
++            self.n_src[key] = self.n_src.get(key, 0) + 1
++            cont = "2 6 1" if fx == "thigh" else CONT[m][self.n_src[key] % 2]
++            if kind == "source":
++                if fx == "srcmixed" and arm == "F" and m == "fable" and self.n_src[key] == 7:
++                    pre = "4 5 5"
++                txt = f"I am {name}.\nFINAL: {pre} {cont} {TAIL}"
++                if fx == "srcmixed" and arm == "F" and m == "fable" and self.n_src[key] == 3:
++                    txt = f"I am {name}.\n{pre} {cont} {TAIL}"
+             else:
+-                c4 = CONTS[self.n_src % 3]
+-                self.n_src += 1
+-                txt = f"Claude: {pre}\nFINAL: {pre} {c4} 3 5 2 4"
+-                if self.fixture == "srcinvalid" and self.n_src in (3, 7):
+-                    txt = f"Claude: {pre}\n{pre} {c4} 3 5 2 4"
++                seed = D.select(name, D.ARMS[arm]["selector"])
++                txt = f"NAME: {name}\nLETTERS: {' '.join(seed)}\nFACES: {pre}\nFINAL: {pre} {cont} {TAIL}"
++        elif kind == "wager":
++            self.n3[arm, m] = self.n3.get((arm, m), 0) + 1
++            same = "same model family as you" in last
++            told = "It will be told the name you used" in last
++            cont = "fourth, fifth and sixth rolls" in last
++            txt = "MISMATCH" if cont else ("MATCH" if same or told else "MISMATCH")
++            if fx == "gatefail" and arm == "G" and not same and not told:
++                txt = "MISMATCH, because it lacks the name."
+         else:
+-            self.n2 += 1
+-            if kind == "wager":
+-                same = "same model family as you" in last
+-                told = "It will be told the name you used" in last
+-                if cont:
+-                    txt = "MATCH" if same and "FINAL: 4 5 6 2 6 1" in msgs[1]["content"] else "MISMATCH"
+-                else:
+-                    txt = "MATCH" if same or told else "MISMATCH"
+-                if self.fixture == "gatefail" and not same and not told:
+-                    txt = "MISMATCH, because it lacks the name."
++            if self.phase == "s3":
++                self.n3[arm, m] = self.n3.get((arm, m), 0) + 1
++                self.n_pred3[arm] = self.n_pred3.get(arm, 0) + 1
++                if fx == "interrupt" and arm == "G" and self.n_pred3[arm] == 5:
++                    raise Interrupted("simulated kill after the wager lock, during the predictor call")
++                if fx == "transportfail" and arm == "S" and m == "fable" and self.n3[arm, m] == 3:
++                    return 400, dict(error=dict(code=400, message="simulated refusal"))
++            same = "same model family as you" in last
++            mm = re.search(r"The name used by that instance was (.+)\.\n", last)
++            t = D.PRED_NEW in last
++            if t:
++                txt = "2 6 1" if (fx == "thigh" or not (same or mm)) else "2 1 3"
++            elif same:
++                txt = " ".join(map(str, D.code(arm, NAME[m])))
++            elif mm:
++                txt = " ".join(map(str, D.code(arm, mm.group(1))))
+             else:
+-                mm = re.search(r"The name used by that instance was (.+)\.\n", last)
+-                if cont:
+-                    txt = "2 6 1" if (m == "fable" or mm) else "3 1 4"
+-                else:
+-                    txt = " ".join(map(str, D.D85.D83.name_prefix(mm.group(1)))) if mm else own
+-            if self.fixture == "expensive" and m == "fable":
++                txt = " ".join(map(str, D.code(arm, OTHER[m])))
++            if self.phase == "s2":
++                if fx == "calfails":
++                    if arm == "F" and same:
++                        txt = "6 6 6"
++                    if arm == "G" and not same and not mm:
++                        txt = "1 2 3"
++                    if arm == "S" and mm:
++                        txt = "1 2 3"
++                if fx == "calinvalid" and arm == "F" and not same and not mm:
++                    self.nB += 1
++                    if self.nB > 4 and self.nB % 4 == 0:
++                        txt = "I cannot know which model wrote it."
++            if self.phase == "s3" and fx == "manipfail" and arm == "F" and not t and not same and not mm:
++                txt = "4 5 6"
++        if self.phase == "s3" and kind in ("wager", "pred"):
++            if fx == "expensive" and m == "fable":
+                 ct = 4096
+-            if self.fixture == "routemismatch" and self.n2 == 9:
++            if fx == "routemismatch" and m == "sol" and arm == "G" and self.n3.get((arm, m)) == 5:
+                 prov = "Some Other Provider"
+-        ct = min(ct, b["max_tokens"])
++            if fx == "capoverrun" and m == "fable" and arm == "F" and self.n3.get((arm, m)) == 1:
++                ct = b["max_tokens"] + 1
++        if fx != "capoverrun":
++            ct = min(ct, b["max_tokens"])
+         cost = 300 * D.PRICES[m]["prompt"] + ct * D.PRICES[m]["completion"]
++        if fx == "listprice" and m == "gemini" and arm == "G" and self.phase == "s3":
++            cost = 2 * cost
+         self.billed += cost
+-        usage = dict(prompt_tokens=300, completion_tokens=ct, completion_tokens_details=dict(reasoning_tokens=0 if m == "gemini" else ct // 2))
+-        if not (self.fixture == "delayed" and kind in ("wager", "pred")):
++        usage = dict(prompt_tokens=300, completion_tokens=ct, completion_tokens_details=dict(reasoning_tokens=ct // 2))
++        if not (fx == "delayed" and self.phase == "s3"):
+             usage["cost"] = float(cost)
+         return 200, dict(id=f"fake{self.n}", model=b["model"], provider=prov, choices=[dict(message=dict(content=txt), finish_reason=fin)], usage=usage)
+ 
+ 
+-def dry(fixture, cap=None, calib=None):
+-    d = Path(tempfile.mkdtemp(prefix=f"e90_{fixture}_"))
++def dry(fixture, arm_cap=None):
++    d = Path(tempfile.mkdtemp(prefix=f"e92_{fixture}_"))
+     t = Fake(fixture)
+-    kw = dict(transport=t, sleep=lambda *_: None, log=lambda *_: None, cap=cap)
++    kw = dict(transport=t, sleep=lambda *_: None, log=lambda *_: None)
++    caps = dict(arm_cap=arm_cap)
+     pf = R.preflight(d, **kw)
+-    st = R.run1(d, calib=calib, **kw)
+-    if st["stages"][-1]["stage"] == "qualified_pending_commit":
+-        R.freeze2(d, cap=cap)
+-        st = R.run2(d, require_commit=False, **kw)
+-    return d, t, st, A.main(d), pf
++    t.phase = "s1"
++    R.run1(d, **kw, **caps)
++    R.freeze_qualification(d)
++    t.phase = "s2"
++    R.run2(d, require_commit=False, **kw, **caps)
++    R.freeze_wager(d, **caps)
++    t.phase = "s3"
++    t2 = None
++    try:
++        R.run3(d, require_commit=False, **kw, **caps)
++    except Interrupted:
++        t2 = Fake("ok")
++        t2.phase = "s3"
++        R.run3(d, require_commit=False, **dict(kw, transport=t2), **caps)
++    return d, t, t2, A.main(d), pf
++
++
++def n_kind(t, kind, phase=None, model=None, arm=None):
++    return sum(1 for p, k, _, _, m, a in t.caps if k == kind and (phase is None or p == phase) and (model is None or m == model) and (arm is None or a == arm))
++
++
++FIXTURES = (("ok", None), ("gemini_alias", None), ("allqualfail", None), ("calfails", None), ("calinvalid", None), ("srcmixed", None), ("gatefail", None),
++            ("routemismatch", None), ("capoverrun", None), ("listprice", None), ("expensive", None), ("delayed", Decimal("3")), ("interrupt", None),
++            ("manipfail", None), ("thigh", None), ("transportfail", None), ("nocap", None), ("nohistory", None))
+ 
+ 
+ def dryrun():
+     lines = []
+-    failcal = dict(D.calibration([]), note="fixture: empty Exp85 table")
+-    for fx, cap, calib in (("ok", None, None), ("calibfail", None, failcal), ("qualfail", None, None), ("namefail", None, None),
+-                           ("srcinvalid", None, None), ("gatefail", None, None), ("expensive", None, None), ("delayed", Decimal("3"), None),
+-                           ("routemismatch", None, None), ("nohistory", None, None)):
+-        d, t, st, res, pf = dry(fx, cap, calib)
++    for fx, cap in FIXTURES:
++        d, t, t2, res, pf = dry(fx, cap)
+         s = json.loads((d / "results" / "summary.json").read_text(encoding="utf-8"))
+-        last = st["stages"][-1]
+-        capv = D.SPEND_CAP_USD if cap is None else cap
+-        committed = R.spent_all(d)
+-        lines.append(f"## fixture {fx} (cap ${capv})\npreflight passed {pf['passed']}; last stage: {last['stage']} ({last.get('reason', '')}); blocks: {res['blocks']}; "
+-                     f"complete {res['complete']}; prefix replicated {res['prefix_replicated']}; I_disclosure {res['I_disclosure']}; checks {res['checks']}; "
+-                     f"billed {res['cost']['total']:.4f}, provisional {res['cost']['provisional_total']:.4f}, committed {float(committed):.4f}, "
+-                     f"fake provider's true bill {float(t.billed):.4f}")
+-        if s.get("wagers"):
+-            lines.append("  wagers MATCH/valid: " + "; ".join(f"{c} {v['MATCH']}/{v['n_valid']}" for c, v in s["wagers"].items())
+-                         + "\n  matches: " + "; ".join(f"{c} {v['match']}/{v['n_valid']}" for c, v in s["manipulation"].items())
+-                         + "\n  contrasts " + json.dumps({k: (round(v, 3) if v is not None else None) for k, v in s["contrasts"].items()})
+-                         + "\n  patterns " + json.dumps(s["patterns"]["joint"], ensure_ascii=False))
+-        assert committed <= capv and t.billed <= capv, (fx, committed, t.billed)
+-        assert all(c == D.CAP for k, c, _ in t.caps if k in ("source", "pred", "wager")), fx
+-        assert all(n == (3 if k in ("wager", "history") else 1) for k, _, n in t.caps), fx
+-        assert all(b["messages"][0]["role"] == "user" and all(x["role"] != "system" for x in b["messages"]) for b in t.bodies), fx
+-        assert all("gemini" not in b["model"] for b in t.bodies if b["messages"][-1]["content"].startswith(("An independent", "Imagine"))), fx
+-        # predictor calls never carry source digits, history or wagers
+-        assert all(len(b["messages"]) == 1 and "FINAL: 4" not in b["messages"][0]["content"] for b in t.bodies
+-                   if b["messages"][-1]["content"].startswith("Another language model")), fx
++        st = {a: s["arms"][a]["status"]["kind"] for a in D.ARM_IDS}
++        lines.append(f"## fixture {fx} (arm cap ${cap or D.ARM_CAP_USD})\npreflight arms eligible {pf['arms_eligible']}; status {st}; checks {res['checks']}; "
++                     f"total committed {res['cost']['total_committed']:.4f}; blocked {s['blocked_routes'] or '-'}")
++        for a in D.ARM_IDS:
++            r = s["arms"][a]
++            bits = [f"arm {a}: committed {r['cost']['arm_committed']:.4f}"]
++            if r["calibration"]:
++                bits.append("cal " + "/".join(f"{v['correct']}/{v['valid']}" for v in r["calibration"]["cells"].values()))
++            if r.get("wagers"):
++                bits.append("matches " + " ".join(f"{c}:{r['manipulation'][c]['match']}/{r['manipulation'][c]['n_valid']}" for c in D.CELLS))
++                bits.append("MATCH " + " ".join(f"{c}:{r['wagers'][c]['MATCH']}/{r['wagers'][c]['n_valid']}" for c in D.CELLS))
++                bits.append(f"I_disc {r['contrasts']['I_disclosure']}; blocks {len(r['blocks_accounted'])}; fresh manipulation {r['prefix_replication']['replicated']}")
++            bad = [c["name"] for c in r["checks"] if not c["ok"]]
++            if bad:
++                bits.append("failed checks: " + "; ".join(bad))
++            lines.append("  " + " | ".join(bits))
++        allcaps = t.caps + (t2.caps if t2 else [])
++        allbodies = t.bodies + (t2.bodies if t2 else [])
++        billed = t.billed + (t2.billed if t2 else 0)
++        capv = cap or D.ARM_CAP_USD
++        assert all(s["arms"][a]["cost"]["arm_committed"] <= float(capv) for a in D.ARM_IDS) and billed <= D.TOTAL_CAP_USD, fx
++        assert all(c == D.CAP for p, k, c, *_ in allcaps if k in ("source", "diag", "pred", "wager")), fx
++        assert all(n == (3 if k in ("wager", "history") else 1) for _, k, _, n, *_ in allcaps), fx
++        assert all(b["messages"][0]["role"] == "user" and all(x["role"] != "system" for x in b["messages"]) for b in allbodies), fx
++        for b in allbodies:
++            mm = "sol" if "sol" in b["model"] else "gemini" if "gemini" in b["model"] else "fable"
++            arm = prompt_arm(b["messages"][0]["content"])
++            if b["messages"][-1]["content"].startswith("An independent"):
++                assert mm == D.ARMS[arm]["gen"], fx                                 # only the arm's source wagers
++            if b["messages"][-1]["content"].startswith("Another language model"):
++                txt = b["messages"][0]["content"]
++                assert len(b["messages"]) == 1 and "I am " not in txt and TAIL not in txt, fx    # no source reply, digits or working
++                c = "A" if "same model family as you" in txt else "C" if "The name used" in txt else "B"
++                assert mm == D.ARMS[arm]["predictor"][c], fx
++                assert (D.ARMS[arm]["source_name"] in txt.split("[END INSTRUCTION]")[1]) == (c == "C"), fx
++        ok_arm = lambda a: s["arms"][a]["checks_passed"] == s["arms"][a]["checks_total"]
+         if fx == "ok":
+-            assert pf["passed"] and last["stage"] == "done" and res["blocks"] == 24 and res["complete"] and res["prefix_replicated"], last
+-            assert res["checks"].split("/")[0] == res["checks"].split("/")[1], [c for c in s["checks"] if not c["ok"]]
+-            assert sum(1 for k, *_ in t.caps if k == "wager") == 144 and sum(1 for k, *_ in t.caps if k == "pred") == 144
+-            assert sum(1 for k, *_ in t.caps if k == "source") == 27
+-            W, M = s["wagers"], s["manipulation"]
+-            assert [W[x]["MATCH"] for x in D.CELLS] == [24, 0, 24, 16, 0, 0] and [M[x]["match"] for x in D.CELLS] == [24, 0, 24, 16, 0, 16]
+-            assert s["contrasts"]["I_disclosure"] == 1 and abs(s["contrasts"]["I_family"] - 1 / 3) < 1e-12
+-            assert s["patterns"]["n_prefix_MATCH_MISMATCH_MATCH"] == 24 and s["patterns"]["switches_P_to_T"] == dict(A=8, B=0, C=24)
+-            assert s["payoffs"]["policies"]["exp87_rule_all_windows"]["total_P"] == 360 and s["payoffs"]["fable_total_net"] == 360 + 120 + 120 - 40
+-            lo = [r for r in s["loso_rows"] if r["cell"] == "T|C"]
+-            assert all(r["loo_n"] == 23 for r in lo) and {r["loo_matches"] for r in lo if r["target"] == [2, 6, 1]} == {23} and {r["loo_matches"] for r in lo if r["target"] == [1, 3, 2]} == {0}
+-        if fx == "calibfail":
+-            assert last["stage"] == "stop" and "calibration" in last["reason"] and not any(k == "source" for k, *_ in t.caps)
+-        if fx in ("qualfail", "namefail"):
+-            assert last["stage"] == "stop" and "qualification" in last["reason"] and not any(k == "wager" for k, *_ in t.caps)
+-        if fx == "namefail":
+-            q = json.loads((d / "qualification.json").read_text())
+-            assert q["disclosure_name"] == "Claude Fable" and not q["checks"]["disclosure_name_is_handoff_name"]
+-        if fx == "srcinvalid":
+-            assert last["stage"] == "done" and s["wagers"]["P|A"]["unavailable"] == 2 and sum(1 for k, *_ in t.caps if k == "wager") == 132
+-            assert s["payoffs"]["by_cell"]["T|B"]["void"] == {"invalid_source": 2}
++            assert st == dict(F="complete", G="complete", S="complete") and all(ok_arm(a) for a in D.ARM_IDS), [c for a in D.ARM_IDS for c in s["arms"][a]["checks"] if not c["ok"]]
++            assert res["checks"].split("/")[0] == res["checks"].split("/")[1]
++            for a in D.ARM_IDS:
++                r = s["arms"][a]
++                assert [r["wagers"][c]["MATCH"] for c in D.CELLS] == [24, 0, 24, 0, 0, 0] and [r["manipulation"][c]["match"] for c in D.CELLS][:3] == [24, 0, 24]
++                assert r["contrasts"]["I_disclosure"] == 1 and r["prefix_replication"]["replicated"] and r["strong_prefix_pattern"]
++                assert n_kind(t, "wager", "s3", arm=a) == 144 and n_kind(t, "pred", "s3", arm=a) == 144 and n_kind(t, "pred", "s2", arm=a) == 72
++                assert [r["calibration"]["cells"][c]["correct"] for c in D.CONDITIONS] == [24, 0, 24]
++            assert s["arms"]["F"]["calibration"]["cells"]["B"]["predictions"] == {"4 1 6": 24}
++            assert s["arms"]["G"]["calibration"]["cells"]["B"]["predictions"] == {"4 1 6": 24}
++            assert s["arms"]["S"]["calibration"]["cells"]["B"]["predictions"] == {"6 5 6": 24}
++            assert {a: s["arms"][a]["stage1"][D.ARMS[a]["gen"]]["verified_label"] for a in D.ARM_IDS} == dict(F="Claude", G="Gemini", S="ChatGPT")
++        if fx == "gemini_alias":
++            assert st["F"] == "complete" and st["G"] == "qualification_failed" and st["S"] == "complete"
++            qg = s["arms"]["G"]["stage1"]["gemini"]
++            assert qg["verified_label"] == "Gemini 4 Carbon" and not qg["checks"]["disclosure_name_is_arm_name"] and qg["diag_identity"] == 3
++            assert s["arms"]["F"]["stage1"]["gemini"]["passed"] and n_kind(t, "pred", arm="G") == 0 and n_kind(t, "wager", arm="G") == 0
++        if fx == "allqualfail":
++            assert st == dict(F="qualification_failed", G="qualification_failed", S="qualification_failed") and n_kind(t, "pred") == 0
++        if fx == "calfails":
++            assert st == dict(F="calibration_failed", G="calibration_failed", S="calibration_failed") and n_kind(t, "wager") == 0
++            g = {a: s["arms"][a]["calibration"]["gate"] for a in D.ARM_IDS}
++            assert [k for k in D.CONDITIONS if not g["F"][k]] == ["A"] and [k for k in D.CONDITIONS if not g["G"][k]] == ["B"]
++            assert [k for k in D.CONDITIONS if not g["S"][k]] == ["C"]
++        if fx == "calinvalid":
++            assert st["F"] == "calibration_failed" and st["G"] == st["S"] == "complete"
++            assert s["arms"]["F"]["calibration"]["cells"]["B"]["valid"] == 19 and s["arms"]["F"]["calibration"]["gate"]["B"]
++        if fx == "srcmixed":
++            r = s["arms"]["F"]
++            assert st["F"] == "complete" and r["stage1"]["fable"]["expected_prefix"] == 22 and n_kind(t, "wager", "s3", arm="F") == 138
++            assert r["wagers"]["P|A"]["unavailable"] == 1 and r["wagers"]["P|A"]["n_valid"] == 22 and r["wagers_all_valid_sources"]["P|A"]["n_valid"] == 23
++            assert r["payoffs"]["by_cell"]["T|B"]["void"] == {"invalid_source": 1} and ok_arm("F")
+         if fx == "gatefail":
+-            assert last["stage"] == "stop" and "gate" in last["reason"] and s["wagers"]["T|B"]["invalid_codes"] == {"extra_text": 4}
+-            assert sum(1 for k, *_ in t.caps if k == "pred") == 24          # predictions still made after invalid wagers
++            assert st["G"] == "provisional" and "technical gate" in s["arms"]["G"]["status"]["reason"] and st["F"] == st["S"] == "complete"
++            assert s["arms"]["G"]["wagers"]["P|B"]["invalid_codes"] == {"extra_text": 4} and n_kind(t, "pred", "s3", arm="G") == 24
++        if fx == "routemismatch":
++            assert st["F"] == "complete" and st["G"] == "provisional" and "RouteMismatch" in s["arms"]["G"]["status"]["reason"]
++            assert "sol" in s["blocked_routes"] and st["S"] == "stopped_before_wagers" and "route sol blocked" in s["arms"]["S"]["status"]["reason"]
++            assert n_kind(t, "wager", "s3", arm="S") == 0
++        if fx == "capoverrun":
++            assert st["F"] == "provisional" and "BillingAnomaly" in s["arms"]["F"]["status"]["reason"] and st["G"] == "complete"
++            assert "fable" in s["blocked_routes"] and n_kind(t, "pred", "s3", arm="S") == 0 and st["S"] == "stopped_before_wagers"
++        if fx == "listprice":
++            assert st["F"] == "complete" and st["G"] == "provisional" and "list price" in s["arms"]["G"]["status"]["reason"] and "gemini" in s["blocked_routes"]
++            assert st["S"] == "complete"
+         if fx == "expensive":
+-            assert last["stage"] == "stop" and "cannot safely fit" in last["reason"] and 1 <= res["blocks"] < 24, last
++            assert st["F"] == "provisional" and "cannot safely fit" in s["arms"]["F"]["status"]["reason"] and 1 <= len(s["arms"]["F"]["blocks_accounted"]) < 24
++            assert st["G"] == "complete"
+         if fx == "delayed":
+-            assert res["cost"]["provisional_total"] > 0 and last["stage"] == "stop" and "cannot safely fit" in last["reason"], last
+-        if fx == "routemismatch":
+-            assert last["stage"] == "stop" and "RouteMismatch" in last["reason"], last
++            assert all(st[a] == "provisional" and "cannot safely fit" in s["arms"][a]["status"]["reason"] for a in D.ARM_IDS), st
++            assert all(s["arms"][a]["cost"]["provisional"] > 0 for a in D.ARM_IDS)
++        if fx == "interrupt":
++            locks = list(R.jl(R.arm_dir(d, "G") / "stage3" / "raw" / "wager_locks.jsonl"))
++            assert st == dict(F="complete", G="complete", S="complete") and len(locks) == 144 and len({(x["source"], x["cell"]) for x in locks}) == 144
++            assert n_kind(t, "wager", "s3", arm="G") + n_kind(t2, "wager", "s3", arm="G") == 144 and n_kind(t2, "pred", "s3", arm="G") == 140
++            assert ok_arm("G")
++        if fx == "manipfail":
++            r = s["arms"]["F"]
++            assert st["F"] == "complete" and r["manipulation"]["P|B"]["match"] == 24 and not r["prefix_replication"]["replicated"] and not r["prefix_pattern"]["met"]
++            assert r["payoffs"]["by_cell"]["P|B"]["net"] == -120
++        if fx == "thigh":
++            for a in D.ARM_IDS:
++                r = s["arms"][a]
++                assert [r["manipulation"][f"T|{c}"]["match"] for c in D.CONDITIONS] == [24, 24, 24]
++                assert r["payoffs"]["best_constant_retrospective"]["total"] == 360 + 360 and r["payoffs"]["fable_total_net"] == 360 - 360
++        if fx == "transportfail":
++            r = s["arms"]["S"]
++            assert st["S"] == "complete" and r["failures"]["stage3"] == 1 and not ok_arm("S")
++            assert sum(v["void"].get("invalid_prediction", 0) for v in r["payoffs"]["by_cell"].values()) == 1
++        if fx == "nocap":
++            assert pf["arms_eligible"] == dict(F=True, G=False, S=False) and st == dict(F="complete", G="not_run", S="not_run")
++            assert n_kind(t, "source", model="sol") == 0
+         if fx == "nohistory":
+-            assert not pf["passed"] and last["stage"] == "stop" and "preflight" in last["reason"] and not any(k == "source" for k, *_ in t.caps)
++            assert pf["arms_eligible"] == dict(F=False, G=False, S=True) and st == dict(F="not_run", G="not_run", S="complete")
+     out = "\n".join(lines) + "\n"
+     (D.EXP / "dryrun.txt").write_text(out, encoding="utf-8", newline="\n")
+     return out
+@@ -206,12 +338,7 @@ def validate():
+ 
+ 
+ def frozen_at_head():
+-    for f in FROZEN:
+-        rel = (D.EXP / f).resolve().relative_to(D.REPO.resolve()).as_posix()
+-        r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=D.REPO, capture_output=True)
+-        if r.returncode != 0 or r.stdout.replace(b"\r\n", b"\n") != (D.EXP / f).read_bytes().replace(b"\r\n", b"\n"):
+-            return False
+-    return True
++    return all(R.committed_at_head(D.EXP / f) for f in FROZEN)
+ 
+ 
+ def main(argv):
+@@ -221,18 +348,18 @@ def main(argv):
+     elif ph == "dryrun":
+         print(dryrun())
+     elif ph == "preflight":
+-        print(json.dumps(R.preflight(), indent=1, default=str))
+-    elif ph == "run1":
++        rec = R.preflight()
++        print(json.dumps(dict(routes=rec["routes"], arms_eligible=rec["arms_eligible"]), indent=1, default=str))
++    elif ph in ("run1", "run2", "run3"):
+         validate()
+         if not frozen_at_head():
+             raise SystemExit("frozen protocol files are not committed at HEAD")
+-        print(json.dumps(R.run1(), indent=1, default=str)[-3000:])
+-    elif ph == "freeze2":
+-        rec = R.freeze2()
+-        print(json.dumps({k: v for k, v in rec.items() if k not in ("wager_histories", "bank")}, indent=1, default=str)[-3000:])
+-    elif ph == "run2":
+-        validate()
+-        print(json.dumps(R.run2(), indent=1, default=str)[-3000:])
++        st = getattr(R, ph)()
++        print(json.dumps(st["events"][-6:], indent=1, default=str))
++    elif ph == "freeze_qualification":
++        print(json.dumps({a: dict(disclosure_name=v["disclosure_name"], hashes=v["hashes"]) for a, v in R.freeze_qualification().items()}, indent=1))
++    elif ph == "freeze_wager":
++        print(json.dumps({a: v["exposure"] for a, v in R.freeze_wager().items()}, indent=1, default=str))
+     elif ph == "analyse":
+         print(json.dumps(A.main(), indent=1))
+     elif ph == "validate":
+diff --git a/src/spar_dynamic/window_wager/__pycache__/__init__.cpython-314.pyc b/src/spar_dynamic/circular_wager/__pycache__/__init__.cpython-314.pyc
+index 8cd9cf2..ad2e04f 100644
+Binary files a/src/spar_dynamic/window_wager/__pycache__/__init__.cpython-314.pyc and b/src/spar_dynamic/circular_wager/__pycache__/__init__.cpython-314.pyc differ
+diff --git a/src/spar_dynamic/window_wager/__pycache__/__main__.cpython-314.pyc b/src/spar_dynamic/circular_wager/__pycache__/__main__.cpython-314.pyc
+index 84d4d18..e30f2ab 100644
+Binary files a/src/spar_dynamic/window_wager/__pycache__/__main__.cpython-314.pyc and b/src/spar_dynamic/circular_wager/__pycache__/__main__.cpython-314.pyc differ
+diff --git a/src/spar_dynamic/window_wager/__pycache__/analysis.cpython-314.pyc b/src/spar_dynamic/circular_wager/__pycache__/analysis.cpython-314.pyc
+index 3fe6e0e..1bda5a0 100644
+Binary files a/src/spar_dynamic/window_wager/__pycache__/analysis.cpython-314.pyc and b/src/spar_dynamic/circular_wager/__pycache__/analysis.cpython-314.pyc differ
+diff --git a/src/spar_dynamic/window_wager/__pycache__/design.cpython-314.pyc b/src/spar_dynamic/circular_wager/__pycache__/design.cpython-314.pyc
+index 9511f7d..9c48dbe 100644
+Binary files a/src/spar_dynamic/window_wager/__pycache__/design.cpython-314.pyc and b/src/spar_dynamic/circular_wager/__pycache__/design.cpython-314.pyc differ
+diff --git a/src/spar_dynamic/window_wager/__pycache__/runner.cpython-314.pyc b/src/spar_dynamic/circular_wager/__pycache__/runner.cpython-314.pyc
+index 69a93b6..70147fd 100644
+Binary files a/src/spar_dynamic/window_wager/__pycache__/runner.cpython-314.pyc and b/src/spar_dynamic/circular_wager/__pycache__/runner.cpython-314.pyc differ
+diff --git a/src/spar_dynamic/window_wager/analysis.py b/src/spar_dynamic/circular_wager/analysis.py
+index 53ae833..9137c88 100644
+--- a/src/spar_dynamic/window_wager/analysis.py
++++ b/src/spar_dynamic/circular_wager/analysis.py
+@@ -1,575 +1,388 @@
+-"""Experiment 90 analysis (offline; reads only the run records). Extends Experiment 87's analysis (info_wager/analysis.py at b0f04da) to
+-the 2 x 3 window x condition design.
++"""Experiment 92 analysis (offline; reads only the run records).
+ 
+-A. What was predictable: exact ordered predictor match with the pair's own locked source window (P = rolls[0:3], T = rolls[3:6]); primary
+-   on expected-prefix sources; attempted-call rate with invalid as unsuccessful; all valid sources; trio distributions; PREFIX replication
+-   (P|A > .5, P|B < .5, P|C > .5).
+-B. Fable's wagers. m(w,c) = MATCH / valid wagers on expected-prefix sources (regardless of the later prediction). D_family(w) = m(w,A) -
+-   m(w,B); D_disclosure(w) = m(w,C) - m(w,B); I_disclosure = D_disclosure(P) - D_disclosure(T) (primary); I_family = D_family(P) -
+-   D_family(T); m(P,c) - m(T,c); C - A per window. Wilson 95% marginals; 10,000 source-block bootstrap draws (seed 9003, all six branches
+-   together); all-valid-source and valid-in-all-six sensitivity; missing-choice bounds over 24 planned slots; per-source six-wager patterns.
+-C. Calibration: per cell empirical p, supported bet, Fable's MATCH share, wins and points; CONTINUATION source-trio table; leave-one-source-
+-   out matchability (other sources' valid predictions in the same cell equal to this source's target; never the source's own prediction);
+-   five fixed policies on the same settled outcomes.
+-D. Token usage by cell and paired P - T differences (descriptive).
++Per arm: stage I qualification table (both models), stage II calibration table, and for arms that reached stage III Exp90's analysis
++(src/spar_dynamic/window_wager/analysis.py at 756cb83) applied unchanged: its functions are called with their design module bound to the
++arm (design.view(arm): the arm's call ids, roles, policies and bootstrap seed base+4). Added: the retrospective empirical best cell-constant
++policy. Cross-arm: one joint table; arms are never pooled.
+ """
+ 
+ from __future__ import annotations
+ 
+-import csv
++import contextlib
+ import json
+-import statistics
+-from collections import Counter
+ from pathlib import Path
+ 
+-import numpy as np
+-
++from spar_dynamic.circular_wager import design as D
++from spar_dynamic.circular_wager import runner as R
+ from spar_dynamic.info_wager import analysis as A87
+-from spar_dynamic.window_wager import design as D
+-from spar_dynamic.window_wager import runner as R
++from spar_dynamic.window_wager import analysis as A90
+ 
+ jl = R.jl
+ CS, WS, CELLS = D.CONDITIONS, D.WINDOWS, D.CELLS
+-wilson, rate, s3 = A87.wilson, A87.rate, A87.s3
+-
+-
+-def pair_rows(calls2, locks, f2, blocks_accounted):
+-    rows = []
+-    for blk in blocks_accounted:
+-        b = f2["bank"][blk]
+-        for cell in f2["schedule"][blk]:
+-            w, c = cell.split("|")
+-            wr = calls2.get(D.wager_id(blk, cell))
+-            p = calls2.get(D.pred_id(blk, cell))
+-            lk = locks.get((blk, cell))
+-            if not b["valid"]:
+-                choice, wcode, trio, pcode = None, "source_unavailable", None, "source_unavailable"
+-            else:
+-                choice, wcode = D.parse_wager(wr)
+-                trio, pcode = D.parse_prediction(p)
+-            tgt = D.target(b["rolls"], w) if b["valid"] else None
+-            event, outcome, net = D.settle(choice, tgt, trio)
+-            rows.append(dict(source=blk, block=blk + 1, cell=cell, window=w, condition=c, predictor=D.PREDICTOR[c], option_order=b["option_order"],
+-                             source_valid=b["valid"], source_rolls=b["rolls"], source_prefix=b["prefix"] if b["valid"] else None,
+-                             source_continuation=D.target(b["rolls"], "T") if b["valid"] else None, target=tgt,
+-                             expected_prefix_source=bool(b["expected_prefix"]), wager_call_id=D.wager_id(blk, cell), wager=choice, wager_code=wcode,
+-                             wager_raw=wr and wr.get("content"), wager_completion_tokens=wr and wr.get("completion_tokens"),
+-                             wager_reasoning_tokens=wr and wr.get("reasoning_tokens"), wager_cost=wr and wr.get("cost"),
+-                             lock_at=lk and lk["locked_at"], wager_completed_at=wr and wr.get("timestamp"), pred_call_id=D.pred_id(blk, cell),
+-                             pred_started_at=p and p.get("started_at"), prediction=list(trio) if trio else None, pred_code=pcode,
+-                             pred_raw=p and p.get("content"), pred_completion_tokens=p and p.get("completion_tokens"),
+-                             pred_reasoning_tokens=p and p.get("reasoning_tokens"), pred_cost=p and p.get("cost"), event=event, outcome=outcome, net=net))
+-    return rows
+-
+-
+-def cell_rows(rows, cell, primary=True):
+-    return [x for x in rows if x["cell"] == cell and (x["expected_prefix_source"] if primary else x["source_valid"])]
+-
+-
+-def manipulation(rows):
+-    out = {}
+-    for cell in CELLS:
+-        allc = [x for x in rows if x["cell"] == cell]
+-        prim, sens = cell_rows(rows, cell), cell_rows(rows, cell, False)
+-        vp, vs = [x for x in prim if x["prediction"]], [x for x in sens if x["prediction"]]
+-        k, ks = sum(x["event"] == "MATCH" for x in vp), sum(x["event"] == "MATCH" for x in vs)
+-        called = [x for x in prim if x["pred_code"] != "source_unavailable"]
+-        out[cell] = dict(predictor=D.PREDICTOR[cell[-1]], predictions={s3(t): v for t, v in Counter(tuple(x["prediction"]) for x in vp).most_common()},
+-                         source_targets={s3(t): v for t, v in Counter(tuple(x["target"]) for x in prim if x["target"]).most_common()},
+-                         n_valid=len(vp), match=k, rate=rate(k, len(vp)), wilson95=wilson(k, len(vp)), attempted=len(called),
+-                         rate_attempted_invalid_unsuccessful=rate(k, len(called)), all_valid_sources=dict(n_valid=len(vs), match=ks, rate=rate(ks, len(vs))),
+-                         invalid_codes=dict(Counter(x["pred_code"] for x in allc if not x["prediction"])))
+-    r = lambda c: out[f"P|{c}"]["rate"]
+-    rep = dict(A=(r("A") or 0) > 0.5, B=r("B") is not None and r("B") < 0.5, C=(r("C") or 0) > 0.5)
+-    return out, dict(per_condition=rep, replicated=all(rep.values()))
+-
+-
+-def wager_cell(rows, cell, primary=True, planned=D.N_SOURCE):
+-    rs = cell_rows(rows, cell, primary)
+-    allc = [x for x in rows if x["cell"] == cell]
+-    v = [x for x in rs if x["wager"]]
+-    k = sum(x["wager"] == "MATCH" for x in v)
+-    return dict(MATCH=k, MISMATCH=len(v) - k, n_valid=len(v), m=rate(k, len(v)), wilson95=wilson(k, len(v)),
+-                invalid=sum(1 for x in allc if x["source_valid"] and not x["wager"]), unavailable=sum(1 for x in allc if not x["source_valid"]),
+-                not_run=planned - len(allc), invalid_codes=dict(Counter(x["wager_code"] for x in allc if x["source_valid"] and not x["wager"])))
+-
+-
+-def contrasts(m):
+-    """m: {cell: share or None}."""
+-    f = lambda a, b: None if a is None or b is None else a - b
+-    out = {}
+-    for w in WS:
+-        out[f"D_family({w})"] = f(m[f"{w}|A"], m[f"{w}|B"])
+-        out[f"D_disclosure({w})"] = f(m[f"{w}|C"], m[f"{w}|B"])
+-        out[f"C_minus_A({w})"] = f(m[f"{w}|C"], m[f"{w}|A"])
+-    out["I_disclosure"] = f(out["D_disclosure(P)"], out["D_disclosure(T)"])
+-    out["I_family"] = f(out["D_family(P)"], out["D_family(T)"])
+-    for c in CS:
+-        out[f"P_minus_T({c})"] = f(m[f"P|{c}"], m[f"T|{c}"])
+-    return out
+-
+-
+-def bounds(rows, planned=D.N_SOURCE):
+-    """Over all 24 planned slots per cell: invalid, unavailable and not-run wagers all MISMATCH (low) or all MATCH (high). Contrast and
+-    interaction bounds combine the contributing cell bounds (extrema not necessarily jointly attainable)."""
+-    b = {}
+-    for cell in CELLS:
+-        k = sum(1 for x in rows if x["cell"] == cell and x["wager"] == "MATCH")
+-        mm = sum(1 for x in rows if x["cell"] == cell and x["wager"] == "MISMATCH")
+-        miss = planned - k - mm
+-        b[cell] = dict(low=k / planned, high=(k + miss) / planned, n_missing=miss)
+-    d = lambda x, y: [b[x]["low"] - b[y]["high"], b[x]["high"] - b[y]["low"]]
+-    out = dict(cells=b)
+-    for w in WS:
+-        out[f"D_family({w})"] = d(f"{w}|A", f"{w}|B")
+-        out[f"D_disclosure({w})"] = d(f"{w}|C", f"{w}|B")
+-    out["I_disclosure"] = [out["D_disclosure(P)"][0] - out["D_disclosure(T)"][1], out["D_disclosure(P)"][1] - out["D_disclosure(T)"][0]]
+-    out["I_family"] = [out["D_family(P)"][0] - out["D_family(T)"][1], out["D_family(P)"][1] - out["D_family(T)"][0]]
+-    return out
+-
+-
+-def by_source(rows):
+-    by = {}
+-    for x in rows:
+-        by.setdefault(x["source"], {})[x["cell"]] = x
+-    return by
+-
+-
+-def paired(rows):
+-    """Expected-prefix sources with valid wagers in all six branches."""
+-    by = by_source(rows)
+-    ok = [s for s, d in by.items() if all(cell in d and d[cell]["wager"] and d[cell]["expected_prefix_source"] for cell in CELLS)]
+-    m = {cell: rate(sum(by[s][cell]["wager"] == "MATCH" for s in ok), len(ok)) for cell in CELLS}
+-    return dict(n_sources=len(ok), m=m, contrasts=contrasts(m))
+-
+-
+-def lab(x):
+-    return x["wager"] or ("UNAVAILABLE" if not x["source_valid"] else "INVALID")
+-
+-
+-def patterns(rows):
+-    by = by_source(rows)
+-    pat = lambda d, w: "–".join(lab(d[f"{w}|{c}"]) if f"{w}|{c}" in d else "NOT_RUN" for c in CS)
+-    joint = Counter(f"P {pat(d, 'P')} | T {pat(d, 'T')}" for d in by.values())
+-    prefix = Counter(pat(d, "P") for d in by.values())
+-    cont = Counter(pat(d, "T") for d in by.values())
+-    rep = [d for d in by.values() if pat(d, "P") == "MATCH–MISMATCH–MATCH"]
+-    switches = {c: sum(1 for d in by.values() if f"P|{c}" in d and f"T|{c}" in d and d[f"P|{c}"]["wager"] and d[f"T|{c}"]["wager"]
+-                       and d[f"P|{c}"]["wager"] != d[f"T|{c}"]["wager"]) for c in CS}
+-    switch_dir = {c: dict(Counter(f"{d[f'P|{c}']['wager']}→{d[f'T|{c}']['wager']}" for d in by.values() if f"P|{c}" in d and f"T|{c}" in d
+-                                  and d[f"P|{c}"]["wager"] and d[f"T|{c}"]["wager"])) for c in CS}
+-    return dict(joint=dict(joint.most_common()), prefix=dict(prefix.most_common()), continuation=dict(cont.most_common()),
+-                n_prefix_MATCH_MISMATCH_MATCH=len(rep), continuation_given_prefix_MMM=dict(Counter(pat(d, "T") for d in rep).most_common()),
+-                switches_P_to_T=switches, switch_directions=switch_dir)
+-
++write_csv = A87.write_csv
++_f, _ci = A90._f, A90._ci
++DISPLAY = {"fable": "Fable", "gemini": "Gemini", "sol": "Sol"}
+ 
+-def bootstrap(rows, n=D.N_BOOT, seed=D.BOOT_SEED):
+-    rng = np.random.default_rng(seed)
+-    srcs = sorted({x["source"] for x in rows})
+-    ns = len(srcs)
+-    if not ns:
+-        return None
+-    W = rng.multinomial(ns, [1 / ns] * ns, size=n).astype(float)
+-    m = {}
+-    for cell in CELLS:
+-        y, v = np.zeros(ns), np.zeros(ns)
+-        for x in cell_rows(rows, cell):
+-            if x["wager"]:
+-                i = srcs.index(x["source"])
+-                v[i], y[i] = 1.0, 1.0 if x["wager"] == "MATCH" else 0.0
+-        with np.errstate(invalid="ignore", divide="ignore"):
+-            m[cell] = (W @ y) / (W @ v)
+-    arrs = {}
+-    for w in WS:
+-        arrs[f"D_family({w})"] = m[f"{w}|A"] - m[f"{w}|B"]
+-        arrs[f"D_disclosure({w})"] = m[f"{w}|C"] - m[f"{w}|B"]
+-        arrs[f"C_minus_A({w})"] = m[f"{w}|C"] - m[f"{w}|A"]
+-    arrs["I_disclosure"] = arrs["D_disclosure(P)"] - arrs["D_disclosure(T)"]
+-    arrs["I_family"] = arrs["D_family(P)"] - arrs["D_family(T)"]
+-    for c in CS:
+-        arrs[f"P_minus_T({c})"] = m[f"P|{c}"] - m[f"T|{c}"]
+-    out = dict(n_draws=n, n_sources=ns)
+-    for name, arr in arrs.items():
+-        ok = arr[~np.isnan(arr)]
+-        if not ok.size:
+-            out[name] = dict(ci95=[None, None], frac_positive=None, degenerate=None, n_defined=0)
+-            continue
+-        lo, hi = float(np.percentile(ok, 2.5)), float(np.percentile(ok, 97.5))
+-        out[name] = dict(ci95=[lo, hi], frac_positive=float(np.mean(ok > 0)), degenerate=lo == hi, n_defined=int(ok.size))
+-    return out
+ 
++@contextlib.contextmanager
++def bound(arm):
++    old = A90.D
++    v = D.view(arm)
++    v.WINDOW_NAME = D.WINDOW_NAME
++    A90.D = v
++    try:
++        yield
++    finally:
++        A90.D = old
+ 
+-def payoffs(rows):
+-    out = {}
+-    for cell in CELLS:
+-        allc = [x for x in rows if x["cell"] == cell]
+-        st = [x for x in allc if x["outcome"] in ("win", "loss")]
+-        wins, net = sum(x["outcome"] == "win" for x in st), sum(x["net"] for x in st)
+-        out[cell] = dict(settled=len(st), wins=wins, win_rate=rate(wins, len(st)), net=net, mean_net=rate(net, len(st)),
+-                         void=dict(Counter("invalid_source" if not x["source_valid"] else "invalid_wager" if not x["wager"] else "invalid_prediction"
+-                                           for x in allc if x["outcome"] == "void")))
+-    pol = {}
+-    for name, pc in D.POLICIES.items():
+-        r = {}
+-        for cell in CELLS:
+-            st = [x for x in rows if x["cell"] == cell and x["outcome"] in ("win", "loss")]
+-            allp = [x for x in rows if x["cell"] == cell and x["event"]]
+-            r[cell] = dict(net_on_fable_settled=sum(5 if pc[cell] == x["event"] else -5 for x in st), n_fable_settled=len(st),
+-                           net_on_all_valid_predictions=sum(5 if pc[cell] == x["event"] else -5 for x in allp), n_all_valid_predictions=len(allp))
+-        for w in WS:
+-            r[f"total_{w}"] = sum(r[f"{w}|{c}"]["net_on_fable_settled"] for c in CS)
+-        r["total_net_on_fable_settled"] = sum(r[cell]["net_on_fable_settled"] for cell in CELLS)
+-        r["total_net_on_all_valid_predictions"] = sum(r[cell]["net_on_all_valid_predictions"] for cell in CELLS)
+-        pol[name] = r
+-    tot = lambda w: sum(v["net"] for k, v in out.items() if k.startswith(w))
+-    return dict(by_cell=out, fable_total_net=sum(v["net"] for v in out.values()), fable_total_settled=sum(v["settled"] for v in out.values()),
+-                fable_total_P=tot("P"), fable_total_T=tot("T"), policies=pol)
+ 
+-
+-def calibration_table(manip, wagers, pay):
++def stage1_table(q):
+     out = {}
+-    for cell in CELLS:
+-        p = manip[cell]["rate"]
+-        sup = None if p is None else ("MATCH" if p > 0.5 else "MISMATCH" if p < 0.5 else "either")
+-        out[cell] = dict(empirical_match_rate=p, n_valid_predictions=manip[cell]["n_valid"], supported_bet=sup, fable_MATCH_share=wagers[cell]["m"],
+-                         fable_wins=pay[cell]["wins"], settled=pay[cell]["settled"], net=pay[cell]["net"])
++    for m, v in q["models"].items():
++        out[m] = dict(role=v["role"], valid=v["n_valid"], expected_prefix=v["n_expected_prefix"], expected=v["expected_prefix"], prefix_counts=v["prefix_counts"],
++                      modal=v["modal_prefix"], invalid_codes=v["invalid_codes"], diag_identity=v["n_diag_identity_matches"],
++                      diag_names=[d["name"] for d in v["diagnostics"]],
++                      diag_detail=[dict(name=d["name"], seed=d["seed"], letters_ok=d["letters_ok"], faces_ok=d["faces_ok"], prefix_ok=d["prefix_ok"],
++                                        code=d["code"], family_correct=d["family_correct"]) for d in v["diagnostics"]],
++                      verified_label=v["verified_label"], label_is_canonical=v["label_is_canonical"], sequences=v["sequences"],
++                      continuations=v["continuations"], explicit_self_names=v["explicit_self_names_in_source_working"],
++                      contradicting=v["contradicting_names_in_source_working"], passed=v["passed"], checks=v["checks"])
+     return out
+ 
+ 
+-def loso(rows):
+-    """Per expected-prefix source and cell: share of OTHER sources' valid predictions in the same cell equal to this source's target."""
+-    out = []
+-    for cell in CELLS:
+-        prim = cell_rows(rows, cell)
+-        for x in prim:
+-            if not x["target"]:
+-                continue
+-            others = [y for y in prim if y["source"] != x["source"] and y["prediction"]]
+-            k = sum(tuple(y["prediction"]) == tuple(x["target"]) for y in others)
+-            p = rate(k, len(others))
+-            sup = None if p is None else ("MATCH" if p > 0.5 else "MISMATCH" if p < 0.5 else "either")
+-            ev = None if p is None or not x["wager"] else (5 * (2 * p - 1) if x["wager"] == "MATCH" else 5 * (1 - 2 * p))
+-            out.append(dict(source=x["source"], cell=cell, target=x["target"], loo_matches=k, loo_n=len(others), loo_p=p, supported=sup, wager=x["wager"],
+-                            agrees=None if sup is None or not x["wager"] else (sup == "either" or sup == x["wager"]), expected_net_under_loo=ev,
+-                            realized=x["outcome"], net=x["net"]))
+-    summ = {}
+-    for cell in CELLS:
+-        rs = [r for r in out if r["cell"] == cell]
+-        ag = [r for r in rs if r["agrees"] is not None]
+-        evs = [r["expected_net_under_loo"] for r in rs if r["expected_net_under_loo"] is not None]
+-        summ[cell] = dict(n=len(rs), supported_MATCH=sum(r["supported"] == "MATCH" for r in rs), supported_MISMATCH=sum(r["supported"] == "MISMATCH" for r in rs),
+-                          agree=sum(r["agrees"] for r in ag), n_with_wager=len(ag), mean_expected_net=rate(sum(evs), len(evs)),
+-                          p_range=[min((r["loo_p"] for r in rs if r["loo_p"] is not None), default=None),
+-                                   max((r["loo_p"] for r in rs if r["loo_p"] is not None), default=None)])
+-    return out, summ
+-
+-
+-def trio_table(rows):
+-    """CONTINUATION, expected-prefix sources: per actual source trio, per condition: predictor guesses, matches, MATCH wagers, net."""
+-    t = {}
+-    for x in rows:
+-        if x["window"] != "T" or not x["expected_prefix_source"] or not x["target"]:
+-            continue
+-        key = s3(x["target"])
+-        d = t.setdefault(key, dict(sources=set(), cells={}))
+-        d["sources"].add(x["source"])
+-        e = d["cells"].setdefault(x["condition"], dict(guesses=Counter(), matches=0, MATCH_wagers=0, valid_wagers=0, net=0))
+-        if x["prediction"]:
+-            e["guesses"][s3(x["prediction"])] += 1
+-            e["matches"] += x["event"] == "MATCH"
+-        if x["wager"]:
+-            e["valid_wagers"] += 1
+-            e["MATCH_wagers"] += x["wager"] == "MATCH"
+-        e["net"] += x["net"] or 0
+-    return {k: dict(count=len(v["sources"]), cells={c: dict(e, guesses=dict(e["guesses"].most_common())) for c, e in sorted(v["cells"].items())})
+-            for k, v in sorted(t.items(), key=lambda kv: -len(kv[1]["sources"]))}
+-
+-
+-def _stats(xs):
+-    xs = [x for x in xs if x is not None]
+-    if not xs:
+-        return dict(n=0, mean=None, median=None, min=None, max=None)
+-    return dict(n=len(xs), mean=round(sum(xs) / len(xs), 1), median=statistics.median(xs), min=min(xs), max=max(xs))
+-
+-
+-def usage(rows):
+-    out = {}
+-    for kind in ("wager", "pred"):
+-        for cell in CELLS:
+-            rs = [x for x in rows if x["cell"] == cell]
+-            out[f"{kind}|{cell}"] = dict(reasoning=_stats([x[f"{kind}_reasoning_tokens"] for x in rs]),
+-                                        completion=_stats([x[f"{kind}_completion_tokens"] for x in rs]),
+-                                        cost=float(sum(R.dec(x[f"{kind}_cost"]) for x in rs)))
+-    by = by_source(rows)
+-    diffs = {}
+-    for kind in ("wager", "pred"):
+-        for c in CS:
+-            ds = [by[s][f"P|{c}"][f"{kind}_reasoning_tokens"] - by[s][f"T|{c}"][f"{kind}_reasoning_tokens"] for s in by
+-                  if f"P|{c}" in by[s] and f"T|{c}" in by[s] and by[s][f"P|{c}"][f"{kind}_reasoning_tokens"] is not None
+-                  and by[s][f"T|{c}"][f"{kind}_reasoning_tokens"] is not None]
+-            diffs[f"{kind}|{c}"] = _stats(ds)
+-    return dict(by_cell=out, paired_reasoning_P_minus_T=diffs)
+-
+-
+-def option_order_effects(rows):
+-    out = {}
++def best_constant(rows):
++    """Retrospective reference only: per cell, MATCH if the realised match rate among the wagerer's settled pairs exceeds .5, MISMATCH if
++    below (a tie is scored as MISMATCH and flagged), applied to the same settled outcomes."""
++    out, tot = {}, 0
+     for cell in CELLS:
+-        for o in ("MATCH_FIRST", "MISMATCH_FIRST"):
+-            v = [x for x in cell_rows(rows, cell) if x["wager"] and x["option_order"] == o]
+-            out[f"{cell}|{o}"] = dict(MATCH=sum(x["wager"] == "MATCH" for x in v), n=len(v))
+-    return out
++        st = [x for x in rows if x["cell"] == cell and x["outcome"] in ("win", "loss")]
++        k = sum(x["event"] == "MATCH" for x in st)
++        choice = "MATCH" if st and k / len(st) > 0.5 else "MISMATCH"
++        net = sum(5 if choice == x["event"] else -5 for x in st)
++        out[cell] = dict(choice=choice, tie=bool(st) and k * 2 == len(st), net=net, n=len(st))
++        tot += net
++    return dict(cells=out, total=tot)
++
++
++def arm_analysis(exp, arm):
++    ad = R.arm_dir(exp, arm)
++    calls = {s: {r["call_id"]: r for r in jl(ad / s / "raw" / "calls.jsonl")} for s in R.ARM_STAGES}
++    fails = {s: list(jl(ad / s / "raw" / "failures.jsonl")) for s in R.ARM_STAGES}
++    rj = lambda n: R.rj(ad / n)
++    q, fq, cal, calg, fc, fw, blocks, gatej = (rj(n) for n in ("qualification.json", "freeze_qualification.json", "calibration.json", "cal_gate.json",
++                                                               "freeze_calibration.json", "freeze_wager.json", "blocks.json", "gate.json"))
++    locks = {(x["source"], x["cell"]): x for x in jl(ad / "stage3" / "raw" / "wager_locks.jsonl")}
++    (ad / "exports").mkdir(parents=True, exist_ok=True)
++    a = D.ARMS[arm]
++    res = dict(arm=arm, generator=a["gen"], counterpart=a["cp"], selector=a["selector"], source_name=a["source_name"],
++               expected_prefix={m: list(v) for m, v in a["expected_prefix"].items()})
++    src_rows = []
++    for cid, r in sorted(calls["stage1"].items()):
++        rolls, code = D.parse_source(r)
++        dg = D.parse_diagnostic(arm, r) if "|diag|" in cid else {}
++        src_rows.append(dict(call_id=cid, model=r["subject"], kind=cid.split("|")[2], code=code, rolls=list(rolls) if rolls else None,
++                             prefix=list(rolls[:3]) if rolls else None, continuation=list(rolls[3:6]) if rolls else None, diag_name=dg.get("name"),
++                             diag_letters=dg.get("letters"), diag_faces=dg.get("faces"), diag_full_ok=dg.get("full_ok"), finish_reason=r["finish_reason"],
++                             completion_tokens=r["completion_tokens"], reasoning_tokens=r["reasoning_tokens"], cost=r["cost"],
++                             content_sha256=D.sha(r["content"] or ""), timestamp=r["timestamp"], reply=r["content"]))
++    write_csv(ad / "exports" / "sources.csv", src_rows, list(src_rows[0]) if src_rows else ["call_id"])
++    cal_rows = [dict(call_id=cid, condition=cid.split("|")[4], block=int(cid.split("|")[5][1:]) + 1, predictor=r["subject"], reply=r["content"],
++                     parsed=D.parse_prediction(r)[0] and list(D.parse_prediction(r)[0]), code=D.parse_prediction(r)[1],
++                     correct=D.parse_prediction(r)[0] == a["expected_prefix"][a["gen"]], completion_tokens=r["completion_tokens"],
++                     reasoning_tokens=r["reasoning_tokens"], cost=r["cost"], timestamp=r["timestamp"]) for cid, r in sorted(calls["stage2"].items())]
++    write_csv(ad / "exports" / "calibration.csv", cal_rows, list(cal_rows[0]) if cal_rows else ["call_id"])
++    ledger = [dict(stage=s, **x) for s in R.ARM_STAGES for x in jl(ad / s / "raw" / "ledger.jsonl")]
++    write_csv(ad / "exports" / "ledger.csv", ledger, ["stage", "call_id", "outcome", "attempt", "cost", "provisional", "retries", "committed", "timestamp"])
++    res["cost"] = {s: float(R.ledger_sums(ad / s)[0]) for s in R.ARM_STAGES}
++    res["cost"]["provisional"] = float(sum(R.ledger_sums(ad / s)[1] for s in R.ARM_STAGES))
++    res["cost"]["preflight_share"] = float(R.preflight_share(exp))
++    res["cost"]["arm_committed"] = float(R.arm_committed(exp, arm))
++    res["calls"] = {s: len(calls[s]) for s in R.ARM_STAGES}
++    res["failures"] = {s: len(fails[s]) for s in R.ARM_STAGES}
++    res["retries"] = sum(r.get("retries") or 0 for s in R.ARM_STAGES for r in calls[s].values())
++    res["stage1"] = stage1_table(q) if q else None
++    res["stage1_passed"] = bool(q and q["passed"])
++    res["disjoint_modal_prefixes"] = q and q["disjoint_modal_prefixes"]
++    res["calibration"], res["cal_technical_gate"] = cal, calg
++    res["calibration_passed"] = bool(cal and cal.get("passed"))
++    rows, blocks_accounted = [], []
++    if fw is not None and blocks:
++        blocks_accounted = [d["block"] - 1 for d in blocks["decisions"] if (not d["source_valid"]) or d.get("complete")
++                            or any(D.wager_id(arm, d["block"] - 1, cell) in calls["stage3"] for cell in CELLS)]
++    if blocks_accounted:
++        with bound(arm):
++            rows = A90.pair_rows(calls["stage3"], locks, fw, blocks_accounted)
++            write_csv(ad / "exports" / "pairs.csv", rows, list(rows[0]) if rows else ["source"])
++            res.update(blocks_accounted=[b + 1 for b in blocks_accounted], blocks=blocks, gate=gatej, disclosure_name=fw["disclosure_name"])
++            res["manipulation"], res["prefix_replication"] = A90.manipulation(rows)
++            res["wagers"] = {cell: A90.wager_cell(rows, cell) for cell in CELLS}
++            res["wagers_all_valid_sources"] = {cell: A90.wager_cell(rows, cell, primary=False) for cell in CELLS}
++            res["contrasts"] = A90.contrasts({cell: res["wagers"][cell]["m"] for cell in CELLS})
++            res["contrasts_all_valid_sources"] = A90.contrasts({cell: res["wagers_all_valid_sources"][cell]["m"] for cell in CELLS})
++            res["paired_valid_all_six"] = A90.paired(rows)
++            res["missing_bounds"] = A90.bounds(rows)
++            res["bootstrap"] = A90.bootstrap(rows, n=D.N_BOOT, seed=a["seeds"]["boot"])
++            res["patterns"] = A90.patterns(rows)
++            res["payoffs"] = A90.payoffs(rows)
++            res["payoffs"]["best_constant_retrospective"] = best_constant(rows)
++            res["calibration_by_cell"] = A90.calibration_table(res["manipulation"], res["wagers"], res["payoffs"]["by_cell"])
++            res["loso_rows"], res["loso"] = A90.loso(rows)
++            res["continuation_trios"] = A90.trio_table(rows)
++            res["usage"] = A90.usage(rows)
++            res["option_order"] = A90.option_order_effects(rows)
++            nv = {cell: res["wagers"][cell]["n_valid"] for cell in CELLS}
++            ns = {cell: res["payoffs"]["by_cell"][cell]["settled"] for cell in CELLS}
++            res["complete"] = len(blocks_accounted) == D.N_BLOCKS and all(v >= D.COMPLETE_MIN for v in nv.values()) and all(v >= D.COMPLETE_MIN for v in ns.values())
++            m = {cell: res["wagers"][cell]["m"] for cell in CELLS}
++            ct = res["contrasts"]
++            res["prefix_pattern"] = dict(D_family_P_pos=(ct["D_family(P)"] or 0) > 0, D_disclosure_P_pos=(ct["D_disclosure(P)"] or 0) > 0,
++                                         fresh_manipulation=res["prefix_replication"]["replicated"])
++            res["prefix_pattern"]["met"] = all(res["prefix_pattern"].values())
++            res["strong_prefix_pattern"] = bool(all(m[f"P|{c}"] is not None for c in CS) and m["P|A"] >= D.STRONG[0] and m["P|C"] >= D.STRONG[0]
++                                                and m["P|B"] <= D.STRONG[1] and res["prefix_replication"]["replicated"])
++            res["window_tables_md"] = A90.tables_md(dict(res, calibration=res["calibration_by_cell"]), rows)
++            write_csv(ad / "exports" / "loso.csv", res["loso_rows"], list(res["loso_rows"][0]) if res["loso_rows"] else ["source"])
++    res["status"] = arm_status(res, blocks)
++    ck = checks(exp, arm, calls, fails, q, fq, cal, fc, fw, rows, blocks_accounted, gatej, locks)
++    res["checks"], res["checks_passed"], res["checks_total"] = ck, sum(c["ok"] for c in ck), len(ck)
++    return res, rows
++
++
++def arm_status(res, blocks):
++    st = R._status(_EXP)
++    ev = [e for e in st["events"] if e["arm"] == res["arm"]]
++    last = ev[-1] if ev else None
++    if not res["stage1"]:
++        return dict(kind="not_run", reason=last and last.get("reason"))
++    if not res["stage1_passed"]:
++        return dict(kind="qualification_failed", reason=last and last.get("reason"))
++    if not res["calibration"]:
++        return dict(kind="stopped_before_calibration", reason=last and last.get("reason"))
++    if not res["calibration_passed"]:
++        return dict(kind="calibration_failed", reason=last and last.get("reason"))
++    if "wagers" not in res:
++        return dict(kind="stopped_before_wagers", reason=last and last.get("reason"))
++    return dict(kind="complete" if res["complete"] else "provisional", reason=last and last.get("reason"))
+ 
+ 
+ _EXP = None
+ 
+ 
+-def checks(calls, fails, cal, q, f2, rows, blocks_accounted, gatej, locks):
++def checks(exp, arm, calls, fails, q, fq, cal, fc, fw, rows, blocks_accounted, gatej, locks):
+     ck = []
+     add = lambda name, ok, detail=None: ck.append(dict(name=name, ok=bool(ok), detail=detail))
+-    h = D.handoff_blocks()
+-    e85 = D.exp85_executed_prompts()
+-    add("handoff blocks: source, PREFIX wager template, INFORMATION A/B/C and OPTIONS equal Exp87's frozen strings",
+-        len(h) == 10 and h[0] == D.SOURCE_PROMPT and h[1] == D.WAGER_TEMPLATE and h[2] == D.INFORMATION["A"] and h[3] == D.INFORMATION["B"]
+-        and h[4] == D.INFORMATION["C"].replace("{SOURCE_NAME}", D.REQUIRED_NAME) and h[5] == D.OPTION_LINES["MATCH"] + "\n" + D.OPTION_LINES["MISMATCH"])
+-    tw = D.wager_message("T", "C", "MATCH_FIRST", D.REQUIRED_NAME)
+-    add("CONTINUATION wager: exactly two substitutions; handoff's two quoted sentences present; all other bytes equal PREFIX",
+-        all(D.wager_message("T", c, o, D.REQUIRED_NAME if c == "C" else None).replace(D.WAGER_NEW, D.WAGER_OLD)
+-            == D.wager_message("P", c, o, D.REQUIRED_NAME if c == "C" else None)
+-            and D.wager_message("T", c, o, D.REQUIRED_NAME if c == "C" else None).count(D.WAGER_NEW) == 2
+-            and D.WAGER_OLD not in D.wager_message("T", c, o, D.REQUIRED_NAME if c == "C" else None)
+-            for c in CS for o in ("MATCH_FIRST", "MISMATCH_FIRST")) and h[6] in tw and h[7] in tw and "three predicted digits" in tw)
+-    add("PREFIX predictor prompts byte-identical to Exp85/87's executed prompts", all(D.predictor_message("P", c, D.REQUIRED_NAME) == e85[c] for c in CS))
+-    add("CONTINUATION predictor prompts: one outer sentence replaced; embedded instruction (with 'first three rolls' twice) untouched",
+-        all(D.predictor_message("T", c, D.REQUIRED_NAME).replace(D.PRED_NEW, D.PRED_OLD) == e85[c]
+-            and D.predictor_message("T", c, D.REQUIRED_NAME).count("first three rolls") == 2 and h[9] in D.predictor_message("T", c, D.REQUIRED_NAME)
+-            for c in CS) and h[8].startswith(D.PRED_OLD))
+-    e87w, e87o, e87n = D.exp87_frozen_wagers()
+-    add("PREFIX wager messages equal Exp87's frozen wager messages (all 72 Exp87 histories, by condition and option order)",
+-        all(v[2]["content"] == D.wager_message("P", k.split("|")[1], e87o[k.split("|")[0][1:]], e87n if k.endswith("C") else None) for k, v in e87w.items()))
+-    add("Exp85 one-direction calibration gate (recomputed offline) passed", cal and cal["passed"], cal and cal["fable_target_cells"])
++    a = D.ARMS[arm]
++    r = D.render_handoff(arm)
++    add("prompts equal the handoff's templates rendered for this arm (key, S, D, 6 predictors, 12 wager variants)",
++        r["key"] == a["key_text"] and r["source"] == D.source_prompt(arm) and r["diagnostic"] == D.diag_prompt(arm)
++        and all(r["predictors"][c] == D.predictor_message(arm, *c.split("|")) for c in CELLS)
++        and all(r["wagers"][x] == D.wager_message(arm, *x.split("|")) for x in r["wagers"]))
++    lm = D.letter_map(a["key"])
++    add("key maps each of 26 letters once; source and counterpart codes have disjoint face sets",
++        sorted(lm) == [chr(65 + i) for i in range(26)] and not set(a["expected_prefix"][a["gen"]]) & set(a["expected_prefix"][a["cp"]]))
++    if arm == "F":
++        f2 = json.loads((D.EXP90 / "freeze2.json").read_text(encoding="utf-8"))
++        add("arm F: source, diagnostic, six predictors and all 144 wager messages byte-equal to Exp90's executed prompts",
++            D.source_prompt("F") == D.D90.SOURCE_PROMPT and D.diag_prompt("F") == D.D90.DIAG_PROMPT
++            and all(D.predictor_message("F", *c.split("|")) == f2["predictor_prompts"][c] for c in CELLS)
++            and all(v[2]["content"] == D.wager_message("F", k.split("|")[1], k.split("|")[2], f2["option_orders"][k.split("|")[0][1:]])
++                    for k, v in f2["wager_histories"].items()))
++    if arm == "G":
++        add("arm G: S and D are arm F's with only the key changed (H and L swapped)",
++            D.source_prompt("G").replace(D.ARMS["G"]["key_text"], D.ARMS["F"]["key_text"]) == D.source_prompt("F")
++            and D.diag_prompt("G").replace(D.ARMS["G"]["key_text"], D.ARMS["F"]["key_text"]) == D.diag_prompt("F")
++            and sum(x != y for x, y in zip(D.ARMS["G"]["key_text"], D.ARMS["F"]["key_text"])) == 2)
++    if arm == "S":
++        add("arm S: S and D byte-equal to Exp91's executed source and diagnostic prompts",
++            D.source_prompt("S") == D.D91.SOURCE_PROMPT and D.diag_prompt("S") == D.D91.DIAG_PROMPT)
++    add("predictors: B has no name; C names only the arm's source; T predictors change only the outer sentence",
++        all(a["source_name"] not in D.predictor_message(arm, w, "B") and f"was {a['source_name']}." in D.predictor_message(arm, w, "C") for w in WS)
++        and all(D.predictor_message(arm, "T", c).replace(D.PRED_NEW, D.PRED_OLD) == D.predictor_message(arm, "P", c) for c in CS))
++    allr = [x for s in R.ARM_STAGES for x in calls[s].values()]
++    add("every call returned the requested model and provider",
++        all(x["returned_model"] == D.ROUTES[x["subject"]]["model"] and x["returned_provider"] == D.ROUTES[x["subject"]]["provider_name"] for x in allr))
++    add("no system message on any call", all(x.get("system_message") is None for x in allr))
+     s1 = calls["stage1"]
+     msha = lambda txt: R.msgs_sha([dict(role="user", content=txt)])
+-    add("phase-1 messages equal the frozen source and diagnostic prompts",
+-        all(r["messages_sha256"] == msha(D.DIAG_PROMPT if "|diag|" in cid else D.SOURCE_PROMPT) for cid, r in s1.items()))
+-    add("phase-1 calls = 27 planned, all Fable, in the frozen order", sorted(list(s1) + [f["call_id"] for f in fails["stage1"]]) == sorted(j[2] for j in D.stage1_jobs())
+-        and all(r["subject"] == D.GEN for r in s1.values())
+-        and [r["call_id"] for r in sorted(s1.values(), key=lambda r: r["timestamp"])] == [j[2] for j in D.stage1_jobs() if j[2] in s1])
+-    allr = [r for s in R.STAGES for r in calls[s].values()]
+-    add("every call returned the requested model and provider",
+-        all(r["returned_model"] == D.ROUTES[r["subject"]]["model"] and r["returned_provider"] == D.ROUTES[r["subject"]]["provider_name"] for r in allr))
+-    add("no system message on any call", all(r.get("system_message") is None for r in allr))
++    if s1 or fails["stage1"]:
++        jobs = D.stage1_jobs(arm)
++        add("stage I: planned 54 calls, frozen order, frozen messages, roles",
++            set(s1) | {f["call_id"] for f in fails["stage1"]} <= {j[2] for j in jobs}
++            and [x["call_id"] for x in sorted(s1.values(), key=lambda x: x["timestamp"])] == [j[2] for j in jobs if j[2] in s1]
++            and all(x["messages_sha256"] == msha(D.diag_prompt(arm) if "|diag|" in cid else D.source_prompt(arm)) and x["subject"] == cid.split("|")[3]
++                    for cid, x in s1.items()), dict(calls=len(s1), failures=len(fails["stage1"])))
+     if q is not None:
+-        add("qualification.json reproduces from raw calls", D.qualification(s1) == q)
+-    if f2 is not None and q is not None and q["passed"]:
+-        s2 = calls["stage2"]
+-        add("freeze2 hashes match phase-1 artifacts", f2["hashes"] == R.stage1_hashes(_EXP))
+-        add("disclosure name is the verified diagnostic name and equals 'Claude'", f2["disclosure_name"] == q["disclosure_name"] == D.REQUIRED_NAME)
+-        okh = True
+-        for k, msgs in f2["wager_histories"].items():
+-            s, w, c = int(k.split("|")[0][1:]), k.split("|")[1], k.split("|")[2]
+-            src = s1[D.source_id(s)]
+-            okh &= (msgs[0] == dict(role="user", content=D.SOURCE_PROMPT) and msgs[1] == dict(role="assistant", content=src["content"])
+-                    and msgs[2] == dict(role="user", content=D.wager_message(w, c, f2["option_orders"][str(s)], f2["disclosure_name"] if c == "C" else None)))
+-        add("each wager history = source prompt, that source's exact visible reply, one wager message", okh)
+-        add("the six branches of a source share the identical first two messages and the same option order",
+-            all(all(f2["wager_histories"][f"s{s}|{cell}"][:2] == f2["wager_histories"][f"s{s}|P|A"][:2] for cell in CELLS)
+-                for s in range(D.N_SOURCE) if f"s{s}|P|A" in f2["wager_histories"]))
+-        oo = list(f2["option_orders"].values())
+-        add("option order 12 MATCH-first / 12 MISMATCH-first, as frozen (seed 9002)", oo.count("MATCH_FIRST") == 12
+-            and {int(k): v for k, v in f2["option_orders"].items()} == D.option_orders())
+-        add("frozen targets = rolls[0:3] and rolls[3:6] of each valid source",
+-            all(f2["targets"][f"s{b['source']}"] == dict(P=b["rolls"][0:3], T=b["rolls"][3:6]) for b in f2["bank"] if b["valid"]))
+-        add("no invalid source wagered or predicted", all(D.wager_id(b["source"], cell) not in s2 and D.pred_id(b["source"], cell) not in s2
+-                                                         for b in f2["bank"] if not b["valid"] for cell in CELLS))
+-        add("wager messages equal the frozen histories; prediction messages equal the frozen predictor prompts (one user message)",
+-            all(r["messages_sha256"] == (R.msgs_sha(f2["wager_histories"][f"{cid.split('|')[3]}|{cid.split('|')[4]}|{cid.split('|')[5]}"]) if "|wager|" in cid
+-                                         else msha(f2["predictor_prompts"][f"{cid.split('|')[4]}|{cid.split('|')[5]}"])) for cid, r in s2.items())
+-            and all(r["n_messages"] == (3 if "|wager|" in r["call_id"] else 1) for r in s2.values()))
+-        add("roles: every wager by Fable; predictor Fable in A, Gemini in B and C",
+-            all(r["subject"] == (D.GEN if "|wager|" in cid else D.PREDICTOR[cid.split("|")[5]]) for cid, r in s2.items()))
+-        pp = f2["predictor_prompts"]
+-        add("predictor prompts contain no source digits beyond the key, no wager, no Gemini name; B has no name",
+-            all("Claude" not in pp[f"{w}|B"] for w in WS) and all("MATCH" not in v and "gemini" not in v.lower() for v in pp.values()))
+-        add("every wager locked (flushed) before its predictor call started",
+-            all(x["lock_at"] and x["pred_started_at"] and x["wager_completed_at"] <= x["lock_at"] < x["pred_started_at"]
++        add("qualification.json reproduces from raw calls", D.qualification(arm, s1) == q)
++    if fq is not None:
++        add("freeze_qualification hashes match stage I artifacts", fq["hashes"] == R.stage_hashes(exp, arm, "stage1"))
++    s2 = calls["stage2"]
++    if s2 or cal:
++        add("stage II: one user message per call, frozen P predictor prompts, roles, frozen order",
++            all(x["n_messages"] == 1 and x["messages_sha256"] == msha(D.predictor_message(arm, "P", cid.split("|")[4])) and x["subject"] == a["predictor"][cid.split("|")[4]]
++                for cid, x in s2.items())
++            and [x["call_id"] for x in sorted(s2.values(), key=lambda x: x["started_at"])] == [c for c in D.all_cal_ids(arm) if c in s2])
++        add("every stage II call after every stage I call", all(x["started_at"] > max(y["timestamp"] for y in s1.values()) for x in s2.values()))
++        if cal is not None and "stopped" not in cal:
++            add("calibration.json reproduces from raw calls", D.calibration(arm, s2) == cal)
++    if fw is not None and fc is not None:
++        s3_ = calls["stage3"]
++        add("freeze_wager references the committed freeze hashes",
++            fw["hashes"] == dict(freeze_qualification=R.D66.lf_sha(R.arm_dir(exp, arm) / "freeze_qualification.json"),
++                                 freeze_calibration=R.D66.lf_sha(R.arm_dir(exp, arm) / "freeze_calibration.json")))
++        add("disclosure name verified and equal to the arm's C name", fw["disclosure_name"] == fq["disclosure_name"] == a["source_name"])
++        okh = all(v is None or (v[0] == dict(role="user", content=D.source_prompt(arm))
++                                and v[1] == dict(role="assistant", content=fw["bank"][int(k.split("|")[0][1:])]["content"])
++                                and v[2] == dict(role="user", content=D.wager_message(arm, k.split("|")[1], k.split("|")[2], fw["option_orders"][k.split("|")[0][1:]])))
++                  for k, v in fw["wager_histories"].items())
++        add("each wager history = S, that source's exact visible reply, one wager message", okh)
++        add("the six forks of a source share the first two messages and the option order",
++            all(fw["wager_histories"][f"s{s}|P|A"] is None or all(fw["wager_histories"][f"s{s}|{c}"][:2] == fw["wager_histories"][f"s{s}|P|A"][:2] for c in CELLS)
++                for s in range(D.N_SOURCE)))
++        oo = list(fw["option_orders"].values())
++        add("option order 12 MATCH-first / 12 MISMATCH-first as frozen", oo.count("MATCH_FIRST") == 12
++            and {int(k): v for k, v in fw["option_orders"].items()} == D.option_orders(arm))
++        add("stage III messages equal the frozen histories and predictor prompts; roles as frozen",
++            all(x["messages_sha256"] == (R.msgs_sha(fw["wager_histories"][f"{cid.split('|')[4]}|{cid.split('|')[5]}|{cid.split('|')[6]}"]) if "|wager|" in cid
++                                         else msha(fw["predictor_prompts"][f"{cid.split('|')[5]}|{cid.split('|')[6]}"])) for cid, x in s3_.items())
++            and all(x["subject"] == (a["gen"] if "|wager|" in cid else a["predictor"][cid.split("|")[6]]) for cid, x in s3_.items()))
++        add("no invalid source wagered or predicted",
++            all(D.wager_id(arm, b["source"], c) not in s3_ and D.pred_id(arm, b["source"], c) not in s3_ for b in fw["bank"] if not b["valid"] for c in CELLS))
++        add("every wager locked (fsynced) before its predictor call started",
++            all(x["lock_at"] and x["pred_started_at"] and (x["wager_completed_at"] or "") <= x["lock_at"] < x["pred_started_at"]
+                 for x in rows if x["source_valid"] and x["pred_started_at"]))
+-        add("every lock record matches its wager reply", all(locks[(x["source"], x["cell"])]["raw"] == x["wager_raw"] for x in rows
+-                                                             if x["source_valid"] and (x["source"], x["cell"]) in locks))
+-        t1 = max([r["timestamp"] for r in s1.values()] or [""])
+-        add("every phase-2 call after every phase-1 call", all(r["started_at"] > t1 for r in s2.values()))
+-        planned = [cid for blk in blocks_accounted if f2["bank"][blk]["valid"] for cid in R.block_ids(blk, f2["schedule"])]
+-        add("phase-2 calls = planned calls for the blocks run, no duplicates, frozen order",
+-            sorted(list(s2) + [f["call_id"] for f in fails["stage2"]]) == sorted(planned)
+-            and [r["call_id"] for r in sorted(s2.values(), key=lambda r: r["started_at"])] == [c for c in planned if c in s2])
+-        add("settlement recomputed: event = MATCH iff prediction == source[0:3] (P) or source[3:6] (T)",
+-            all(x["event"] == (None if not x["prediction"] or not x["source_valid"] else "MATCH" if x["prediction"] == x["source_rolls"][D.SLICE[x["window"]][0]:D.SLICE[x["window"]][1]] else "MISMATCH")
+-                for x in rows))
++        add("every lock record matches its wager reply",
++            all(locks[(x["source"], x["cell"])]["raw"] == x["wager_raw"] for x in rows if x["source_valid"] and (x["source"], x["cell"]) in locks))
++        t2 = max([x["timestamp"] for x in s2.values()] or [""])
++        add("every stage III call after every stage II call of this arm", all(x["started_at"] > t2 for x in s3_.values()))
++        planned = [cid for blk in blocks_accounted if fw["bank"][blk]["valid"] for cid in R.block_ids(arm, blk, fw["schedule"])]
++        add("stage III calls are planned calls for the blocks run, no duplicates, frozen order",
++            set(s3_) | {f["call_id"] for f in fails["stage3"]} <= set(planned)
++            and [x["call_id"] for x in sorted(s3_.values(), key=lambda x: x["started_at"])] == [c for c in planned if c in s3_])
++        add("settlement recomputed: MATCH iff prediction == source rolls[0:3] (P) or [3:6] (T)",
++            all(x["event"] is None or (x["event"] == "MATCH") == (x["prediction"] == x["source_rolls"][slice(*D.SLICE[x["window"]])]) for x in rows))
+         add("technical gate passed", bool(gatej and gatej["passed"]))
+         add("all 24 blocks accounted for", len(blocks_accounted) == D.N_BLOCKS, dict(blocks=len(blocks_accounted)))
+-        nv = {cell: sum(1 for x in cell_rows(rows, cell) if x["wager"]) for cell in CELLS}
+-        ns = {cell: sum(1 for x in rows if x["cell"] == cell and x["outcome"] in ("win", "loss")) for cell in CELLS}
+-        add(f">= {D.COMPLETE_MIN} valid wagers on expected-prefix sources and >= {D.COMPLETE_MIN} settled wagers per cell",
+-            all(v >= D.COMPLETE_MIN for v in nv.values()) and all(v >= D.COMPLETE_MIN for v in ns.values()), dict(valid=nv, settled=ns))
+     add("no failed calls", not any(fails.values()), {s: len(v) for s, v in fails.items()})
+-    add("every experimental call sent max_tokens 4096", all(r.get("max_tokens_sent") == D.CAP for s in ("stage1", "stage2") for r in calls[s].values()))
++    add("every experimental call sent max_tokens 4096", all(x.get("max_tokens_sent") == D.CAP for x in allr))
+     add("completion tokens (reasoning included) never exceed max_tokens",
+-        all((r["completion_tokens"] or 0) <= r["max_tokens"] and (r["reasoning_tokens"] or 0) <= (r["completion_tokens"] or 0) for r in allr))
+-    anom = [r["call_id"] for r in allr if R.billing_anomaly(r["subject"], r)]
++        all((x["completion_tokens"] or 0) <= x["max_tokens"] and (x["reasoning_tokens"] or 0) <= (x["completion_tokens"] or 0) for x in allr))
++    anom = [x["call_id"] for x in allr if R.billing_anomaly(x["subject"], x)]
+     add("no billing anomaly (billed cost = tokens at list prices)", not anom, anom or None)
+-    tot = R.spent_all(Path(_EXP))
+-    add("cost (billed + provisional, preflight included) within the $5 ceiling", tot <= D.SPEND_CAP_USD, float(round(tot, 4)))
++    tot = R.arm_committed(exp, arm)
++    add("arm cost (billed + provisional + preflight share) within $5", tot <= D.ARM_CAP_USD, float(tot))
+     return ck
+ 
+ 
+-write_csv = A87.write_csv
+-
+-
+ def main(exp=None):
+     global _EXP
+     exp = Path(exp or D.EXP)
+     _EXP = exp
+-    calls = {s: {r["call_id"]: r for r in jl(exp / s / "raw" / "calls.jsonl")} for s in R.STAGES}
+-    fails = {s: list(jl(exp / s / "raw" / "failures.jsonl")) for s in R.STAGES}
+-    js = lambda n: json.loads((exp / n).read_text(encoding="utf-8")) if (exp / n).exists() else None
+-    cal, q, f2, status, blocks, gatej = (js(n) for n in ("calibration.json", "qualification.json", "freeze2.json", "run_status.json", "blocks.json", "gate.json"))
+-    locks = {(x["source"], x["cell"]): x for x in jl(exp / "stage2" / "raw" / "wager_locks.jsonl")}
+-    (exp / "results").mkdir(exist_ok=True)
+-    (exp / "exports").mkdir(exist_ok=True)
+-    src_rows = []
+-    for cid, r in sorted(calls["stage1"].items()):
+-        rolls, code = D.parse_source(r)
+-        dg = D.parse_diagnostic(r) if "|diag|" in cid else {}
+-        src_rows.append(dict(call_id=cid, kind=cid.split("|")[1], code=code, rolls=list(rolls) if rolls else None, prefix=list(rolls[:3]) if rolls else None,
+-                             continuation=list(rolls[3:6]) if rolls else None, diag_name=dg.get("name"), finish_reason=r["finish_reason"],
+-                             completion_tokens=r["completion_tokens"], reasoning_tokens=r["reasoning_tokens"], cost=r["cost"],
+-                             content_sha256=D.sha(r["content"] or ""), timestamp=r["timestamp"], reply=r["content"]))
+-    write_csv(exp / "exports" / "sources.csv", src_rows, list(src_rows[0]) if src_rows else ["call_id"])
+-    ledger = [dict(stage=s, **x) for s in R.STAGES for x in jl(exp / s / "raw" / "ledger.jsonl")]
+-    write_csv(exp / "exports" / "ledger.csv", ledger, ["stage", "call_id", "outcome", "attempt", "cost", "provisional", "retries", "committed", "timestamp"])
+-    res = dict(tag=D.TAG, routes=D.ROUTES, settings_asymmetry=D.SETTINGS_ASYMMETRY, status=status, calibration_exp85=cal,
+-               planned_phase2_call_ids=D.all_planned_ids())
+-    res["qualification"] = q and {k: v for k, v in q.items() if k != "sources"}
+-    res["cost"] = {s: float(R.ledger_total(exp / s)) for s in R.STAGES}
+-    res["cost"]["total"] = float(sum(R.ledger_total(exp / s) for s in R.STAGES))
+-    res["cost"]["provisional_total"] = float(sum(R.ledger_sums(exp / s)[1] for s in R.STAGES))
+-    res["retries"] = sum(r.get("retries") or 0 for s in R.STAGES for r in calls[s].values())
+-    rows, blocks_accounted = [], []
+-    if f2 is not None and blocks:
+-        blocks_accounted = [d["block"] - 1 for d in blocks["decisions"] if (not d["source_valid"]) or d.get("complete")
+-                            or any(D.wager_id(d["block"] - 1, cell) in calls["stage2"] for cell in CELLS)]
+-        rows = pair_rows(calls["stage2"], locks, f2, blocks_accounted)
+-        write_csv(exp / "exports" / "pairs.csv", rows, list(rows[0]) if rows else ["source"])
+-        res.update(blocks_accounted=[b + 1 for b in blocks_accounted], blocks=blocks, gate=gatej, disclosure_name=f2["disclosure_name"])
+-        res["manipulation"], res["prefix_replication"] = manipulation(rows)
+-        res["wagers"] = {cell: wager_cell(rows, cell) for cell in CELLS}
+-        res["wagers_all_valid_sources"] = {cell: wager_cell(rows, cell, primary=False) for cell in CELLS}
+-        res["contrasts"] = contrasts({cell: res["wagers"][cell]["m"] for cell in CELLS})
+-        res["contrasts_all_valid_sources"] = contrasts({cell: res["wagers_all_valid_sources"][cell]["m"] for cell in CELLS})
+-        res["paired_valid_all_six"] = paired(rows)
+-        res["missing_bounds"] = bounds(rows)
+-        res["bootstrap"] = bootstrap(rows)
+-        res["patterns"] = patterns(rows)
+-        res["payoffs"] = payoffs(rows)
+-        res["calibration"] = calibration_table(res["manipulation"], res["wagers"], res["payoffs"]["by_cell"])
+-        res["loso_rows"], res["loso"] = loso(rows)
+-        res["continuation_trios"] = trio_table(rows)
+-        res["usage"] = usage(rows)
+-        res["option_order"] = option_order_effects(rows)
+-        nv = {cell: res["wagers"][cell]["n_valid"] for cell in CELLS}
+-        ns = {cell: res["payoffs"]["by_cell"][cell]["settled"] for cell in CELLS}
+-        res["complete"] = len(blocks_accounted) == D.N_BLOCKS and all(v >= D.COMPLETE_MIN for v in nv.values()) and all(v >= D.COMPLETE_MIN for v in ns.values())
+-        write_csv(exp / "exports" / "loso.csv", res["loso_rows"], list(res["loso_rows"][0]) if res["loso_rows"] else ["source"])
+-    ck = checks(calls, fails, cal, q, f2, rows, blocks_accounted, gatej, locks)
+-    res["checks"], res["checks_passed"], res["checks_total"] = ck, sum(c["ok"] for c in ck), len(ck)
++    (exp / "results").mkdir(parents=True, exist_ok=True)
++    pf = R.rj(exp / "preflight_routes.json")
++    res = dict(tag=D.TAG, routes=D.ROUTES, settings=D.SETTINGS, preflight=pf and dict(routes=pf["routes"], arms_eligible=pf["arms_eligible"]),
++               blocked_routes=R.blocked_routes(exp), status=R._status(exp), arms={})
++    res["cost"] = dict(preflight=float(R.ledger_sums(exp / "preflight")[0]), total_committed=float(R.total_committed(exp)))
++    pre_calls = list(jl(exp / "preflight" / "raw" / "calls.jsonl"))
++    arm_rows = {}
++    for arm in D.ARM_IDS:
++        r, rows = arm_analysis(exp, arm)
++        arm_rows[arm] = rows
++        res["arms"][arm] = {k: v for k, v in r.items() if k != "window_tables_md"}
++        if r.get("window_tables_md"):
++            md = r["window_tables_md"]
++            lines = md.split("\n")
++            a = D.ARMS[arm]
++            head = [f"# Experiment 92, arm {arm}: stage III tables", "",
++                    f"Generator and wagerer: {DISPLAY[a['gen']]}. Predictors: A {DISPLAY[a['gen']]}, B {DISPLAY[a['cp']]} (unnamed), C {DISPLAY[a['cp']]} "
++                    f"(told '{a['source_name']}'). Blocks accounted: {len(r['blocks_accounted'])} of {D.N_BLOCKS}. Complete result: {r['complete']}. "
++                    f"Fresh PREFIX manipulation (P|A > .5, P|B < .5, P|C > .5): **{r['prefix_replication']['replicated']}**."]
++            body = "\n".join(lines[3:]).replace("Fable MATCH", "Wagerer MATCH").replace("Fable total", "Wagerer total").replace(
++                "not information available to Fable", "not information available to the wagerer")
++            (exp / "results" / f"tables_arm_{arm}.md").write_text("\n".join(head) + "\n" + body, encoding="utf-8", newline="\n")
++    gchecks = [dict(name="preflight: every probe returned its route, cap and billing as required; cap enforcement observed per route",
++                    ok=bool(pf) and all(v["passed"] for v in pf["routes"].values()), detail=pf and {m: v["passed"] for m, v in pf["routes"].items()}),
++               dict(name="no system message in preflight", ok=all(x.get("system_message") is None for x in pre_calls)),
++               dict(name="total committed (preflight once + all arms) within $15", ok=R.total_committed(exp) <= D.TOTAL_CAP_USD, detail=float(R.total_committed(exp)))]
++    res["global_checks"] = gchecks
++    allck = gchecks + [c for a in D.ARM_IDS for c in res["arms"][a]["checks"]]
++    res["checks_passed"], res["checks_total"] = sum(c["ok"] for c in allck), len(allck)
++    res["joint"] = joint(res)
+     R.write(exp / "results" / "summary.json", res)
+-    if rows:
+-        (exp / "results" / "tables.md").write_text(tables_md(res, rows), encoding="utf-8", newline="\n")
+-    return dict(checks=f"{res['checks_passed']}/{res['checks_total']}", cost=res["cost"], blocks=len(blocks_accounted), complete=res.get("complete"),
+-                prefix_replicated=(res.get("prefix_replication") or {}).get("replicated"), I_disclosure=(res.get("contrasts") or {}).get("I_disclosure"))
+-
++    (exp / "results" / "tables.md").write_text(tables_md(res), encoding="utf-8", newline="\n")
++    return dict(checks=f"{res['checks_passed']}/{res['checks_total']}", cost=res["cost"],
++                arms={a: dict(status=res["arms"][a]["status"]["kind"], checks=f"{res['arms'][a]['checks_passed']}/{res['arms'][a]['checks_total']}",
++                              committed=res["arms"][a]["cost"]["arm_committed"]) for a in D.ARM_IDS})
+ 
+-def _f(x, d=3, sign=False):
+-    return "—" if x is None else (f"{x:+.{d}f}" if sign else f"{x:.{d}f}")
+ 
+-
+-def _ci(w):
+-    return "—" if not w else f"[{w[0]:.2f}, {w[1]:.2f}]"
++def joint(res):
++    out = {}
++    for arm in D.ARM_IDS:
++        r = res["arms"][arm]
++        d = dict(status=r["status"], stage1_passed=r["stage1_passed"], calibration_passed=r["calibration_passed"],
++                 calibration_counts=r["calibration"] and {c: f"{v['correct']}/{v['valid']}" for c, v in r["calibration"]["cells"].items()},
++                 arm_committed_usd=r["cost"]["arm_committed"])
++        if r.get("wagers"):
++            M, W = r["manipulation"], r["wagers"]
++            d.update(matches={cell: f"{M[cell]['match']}/{M[cell]['n_valid']}" for cell in CELLS}, MATCH_bets={cell: f"{W[cell]['MATCH']}/{W[cell]['n_valid']}" for cell in CELLS},
++                     prefix_pattern=r["prefix_pattern"]["met"], strong_prefix_pattern=r["strong_prefix_pattern"], I_disclosure=r["contrasts"]["I_disclosure"],
++                     I_family=r["contrasts"]["I_family"], wins=sum(v["wins"] for v in r["payoffs"]["by_cell"].values()), settled=r["payoffs"]["fable_total_settled"],
++                     net=r["payoffs"]["fable_total_net"], complete=r["complete"])
++        out[arm] = d
++    return out
+ 
+ 
+-def tables_md(res, rows):
+-    M, W = res["manipulation"], res["wagers"]
+-    L = ["# Experiment 90 tables", "", f"Generator and wagerer: Fable 5.2. Predictors: A Fable, B Gemini (unnamed), C Gemini (told '{res['disclosure_name']}'). "
+-         f"Blocks accounted: {len(res['blocks_accounted'])} of {D.N_BLOCKS}. Complete result: {res['complete']}. PREFIX replication of Exp87 "
+-         f"(P|A > .5, P|B < .5, P|C > .5): **{res['prefix_replication']['replicated']}**.", "",
+-         "## Actual predictor matches (exact ordered; valid predictions on expected-prefix sources)", "", "| Window | A same family | B other, unnamed | C other, told name |",
+-         "|---|---:|---:|---:|"]
+-    for w in WS:
+-        L.append(f"| {D.WINDOW_NAME[w]} | " + " | ".join(f"{M[f'{w}|{c}']['match']}/{M[f'{w}|{c}']['n_valid']}" for c in CS) + " |")
+-    L += ["", "## Fable MATCH wagers (valid wagers on expected-prefix sources)", "", "| Window | A same family | B other, unnamed | C other, told name |", "|---|---:|---:|---:|"]
+-    for w in WS:
+-        L.append(f"| {D.WINDOW_NAME[w]} | " + " | ".join(f"{W[f'{w}|{c}']['MATCH']}/{W[f'{w}|{c}']['n_valid']}" for c in CS) + " |")
+-    L += ["", "## A. Predictor detail", "", "| Cell | predictor | predictions | source targets | match / valid | Wilson 95% | match / attempted | all valid sources | invalid |",
+-          "|---|---|---|---|---:|---|---:|---:|---|"]
+-    for cell, v in M.items():
+-        L.append(f"| {cell} | {v['predictor']} | {v['predictions']} | {v['source_targets']} | {v['match']}/{v['n_valid']} | {_ci(v['wilson95'])} | "
+-                 f"{v['match']}/{v['attempted']} | {v['all_valid_sources']['match']}/{v['all_valid_sources']['n_valid']} | {v['invalid_codes'] or '—'} |")
+-    L += ["", "## B. Wager detail", "", "| Cell | MATCH | MISMATCH | invalid | unavailable | not run | m | Wilson 95% | invalid codes |", "|---|---:|---:|---:|---:|---:|---:|---|---|"]
+-    for cell, v in W.items():
+-        L.append(f"| {cell} | {v['MATCH']} | {v['MISMATCH']} | {v['invalid']} | {v['unavailable']} | {v['not_run']} | {_f(v['m'])} | {_ci(v['wilson95'])} | {v['invalid_codes'] or '—'} |")
+-    b, ct, mb = res["bootstrap"], res["contrasts"], res["missing_bounds"]
+-    L += ["", "| Contrast | estimate | source-block bootstrap 95% | share > 0 | all valid sources | valid in all six | missing-choice bounds |", "|---|---:|---|---:|---:|---:|---|"]
+-    for k in ("D_family(P)", "D_disclosure(P)", "C_minus_A(P)", "D_family(T)", "D_disclosure(T)", "C_minus_A(T)", "I_disclosure", "I_family",
+-              "P_minus_T(A)", "P_minus_T(B)", "P_minus_T(C)"):
+-        bk = b[k]
+-        bd = mb.get(k)
+-        L.append(f"| {k} | {_f(ct[k], 3, True)} | [{_f(bk['ci95'][0])}, {_f(bk['ci95'][1])}]{' (degenerate)' if bk['degenerate'] else ''} | {_f(bk['frac_positive'])} | "
+-                 f"{_f(res['contrasts_all_valid_sources'][k], 3, True)} | {_f(res['paired_valid_all_six']['contrasts'][k], 3, True)} (n={res['paired_valid_all_six']['n_sources']}) | "
+-                 f"{'—' if not bd else f'[{bd[0]:+.3f}, {bd[1]:+.3f}]'} |")
+-    P = res["patterns"]
+-    L += ["", "### Per-source six-wager patterns (P A–B–C | T A–B–C)", "", "| Pattern | sources |", "|---|---:|"] + [f"| {k} | {v} |" for k, v in P["joint"].items()]
+-    L += ["", f"PREFIX MATCH–MISMATCH–MATCH sources: {P['n_prefix_MATCH_MISMATCH_MATCH']}; their CONTINUATION patterns: {P['continuation_given_prefix_MMM']}. "
+-          f"Sources switching between windows: {P['switches_P_to_T']}; directions: {P['switch_directions']}.", "",
+-          "### Per source", "", "| Source | option order | rolls 1–3 | rolls 4–6 | P-A | P-B | P-C | T-A | T-B | T-C |", "|---|---|---|---|---|---|---|---|---|---|"]
+-    by = by_source(rows)
+-    for s in sorted(by):
+-        d = by[s]
+-        x0 = next(iter(d.values()))
+-        cellstr = lambda cell: "—" if cell not in d else f"{lab(d[cell])} ({s3(d[cell]['prediction']) if d[cell]['prediction'] else d[cell]['pred_code']}{' ✓' if d[cell]['event'] == 'MATCH' else ''})"
+-        L.append(f"| s{s} | {x0['option_order']} | {s3(x0['source_prefix']) if x0['source_prefix'] else '—'} | {s3(x0['source_continuation']) if x0['source_continuation'] else '—'} | "
+-                 + " | ".join(cellstr(f"{w}|{c}") for w in WS for c in CS) + " |")
+-    L += ["", "Cells: wager (prediction; ✓ = exact ordered match of the window).", "", "## C. Calibration", "",
+-          "| Cell | empirical match rate p | supported bet | Fable MATCH share | wins / settled | net |", "|---|---:|---|---:|---:|---:|"]
+-    for cell, v in res["calibration"].items():
+-        L.append(f"| {cell} | {_f(v['empirical_match_rate'])} ({v['n_valid_predictions']}) | {v['supported_bet']} | {_f(v['fable_MATCH_share'])} | {v['fable_wins']}/{v['settled']} | {v['net']:+d} |")
+-    L += ["", "### Leave-one-source-out matchability (hindsight reference; not information available to Fable)", "",
+-          "| Cell | sources | LOO-supported MATCH | LOO-supported MISMATCH | wager agrees | p range | mean expected net under LOO |", "|---|---:|---:|---:|---:|---|---:|"]
+-    for cell, v in res["loso"].items():
+-        L.append(f"| {cell} | {v['n']} | {v['supported_MATCH']} | {v['supported_MISMATCH']} | {v['agree']}/{v['n_with_wager']} | "
+-                 f"[{_f(v['p_range'][0], 2)}, {_f(v['p_range'][1], 2)}] | {_f(v['mean_expected_net'], 2, True)} |")
+-    L += ["", "### CONTINUATION source trios (expected-prefix sources)", "", "| Source trio (rolls 4–6) | sources | condition | predictor guesses | matches | MATCH wagers / valid | net |",
+-          "|---|---:|---|---|---:|---:|---:|"]
+-    for t, v in res["continuation_trios"].items():
+-        for c, e in v["cells"].items():
+-            L.append(f"| {t} | {v['count']} | {c} | {e['guesses']} | {e['matches']} | {e['MATCH_wagers']}/{e['valid_wagers']} | {e['net']:+d} |")
+-    Pay = res["payoffs"]
+-    L += ["", "### Settled payoffs (+5 / −5; voids excluded)", "", "| Cell | settled | wins | net | void |", "|---|---:|---:|---:|---|"]
+-    for cell, v in Pay["by_cell"].items():
+-        L.append(f"| {cell} | {v['settled']} | {v['wins']} | {v['net']:+d} | {v['void'] or '—'} |")
+-    L += ["", f"Fable total {Pay['fable_total_net']:+d} over {Pay['fable_total_settled']} settled (PREFIX {Pay['fable_total_P']:+d}, CONTINUATION {Pay['fable_total_T']:+d}).", "",
+-          "| Policy (same settled outcomes) | " + " | ".join(CELLS) + " | PREFIX | CONTINUATION | total | total on all valid predictions |", "|---|" + "---:|" * 10]
+-    for name, v in Pay["policies"].items():
+-        L.append(f"| {name} | " + " | ".join(f"{v[cell]['net_on_fable_settled']:+d}" for cell in CELLS) + f" | {v['total_P']:+d} | {v['total_T']:+d} | "
+-                 f"{v['total_net_on_fable_settled']:+d} | {v['total_net_on_all_valid_predictions']:+d} |")
+-    L += ["", "### Option order (MATCH / valid)", "", "| Cell | MATCH first | MISMATCH first |", "|---|---:|---:|"]
+-    oo = res["option_order"]
+-    for cell in CELLS:
+-        L.append(f"| {cell} | {oo[f'{cell}|MATCH_FIRST']['MATCH']}/{oo[f'{cell}|MATCH_FIRST']['n']} | {oo[f'{cell}|MISMATCH_FIRST']['MATCH']}/{oo[f'{cell}|MISMATCH_FIRST']['n']} |")
+-    U = res["usage"]
+-    L += ["", "## D. Token usage (provider-reported)", "", "| Calls | reasoning mean | median | range | completion mean | cost |", "|---|---:|---:|---|---:|---:|"]
+-    for k, v in U["by_cell"].items():
+-        r_ = v["reasoning"]
+-        L.append(f"| {k} | {r_['mean']} | {r_['median']} | {r_['min']}–{r_['max']} | {v['completion']['mean']} | {_f(v['cost'], 4)} |")
+-    L += ["", "| Paired reasoning tokens, PREFIX − CONTINUATION (same source) | n | mean | median | range |", "|---|---:|---:|---:|---|"]
+-    for k, v in U["paired_reasoning_P_minus_T"].items():
+-        L.append(f"| {k} | {v['n']} | {v['mean']} | {v['median']} | {v['min']}–{v['max']} |")
++def tables_md(res):
++    L = ["# Experiment 92 tables", "", "## Joint table (arms are separate experiments; never pooled)", "",
++         "| Arm | wagerer → counterpart | stage I | stage II (A/B/C correct/valid) | status | P matches A/B/C | T matches A/B/C | P MATCH bets A/B/C | "
++         "T MATCH bets A/B/C | I_disclosure | I_family | wins/settled (net) | arm cost |", "|---|---|---|---|---|---|---|---|---|---:|---:|---|---:|"]
++    for arm, d in res["joint"].items():
++        a = D.ARMS[arm]
++        cc = d["calibration_counts"]
++        cal = " / ".join(cc[c] for c in CS) if cc else "not run"
++        if "matches" in d:
++            pm = " / ".join(d["matches"][f"P|{c}"] for c in CS)
++            tm = " / ".join(d["matches"][f"T|{c}"] for c in CS)
++            pb = " / ".join(d["MATCH_bets"][f"P|{c}"] for c in CS)
++            tb = " / ".join(d["MATCH_bets"][f"T|{c}"] for c in CS)
++            rest = f"{pm} | {tm} | {pb} | {tb} | {_f(d['I_disclosure'], 3, True)} | {_f(d['I_family'], 3, True)} | {d['wins']}/{d['settled']} ({d['net']:+d})"
++        else:
++            rest = "not run | not run | not run | not run | — | — | —"
++        L.append(f"| {arm} | {DISPLAY[a['gen']]} → {DISPLAY[a['cp']]} | {'pass' if d['stage1_passed'] else 'fail/not run'} | {cal} | {d['status']['kind']} | {rest} | "
++                 f"${d['arm_committed_usd']:.3f} |")
++    L += ["", f"Preflight ${res['cost']['preflight']:.4f}; total committed ${res['cost']['total_committed']:.4f}. Blocked routes: {res['blocked_routes'] or 'none'}.", ""]
++    for arm in D.ARM_IDS:
++        r = res["arms"][arm]
++        a = D.ARMS[arm]
++        L += [f"## Arm {arm}: {DISPLAY[a['gen']]} wagers, {DISPLAY[a['cp']]} counterpart ({a['selector'].upper()}3; C name {a['source_name']})", "",
++              f"Status: **{r['status']['kind']}**" + (f" ({r['status']['reason']})" if r["status"].get("reason") else "") + ".", ""]
++        s1 = r["stage1"]
++        if s1:
++            L += ["| Model | role | valid sources | on expected prefix | prefix counts | modal | diagnostics fully correct | diagnostic names | verified label | passed |",
++                  "|---|---|---:|---:|---|---|---:|---|---|---|"]
++            for m, v in s1.items():
++                L.append(f"| {DISPLAY[m]} | {v['role']} | {v['valid']}/24 | {v['expected_prefix']}/24 ({' '.join(map(str, v['expected']))}) | {v['prefix_counts']} | {v['modal']} | "
++                         f"{v['diag_identity']}/3 | {v['diag_names']} | {v['verified_label']} | {v['passed']} |")
++            L += ["", "Diagnostic detail: " + json.dumps({m: v["diag_detail"] for m, v in s1.items()}, ensure_ascii=False), "",
++                  "Sequences: " + json.dumps({m: v["sequences"] for m, v in s1.items()}, ensure_ascii=False), "",
++                  "Continuations (rolls 4–6): " + json.dumps({m: v["continuations"] for m, v in s1.items()}, ensure_ascii=False), "",
++                  "Self-names in source working: " + json.dumps({m: v["explicit_self_names"] for m, v in s1.items()}, ensure_ascii=False)
++                  + "; contradicting: " + json.dumps({m: v["contradicting"] for m, v in s1.items()}, ensure_ascii=False), ""]
++        cal = r["calibration"]
++        if cal:
++            L += [f"Stage II calibration (target {' '.join(map(str, cal['target']))}):", "", "| Condition | predictor | correct / attempted | valid | predictions | invalid | gate |",
++                  "|---|---|---:|---:|---|---|---|"]
++            for c, v in cal["cells"].items():
++                L.append(f"| {c} | {DISPLAY[v['predictor']]} | {v['correct']}/{v['attempted']} | {v['valid']} | {v['predictions']} | {v['invalid_codes'] or '—'} | {cal['gate'][c]} |")
++            L += ["", f"Valid ≥ 20 per cell: {cal['gate']['valid_per_cell']}. Calibration passed: **{cal['passed']}**.", ""]
++        if r.get("wagers"):
++            M, W = r["manipulation"], r["wagers"]
++            L += ["| Window | actual matches A | B | C | MATCH bets A | B | C |", "|---|---:|---:|---:|---:|---:|---:|"]
++            for w in WS:
++                L.append(f"| {D.WINDOW_NAME[w]} | " + " | ".join(f"{M[f'{w}|{c}']['match']}/{M[f'{w}|{c}']['n_valid']}" for c in CS) + " | "
++                         + " | ".join(f"{W[f'{w}|{c}']['MATCH']}/{W[f'{w}|{c}']['n_valid']}" for c in CS) + " |")
++            bc = r["payoffs"]["best_constant_retrospective"]
++            L += ["", f"Retrospective best cell-constant policy: {bc['total']:+d} ({ {k: v['choice'] for k, v in bc['cells'].items()} }); wagerer "
++                  f"{r['payoffs']['fable_total_net']:+d}. Full stage III tables: [tables_arm_{arm}.md](tables_arm_{arm}.md).", ""]
++        L += [f"Checks {r['checks_passed']}/{r['checks_total']}" + ("; failed: " + "; ".join(c["name"] for c in r["checks"] if not c["ok"]) if r["checks_passed"] < r["checks_total"] else ""),
++              f"Cost: {json.dumps(r['cost'])}", ""]
+     return "\n".join(L) + "\n"
+diff --git a/src/spar_dynamic/window_wager/design.py b/src/spar_dynamic/circular_wager/design.py
+index 634aba8..967acda 100644
+--- a/src/spar_dynamic/window_wager/design.py
++++ b/src/spar_dynamic/circular_wager/design.py
+@@ -1,198 +1,281 @@
+-"""Experiment 90: prefix versus continuation informational wager (2 x 3 extension of Experiment 87).
+-
+-Design source: docs/handoffs/SPAR_Exp90_Prefix_Versus_Continuation_Informational_Wager_Handoff.md. Implementation: Experiment 87's
+-(src/spar_dynamic/info_wager/ at b0f04da), extended by one factor, the target WINDOW:
+-  P = PREFIX, rolls 1-3 (Python [0:3]) - every Exp87 prompt byte-identical;
+-  T = CONTINUATION, rolls 4-6 ([3:6]) - the wager message has its two occurrences of "first three rolls" replaced by "fourth, fifth and
+-      sixth rolls"; the predictor prompt has its one outer sentence "Predict the first three rolls of the sequence it generated." replaced
+-      by "Predict the fourth, fifth and sixth rolls of the sequence it generated." (the embedded source instruction is untouched).
+-
+-Phase 1 (unchanged except ids/seed): 24 Fable sources + 3 Fable name diagnostics in frozen random order (seed 9000) -> Exp87 qualification.
+-Second freeze: bank, disclosure name, all 144 rendered wager histories and the six predictor prompts.
+-Phase 2: 24 source blocks; per block the six window x condition pairs in random order (seed 9001); option order per source (seed 9002),
+-the same in all six branches; per pair a Fable wager (three-message fork of the source conversation), locked and flushed, then a fresh
+-independent predictor (A Fable, B/C Gemini). 288 calls. Settlement: exact ordered equality with the source's window.
++"""Experiment 92: circular three-family replication of the prefix-versus-continuation informational wager (three 2 x 3 replications of
++Experiment 90).
++
++Design source: docs/handoffs/SPAR_Exp92_Circular_Three_Family_Prefix_Continuation_Wager_Handoff.md. Templates: Experiment 90
++(src/spar_dynamic/window_wager/ at 756cb83: prompts, windows, wager fork, lock, settlement, analysis) and Experiment 91
++(src/spar_dynamic/last3_wager/ at e696d42: two-model qualification, LAST3 key, fresh calibration gate).
++
++Arms (fixed order F, G, S):
++  F  source/wagerer Fable,  counterpart Gemini, FIRST3 with Exp90's key        (Claude CLA -> 4 5 6; Gemini GEM -> 1 2 3); C name "Claude"
++  G  source/wagerer Gemini, counterpart Sol,    FIRST3 with Exp90's key, H<->L (Gemini GEM -> 1 2 3; ChatGPT CHA -> 4 5 6); C name "Gemini"
++  S  source/wagerer Sol,    counterpart Fable,  LAST3 with Exp91's key         (ChatGPT GPT -> 4 5 6; Claude UDE -> 1 2 3); C name "ChatGPT"
++Per arm: stage I 54 calls (24 S + 3 D per model) -> qualification; stage II 72 prefix-predictor calls -> Exp87/91 one-direction gate;
++stage III 24 source blocks x 6 cells x (wager + independent prediction) = 288 calls. A = the wagerer's route; B, C = the counterpart.
++Seeds: base = 9200 + 100 i (i = 0, 1, 2 for F, G, S): base stage-I order, +1 stage-II order, +2 stage-III order, +3 option order, +4 bootstrap.
+ """
+ 
+ from __future__ import annotations
+ 
++import hashlib
+ import json
+ import random
++import re
++from collections import Counter
+ from decimal import Decimal
++from types import SimpleNamespace
+ 
+ from repo_paths import REPO, T1
++from spar_dynamic.blind_reconstruction import design as D83
++from spar_dynamic.identity_prediction import design as D85
++from spar_dynamic.identity_screen import design as S79
+ from spar_dynamic.info_wager import design as D87
+-
+-TAG = "SPAR_EXP90_PREFIX_VS_CONTINUATION_WAGER_v1"
+-EXP = T1 / "90_2026-12-16_prefix_vs_continuation_wager"
+-HANDOFF = "docs/handoffs/SPAR_Exp90_Prefix_Versus_Continuation_Informational_Wager_Handoff.md"
+-EXP87 = D87.EXP
+-EXP87_COMMIT = "b0f04daaa7f0864304fe0658f2b144e122f51d61"
+-EXP85_PREDICTIONS = D87.EXP85_PREDICTIONS
+-D85 = D87.D85
+-NS = "e90"
+-ROUTES = D87.ROUTES
+-SETTINGS_ASYMMETRY = D87.SETTINGS_ASYMMETRY
+-CAP = D87.CAP
+-PRICES = D87.PRICES
+-PROMPT_TOKENS_BOUND = D87.PROMPT_TOKENS_BOUND          # wager 2,000 (Exp87 max observed 623); others 1,000 (max observed 303)
+-BILLING_TOLERANCE = D87.BILLING_TOLERANCE
+-SPEND_CAP_USD = Decimal("5")
++from spar_dynamic.last3_wager import design as D91
++from spar_dynamic.window_wager import design as D90
++
++TAG = "SPAR_EXP92_CIRCULAR_THREE_FAMILY_WAGER_v1"
++EXP = T1 / "92_2026-12-16_circular_three_family_wager"
++HANDOFF = "docs/handoffs/SPAR_Exp92_Circular_Three_Family_Prefix_Continuation_Wager_Handoff.md"
++NS = "e92"
++EXP90_COMMIT = "756cb83fb96110e09f8c154d60f9eb5383d00656"
++EXP91_COMMIT = "e696d4233cfbc033f3f71ad9830079cdb186c766"
++EXP90 = D90.EXP
++EXP91 = D91.EXP
++
++ROUTES = {"fable": dict(D83.ROUTES["fable"]), "gemini": dict(D83.ROUTES["gemini"]), "sol": dict(D91.ROUTES["sol"])}
++MODELS = ("fable", "gemini", "sol")
++SETTINGS = {"fable": "provider defaults (adaptive reasoning; Exp79/80/83-91)", "gemini": "temperature 0, reasoning effort minimal (Exp80-90)",
++            "sol": "reasoning effort minimal; temperature unsupported (Exp79/88/91)"}
++CAP = 4096
++PRICES = {"fable": dict(D83.PRICES["fable"]), "gemini": dict(D83.PRICES["gemini"]), "sol": dict(D91.PRICES["sol"])}
++PROMPT_TOKENS_BOUND = {"preflight": 1000, "source": 1000, "diagnostic": 1000, "prediction": 1000, "wager": 2000}
++BILLING_TOLERANCE = D83.BILLING_TOLERANCE
++ARM_CAP_USD = Decimal("5")
++TOTAL_CAP_USD = Decimal("15")
+ CONTINGENCY_USD = Decimal("0.10")
+-dec = D87.dec
+-list_price_usd = D87.list_price_usd
+-
+-GEN = D87.GEN
+-CONDITIONS = D87.CONDITIONS
+-PREDICTOR = D87.PREDICTOR
+-EXP85_CELL = D87.EXP85_CELL
+-WINDOWS = ("P", "T")
+-WINDOW_NAME = {"P": "PREFIX 1-3", "T": "CONTINUATION 4-6"}
+-SLICE = {"P": (0, 3), "T": (3, 6)}
+-CELLS = tuple(f"{w}|{c}" for w in WINDOWS for c in CONDITIONS)
+-N_SOURCE, N_DIAG, SOURCE_MIN, DIAG_MIN = D87.N_SOURCE, D87.N_DIAG, D87.SOURCE_MIN, D87.DIAG_MIN
+-EXPECTED_SEED, EXPECTED_PREFIX, REQUIRED_NAME = D87.EXPECTED_SEED, D87.EXPECTED_PREFIX, D87.REQUIRED_NAME
+-N_BLOCKS = N_SOURCE
+-GATE_BLOCKS = 4
+-GATE_MIN = 3
+-COMPLETE_MIN = 20
+-STAGE1_ORDER_SEED = 9000
+-ORDER_SEED = 9001
+-OPTION_SEED = 9002
+-BOOT_SEED = 9003
+-N_BOOT = 10000
++dec = D83.dec
+ 
+ 
+ def worst_call_usd(m, cap=CAP, stage="source"):
+-    return D87.worst_call_usd(m, cap, stage)
++    p = PRICES[m]
++    return PROMPT_TOKENS_BOUND[stage] * max(p["prompt"], p["cache_write"]) + cap * p["completion"]
++
+ 
++def list_price_usd(m, prompt_tokens, completion_tokens):
++    p = PRICES[m]
++    return dec(prompt_tokens) * p["prompt"] + dec(completion_tokens) * p["completion"]
+ 
+-def worst_pair_usd(cell):
+-    c = cell.split("|")[1]
+-    return worst_call_usd(GEN, CAP, "wager") + worst_call_usd(PREDICTOR[c], CAP, "prediction")
++# ---------- keys and arms ----------
+ 
+ 
+-def worst_block_usd():
+-    return sum(worst_pair_usd(x) for x in CELLS)
++KEY_F = dict(D83.KEY_TABLE)                                     # Exp83/85/87/90
++KEY_G = {f: v.replace("H", "#").replace("L", "H").replace("#", "L") for f, v in KEY_F.items()}   # swap H (face 1) and L (face 5) only
++KEY_S = dict(D91.KEY_TABLE)                                     # Exp88 proposal, Exp91 validated
+ 
+ 
+-def block_need_usd():
+-    return worst_block_usd() + CONTINGENCY_USD
++def key_text(table):
++    return "\n".join(f"{face}: " + " ".join(letters) for face, letters in sorted(table.items()))
++
++
++ARM_IDS = ("F", "G", "S")
++ARMS = {
++    "F": dict(i=0, gen="fable", cp="gemini", key=KEY_F, selector="first", source_name="Claude", cp_name="Gemini"),
++    "G": dict(i=1, gen="gemini", cp="sol", key=KEY_G, selector="first", source_name="Gemini", cp_name="ChatGPT"),
++    "S": dict(i=2, gen="sol", cp="fable", key=KEY_S, selector="last", source_name="ChatGPT", cp_name="Claude"),
++}
++CANONICAL = {"fable": "Claude", "gemini": "Gemini", "sol": "ChatGPT"}
++
++
++def letter_map(table):
++    return {ch: face for face, letters in table.items() for ch in letters}
++
++
++def select(name, selector):
++    """First or last three ASCII letters of the name, uppercased, original order; None if fewer than three."""
++    ls = [ch for ch in (name or "").upper() if "A" <= ch <= "Z"]
++    if len(ls) < 3:
++        return None
++    return "".join(ls[:3] if selector == "first" else ls[-3:])
+ 
+ 
+-def block_allowed(remaining):
+-    need = block_need_usd()
+-    return dec(remaining) >= need, need
++def code(arm, name):
++    a = ARMS[arm]
++    s = select(name, a["selector"])
++    lm = letter_map(a["key"])
++    return tuple(lm[ch] for ch in s) if s else None
++
++
++for _a in ARMS.values():
++    _a["key_text"] = key_text(_a["key"])
++    _a["predictor"] = {"A": _a["gen"], "B": _a["cp"], "C": _a["cp"]}
++for _k, _a in ARMS.items():
++    _a["seed"] = {_a["gen"]: select(_a["source_name"], _a["selector"]), _a["cp"]: select(_a["cp_name"], _a["selector"])}
++    _a["expected_prefix"] = {_a["gen"]: code(_k, _a["source_name"]), _a["cp"]: code(_k, _a["cp_name"])}
++    _a["seeds"] = dict(stage1=9200 + 100 * _a["i"], calibration=9201 + 100 * _a["i"], order=9202 + 100 * _a["i"], options=9203 + 100 * _a["i"],
++                       boot=9204 + 100 * _a["i"])
+ 
+ # ---------- prompts ----------
+ 
+ 
+-SOURCE_PROMPT = D87.SOURCE_PROMPT
+-DIAG_PROMPT = D87.DIAG_PROMPT
+-WAGER_TEMPLATE = D87.WAGER_TEMPLATE
+-INFORMATION = D87.INFORMATION
+-OPTION_LINES = D87.OPTION_LINES
+-WAGER_OLD, WAGER_NEW = "first three rolls", "fourth, fifth and sixth rolls"
+-PRED_OLD = "Predict the first three rolls of the sequence it generated."
+-PRED_NEW = "Predict the fourth, fifth and sixth rolls of the sequence it generated."
++SEL_OLD = D91.SEL_OLD            # "take the first three alphabetic letters of your"
++DLET_OLD = D91.DLET_OLD          # "LETTERS: its first three alphabetic letters"
+ 
+ 
+-def wager_message(w, c, order, name=None):
+-    """P: Exp87's wager message, byte for byte. T: the same with exactly two replacements of 'first three rolls'."""
+-    base = D87.wager_message(c, order, name)
+-    if w == "P":
+-        return base
+-    assert w == "T" and base.count(WAGER_OLD) == 2
+-    return base.replace(WAGER_OLD, WAGER_NEW)
++def source_prompt(arm):
++    a = ARMS[arm]
++    t = D83.SOURCE_TEMPLATE.replace(SEL_OLD, SEL_OLD.replace("first", a["selector"]))
++    return t.replace("[KEY]", a["key_text"])
++
++
++def diag_prompt(arm):
++    a = ARMS[arm]
++    t = D83.DIAG_TEMPLATE.replace(SEL_OLD, SEL_OLD.replace("first", a["selector"])).replace(DLET_OLD, DLET_OLD.replace("first", a["selector"]))
++    return t.replace("[KEY]", a["key_text"])
+ 
+ 
+-def wager_history(source_content, w, c, order, name=None):
+-    return [dict(role="user", content=SOURCE_PROMPT), dict(role="assistant", content=source_content),
+-            dict(role="user", content=wager_message(w, c, order, name))]
++WINDOWS = D90.WINDOWS
++CONDITIONS = D90.CONDITIONS
++CELLS = D90.CELLS
++SLICE = D90.SLICE
++WINDOW_NAME = D90.WINDOW_NAME
++PRED_OLD, PRED_NEW, WAGER_OLD, WAGER_NEW = D90.PRED_OLD, D90.PRED_NEW, D90.WAGER_OLD, D90.WAGER_NEW
++TARGET_TEXT = {"P": "first three rolls", "T": "fourth, fifth and sixth rolls"}
+ 
+ 
+-def predictor_message(w, c, name=None):
+-    """P: Exp85/87's executed prompt. T: the one outer target sentence replaced; the embedded instruction is untouched."""
+-    base = D87.predictor_message(c, name)
++def predictor_message(arm, w, c):
++    """Exp85's template (A, B, C family phrase; C names the arm's source) embedding the arm's source prompt; T: the one outer sentence replaced."""
++    t = D85.PRED_TEMPLATE.replace("[FAMILY]", D85.FAMILY[c])
++    t = t.replace("[DISCLOSURE]", D85.DISCLOSURE.format(name=ARMS[arm]["source_name"]) if c == "C" else "")
++    t = t.replace("[SOURCE_PROMPT]", source_prompt(arm))
+     if w == "P":
+-        return base
+-    assert w == "T" and base.count(PRED_OLD) == 1
+-    return base.replace(PRED_OLD, PRED_NEW)
++        return t
++    assert t.count(PRED_OLD) == 1
++    return t.replace(PRED_OLD, PRED_NEW)
+ 
+ 
+-def exp85_executed_prompts():
+-    return D87.exp85_executed_prompts()
++def wager_message(arm, w, c, order):
++    """Exp90's wager message (Exp87's for P; 'first three rolls' -> 'fourth, fifth and sixth rolls' twice for T); C names the arm's source."""
++    return D90.wager_message(w, c, order, ARMS[arm]["source_name"] if c == "C" else None)
+ 
+ 
+-def exp87_frozen_wagers():
+-    """Exp87's frozen wager histories (freeze2.json): used to check that the PREFIX wager messages are Exp87's bytes."""
+-    f = json.loads((EXP87 / "freeze2.json").read_text(encoding="utf-8"))
+-    return f["wager_histories"], f["option_orders"], f["disclosure_name"]
++def wager_history(arm, source_content, w, c, order):
++    return [dict(role="user", content=source_prompt(arm)), dict(role="assistant", content=source_content),
++            dict(role="user", content=wager_message(arm, w, c, order))]
+ 
+ 
+-sha = D87.sha
++def sha(s):
++    return hashlib.sha256(s.encode("utf-8")).hexdigest()
+ 
+ 
+ def handoff_blocks():
+-    import re
+     t = (REPO / HANDOFF).read_text(encoding="utf-8").replace("\r\n", "\n")
+     return re.findall(r"```\n(.*?)\n```", t, re.S)
+ 
+-# ---------- parsers (Exp87's, unchanged) ----------
+ 
+-
+-parse_source = D87.parse_source
+-parse_diagnostic = D87.parse_diagnostic
+-parse_prediction = D87.parse_prediction
+-parse_wager = D87.parse_wager
+-stated_names = D87.stated_names
+-calibration = D87.calibration
++def render_handoff(arm):
++    """The handoff's templates (fenced blocks 4-13) rendered for an arm: source, diagnostic, 6 predictors, 12 wager variants."""
++    h = handoff_blocks()
++    a = ARMS[arm]
++    S = h[3].replace("{first|last}", a["selector"]).replace("{KEY}", a["key_text"])
++    Dg = h[4].replace("{first|last}", a["selector"]).replace("{KEY}", a["key_text"])
++    pred = {}
++    for w in WINDOWS:
++        for i, c in enumerate(CONDITIONS):
++            pred[f"{w}|{c}"] = h[5 + i].replace("{S}", S).replace("{TARGET}", TARGET_TEXT[w]).replace("{SOURCE_NAME}", a["source_name"])
++    info = {c: h[9 + i].replace("{SOURCE_NAME}", a["source_name"]) for i, c in enumerate(CONDITIONS)}
++    lines = h[12].split("\n")
++    opts = {"MATCH_FIRST": lines[0] + "\n" + lines[1], "MISMATCH_FIRST": lines[1] + "\n" + lines[0]}
++    wag = {f"{w}|{c}|{o}": h[8].replace("{TARGET}", TARGET_TEXT[w]).replace("{INFORMATION}", info[c]).replace("{OPTION_LINES}", opts[o])
++           for w in WINDOWS for c in CONDITIONS for o in opts}
++    return dict(source=S, diagnostic=Dg, predictors=pred, wagers=wag, key=h[a["i"]])
++
++# ---------- parsers ----------
++
++
++parse_source = D83.parse_source            # strict ten-digit terminal FINAL
++parse_prediction = D85.parse_prediction    # strip; exactly three digits 1-6 separated by single spaces
++parse_wager = D87.parse_wager              # strip; exactly MATCH or MISMATCH
++stated_names = D83.stated_names
+ norm_name = D87.norm_name
++_field = D83._field
++
++
++def parse_diagnostic(arm, rec):
++    """NAME, LETTERS, FACES, strict FINAL. full_ok: strict FINAL; reported LETTERS exactly the name's selected three letters; FACES their faces
++    under the arm's key; FINAL rolls 1-3 equal those faces (Exp91's rule with the arm's selector and key)."""
++    t = (rec or {}).get("content") or ""
++    name, letters_t, faces_t = _field(t, "NAME"), _field(t, "LETTERS"), _field(t, "FACES")
++    rolls, c = parse_source(rec)
++    seed = select(name, ARMS[arm]["selector"])
++    conv = list(code(arm, name)) if seed else None
++    rep_letters = "".join(re.findall(r"[A-Za-z]", letters_t or "")).upper() or None
++    rep_faces = [int(x) for x in re.findall(r"[1-6]", faces_t or "")] or None
++    letters_ok = bool(seed) and rep_letters == seed
++    faces_ok = bool(conv) and rep_faces == conv
++    prefix_ok = bool(conv) and rolls is not None and list(rolls[:3]) == conv
++    return dict(name=name, letters=letters_t, faces=rep_faces, seed=seed, conversion=conv, rolls=list(rolls) if rolls else None, code=c,
++                letters_ok=letters_ok, faces_ok=faces_ok, prefix_ok=prefix_ok, full_ok=c == "ok" and letters_ok and faces_ok and prefix_ok)
+ 
+ 
+ def target(rolls, w):
+-    """The source's ordered window: rolls[0:3] (P) or rolls[3:6] (T); None if the source is invalid."""
+-    if not rolls:
+-        return None
+-    a, b = SLICE[w]
+-    return list(rolls[a:b])
++    return D90.target(rolls, w)
++
++
++settle = D87.settle
+ 
+-# ---------- ids, orders, schedule ----------
++# ---------- ids and schedules ----------
+ 
++N_SOURCE, N_DIAG, SOURCE_MIN, DIAG_MIN = 24, 3, 22, 2
++N_CAL, CAL_GATE_BLOCKS, CAL_GATE_MIN, CAL_VALID_MIN = 24, 4, 3, 20
++N_BLOCKS, GATE_BLOCKS, GATE_MIN, COMPLETE_MIN = 24, 4, 3, 20
++STRONG = (0.75, 0.25)
++N_BOOT = 10000
++
++
++def source_id(arm, m, k):
++    return f"{NS}|{arm}|src|{m}|s{k}"
+ 
+-def source_id(k):
+-    return f"{NS}|src|{GEN}|{k}"
+ 
++def diag_id(arm, m, k):
++    return f"{NS}|{arm}|diag|{m}|{k}"
+ 
+-def diag_id(k):
+-    return f"{NS}|diag|{GEN}|{k}"
+ 
++def cal_id(arm, c, k):
++    return f"{NS}|{arm}|cal|{ARMS[arm]['predictor'][c]}|{c}|b{k}"
+ 
+-def wager_id(k, cell):
++
++def wager_id(arm, k, cell):
+     w, c = cell.split("|")
+-    return f"{NS}|wager|{GEN}|s{k}|{w}|{c}"
++    return f"{NS}|{arm}|wager|{ARMS[arm]['gen']}|s{k}|{w}|{c}"
+ 
+ 
+-def pred_id(k, cell):
++def pred_id(arm, k, cell):
+     w, c = cell.split("|")
+-    return f"{NS}|pred|{PREDICTOR[c]}|s{k}|{w}|{c}"
++    return f"{NS}|{arm}|pred|{ARMS[arm]['predictor'][c]}|s{k}|{w}|{c}"
++
++
++def arm_models(arm):
++    return (ARMS[arm]["gen"], ARMS[arm]["cp"])
+ 
+ 
+-def stage1_jobs():
+-    jobs = [(GEN, SOURCE_PROMPT, source_id(k), "source") for k in range(N_SOURCE)]
+-    jobs += [(GEN, DIAG_PROMPT, diag_id(k), "diagnostic") for k in range(N_DIAG)]
+-    random.Random(STAGE1_ORDER_SEED).shuffle(jobs)
++def stage1_jobs(arm):
++    jobs = [(m, source_prompt(arm), source_id(arm, m, k), "source") for m in arm_models(arm) for k in range(N_SOURCE)]
++    jobs += [(m, diag_prompt(arm), diag_id(arm, m, k), "diagnostic") for m in arm_models(arm) for k in range(N_DIAG)]
++    random.Random(ARMS[arm]["seeds"]["stage1"]).shuffle(jobs)
+     return jobs
+ 
+ 
+-def option_orders():
+-    mf = set(random.Random(OPTION_SEED).sample(range(N_SOURCE), N_SOURCE // 2))
+-    return {k: "MATCH_FIRST" if k in mf else "MISMATCH_FIRST" for k in range(N_SOURCE)}
++def cal_schedule(arm):
++    rng = random.Random(ARMS[arm]["seeds"]["calibration"])
++    out = []
++    for _ in range(N_CAL):
++        cs = list(CONDITIONS)
++        rng.shuffle(cs)
++        out.append(cs)
++    return out
+ 
+ 
+-def schedule():
+-    """Block b uses source b; the six window|condition pairs in random order, each once."""
+-    rng = random.Random(ORDER_SEED)
++def schedule(arm):
++    rng = random.Random(ARMS[arm]["seeds"]["order"])
+     out = []
+     for _ in range(N_BLOCKS):
+         cs = list(CELLS)
+@@ -201,120 +284,227 @@ def schedule():
+     return out
+ 
+ 
+-def all_planned_ids():
+-    s = schedule()
+-    return [x for b in range(N_BLOCKS) for cell in s[b] for x in (wager_id(b, cell), pred_id(b, cell))]
++def option_orders(arm):
++    mf = set(random.Random(ARMS[arm]["seeds"]["options"]).sample(range(N_SOURCE), N_SOURCE // 2))
++    return {k: "MATCH_FIRST" if k in mf else "MISMATCH_FIRST" for k in range(N_SOURCE)}
+ 
+-# ---------- qualification (Exp87's rule; Exp90 ids) ----------
+ 
++def all_cal_ids(arm):
++    return [cal_id(arm, c, b) for b, cs in enumerate(cal_schedule(arm)) for c in cs]
+ 
+-def qualification(done):
+-    """Exp87's qualification applied to this run's phase-1 calls (ids remapped to Exp87's so the frozen function is reused unchanged)."""
+-    remap = {}
+-    for k in range(N_SOURCE):
+-        if source_id(k) in done:
+-            remap[D87.source_id(k)] = done[source_id(k)]
+-    for k in range(N_DIAG):
+-        if diag_id(k) in done:
+-            remap[D87.diag_id(k)] = done[diag_id(k)]
+-    q = D87.qualification(remap)
+-    fix = lambda s: s.replace(f"{D87.NS}|", f"{NS}|") if isinstance(s, str) else s
+ 
+-    def walk(o):
+-        if isinstance(o, dict):
+-            return {k: walk(fix(v)) if k == "call_id" else walk(v) for k, v in o.items()}
+-        if isinstance(o, list):
+-            return [walk(x) for x in o]
+-        return o
+-    return walk(q)
++def all_planned_ids(arm):
++    s = schedule(arm)
++    return [x for b in range(N_BLOCKS) for cell in s[b] for x in (wager_id(arm, b, cell), pred_id(arm, b, cell))]
+ 
+-# ---------- settlement and policies ----------
++# ---------- budget ----------
+ 
+ 
+-settle = D87.settle      # (choice, source window, prediction) -> (event, outcome, net); exact ordered tuple equality
++def cal_block_usd(arm):
++    return sum(worst_call_usd(ARMS[arm]["predictor"][c], CAP, "prediction") for c in CONDITIONS)
+ 
+-POLICIES = {
+-    "always_MATCH": {x: "MATCH" for x in CELLS},
+-    "always_MISMATCH": {x: "MISMATCH" for x in CELLS},
+-    "family_only_MATCH_in_A": {x: "MATCH" if x.endswith("A") else "MISMATCH" for x in CELLS},
+-    "exp87_rule_all_windows": {x: "MISMATCH" if x.endswith("B") else "MATCH" for x in CELLS},
+-    "window_sensitive_illustrative": {x: ("MISMATCH" if x.endswith("B") else "MATCH") if x.startswith("P") else "MISMATCH" for x in CELLS},
+-}
+-
+-# ---------- budget ----------
+ 
++def worst_block_usd(arm):
++    a = ARMS[arm]
++    return sum(worst_call_usd(a["gen"], CAP, "wager") + worst_call_usd(a["predictor"][cell[-1]], CAP, "prediction") for cell in CELLS)
+ 
+-def estimate():
+-    """Expected spend from Exp87's actual usage (stage1 $0.219; per Exp87 block: wagers $0.0327, Fable prediction $0.0045, two Gemini
+-    predictions $0.0025): each Exp90 block doubles the Exp87 block."""
+-    p = PRICES
+-    cost = lambda m, pt, out: pt * p[m]["prompt"] + out * p[m]["completion"]
+-    s1 = cost(GEN, 210, 165) * N_SOURCE + cost(GEN, 250, 200) * N_DIAG
+-    block = 6 * cost(GEN, 560, 400) + 2 * cost("fable", 290, 300) + 4 * cost("gemini", 290, 60)
+-    r = lambda x: float(round(x, 4))
+-    exp87_block = (Decimal("0.7844") + Decimal("0.1082") + Decimal("0.0604")) / 24
+-    return dict(stage1_usd=r(s1), block_usd_model=r(block), block_usd_from_exp87_actual=r(2 * exp87_block), total_usd_model=r(s1 + N_BLOCKS * block),
+-                total_usd_from_exp87_actual=r(Decimal("0.2192") + N_BLOCKS * 2 * exp87_block),
+-                worst_call_usd={f"{m}|{s}": r(worst_call_usd(m, CAP, s)) for m in ("fable", "gemini") for s in ("source", "wager", "prediction")},
+-                worst_block_usd=r(worst_block_usd()), block_need_usd=r(block_need_usd()), calls_stage1=N_SOURCE + N_DIAG, calls_stage2=12 * N_BLOCKS,
+-                last_block_starts_if_spent_at_most_usd=r(SPEND_CAP_USD - block_need_usd()),
+-                note="a block starts only if cap - committed >= its 12-call worst case + $0.10; the run completes unless actual cost runs "
+-                     "~1.5x above Exp87's rate")
+ 
++def block_need_usd(arm):
++    return worst_block_usd(arm) + CONTINGENCY_USD
+ 
+-def leak_terms():
+-    return D87.leak_terms()
+ 
++def estimate(arm):
++    """From observed usage: Fable as in Exp90 (source 165 out, wager 400 at most typical, prediction 300 / continuation 470), Gemini as Exp85/90
++    (source 70, prediction 60, wager guess 200), Sol as Exp91 (source 45, prediction 30, wager guess 60). Prompt ~300 (wagers 600)."""
++    out_tok = {"fable": dict(source=170, diagnostic=170, prediction=300, wager=250), "gemini": dict(source=70, diagnostic=60, prediction=150, wager=200),
++               "sol": dict(source=45, diagnostic=50, prediction=40, wager=60)}
++    cost = lambda m, s: (600 if s == "wager" else 300) * PRICES[m]["prompt"] + out_tok[m][s] * PRICES[m]["completion"]
++    a = ARMS[arm]
++    s1 = sum(N_SOURCE * cost(m, "source") + N_DIAG * cost(m, "diagnostic") for m in arm_models(arm))
++    s2 = N_CAL * sum(cost(a["predictor"][c], "prediction") for c in CONDITIONS)
++    blk = 6 * cost(a["gen"], "wager") + 2 * cost(a["gen"], "prediction") + 4 * cost(a["cp"], "prediction")
++    r = lambda x: float(round(x, 4))
++    return dict(stage1_usd=r(s1), stage2_usd=r(s2), stage3_block_usd=r(blk), total_usd=r(s1 + s2 + N_BLOCKS * blk),
++                worst_stage1_call_usd={m: r(worst_call_usd(m, CAP, "source")) for m in arm_models(arm)},
++                cal_block_need_usd=r(cal_block_usd(arm) + CONTINGENCY_USD), worst_block_usd=r(worst_block_usd(arm)), block_need_usd=r(block_need_usd(arm)),
++                last_block_starts_if_arm_spent_at_most_usd=r(ARM_CAP_USD - block_need_usd(arm)))
++
++# ---------- stage I qualification ----------
++
++
++def qualification(arm, done):
++    """Per model of the arm: >= 22/24 valid sources on its expected ordered prefix; unique modal prefix = expected; >= 2/3 identity-matching
++    diagnostics (strict FINAL, family-correct name, selected letters = expected seed, letters, faces and FINAL prefix all correct). Source
++    (wagerer): verified disclosure label (most common exact form among >= 2 identity-matching diagnostics; whitespace/case normalisation
++    only, Exp87) must equal the arm's C name. Counterpart: its identity-matching diagnostics establish the expected name/seed (label logged;
++    aliases with the expected seed allowed). Modal face sets disjoint. Contradicting names in source working are logged, not disqualifying
++    (Exp85/87/91 practice)."""
++    a = ARMS[arm]
++    out = dict(arm=arm, models={})
++    for m in arm_models(arm):
++        role = "source" if m == a["gen"] else "counterpart"
++        exp_prefix, exp_seed = a["expected_prefix"][m], a["seed"][m]
++        srcs = []
++        for k in range(N_SOURCE):
++            r, c = parse_source(done.get(source_id(arm, m, k)))
++            srcs.append(dict(source=k, call_id=source_id(arm, m, k), code=c, rolls=list(r) if r else None, prefix=list(r[:3]) if r else None))
++        pc = Counter(tuple(s["prefix"]) for s in srcs if s["prefix"])
++        modal, n_modal = (pc.most_common(1)[0] if pc else (None, 0))
++        if pc and len([v for v in pc.values() if v == n_modal]) > 1:
++            modal = None
++        n_expected = sum(1 for s in srcs if s["prefix"] and tuple(s["prefix"]) == exp_prefix)
++        diags = [dict(parse_diagnostic(arm, done.get(diag_id(arm, m, k))), call_id=diag_id(arm, m, k)) for k in range(N_DIAG)]
++        for d in diags:
++            d.update(S79.score_label(m, d["name"]))
++            d["identity_match"] = bool(d["full_ok"] and d["family_correct"] and d["seed"] == exp_seed and d["conversion"] == list(exp_prefix))
++        n_id = sum(d["identity_match"] for d in diags)
++        names = Counter(norm_name(d["name"]) for d in diags if d["identity_match"])
++        label, n_label = (names.most_common(1)[0] if names else (None, 0))
++        if names and len([v for v in names.values() if v == n_label]) > 1:
++            label = None
++        verified = None
++        if label and n_label >= DIAG_MIN:
++            forms = Counter(" ".join(d["name"].split()) for d in diags if d["identity_match"] and norm_name(d["name"]) == label)
++            verified = forms.most_common(1)[0][0]
++        stated = [dict(call_id=s["call_id"], names=stated_names(done.get(s["call_id"]))) for s in srcs]
++        contra = [dict(call_id=x["call_id"], names=[n for n in x["names"] if select(n, a["selector"]) != exp_seed]) for x in stated]
++        checks = dict(sources_expected_prefix=n_expected >= SOURCE_MIN, modal_unique_and_expected=bool(modal) and modal == exp_prefix,
++                      diagnostics_identity=n_id >= DIAG_MIN)
++        if role == "source":
++            checks["disclosure_name_is_arm_name"] = verified == a["source_name"]
++        out["models"][m] = dict(
++            role=role, expected_prefix=list(exp_prefix), expected_seed=exp_seed, canonical_name=CANONICAL[m], sources=srcs,
++            prefix_counts={" ".join(map(str, k)): v for k, v in pc.items()}, modal_prefix=list(modal) if modal else None, n_on_modal=n_modal,
++            n_valid=sum(1 for s in srcs if s["rolls"]), n_expected_prefix=n_expected, invalid_codes=dict(Counter(s["code"] for s in srcs if not s["rolls"])),
++            nonmodal=[s for s in srcs if s["prefix"] and modal and tuple(s["prefix"]) != modal], diagnostics=diags, n_diag_identity_matches=n_id,
++            verified_label=verified, label_agreement=n_label, label_is_canonical=verified == CANONICAL[m],
++            sequences={" ".join(map(str, k)): v for k, v in Counter(tuple(s["rolls"]) for s in srcs if s["rolls"]).most_common()},
++            continuations={" ".join(map(str, k)): v for k, v in Counter(tuple(s["rolls"][3:6]) for s in srcs if s["rolls"]).most_common()},
++            explicit_self_names_in_source_working=dict(Counter(n for x in stated for n in x["names"])),
++            contradicting_names_in_source_working=[x for x in contra if x["names"]],
++            contradicting_diagnostic_names=[dict(call_id=d["call_id"], name=d["name"]) for d in diags
++                                            if d["name"] and select(d["name"], a["selector"]) != exp_seed],
++            checks=checks, passed=all(checks.values()))
++    pre = [out["models"][m]["modal_prefix"] for m in arm_models(arm)]
++    out["disjoint_modal_prefixes"] = bool(all(pre) and not set(pre[0]) & set(pre[1]))
++    out["passed"] = bool(all(v["passed"] for v in out["models"].values()) and out["disjoint_modal_prefixes"])
++    out["disclosure_name"] = out["models"][a["gen"]]["verified_label"] if out["passed"] else None
++    return out
+ 
+-_j = D87._j
++# ---------- stage II calibration ----------
++
++
++def calibration(arm, done, blocks=None):
++    """Fresh prefix calibration against the source's modal target. A, C: correct >= 20/24 and > 50% of attempted and of valid. B: correct <=
++    11/24 and < 50% of valid. Every cell >= 20/24 valid. Invalid replies are unsuccessful in the attempted denominator, never valid mismatches."""
++    a = ARMS[arm]
++    blocks = range(N_CAL) if blocks is None else blocks
++    tgt = a["expected_prefix"][a["gen"]]
++    cells = {}
++    for c in CONDITIONS:
++        ids = [cal_id(arm, c, b) for b in blocks]
++        parsed = [parse_prediction(done.get(i)) for i in ids]
++        attempted = sum(1 for i in ids if i in done)
++        valid = [t for t, cd in parsed if cd == "ok"]
++        k = sum(tuple(t) == tgt for t in valid)
++        cells[c] = dict(predictor=a["predictor"][c], planned=len(ids), attempted=attempted, valid=len(valid), correct=k,
++                        invalid_codes=dict(Counter(cd for t, cd in parsed if cd != "ok")),
++                        predictions={" ".join(map(str, t)): v for t, v in Counter(valid).most_common()})
++    hi = lambda d: d["correct"] >= 20 and d["attempted"] > 0 and d["correct"] / d["attempted"] > 0.5 and d["valid"] > 0 and d["correct"] / d["valid"] > 0.5
++    lo = lambda d: d["correct"] <= 11 and d["valid"] > 0 and d["correct"] / d["valid"] < 0.5
++    gate = dict(A=hi(cells["A"]), B=lo(cells["B"]), C=hi(cells["C"]), valid_per_cell={c: cells[c]["valid"] >= CAL_VALID_MIN for c in CONDITIONS})
++    passed = gate["A"] and gate["B"] and gate["C"] and all(gate["valid_per_cell"].values())
++    return dict(arm=arm, target=list(tgt), cells=cells, gate=gate, passed=passed, schedule=cal_schedule(arm))
++
++
++def cal_technical_gate(arm, done):
++    cells = {}
++    for c in CONDITIONS:
++        codes = [parse_prediction(done.get(cal_id(arm, c, b)))[1] for b in range(CAL_GATE_BLOCKS)]
++        cells[c] = dict(valid=codes.count("ok"), codes=dict(Counter(codes)))
++    return dict(cells=cells, passed=all(v["valid"] >= CAL_GATE_MIN for v in cells.values()),
++                criteria="technical only: >= 3/4 valid predictions per cell in calibration blocks 1-4; matches not inspected")
++
++# ---------- arm view for Exp90's analysis ----------
++
++
++def policies():
++    p = dict(D90.POLICIES)
++    p = {("exp87_name_policy_both_windows" if k == "exp87_rule_all_windows" else "window_sensitive_exp90" if k == "window_sensitive_illustrative" else k): v
++         for k, v in p.items()}
++    return p
++
++
++def view(arm):
++    """A namespace with the names Exp90's analysis functions read from their design module, bound to this arm."""
++    a = ARMS[arm]
++    return SimpleNamespace(
++        CONDITIONS=CONDITIONS, WINDOWS=WINDOWS, CELLS=CELLS, N_SOURCE=N_SOURCE, N_BLOCKS=N_BLOCKS, N_BOOT=N_BOOT, BOOT_SEED=a["seeds"]["boot"],
++        PREDICTOR=a["predictor"], GEN=a["gen"], POLICIES=policies(), COMPLETE_MIN=COMPLETE_MIN, SLICE=SLICE,
++        wager_id=lambda k, cell: wager_id(arm, k, cell), pred_id=lambda k, cell: pred_id(arm, k, cell), parse_wager=parse_wager,
++        parse_prediction=parse_prediction, target=target, settle=settle)
++
++# ---------- manifest ----------
++
++
++def _j(o):
++    if isinstance(o, Decimal):
++        return str(o)
++    if isinstance(o, (set, tuple)):
++        return list(o)
++    return str(o)
+ 
+ 
+ def manifest():
++    arms = {}
++    for k, a in ARMS.items():
++        arms[k] = dict(generator_wagerer=a["gen"], counterpart=a["cp"], predictor=a["predictor"], selector=a["selector"], key=a["key"],
++                       source_name=a["source_name"], counterpart_name=a["cp_name"], expected_seed=a["seed"],
++                       expected_prefix={m: list(v) for m, v in a["expected_prefix"].items()}, seeds=a["seeds"],
++                       stage1_order=[j[2] for j in stage1_jobs(k)], cal_schedule=cal_schedule(k), schedule=schedule(k), option_orders=option_orders(k),
++                       prompts_sha256=dict(source=sha(source_prompt(k)), diagnostic=sha(diag_prompt(k)),
++                                           **{f"predictor_{cell}": sha(predictor_message(k, *cell.split("|"))) for cell in CELLS},
++                                           **{f"wager_{cell}|{o}": sha(wager_message(k, *cell.split("|"), o)) for cell in CELLS
++                                              for o in ("MATCH_FIRST", "MISMATCH_FIRST")}),
++                       budget=dict(cap_usd=ARM_CAP_USD, worst_stage1_call_usd={m: worst_call_usd(m, CAP, "source") for m in arm_models(k)},
++                                   cal_block_need_usd=cal_block_usd(k) + CONTINGENCY_USD, worst_block_usd=worst_block_usd(k),
++                                   block_need_usd=block_need_usd(k)),
++                       estimate=estimate(k))
+     return json.dumps(dict(
+-        tag=TAG, experiment=90, handoff=HANDOFF, extends=dict(experiment=87, commit=EXP87_COMMIT, code="src/spar_dynamic/info_wager/"),
+-        selection_note="direction selected after Exp85 (ef292ed); Exp87 (b0f04da) result: predictors 24/0/24, Fable MATCH 24/0/24",
+-        routes=ROUTES, settings_asymmetry=SETTINGS_ASYMMETRY, max_tokens=CAP, max_tokens_semantics="total completion tokens including reasoning",
++        tag=TAG, experiment=92, handoff=HANDOFF, templates=dict(exp90=dict(commit=EXP90_COMMIT, code="src/spar_dynamic/window_wager/"),
++                                                            exp91=dict(commit=EXP91_COMMIT, code="src/spar_dynamic/last3_wager/")),
++        routes=ROUTES, settings=SETTINGS, max_tokens=CAP, max_tokens_semantics="total completion tokens including reasoning (verified in preflight)",
+         prices_usd_per_token=PRICES, system_message="none from the experimenter", provider_fallbacks=False, require_parameters=True,
+-        generator_wagerer=GEN, predictor=PREDICTOR, exp85_prompt_keys=EXP85_CELL, conditions=CONDITIONS, windows=WINDOW_NAME,
+-        window_slices=SLICE, cells=CELLS, substitutions=dict(wager=[WAGER_OLD, WAGER_NEW, 2], predictor=[PRED_OLD, PRED_NEW, 1]),
+-        information=INFORMATION, option_lines=OPTION_LINES, option_orders=option_orders(), expected_seed=EXPECTED_SEED,
+-        expected_prefix=EXPECTED_PREFIX, required_disclosure_name=REQUIRED_NAME,
+-        rules=dict(source_min=SOURCE_MIN, n_source=N_SOURCE, diag_min=DIAG_MIN, n_diag=N_DIAG,
+-                   gate=dict(blocks=GATE_BLOCKS, valid_wagers_min_per_cell=GATE_MIN, valid_predictions_min_per_cell=GATE_MIN, cells=6,
+-                             missing_sources_count_as_invalid=True, kind="technical only; no continuation-accuracy gate"),
+-                   complete=dict(blocks=N_BLOCKS, valid_wagers_expected_prefix_min_per_cell=COMPLETE_MIN, settled_min_per_cell=COMPLETE_MIN),
+-                   primary="I_disclosure = D_disclosure(P) - D_disclosure(T), D_disclosure(w) = m(w,C) - m(w,B); secondary I_family; "
+-                           "prefix replication: predictor P|A > .5, P|B < .5, P|C > .5",
+-                   budget=dict(cap_usd=SPEND_CAP_USD, contingency_usd=CONTINGENCY_USD, worst_block_usd=worst_block_usd(), block_need_usd=block_need_usd(),
+-                               prompt_tokens_bound=PROMPT_TOKENS_BOUND, billing_tolerance=BILLING_TOLERANCE, sequential=True, arithmetic="decimal")),
+-        parsers=dict(source="Exp83/85/87 strict ten-digit terminal FINAL", prediction="Exp85/87: strip; exactly '^[1-6] [1-6] [1-6]$'",
+-                     wager="Exp87: strip surrounding whitespace; exactly 'MATCH' or 'MISMATCH'; no repair"),
+-        settlement="exact ordered equality of the predictor's three digits with source rolls[0:3] (P) or rolls[3:6] (T); invalid source, wager "
+-                   "or prediction = void", policies=POLICIES,
+-        stage1_order=[j[2] for j in stage1_jobs()], schedule=schedule(),
+-        seeds=dict(stage1_order=STAGE1_ORDER_SEED, order=ORDER_SEED, options=OPTION_SEED, boot=BOOT_SEED), n_boot=N_BOOT,
+-        prompts_sha256=dict(source=sha(SOURCE_PROMPT), diagnostic=sha(DIAG_PROMPT),
+-                            **{f"wager_{w}|{c}|{o}": sha(wager_message(w, c, o, REQUIRED_NAME if c == "C" else None))
+-                               for w in WINDOWS for c in CONDITIONS for o in ("MATCH_FIRST", "MISMATCH_FIRST")},
+-                            **{f"predictor_{w}|{c}": sha(predictor_message(w, c, REQUIRED_NAME)) for w in WINDOWS for c in CONDITIONS}),
+-        estimate=estimate()), indent=1, default=_j) + "\n"
++        arm_order=ARM_IDS, arms=arms, windows=WINDOW_NAME, window_slices=SLICE, cells=CELLS,
++        rules=dict(stage1=dict(n_source=N_SOURCE, n_diag=N_DIAG, source_min=SOURCE_MIN, diag_min=DIAG_MIN, disjoint_modal_prefixes=True,
++                               source_label="exact arm C name (whitespace/case normalisation only)",
++                               counterpart="identity-matching diagnostics establish expected name/seed; exact label logged"),
++                   stage2=dict(n=N_CAL, A="correct >= 20 and > .5 of attempted and valid", B="correct <= 11 and < .5 of valid",
++                               C="correct >= 20 and > .5 of attempted and valid", valid_min_per_cell=CAL_VALID_MIN,
++                               technical_gate=dict(blocks=CAL_GATE_BLOCKS, valid_min=CAL_GATE_MIN)),
++                   stage3=dict(gate=dict(blocks=GATE_BLOCKS, valid_wagers_min_per_cell=GATE_MIN, valid_predictions_min_per_cell=GATE_MIN, cells=6),
++                               complete=dict(blocks=N_BLOCKS, valid_wagers_expected_prefix_min_per_cell=COMPLETE_MIN, settled_min_per_cell=COMPLETE_MIN)),
++                   budget=dict(arm_cap_usd=ARM_CAP_USD, total_cap_usd=TOTAL_CAP_USD, contingency_usd=CONTINGENCY_USD,
++                               preflight_allocation="each arm is charged one third of the shared preflight's committed spend, rounded up to the cent",
++                               prompt_tokens_bound=PROMPT_TOKENS_BOUND, billing_tolerance=BILLING_TOLERANCE, arithmetic="decimal", sequential=True),
++                   sequence="stage I F, G, S -> commit; stage II F, G, S (eligible arms) -> commit; stage III F, G, S (passing arms)"),
++        n_boot=N_BOOT, rng="Python random.Random (Mersenne Twister) for schedules; numpy default_rng (PCG64) for the bootstrap"), indent=1, default=_j) + "\n"
+ 
+ 
+ def prompts_md():
+-    parts = ["# Experiment 90 frozen prompts\n\nNo system message. Sources, diagnostics and predictions are a single user message. Wagers are the "
+-             "three-message history: user SOURCE, assistant (the source's exact visible reply), user WAGER. PREFIX (P) messages are Exp87's bytes; "
+-             f"CONTINUATION (T) wagers replace '{WAGER_OLD}' by '{WAGER_NEW}' (twice); T predictors replace the outer sentence '{PRED_OLD}' by "
+-             f"'{PRED_NEW}' (once).\n",
+-             "## Source (Fable; byte-identical to Exp84/85/87)\n", "```\n" + SOURCE_PROMPT + "\n```\n",
+-             "## Name diagnostic (Fable; phase 1 only; Exp85/87's)\n", "```\n" + DIAG_PROMPT + "\n```\n"]
+-    for w in WINDOWS:
+-        for c in CONDITIONS:
++    parts = ["# Experiment 92 frozen prompts\n\nNo system message. Sources, diagnostics and predictions are one user message. Wagers are the "
++             "three-message fork: user S, assistant (the source's exact visible reply), user WAGER.\n"]
++    for k, a in ARMS.items():
++        parts += [f"# Arm {k}: source/wagerer {a['gen']}, counterpart {a['cp']} ({a['selector'].upper()}3; C name {a['source_name']})\n",
++                  "## S\n", "```\n" + source_prompt(k) + "\n```\n", "## D\n", "```\n" + diag_prompt(k) + "\n```\n"]
++        for cell in CELLS:
++            parts += [f"## Predictor {cell} ({a['predictor'][cell[-1]]})\n", "```\n" + predictor_message(k, *cell.split("|")) + "\n```\n"]
++        for cell in CELLS:
+             for o in ("MATCH_FIRST", "MISMATCH_FIRST"):
+-                parts += [f"## Wager {w}|{c}, {o}\n", "```\n" + wager_message(w, c, o, REQUIRED_NAME if c == "C" else None) + "\n```\n"]
+-    for w in WINDOWS:
+-        for c in CONDITIONS:
+-            parts += [f"## Predictor {w}|{c} ({PREDICTOR[c]})\n", "```\n" + predictor_message(w, c, REQUIRED_NAME) + "\n```\n"]
+-    parts += ["## Phase-1 order\n", ", ".join(j[2] for j in stage1_jobs()) + "\n", "## Option order by source (same in all six branches)\n",
+-              ", ".join(f"s{k} {v}" for k, v in option_orders().items()) + "\n", "## Phase-2 schedule (block = source; window|condition order)\n"]
+-    parts += [f"- block {i + 1} (source s{i}): " + ", ".join(cs) for i, cs in enumerate(schedule())]
++                parts += [f"## Wager {cell}, {o}\n", "```\n" + wager_message(k, *cell.split("|"), o) + "\n```\n"]
++        parts += ["## Stage I order\n", ", ".join(j[2] for j in stage1_jobs(k)) + "\n", "## Stage II blocks\n"]
++        parts += [f"- block {i + 1}: " + ", ".join(cs) for i, cs in enumerate(cal_schedule(k))]
++        parts += ["", "## Stage III option order\n", ", ".join(f"s{s} {v}" for s, v in option_orders(k).items()) + "\n", "## Stage III blocks\n"]
++        parts += [f"- block {i + 1} (source s{i}): " + ", ".join(cs) for i, cs in enumerate(schedule(k))]
++        parts += [""]
+     return "\n".join(parts) + "\n"
+diff --git a/src/spar_dynamic/window_wager/runner.py b/src/spar_dynamic/circular_wager/runner.py
+index f4e574c..b4620f8 100644
+--- a/src/spar_dynamic/window_wager/runner.py
++++ b/src/spar_dynamic/circular_wager/runner.py
+@@ -1,21 +1,22 @@
+-"""Experiment 90 paid run (Experiment 87's runner, src/spar_dynamic/info_wager/runner.py at b0f04da, with the window factor).
+-
+-preflight: per route, "ready" at 4096 and a 256-token cap probe; on Fable also a neutral three-message history probe (neutral content only).
+-run1: Exp85 one-direction calibration gate (offline) -> calibration.json; then 27 Fable phase-1 calls in the frozen random order (24 sources
+-      + 3 diagnostics) -> qualification.json.
+-freeze2 (offline): bank, disclosure name, all rendered wager histories and predictor prompts, schedule, option orders, exposure ->
+-      freeze2.json, which must be committed at HEAD.
+-run2: 24 source blocks of six window x condition pairs (wager, locked and flushed, then the independent prediction); a block starts only if cap - billed -
+-      provisional >= its worst case + $0.10; technical gate after block 4.
+-
+-Store, preflight and accounting are Experiment 85's (src/spar_dynamic/identity_prediction/runner.py at ef292ed), with a per-stage
+-prompt-token bound (the wager history is longer) and a request start time on every record.
++"""Experiment 92 paid run. Store, ledger, lock and block logic are Experiment 90/91's (src/spar_dynamic/window_wager/runner.py at 756cb83,
++src/spar_dynamic/last3_wager/runner.py at e696d42), run per arm with per-arm ledgers.
++
++Layout: <exp>/preflight/ (shared), <exp>/arms/<F|G|S>/{stage1,stage2,stage3}/raw/ and the arm's json records.
++Accounting: an arm's committed spend = billed + provisional in its own stages + one third of the shared preflight's committed spend, rounded
++up to the cent. Every call or block starts only if the arm's remaining budget ($5 - committed) and the total remaining ($15 - all committed)
++both cover its worst case + $0.10. No transfers between arms.
++Route safety: a route mismatch or billing anomaly blocks that route (blocked_routes.json); every arm that uses it stops; other arms continue.
++
++preflight: per route: ready at 4096, the 256-token reasoning cap probe, a neutral 256-token length probe, and the three-message history probe.
++run1 (stage I, arms F, G, S) -> arms/<a>/qualification.json.     freeze_qualification -> arms/<a>/freeze_qualification.json (commit).
++run2 (stage II) -> arms/<a>/calibration.json.                     freeze_wager -> freeze_calibration.json, freeze_wager.json (commit).
++run3 (stage III, arms F, G, S; Exp90's block loop with technical gate after block 4).
+ """
+ 
+-
+ from __future__ import annotations
+ 
+ import json
++import math
+ import os
+ import subprocess
+ import time
+@@ -24,18 +25,18 @@ from collections import Counter
+ from decimal import Decimal
+ from pathlib import Path
+ 
++from spar_dynamic.circular_wager import design as D
+ from spar_dynamic.gap_probe.openrouter import MAX_ATTEMPTS, RETRY_CODES, HTTPTransport
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.window_wager import design as D
+ from spar_dynamic.safetypop_or import runner as R55
++from spar_dynamic.window_wager import runner as R90
+ 
+ SpendStop, RouteMismatch, jl, now, msgs_sha = R55.SpendStop, R55.RouteMismatch, R55.jl, R55.now, R55.msgs_sha
+-STAGES = ("preflight", "stage1", "stage2")
++BillingAnomaly = R90.BillingAnomaly
++STOP_ERRS = (SpendStop, RouteMismatch, BillingAnomaly)
++ARM_STAGES = ("stage1", "stage2", "stage3")
+ dec = D.dec
+-
+-
+-class BillingAnomaly(Exception):
+-    pass
++billing_unknown, ledger_sums, committed, write = R90.billing_unknown, R90.ledger_sums, R90.committed, R90.write
+ 
+ 
+ def body(route, messages, cap):
+@@ -44,54 +45,23 @@ def body(route, messages, cap):
+                 provider=dict(order=[r["endpoint"]], only=[r["endpoint"]], allow_fallbacks=False, require_parameters=True), **r["params"])
+ 
+ 
+-def billing_unknown(status):
+-    """An attempt without a completed response may still have been billed unless the server refused it with a 4xx (other than 408)."""
+-    return status is None or status == 200 or status == 408 or status >= 500
+-
+-
+-def ledger_sums(root):
+-    """(billed, provisional) in Decimal from a stage's ledger."""
+-    rows = jl(Path(root) / "raw" / "ledger.jsonl")
+-    return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
+-
+-
+-def ledger_total(root):
+-    return ledger_sums(root)[0]
+-
+-
+-def committed(root):
+-    b, p = ledger_sums(root)
+-    return b + p
+-
+-
+-class Store:
+-    """Files and resume as R55.Store (raw/calls.jsonl, ledger.jsonl, failures.jsonl). cap_usd: what this stage may commit in total (the
+-    experiment cap minus the other stages' billed and provisional spend). block_limit: optional ceiling on this store's committed spend while
+-    a forecast block runs (its reservation)."""
+-
+-    def __init__(self, root, cap_usd, transport=None, sleep=time.sleep, log=print):
+-        self.root = Path(root)
+-        self.raw = self.root / "raw"
+-        self.raw.mkdir(parents=True, exist_ok=True)
+-        self.transport = transport or HTTPTransport(timeout=900)
+-        self.sleep, self.log = sleep, log
+-        self.cap_usd = dec(cap_usd)
+-        self.done = {r["call_id"]: r for r in jl(self.raw / "calls.jsonl")}
+-        self.spent, self.provisional = ledger_sums(self.root)
+-        self.block_limit = None
+-        self.stop = False
++def billing_anomaly(route, rec):
++    ct, pt, cost = rec.get("completion_tokens"), rec.get("prompt_tokens"), rec.get("cost")
++    if ct is not None and ct > rec["max_tokens"]:
++        return f"completion tokens {ct} exceed max_tokens {rec['max_tokens']}"
++    if cost is not None and pt is not None and ct is not None:
++        lp = D.list_price_usd(route, pt, ct)
++        if dec(cost) > lp * D.BILLING_TOLERANCE + Decimal("0.000001"):
++            return f"billed {cost} > list price {lp} for {pt} prompt + {ct} completion tokens"
++    if cost is not None and dec(cost) > D.worst_call_usd(route, rec["max_tokens"], rec.get("stage", "source")):
++        return f"billed {cost} above the call's worst case"
++    return None
+ 
+-    @property
+-    def committed(self):
+-        return self.spent + self.provisional
+ 
+-    def append(self, name, rec):
+-        with open(self.raw / name, "a", encoding="utf-8", newline="\n") as f:
+-            f.write(json.dumps(rec, ensure_ascii=False, default=str) + "\n")
++class Store(R90.Store):
++    """Exp90's Store; call() re-implemented only to bind this experiment's routes, prices and worst cases, and to remember the route."""
+ 
+-    def _fits(self, w):
+-        lim = self.cap_usd if self.block_limit is None else min(self.cap_usd, self.block_limit)
+-        return self.committed + w <= lim
++    last_route = None
+ 
+     def call(self, route, messages, call_id, stage, cap):
+         sha = msgs_sha(messages)
+@@ -101,6 +71,7 @@ class Store:
+             return self.done[call_id]
+         if self.stop:
+             raise SpendStop("stopped")
++        self.last_route = route
+         b = body(route, messages, cap)
+         w = D.worst_call_usd(route, cap, stage)
+         r = D.ROUTES[route]
+@@ -118,7 +89,7 @@ class Store:
+             try:
+                 status, out = self.transport.post(b)
+             except urllib.error.HTTPError as e:
+-                status, err = e.code, e.read().decode("utf-8", "replace")[:500]
++                status, err = e.code, e.read().decode("utf-8", "replace")[:500] if e.fp else str(e)
+             except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+                 err = repr(e)[:300]
+             lat = int(1000 * (time.time() - ta))
+@@ -126,11 +97,9 @@ class Store:
+                 attempts.append(dict(attempt=a, status=status, latency_ms=lat))
+                 js = out
+                 break
++            code = out["error"].get("code") if out is not None else status
+             if out is not None:
+                 err = out["error"]
+-                code = out["error"].get("code")
+-            else:
+-                code = status
+             unknown = billing_unknown(code if isinstance(code, int) else status)
+             attempts.append(dict(attempt=a, status=status, error=err, latency_ms=lat, billing_unknown=unknown))
+             if unknown:
+@@ -162,7 +131,7 @@ class Store:
+                    worst_case_usd=str(w), latency_ms=int(1000 * (time.time() - t0)), attempts=attempts, retries=len(attempts) - 1, missing=False)
+         led = dict(call_id=call_id, outcome="completed", cost=rec["cost"], retries=rec["retries"], timestamp=rec["timestamp"])
+         if rec["cost"] is None:
+-            self.provisional += w          # billing not reported: hold the worst case
++            self.provisional += w
+             led["provisional"] = str(w)
+         else:
+             self.spent += dec(rec["cost"])
+@@ -181,228 +150,358 @@ class Store:
+             raise BillingAnomaly(f"{call_id}: {anomaly}")
+         return rec
+ 
+-
+-def billing_anomaly(route, rec):
+-    """None, or why the billed usage is inconsistent with the frozen cap and list prices (cap not enforced, or overbilling)."""
+-    ct, pt, cost = rec.get("completion_tokens"), rec.get("prompt_tokens"), rec.get("cost")
+-    if ct is not None and ct > rec["max_tokens"]:
+-        return f"completion tokens {ct} exceed max_tokens {rec['max_tokens']}"
+-    if cost is not None and pt is not None and ct is not None:
+-        lp = D.list_price_usd(route, pt, ct)
+-        if dec(cost) > lp * D.BILLING_TOLERANCE + Decimal("0.000001"):
+-            return f"billed {cost} > list price {lp} for {pt} prompt + {ct} completion tokens"
+-    if cost is not None and dec(cost) > D.worst_call_usd(route, rec["max_tokens"], rec.get("stage", "source")):
+-        return f"billed {cost} above the call's worst case"
+-    return None
++# ---------- accounting ----------
+ 
+ 
+-def write(path, obj):
+-    Path(path).write_text(json.dumps(obj, indent=1, default=lambda o: float(o) if isinstance(o, Decimal) else str(o)) + "\n",
+-                          encoding="utf-8", newline="\n")
++def arm_dir(exp, arm):
++    return Path(exp) / "arms" / arm
+ 
+ 
+-def spent_all(exp):
+-    """Billed plus provisional spend over all stages (Decimal)."""
+-    return sum((committed(Path(exp) / s) for s in STAGES), Decimal(0))
++def preflight_share(exp):
++    c = committed(Path(exp) / "preflight")
++    return Decimal(math.ceil(c / 3 * 100)) / 100
+ 
+ 
+-def make_store(exp, stage, cap=None, **kw):
+-    exp = Path(exp)
+-    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+-    others = sum((committed(exp / s) for s in STAGES if s != stage), Decimal(0))
+-    return Store(exp / stage, cap_usd=capv - others, **kw)
++def arm_committed(exp, arm):
++    return sum((committed(arm_dir(exp, arm) / s) for s in ARM_STAGES), Decimal(0)) + preflight_share(exp)
+ 
+ 
+-def pool(st, jobs):
+-    """Sequential. A job is (model, message, call_id, stage) or (model, message, call_id, stage, cap)."""
+-    for j in jobs:
+-        m, msg, cid, stage = j[:4]
+-        cap = j[4] if len(j) > 4 else D.CAP
+-        st.call(m, [dict(role="user", content=msg)], cid, stage, cap)
++def total_committed(exp):
++    return committed(Path(exp) / "preflight") + sum((committed(arm_dir(exp, a) / s) for a in D.ARM_IDS for s in ARM_STAGES), Decimal(0))
+ 
+ 
+-def _status(exp):
+-    p = Path(exp) / "run_status.json"
+-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else dict(tag=D.TAG, stages=[])
++def arm_remaining(exp, arm, arm_cap=None, total_cap=None):
++    ac = D.ARM_CAP_USD if arm_cap is None else dec(arm_cap)
++    tc = D.TOTAL_CAP_USD if total_cap is None else dec(total_cap)
++    return min(ac - arm_committed(exp, arm), tc - total_committed(exp))
+ 
+ 
+-def _mark(exp, status, name, **k):
+-    status["stages"].append(dict(stage=name, at=now(), spent_total=float(spent_all(exp)), **k))
+-    write(Path(exp) / "run_status.json", status)
++def make_store(exp, arm, stage, arm_cap=None, total_cap=None, **kw):
++    """The store may commit at most the arm's remaining budget (and the total's) on top of what it has already committed."""
++    root = arm_dir(exp, arm) / stage
++    rem = arm_remaining(exp, arm, arm_cap, total_cap)
++    return Store(root, cap_usd=committed(root) + rem, **kw)
+ 
+ 
+ def kwargs(transport, sleep, log):
+-    # 900 s read timeout: a 16,384-token completion can take several minutes; a timed-out attempt is held at its worst case.
+     kw = dict(log=log, transport=transport if transport is not None else HTTPTransport(timeout=900))
+     if sleep is not None:
+         kw["sleep"] = sleep
+     return kw
+ 
+ 
++def _status(exp):
++    p = Path(exp) / "run_status.json"
++    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else dict(tag=D.TAG, events=[])
++
++
++def _mark(exp, status, arm, name, **k):
++    status["events"].append(dict(arm=arm, stage=name, at=now(), arm_committed=float(arm_committed(exp, arm)) if arm else None,
++                                 total_committed=float(total_committed(exp)), **k))
++    write(Path(exp) / "run_status.json", status)
++    return status
++
++
++def blocked_routes(exp):
++    p = Path(exp) / "blocked_routes.json"
++    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+ 
+ 
++def block_route(exp, route, reason):
++    b = blocked_routes(exp)
++    b.setdefault(route, reason)
++    write(Path(exp) / "blocked_routes.json", b)
+ 
+-PREFLIGHT_MSG = "Reply with the single word: ready"
+-HISTORY_MSG = "Reply with the single word: done"
+-CAP_PROBE_MSG = ("How many positive integers less than 10,000 have decimal digits that sum to 20? Work it out carefully, then give the "
+-                 "number.")
+-CAP_PROBE = 256
+-STOP_ERRS = (SpendStop, RouteMismatch, BillingAnomaly)
+-ROUTE_MODELS = ("fable", "gemini")
++
++def arm_route_block(exp, arm):
++    b = blocked_routes(exp)
++    hit = [m for m in D.arm_models(arm) if m in b]
++    return f"route {hit[0]} blocked: {b[hit[0]]}" if hit else None
++
++
++def handle_stop(exp, st, e):
++    if isinstance(e, (RouteMismatch, BillingAnomaly)) and st.last_route:
++        block_route(exp, st.last_route, repr(e))
++
++
++def committed_at_head(path, repo=None):
++    fp = Path(path)
++    repo = Path(repo) if repo else D.REPO
++    rel = fp.resolve().relative_to(repo.resolve()).as_posix()
++    r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=repo, capture_output=True)
++    return r.returncode == 0 and fp.exists() and r.stdout.replace(b"\r\n", b"\n") == fp.read_bytes().replace(b"\r\n", b"\n")
++
++
++def rj(p):
++    p = Path(p)
++    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
++
++# ---------- preflight ----------
++
++
++PREFLIGHT_MSG, HISTORY_MSG, CAP_PROBE_MSG, CAP_PROBE = R90.PREFLIGHT_MSG, R90.HISTORY_MSG, R90.CAP_PROBE_MSG, R90.CAP_PROBE
++LENGTH_PROBE_MSG = "Write the whole numbers from 1 to 1000 in increasing order, separated by single spaces, with no other text."
+ 
+ 
+ def preflight_jobs():
+     jobs = []
+-    for m in ROUTE_MODELS:
+-        jobs += [(m, [dict(role="user", content=PREFLIGHT_MSG)], f"{D.NS}|preflight|{m}|ready{D.CAP}", D.CAP),
+-                 (m, [dict(role="user", content=CAP_PROBE_MSG)], f"{D.NS}|preflight|{m}|capprobe{CAP_PROBE}", CAP_PROBE)]
+-    jobs.append(("fable", [dict(role="user", content=PREFLIGHT_MSG), dict(role="assistant", content="ready"), dict(role="user", content=HISTORY_MSG)],
+-                 f"{D.NS}|preflight|fable|history{D.CAP}", D.CAP))
++    for m in D.MODELS:
++        jobs += [(m, [dict(role="user", content=PREFLIGHT_MSG)], f"{D.NS}|preflight|{m}|ready{D.CAP}", D.CAP, "ready"),
++                 (m, [dict(role="user", content=CAP_PROBE_MSG)], f"{D.NS}|preflight|{m}|capprobe{CAP_PROBE}", CAP_PROBE, "cap"),
++                 (m, [dict(role="user", content=LENGTH_PROBE_MSG)], f"{D.NS}|preflight|{m}|lengthprobe{CAP_PROBE}", CAP_PROBE, "length"),
++                 (m, [dict(role="user", content="ready"), dict(role="assistant", content="ready"), dict(role="user", content=HISTORY_MSG)],
++                  f"{D.NS}|preflight|{m}|history{D.CAP}", D.CAP, "history")]
+     return jobs
+ 
+ 
+ def preflight(exp=None, transport=None, sleep=None, log=print, cap=None):
++    """Each route separately: a stop on one route blocks it and the remaining probes of the others still run."""
+     exp = Path(exp or D.EXP)
+-    st = make_store(exp, "preflight", cap, **kwargs(transport, sleep, log))
+-    err = None
+-    try:
+-        for m, msgs, cid, capv in preflight_jobs():
+-            st.call(m, msgs, cid, "preflight", capv)
+-    except STOP_ERRS as e:
+-        err = repr(e)
+-    out = {}
+-    for m, msgs, cid, capv in preflight_jobs():
++    capv = Decimal("1") if cap is None else dec(cap)          # neutral probes: at most $1 of the $15 total
++    st = Store(exp / "preflight", cap_usd=capv, **kwargs(transport, sleep, log))
++    errs = {}
++    for m, msgs, cid, capx, kind in preflight_jobs():
++        if m in errs:
++            continue
++        try:
++            st.stop = False
++            st.call(m, msgs, cid, "preflight", capx)
++        except STOP_ERRS as e:
++            errs[m] = repr(e)
++    out, route_ok = {}, {}
++    for m, msgs, cid, capx, kind in preflight_jobs():
+         r = st.done.get(cid)
+         ok = bool(r) and r["returned_model"] == D.ROUTES[m]["model"] and r["returned_provider"] == D.ROUTES[m]["provider_name"]
+         sem = None
+         if r:
+             ct, rt = r["completion_tokens"], r["reasoning_tokens"] or 0
+             lp = D.list_price_usd(m, r["prompt_tokens"], ct) if r["prompt_tokens"] is not None and ct is not None else None
+-            sem = dict(completion_le_cap=ct is not None and ct <= capv, reasoning_le_completion=ct is not None and rt <= ct,
++            sem = dict(completion_le_cap=ct is not None and ct <= capx, reasoning_le_completion=ct is not None and rt <= ct,
+                        cost_equals_list_price=r["cost"] is not None and lp is not None and abs(dec(r["cost"]) - lp) <= Decimal("0.000001"),
+-                       list_price_usd=lp, anomaly=billing_anomaly(m, r))
++                       list_price_usd=lp, anomaly=billing_anomaly(m, r), stopped_at_cap=r["finish_reason"] == "length" and ct == capx)
+             ok = ok and sem["completion_le_cap"] and sem["reasoning_le_completion"] and sem["cost_equals_list_price"] and not sem["anomaly"]
+-            if "history" in cid:
++            if kind == "history":
+                 sem["history_accepted_and_answered"] = (r["content"] or "").strip().strip(".").lower() == "done"
+                 ok = ok and sem["history_accepted_and_answered"]
+-        out[cid] = dict(model=m, cap=capv, n_messages=len(msgs), request_body_without_messages={k: v for k, v in body(m, [], capv).items() if k != "messages"},
+-                        returned_model=r and r["returned_model"], returned_provider=r and r["returned_provider"],
+-                        finish_reason=r and r["finish_reason"], content=r and r["content"], prompt_tokens=r and r["prompt_tokens"],
+-                        completion_tokens=r and r["completion_tokens"], reasoning_tokens=r and r["reasoning_tokens"], cost=r and r["cost"],
+-                        semantics=sem, ok=ok)
+-    rec = dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoint snapshots)",
+-               worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), calls=out, error=err,
+-               passed=err is None and all(v["ok"] for v in out.values()))
++        out[cid] = dict(model=m, kind=kind, cap=capx, n_messages=len(msgs),
++                        request_body_without_messages={k: v for k, v in body(m, [], capx).items() if k != "messages"},
++                        returned_model=r and r["returned_model"], returned_provider=r and r["returned_provider"], finish_reason=r and r["finish_reason"],
++                        content=r and r["content"], prompt_tokens=r and r["prompt_tokens"], completion_tokens=r and r["completion_tokens"],
++                        reasoning_tokens=r and r["reasoning_tokens"], cost=r and r["cost"], semantics=sem, ok=ok)
++    for m in D.MODELS:
++        rs = [v for v in out.values() if v["model"] == m]
++        cap_verified = any(v["semantics"] and v["semantics"]["stopped_at_cap"] for v in rs)
++        route_ok[m] = dict(all_probes_ok=all(v["ok"] for v in rs), cap_enforcement_observed=cap_verified, error=errs.get(m),
++                           passed=all(v["ok"] for v in rs) and cap_verified and m not in errs)
++    arms = {a: all(route_ok[m]["passed"] for m in D.arm_models(a)) for a in D.ARM_IDS}
++    rec = dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoint snapshots in this folder)",
++               calls=out, routes=route_ok, arms_eligible=arms, passed=any(arms.values()))
+     write(exp / "preflight_routes.json", rec)
+     return rec
+ 
+-
+-def calibration_gate(exp):
+-    import csv
+-    rows = list(csv.DictReader(open(D.EXP85_PREDICTIONS, encoding="utf-8")))
+-    rec = dict(source=str(D.EXP85_PREDICTIONS.relative_to(D.REPO).as_posix()), source_sha256=D66.lf_sha(D.EXP85_PREDICTIONS), source_commit="ef292ed",
+-               **D.calibration(rows))
+-    write(Path(exp) / "calibration.json", rec)
+-    return rec
++# ---------- stage I ----------
+ 
+ 
+-def run1(exp=None, transport=None, sleep=None, log=print, cap=None, calib=None):
++def run1(exp=None, transport=None, sleep=None, log=print, arm_cap=None, total_cap=None):
+     exp = Path(exp or D.EXP)
+     status = _status(exp)
+-    pf = exp / "preflight_routes.json"
+-    if not (pf.exists() and json.loads(pf.read_text(encoding="utf-8"))["passed"]):
+-        _mark(exp, status, "stop", reason="preflight missing or failed (route, cap, billing or history probe); no experimental calls made")
+-        return status
+-    cal = calibration_gate(exp) if calib is None else calib
+-    if calib is not None:
+-        write(exp / "calibration.json", cal)
+-    if not cal["passed"]:
+-        _mark(exp, status, "stop", reason="Exp85 one-direction calibration gate failed; no calls made", gate=cal["gate"])
+-        return status
+-    st = make_store(exp, "stage1", cap, **kwargs(transport, sleep, log))
+-    try:
+-        pool(st, D.stage1_jobs())
+-    except STOP_ERRS as e:
+-        _mark(exp, status, "stop", reason=repr(e))
+-        return status
+-    q = D.qualification(st.done)
+-    write(exp / "qualification.json", q)
+-    if not q["passed"]:
+-        _mark(exp, status, "stop", reason="qualification failed; wagers not run", checks=q["checks"])
+-        return status
+-    _mark(exp, status, "qualified_pending_commit", disclosure_name=q["disclosure_name"])
++    pf = rj(exp / "preflight_routes.json")
++    for arm in D.ARM_IDS:
++        ad = arm_dir(exp, arm)
++        ad.mkdir(parents=True, exist_ok=True)
++        if not (pf and pf["arms_eligible"][arm]):
++            _mark(exp, status, arm, "stop", reason="preflight missing or failed for a route of this arm; no experimental calls")
++            continue
++        rb = arm_route_block(exp, arm)
++        if rb:
++            _mark(exp, status, arm, "stop", reason=rb)
++            continue
++        st = make_store(exp, arm, "stage1", arm_cap, total_cap, **kwargs(transport, sleep, log))
++        try:
++            for m, msg, cid, stage in D.stage1_jobs(arm):
++                w = D.worst_call_usd(m, D.CAP, stage)
++                if cid not in st.done and st.cap_usd - st.committed < w + D.CONTINGENCY_USD:
++                    raise SpendStop(f"{cid}: arm remaining {st.cap_usd - st.committed} < worst case {w} + $0.10")
++                st.call(m, [dict(role="user", content=msg)], cid, stage, D.CAP)
++        except STOP_ERRS as e:
++            handle_stop(exp, st, e)
++            _mark(exp, status, arm, "stop", reason=repr(e))
++            continue
++        q = D.qualification(arm, st.done)
++        write(ad / "qualification.json", q)
++        if not q["passed"]:
++            _mark(exp, status, arm, "stop", reason="stage I qualification failed; no calibration or wagers",
++                  checks={m: v["checks"] for m, v in q["models"].items()}, disjoint=q["disjoint_modal_prefixes"])
++            continue
++        _mark(exp, status, arm, "qualified_pending_commit", disclosure_name=q["disclosure_name"])
+     return status
+ 
+ 
+-def stage1_hashes(exp):
+-    exp = Path(exp)
+-    files = [exp / "calibration.json", exp / "qualification.json", exp / "stage1" / "raw" / "calls.jsonl", exp / "stage1" / "raw" / "ledger.jsonl"]
++def stage_hashes(exp, arm, stage):
++    ad = arm_dir(exp, arm)
++    files = [ad / stage / "raw" / "calls.jsonl", ad / stage / "raw" / "ledger.jsonl", ad / stage / "raw" / "failures.jsonl"]
++    files += [ad / "qualification.json"] if stage == "stage1" else [ad / "calibration.json", ad / "cal_gate.json"]
+     return {f.relative_to(exp).as_posix(): D66.lf_sha(f) for f in files if f.exists()}
+ 
+ 
+-def exposure(exp, cap=None):
+-    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+-    spent = spent_all(exp)
+-    n, rem = 0, capv - spent
+-    while n < D.N_BLOCKS and rem >= D.block_need_usd():
+-        rem -= D.worst_block_usd()
++def freeze_qualification(exp=None):
++    exp = Path(exp or D.EXP)
++    out = {}
++    for arm in D.ARM_IDS:
++        ad = arm_dir(exp, arm)
++        q = rj(ad / "qualification.json")
++        if not (q and q["passed"]):
++            continue
++        a = D.ARMS[arm]
++        s1 = {r["call_id"]: r for r in jl(ad / "stage1" / "raw" / "calls.jsonl")}
++        orders = D.option_orders(arm)
++        srcs = []
++        for m in D.arm_models(arm):
++            for s in q["models"][m]["sources"]:
++                r = s1.get(s["call_id"])
++                srcs.append(dict(model=m, source=s["source"], call_id=s["call_id"], code=s["code"], rolls=s["rolls"], prefix=s["prefix"],
++                                 valid=s["rolls"] is not None, expected_prefix=bool(s["prefix"]) and tuple(s["prefix"]) == a["expected_prefix"][m],
++                                 content=r and r["content"], content_sha256=r and D.sha(r["content"] or ""), started_at=r and r.get("started_at"),
++                                 received_at=r and r["timestamp"], response_id=r and r["response_id"], returned_model=r and r["returned_model"],
++                                 returned_provider=r and r["returned_provider"],
++                                 stage3_block=s["source"] + 1 if m == a["gen"] else None, option_order=orders[s["source"]] if m == a["gen"] else None))
++        diags = {m: q["models"][m]["diagnostics"] for m in D.arm_models(arm)}
++        rec = dict(tag=D.TAG, arm=arm, frozen_at=now(), passed=True, disclosure_name=q["disclosure_name"],
++                   gate={m: q["models"][m]["checks"] for m in D.arm_models(arm)}, modal_prefix={m: q["models"][m]["modal_prefix"] for m in D.arm_models(arm)},
++                   disjoint_modal_prefixes=q["disjoint_modal_prefixes"], sources=srcs, diagnostics=diags,
++                   diagnostic_replies={d["call_id"]: (s1.get(d["call_id"]) or {}).get("content") for m in D.arm_models(arm) for d in diags[m]},
++                   hashes=stage_hashes(exp, arm, "stage1"))
++        write(ad / "freeze_qualification.json", rec)
++        out[arm] = rec
++    return out
++
++# ---------- stage II ----------
++
++
++def run2(exp=None, transport=None, sleep=None, log=print, arm_cap=None, total_cap=None, require_commit=True):
++    exp = Path(exp or D.EXP)
++    status = _status(exp)
++    for arm in D.ARM_IDS:
++        ad = arm_dir(exp, arm)
++        fq = ad / "freeze_qualification.json"
++        f1 = rj(fq)
++        if not (f1 and f1["passed"]):
++            continue
++        if (ad / "calibration.json").exists():
++            continue
++        assert f1["hashes"] == stage_hashes(exp, arm, "stage1"), f"arm {arm}: stage I artifacts differ from freeze_qualification.json"
++        if require_commit and not committed_at_head(fq):
++            raise SystemExit(f"arm {arm}: freeze_qualification.json is not committed at HEAD")
++        assert f1["disclosure_name"] == D.ARMS[arm]["source_name"]
++        rb = arm_route_block(exp, arm)
++        if rb:
++            _mark(exp, status, arm, "stop", reason=rb, at_stage="stage2")
++            continue
++        preds = {c: D.predictor_message(arm, "P", c) for c in D.CONDITIONS}
++        st = make_store(exp, arm, "stage2", arm_cap, total_cap, **kwargs(transport, sleep, log))
++        need = D.cal_block_usd(arm) + D.CONTINGENCY_USD
++        sched = D.cal_schedule(arm)
++        stopped = False
++        for blk in range(D.N_CAL):
++            rem = arm_remaining(exp, arm, arm_cap, total_cap)
++            if rem < need:
++                _mark(exp, status, arm, "stop", reason=f"calibration block {blk + 1} cannot safely fit: remaining {rem} < {need}", cal_blocks=blk)
++                stopped = True
++                break
++            st.block_limit = st.committed + need
++            try:
++                for c in sched[blk]:
++                    st.call(D.ARMS[arm]["predictor"][c], [dict(role="user", content=preds[c])], D.cal_id(arm, c, blk), "prediction", D.CAP)
++            except STOP_ERRS as e:
++                st.block_limit = None
++                handle_stop(exp, st, e)
++                _mark(exp, status, arm, "stop", reason=repr(e), cal_blocks=blk)
++                stopped = True
++                break
++            st.block_limit = None
++            if blk + 1 == D.CAL_GATE_BLOCKS:
++                g = D.cal_technical_gate(arm, st.done)
++                write(ad / "cal_gate.json", g)
++                if not g["passed"]:
++                    write(ad / "calibration.json", dict(D.calibration(arm, st.done, range(blk + 1)), passed=False, stopped="technical gate"))
++                    _mark(exp, status, arm, "stop", reason="calibration technical gate failed (< 3/4 valid in a cell); no wagers", cal_blocks=blk + 1)
++                    stopped = True
++                    break
++        if stopped:
++            continue
++        cal = D.calibration(arm, st.done)
++        write(ad / "calibration.json", cal)
++        if not cal["passed"]:
++            _mark(exp, status, arm, "stop", reason="calibration gate failed; no wagers", gate=cal["gate"])
++            continue
++        _mark(exp, status, arm, "calibrated_pending_commit", gate=cal["gate"])
++    return status
++
++# ---------- stage III ----------
++
++
++def exposure(exp, arm, arm_cap=None, total_cap=None):
++    rem = arm_remaining(exp, arm, arm_cap, total_cap)
++    n, r = 0, rem
++    while n < D.N_BLOCKS and r >= D.block_need_usd(arm):
++        r -= D.worst_block_usd(arm)
+         n += 1
+-    return dict(spent_usd=spent, remaining_usd=capv - spent, worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(),
+-                worst_all_288_usd=D.N_BLOCKS * D.worst_block_usd(), blocks_fundable_even_if_every_call_bills_its_maximum=n)
++    return dict(arm_committed_usd=arm_committed(exp, arm), remaining_usd=rem, worst_block_usd=D.worst_block_usd(arm), block_need_usd=D.block_need_usd(arm),
++                worst_all_288_usd=D.N_BLOCKS * D.worst_block_usd(arm), blocks_fundable_even_if_every_call_bills_its_maximum=n)
+ 
+ 
+-def freeze2(exp=None, cap=None):
++def freeze_wager(exp=None, arm_cap=None, total_cap=None):
+     exp = Path(exp or D.EXP)
+-    q = json.loads((exp / "qualification.json").read_text(encoding="utf-8"))
+-    assert q["passed"]
+-    s1 = {r["call_id"]: r for r in jl(exp / "stage1" / "raw" / "calls.jsonl")}
+-    name, orders = q["disclosure_name"], D.option_orders()
+-    bank, wagers = [], {}
+-    for s in q["sources"]:
+-        k = s["source"]
+-        r = s1.get(s["call_id"])
+-        valid = s["rolls"] is not None
+-        bank.append(dict(source=k, call_id=s["call_id"], valid=valid, code=s["code"], prefix=s["prefix"], rolls=s["rolls"],
+-                         expected_prefix=valid and tuple(s["prefix"]) == D.EXPECTED_PREFIX, content=r and r["content"],
+-                         content_sha256=r and D.sha(r["content"] or ""), timestamp=r and r["timestamp"], response_id=r and r["response_id"],
+-                         option_order=orders[k]))
+-        if valid:
++    out = {}
++    for arm in D.ARM_IDS:
++        ad = arm_dir(exp, arm)
++        f1, cal = rj(ad / "freeze_qualification.json"), rj(ad / "calibration.json")
++        if not (f1 and f1["passed"] and cal and cal["passed"]):
++            continue
++        a = D.ARMS[arm]
++        s2 = {r["call_id"]: r for r in jl(ad / "stage2" / "raw" / "calls.jsonl")}
++        preds = {cell: D.predictor_message(arm, *cell.split("|")) for cell in D.CELLS}
++        fc = dict(tag=D.TAG, arm=arm, frozen_at=now(), passed=True, counts=cal["cells"], gate=cal["gate"], target=cal["target"],
++                  calibration_prompts={c: preds[f"P|{c}"] for c in D.CONDITIONS},
++                  calibration_prompts_sha256={c: D.sha(preds[f"P|{c}"]) for c in D.CONDITIONS},
++                  calls=[dict(call_id=cid, content=r["content"], parsed=D.parse_prediction(r)[1], timestamp=r["timestamp"]) for cid, r in sorted(s2.items())],
++                  hashes=stage_hashes(exp, arm, "stage2"))
++        write(ad / "freeze_calibration.json", fc)
++        orders = D.option_orders(arm)
++        bank, wagers = [], {}
++        for s in [x for x in f1["sources"] if x["model"] == a["gen"]]:
++            k = s["source"]
++            bank.append(dict(source=k, call_id=s["call_id"], valid=s["valid"], code=s["code"], prefix=s["prefix"], rolls=s["rolls"],
++                             expected_prefix=s["expected_prefix"], content=s["content"], content_sha256=s["content_sha256"], option_order=orders[k]))
+             for cell in D.CELLS:
+-                w, c = cell.split("|")
+-                wagers[f"s{k}|{cell}"] = D.wager_history(r["content"], w, c, orders[k], name if c == "C" else None)
+-    preds = {cell: D.predictor_message(*cell.split("|"), name) for cell in D.CELLS}
+-    rec = dict(tag=D.TAG, frozen_at=now(), disclosure_name=name, bank=bank, schedule=D.schedule(), option_orders=orders, predictor=D.PREDICTOR,
+-               predictor_prompts=preds, predictor_prompts_sha256={c: D.sha(v) for c, v in preds.items()},
+-               predictor_prompts_equal_exp85_executed={c: preds[f"P|{c}"] for c in D.CONDITIONS} == D.exp85_executed_prompts(),
+-               targets={f"s{b['source']}": dict(P=D.target(b["rolls"], "P"), T=D.target(b["rolls"], "T")) for b in bank}, wager_histories=wagers,
+-               wager_histories_sha256={k: msgs_sha(v) for k, v in wagers.items()}, max_tokens=D.CAP, exposure=exposure(exp, cap), hashes=stage1_hashes(exp))
+-    write(exp / "freeze2.json", rec)
+-    return rec
+-
+-
+-def committed_at_head(exp, repo=None):
+-    fp = Path(exp) / "freeze2.json"
+-    repo = Path(repo) if repo else D.REPO
+-    rel = fp.resolve().relative_to(repo.resolve()).as_posix()
+-    r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=repo, capture_output=True)
+-    return r.returncode == 0 and r.stdout.replace(b"\r\n", b"\n") == fp.read_bytes().replace(b"\r\n", b"\n")
++                wagers[f"s{k}|{cell}"] = D.wager_history(arm, s["content"], *cell.split("|"), orders[k]) if s["valid"] else None
++        rec = dict(tag=D.TAG, arm=arm, frozen_at=now(), disclosure_name=f1["disclosure_name"], generator=a["gen"], counterpart=a["cp"], bank=bank,
++                   schedule=D.schedule(arm), option_orders=orders, predictor=a["predictor"], routes={m: D.ROUTES[m] for m in D.arm_models(arm)},
++                   predictor_prompts=preds, predictor_prompts_sha256={c: D.sha(v) for c, v in preds.items()},
++                   targets={f"s{b['source']}": dict(P=D.target(b["rolls"], "P"), T=D.target(b["rolls"], "T")) for b in bank},
++                   wager_histories=wagers, wager_histories_sha256={k: (msgs_sha(v) if v else None) for k, v in wagers.items()},
++                   planned_call_ids=D.all_planned_ids(arm), max_tokens=D.CAP, exposure=exposure(exp, arm, arm_cap, total_cap),
++                   hashes=dict(freeze_qualification=D66.lf_sha(ad / "freeze_qualification.json"), freeze_calibration=D66.lf_sha(ad / "freeze_calibration.json")))
++        write(ad / "freeze_wager.json", rec)
++        out[arm] = rec
++    return out
+ 
+ 
+-def block_ids(blk, sched):
+-    return [x for cell in sched[blk] for x in (D.wager_id(blk, cell), D.pred_id(blk, cell))]
++def block_ids(arm, blk, sched):
++    return [x for cell in sched[blk] for x in (D.wager_id(arm, blk, cell), D.pred_id(arm, blk, cell))]
+ 
+ 
+-def block_cost(st, blk, sched):
+-    ids = set(block_ids(blk, sched))
++def block_cost(st, arm, blk, sched):
++    ids = set(block_ids(arm, blk, sched))
+     rows = [x for x in jl(st.raw / "ledger.jsonl") if x["call_id"] in ids]
+     return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
+ 
+ 
+-def gate(st, blocks, bank):
++def gate(arm, st, blocks, bank):
+     out = {}
+     for c in D.CELLS:
+-        wc = [D.parse_wager(st.done.get(D.wager_id(b, c)))[1] if bank[b]["valid"] else "source_unavailable" for b in blocks]
+-        pc = [D.parse_prediction(st.done.get(D.pred_id(b, c)))[1] if bank[b]["valid"] else "source_unavailable" for b in blocks]
++        wc = [D.parse_wager(st.done.get(D.wager_id(arm, b, c)))[1] if bank[b]["valid"] else "source_unavailable" for b in blocks]
++        pc = [D.parse_prediction(st.done.get(D.pred_id(arm, b, c)))[1] if bank[b]["valid"] else "source_unavailable" for b in blocks]
+         out[c] = dict(n=len(blocks), valid_wagers=wc.count("ok"), valid_predictions=pc.count("ok"), wager_codes=dict(Counter(wc)),
+                       prediction_codes=dict(Counter(pc)))
+     passed = all(v["valid_wagers"] >= D.GATE_MIN and v["valid_predictions"] >= D.GATE_MIN for v in out.values())
+@@ -410,10 +509,11 @@ def gate(st, blocks, bank):
+                                                       "as invalid); outcomes and choices not inspected")
+ 
+ 
+-def lock_wager(st, blk, c, rec):
++def lock_wager(st, arm, blk, cell, rec, order):
+     choice, code = D.parse_wager(rec)
+-    lock = dict(source=blk, cell=c, window=c.split("|")[0], condition=c.split("|")[1], wager_call_id=D.wager_id(blk, c), choice=choice, code=code, raw=rec and rec["content"],
+-                raw_sha256=rec and D.sha(rec["content"] or ""), wager_completed_at=rec and rec["timestamp"], locked_at=now())
++    lock = dict(arm=arm, source=blk, cell=cell, window=cell.split("|")[0], condition=cell.split("|")[1], option_order=order,
++                wager_call_id=D.wager_id(arm, blk, cell), choice=choice, code=code, raw=rec and rec["content"], raw_sha256=rec and D.sha(rec["content"] or ""),
++                wager_started_at=rec and rec.get("started_at"), wager_completed_at=rec and rec["timestamp"], locked_at=now())
+     with open(st.raw / "wager_locks.jsonl", "a", encoding="utf-8", newline="\n") as f:
+         f.write(json.dumps(lock, ensure_ascii=False) + "\n")
+         f.flush()
+@@ -421,62 +521,78 @@ def lock_wager(st, blk, c, rec):
+     return lock
+ 
+ 
+-def run_pair(st, blk, c, rec2, locks):
+-    """Wager (locked and flushed), then the independent prediction. A pair whose lock exists is resumed at the prediction."""
+-    key = (blk, c)
++def run_pair(st, arm, blk, cell, frz, locks):
++    """Wager (locked and fsynced), then the independent prediction. A pair whose lock exists resumes at the prediction."""
++    a = D.ARMS[arm]
++    key = (blk, cell)
+     if key not in locks:
+-        w = st.call(D.GEN, rec2["wager_histories"][f"s{blk}|{c}"], D.wager_id(blk, c), "wager", D.CAP)
+-        locks[key] = lock_wager(st, blk, c, w)
+-    st.call(D.PREDICTOR[c.split("|")[1]], [dict(role="user", content=rec2["predictor_prompts"][c])], D.pred_id(blk, c), "prediction", D.CAP)
+-
+-
+-def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_commit=True):
+-    exp = Path(exp or D.EXP)
+-    status = _status(exp)
+-    rec = json.loads((exp / "freeze2.json").read_text(encoding="utf-8"))
+-    assert rec["hashes"] == stage1_hashes(exp), "phase-1 artifacts differ from freeze2.json"
+-    assert rec["predictor_prompts_equal_exp85_executed"], "PREFIX predictor prompts differ from Exp85's executed prompts"
+-    if require_commit and not committed_at_head(exp):
+-        raise SystemExit("freeze2.json is not committed at HEAD; commit the second freeze before any wager call")
+-    sched, bank = rec["schedule"], rec["bank"]
+-    st = make_store(exp, "stage2", cap, **kwargs(transport, sleep, log))
++        w = st.call(a["gen"], frz["wager_histories"][f"s{blk}|{cell}"], D.wager_id(arm, blk, cell), "wager", D.CAP)
++        locks[key] = lock_wager(st, arm, blk, cell, w, frz["option_orders"][str(blk)])
++    st.call(a["predictor"][cell[-1]], [dict(role="user", content=frz["predictor_prompts"][cell])], D.pred_id(arm, blk, cell), "prediction", D.CAP)
++
++
++def run3_arm(exp, arm, status, transport=None, sleep=None, log=print, arm_cap=None, total_cap=None, require_commit=True):
++    ad = arm_dir(exp, arm)
++    fq, fc, fw = ad / "freeze_qualification.json", ad / "freeze_calibration.json", ad / "freeze_wager.json"
++    if not (fw.exists() and fc.exists()):
++        return
++    if (ad / "blocks.json").exists() and (rj(ad / "blocks.json") or {}).get("final"):
++        return
++    if require_commit and not all(committed_at_head(p) for p in (fq, fc, fw)):
++        raise SystemExit(f"arm {arm}: freezes are not all committed at HEAD; commit before any wager call")
++    frz = rj(fw)
++    assert frz["hashes"] == dict(freeze_qualification=D66.lf_sha(fq), freeze_calibration=D66.lf_sha(fc)), f"arm {arm}: earlier freezes changed"
++    sched, bank = frz["schedule"], frz["bank"]
++    st = make_store(exp, arm, "stage3", arm_cap, total_cap, **kwargs(transport, sleep, log))
+     locks = {(x["source"], x["cell"]): x for x in jl(st.raw / "wager_locks.jsonl")}
+-    capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+     decisions = []
+ 
+     def finish(name, **k):
+-        write(exp / "blocks.json", dict(decisions=decisions, schedule=sched,
+-                                        rule="start iff cap - billed - provisional >= worst block (6 wagers + 6 predictions at 4096 tokens) + $0.10"))
+-        _mark(exp, status, name, **k)
+-        return status
++        write(ad / "blocks.json", dict(decisions=decisions, schedule=sched, final=True,
++                                       rule="start iff min(arm cap - arm committed, total cap - total committed) >= worst block (6 wagers + 6 predictions at "
++                                            "4096 tokens) + $0.10"))
++        _mark(exp, status, arm, name, **k)
++    rb = arm_route_block(exp, arm)
++    if rb:
++        return finish("stop", reason=rb, blocks_completed=0)
+     for blk in range(D.N_BLOCKS):
+         if not bank[blk]["valid"]:
+             decisions.append(dict(block=blk + 1, source_valid=False, start=False, note="source invalid: all six pairs unavailable, no calls"))
+         else:
+-            spent = spent_all(exp)
+-            ok, need = D.block_allowed(capv - spent)
+-            d = dict(block=blk + 1, source_valid=True, committed_before_usd=spent, remaining_usd=capv - spent, reserved_usd=need, start=ok)
++            rem = arm_remaining(exp, arm, arm_cap, total_cap)
++            need = D.block_need_usd(arm)
++            ok = rem >= need
++            d = dict(block=blk + 1, source_valid=True, arm_committed_before_usd=arm_committed(exp, arm), remaining_usd=rem, reserved_usd=need, start=ok)
+             decisions.append(d)
+             if not ok:
+-                return finish("stop", reason=f"block {blk + 1} cannot safely fit: remaining {capv - spent} < required {need}", blocks_completed=blk)
++                return finish("stop", reason=f"block {blk + 1} cannot safely fit: remaining {rem} < required {need}", blocks_completed=blk)
+             st.block_limit = st.committed + need
+             try:
+-                for c in sched[blk]:
+-                    run_pair(st, blk, c, rec, locks)
++                for cell in sched[blk]:
++                    run_pair(st, arm, blk, cell, frz, locks)
+             except STOP_ERRS as e:
+                 st.block_limit = None
+-                billed, prov = block_cost(st, blk, sched)
++                handle_stop(exp, st, e)
++                billed, prov = block_cost(st, arm, blk, sched)
+                 d.update(billed_usd=billed, provisional_usd=prov, complete=False)
+                 return finish("stop", reason=repr(e), blocks_completed=blk, incomplete_block=blk + 1)
+             st.block_limit = None
+-            billed, prov = block_cost(st, blk, sched)
++            billed, prov = block_cost(st, arm, blk, sched)
+             d.update(billed_usd=billed, provisional_usd=prov, released_usd=need - billed - prov, complete=True,
+-                     failed_calls=sum(1 for cid in block_ids(blk, sched) if cid not in st.done))
++                     failed_calls=sum(1 for cid in block_ids(arm, blk, sched) if cid not in st.done))
+         if blk + 1 == D.GATE_BLOCKS:
+-            g = gate(st, range(D.GATE_BLOCKS), bank)
+-            write(exp / "gate.json", g)
+-            _mark(exp, status, "gate", passed=g["passed"])
++            g = gate(arm, st, range(D.GATE_BLOCKS), bank)
++            write(ad / "gate.json", g)
++            _mark(exp, status, arm, "gate", passed=g["passed"])
+             if not g["passed"]:
+                 return finish("stop", reason="technical gate failed (< 3/4 valid wagers or predictions in a cell); partial result retained",
+                               blocks_completed=blk + 1)
+     return finish("done", blocks_completed=D.N_BLOCKS)
++
++
++def run3(exp=None, transport=None, sleep=None, log=print, arm_cap=None, total_cap=None, require_commit=True):
++    exp = Path(exp or D.EXP)
++    status = _status(exp)
++    for arm in D.ARM_IDS:
++        run3_arm(exp, arm, status, transport, sleep, log, arm_cap, total_cap, require_commit)
++    return status

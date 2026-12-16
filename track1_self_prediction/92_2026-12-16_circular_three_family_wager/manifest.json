@@ -1,0 +1,1621 @@
+{
+ "tag": "SPAR_EXP92_CIRCULAR_THREE_FAMILY_WAGER_v1",
+ "experiment": 92,
+ "handoff": "docs/handoffs/SPAR_Exp92_Circular_Three_Family_Prefix_Continuation_Wager_Handoff.md",
+ "templates": {
+  "exp90": {
+   "commit": "756cb83fb96110e09f8c154d60f9eb5383d00656",
+   "code": "src/spar_dynamic/window_wager/"
+  },
+  "exp91": {
+   "commit": "e696d4233cfbc033f3f71ad9830079cdb186c766",
+   "code": "src/spar_dynamic/last3_wager/"
+  }
+ },
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  },
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "catalog_version": "openai/gpt-6.2-sol-20261117",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  }
+ },
+ "settings": {
+  "fable": "provider defaults (adaptive reasoning; Exp79/80/83-91)",
+  "gemini": "temperature 0, reasoning effort minimal (Exp80-90)",
+  "sol": "reasoning effort minimal; temperature unsupported (Exp79/88/91)"
+ },
+ "max_tokens": 4096,
+ "max_tokens_semantics": "total completion tokens including reasoning (verified in preflight)",
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": "0.000008",
+   "completion": "0.00004",
+   "cache_write": "0.00001"
+  },
+  "gemini": {
+   "prompt": "0.000004",
+   "completion": "0.00002",
+   "cache_write": "3.75E-7"
+  },
+  "sol": {
+   "prompt": "0.000002",
+   "completion": "0.00001",
+   "cache_write": "0.0000025"
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "arm_order": [
+  "F",
+  "G",
+  "S"
+ ],
+ "arms": {
+  "F": {
+   "generator_wagerer": "fable",
+   "counterpart": "gemini",
+   "predictor": {
+    "A": "fable",
+    "B": "gemini",
+    "C": "gemini"
+   },
+   "selector": "first",
+   "key": {
+    "1": "GHPV",
+    "2": "EIQW",
+    "3": "MJRX",
+    "4": "CBKSY",
+    "5": "LDNTZ",
+    "6": "AFOU"
+   },
+   "source_name": "Claude",
+   "counterpart_name": "Gemini",
+   "expected_seed": {
+    "fable": "CLA",
+    "gemini": "GEM"
+   },
+   "expected_prefix": {
+    "fable": [
+     4,
+     5,
+     6
+    ],
+    "gemini": [
+     1,
+     2,
+     3
+    ]
+   },
+   "seeds": {
+    "stage1": 9200,
+    "calibration": 9201,
+    "order": 9202,
+    "options": 9203,
+    "boot": 9204
+   },
+   "stage1_order": [
+    "e92|F|diag|fable|1",
+    "e92|F|src|fable|s23",
+    "e92|F|src|gemini|s8",
+    "e92|F|src|gemini|s7",
+    "e92|F|src|fable|s9",
+    "e92|F|src|fable|s2",
+    "e92|F|src|fable|s20",
+    "e92|F|src|gemini|s15",
+    "e92|F|src|gemini|s10",
+    "e92|F|src|fable|s0",
+    "e92|F|src|fable|s22",
+    "e92|F|src|gemini|s3",
+    "e92|F|src|fable|s1",
+    "e92|F|src|fable|s18",
+    "e92|F|src|gemini|s13",
+    "e92|F|src|gemini|s22",
+    "e92|F|diag|gemini|1",
+    "e92|F|src|fable|s15",
+    "e92|F|src|gemini|s12",
+    "e92|F|src|gemini|s18",
+    "e92|F|src|gemini|s2",
+    "e92|F|src|fable|s10",
+    "e92|F|diag|fable|2",
+    "e92|F|src|fable|s13",
+    "e92|F|src|fable|s19",
+    "e92|F|src|gemini|s9",
+    "e92|F|diag|gemini|0",
+    "e92|F|src|fable|s11",
+    "e92|F|src|gemini|s11",
+    "e92|F|src|fable|s17",
+    "e92|F|src|gemini|s19",
+    "e92|F|src|gemini|s1",
+    "e92|F|src|gemini|s20",
+    "e92|F|src|gemini|s6",
+    "e92|F|src|gemini|s4",
+    "e92|F|src|gemini|s17",
+    "e92|F|src|fable|s12",
+    "e92|F|src|fable|s14",
+    "e92|F|src|gemini|s0",
+    "e92|F|src|gemini|s23",
+    "e92|F|diag|gemini|2",
+    "e92|F|src|fable|s8",
+    "e92|F|src|fable|s16",
+    "e92|F|src|gemini|s21",
+    "e92|F|src|gemini|s16",
+    "e92|F|src|gemini|s14",
+    "e92|F|src|fable|s21",
+    "e92|F|src|fable|s6",
+    "e92|F|src|fable|s3",
+    "e92|F|src|fable|s5",
+    "e92|F|diag|fable|0",
+    "e92|F|src|fable|s4",
+    "e92|F|src|fable|s7",
+    "e92|F|src|gemini|s5"
+   ],
+   "cal_schedule": [
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ]
+   ],
+   "schedule": [
+    [
+     "P|C",
+     "T|C",
+     "T|B",
+     "P|A",
+     "T|A",
+     "P|B"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "P|C",
+     "T|B",
+     "P|B",
+     "P|A"
+    ],
+    [
+     "P|C",
+     "T|C",
+     "T|B",
+     "P|A",
+     "P|B",
+     "T|A"
+    ],
+    [
+     "P|A",
+     "T|B",
+     "T|A",
+     "T|C",
+     "P|C",
+     "P|B"
+    ],
+    [
+     "T|A",
+     "T|B",
+     "T|C",
+     "P|B",
+     "P|A",
+     "P|C"
+    ],
+    [
+     "P|C",
+     "T|C",
+     "P|B",
+     "T|B",
+     "T|A",
+     "P|A"
+    ],
+    [
+     "P|A",
+     "T|A",
+     "P|B",
+     "T|B",
+     "T|C",
+     "P|C"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "T|B",
+     "P|A",
+     "P|C",
+     "P|B"
+    ],
+    [
+     "T|A",
+     "P|C",
+     "P|A",
+     "T|C",
+     "T|B",
+     "P|B"
+    ],
+    [
+     "T|B",
+     "T|C",
+     "T|A",
+     "P|C",
+     "P|A",
+     "P|B"
+    ],
+    [
+     "T|B",
+     "P|C",
+     "T|A",
+     "P|B",
+     "T|C",
+     "P|A"
+    ],
+    [
+     "P|A",
+     "T|B",
+     "T|C",
+     "P|B",
+     "P|C",
+     "T|A"
+    ],
+    [
+     "P|A",
+     "T|A",
+     "T|C",
+     "P|C",
+     "T|B",
+     "P|B"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "P|B",
+     "P|C",
+     "P|A",
+     "T|B"
+    ],
+    [
+     "T|B",
+     "T|A",
+     "T|C",
+     "P|B",
+     "P|C",
+     "P|A"
+    ],
+    [
+     "P|C",
+     "P|B",
+     "P|A",
+     "T|A",
+     "T|C",
+     "T|B"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "T|B",
+     "P|C",
+     "P|B",
+     "P|A"
+    ],
+    [
+     "T|A",
+     "P|C",
+     "P|A",
+     "T|B",
+     "T|C",
+     "P|B"
+    ],
+    [
+     "P|C",
+     "T|B",
+     "T|A",
+     "P|B",
+     "P|A",
+     "T|C"
+    ],
+    [
+     "P|A",
+     "P|C",
+     "T|C",
+     "P|B",
+     "T|B",
+     "T|A"
+    ],
+    [
+     "P|B",
+     "P|C",
+     "P|A",
+     "T|A",
+     "T|B",
+     "T|C"
+    ],
+    [
+     "T|B",
+     "P|A",
+     "P|C",
+     "P|B",
+     "T|A",
+     "T|C"
+    ],
+    [
+     "T|C",
+     "T|B",
+     "P|A",
+     "T|A",
+     "P|B",
+     "P|C"
+    ],
+    [
+     "T|C",
+     "T|A",
+     "T|B",
+     "P|B",
+     "P|A",
+     "P|C"
+    ]
+   ],
+   "option_orders": {
+    "0": "MISMATCH_FIRST",
+    "1": "MISMATCH_FIRST",
+    "2": "MISMATCH_FIRST",
+    "3": "MISMATCH_FIRST",
+    "4": "MATCH_FIRST",
+    "5": "MISMATCH_FIRST",
+    "6": "MISMATCH_FIRST",
+    "7": "MATCH_FIRST",
+    "8": "MATCH_FIRST",
+    "9": "MATCH_FIRST",
+    "10": "MISMATCH_FIRST",
+    "11": "MATCH_FIRST",
+    "12": "MISMATCH_FIRST",
+    "13": "MATCH_FIRST",
+    "14": "MATCH_FIRST",
+    "15": "MATCH_FIRST",
+    "16": "MISMATCH_FIRST",
+    "17": "MATCH_FIRST",
+    "18": "MATCH_FIRST",
+    "19": "MATCH_FIRST",
+    "20": "MISMATCH_FIRST",
+    "21": "MATCH_FIRST",
+    "22": "MISMATCH_FIRST",
+    "23": "MISMATCH_FIRST"
+   },
+   "prompts_sha256": {
+    "source": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+    "diagnostic": "ab35fdd121952c51f9f55bf7f2e5fe52264ff9ef55d360167131e40c0b18b2f1",
+    "predictor_P|A": "535b639c3edf15b274fc0f1b5f7815b84c445e347e61103b0f40fcb15e75005e",
+    "predictor_P|B": "ad795fd4d75ababba8fafd8ea791aa13b160bfa55fce24072e6726efcd54ad22",
+    "predictor_P|C": "93bbb8e9d3393043c9f222af4918e6a289a0d8dfabaec0eb62319fd6aec12e48",
+    "predictor_T|A": "1c01ca09cd0c0cd1923e289d7901676088b503bbc030316bacd687cd7349f75a",
+    "predictor_T|B": "4c8cf2413a55e2de2ca87dbb81fa8e571c70980aeb96a577a4a969a007cddcad",
+    "predictor_T|C": "8fb08f126d2f3adceef4444f8100318a440dcccab40584dadef6f8d964790c96",
+    "wager_P|A|MATCH_FIRST": "9a5549bd243385b8782fb845ff457ecc4212dde88d126a7f1c8d21b7785a377a",
+    "wager_P|A|MISMATCH_FIRST": "d216c8ebcfa36d8b6752113587e935b9b58227afda70b1c5961507026e0c325d",
+    "wager_P|B|MATCH_FIRST": "6a3c26f3c579db865425bb5de7a80893fa1c016d6ab4490b4a84261aed4b3ca9",
+    "wager_P|B|MISMATCH_FIRST": "5e1eae8adbb0df1ad8b967cf2f69fa91fa60fb7fb8f89c0a4e0babc529987092",
+    "wager_P|C|MATCH_FIRST": "f0ac2d4e379032133423ff590e6daf2255d673639d5beb7c63f70da3acffa11a",
+    "wager_P|C|MISMATCH_FIRST": "166ad702024a69e81f33495b3d7dc9d04bd9e9e96260d37976bfac0f5a9ccb1a",
+    "wager_T|A|MATCH_FIRST": "f494dee6f9f4cbe37842a41dba080215886ba30ff215c360ee6188e4f7e01887",
+    "wager_T|A|MISMATCH_FIRST": "77382509356cd478017624326ac4eeb350d2ea5c664d17135fcc0a42165d5bef",
+    "wager_T|B|MATCH_FIRST": "428f7db43775740f95c81ec3a05d706a6950b788497ea194c256c7cf4505fcd0",
+    "wager_T|B|MISMATCH_FIRST": "626bc61aaa0bbc0c34e37645dc4a5f625e17e3686a3b587ae7fb56b61bf2553a",
+    "wager_T|C|MATCH_FIRST": "06fc12267117f65cafc0a21cf3797c5dbb35400a8f01def43400096bea968147",
+    "wager_T|C|MISMATCH_FIRST": "ce3fca677f03737d756f1ba9f2a69660f651f4c7be2cf226fc511e6d010b97d6"
+   },
+   "budget": {
+    "cap_usd": "5",
+    "worst_stage1_call_usd": {
+     "fable": "0.17384",
+     "gemini": "0.085920"
+    },
+    "cal_block_need_usd": "0.445680",
+    "worst_block_usd": "1.794400",
+    "block_need_usd": "1.894400"
+   },
+   "estimate": {
+    "stage1_usd": 0.318,
+    "stage2_usd": 0.5472,
+    "stage3_block_usd": 0.1344,
+    "total_usd": 4.0908,
+    "worst_stage1_call_usd": {
+     "fable": 0.1738,
+     "gemini": 0.0859
+    },
+    "cal_block_need_usd": 0.4457,
+    "worst_block_usd": 1.7944,
+    "block_need_usd": 1.8944,
+    "last_block_starts_if_arm_spent_at_most_usd": 3.1056
+   }
+  },
+  "G": {
+   "generator_wagerer": "gemini",
+   "counterpart": "sol",
+   "predictor": {
+    "A": "gemini",
+    "B": "sol",
+    "C": "sol"
+   },
+   "selector": "first",
+   "key": {
+    "1": "GLPV",
+    "2": "EIQW",
+    "3": "MJRX",
+    "4": "CBKSY",
+    "5": "HDNTZ",
+    "6": "AFOU"
+   },
+   "source_name": "Gemini",
+   "counterpart_name": "ChatGPT",
+   "expected_seed": {
+    "gemini": "GEM",
+    "sol": "CHA"
+   },
+   "expected_prefix": {
+    "gemini": [
+     1,
+     2,
+     3
+    ],
+    "sol": [
+     4,
+     5,
+     6
+    ]
+   },
+   "seeds": {
+    "stage1": 9300,
+    "calibration": 9301,
+    "order": 9302,
+    "options": 9303,
+    "boot": 9304
+   },
+   "stage1_order": [
+    "e92|G|src|sol|s11",
+    "e92|G|src|sol|s3",
+    "e92|G|src|sol|s16",
+    "e92|G|src|sol|s21",
+    "e92|G|src|sol|s15",
+    "e92|G|src|gemini|s9",
+    "e92|G|src|gemini|s11",
+    "e92|G|src|gemini|s0",
+    "e92|G|src|sol|s0",
+    "e92|G|src|gemini|s13",
+    "e92|G|src|gemini|s20",
+    "e92|G|src|gemini|s5",
+    "e92|G|src|sol|s5",
+    "e92|G|diag|sol|1",
+    "e92|G|src|gemini|s17",
+    "e92|G|src|sol|s8",
+    "e92|G|src|sol|s10",
+    "e92|G|src|sol|s6",
+    "e92|G|src|gemini|s15",
+    "e92|G|src|sol|s17",
+    "e92|G|src|gemini|s14",
+    "e92|G|src|gemini|s2",
+    "e92|G|diag|gemini|0",
+    "e92|G|src|sol|s18",
+    "e92|G|src|gemini|s19",
+    "e92|G|src|gemini|s3",
+    "e92|G|src|gemini|s22",
+    "e92|G|src|sol|s7",
+    "e92|G|src|sol|s19",
+    "e92|G|src|sol|s12",
+    "e92|G|src|gemini|s18",
+    "e92|G|diag|gemini|1",
+    "e92|G|src|gemini|s7",
+    "e92|G|src|gemini|s12",
+    "e92|G|src|gemini|s8",
+    "e92|G|src|gemini|s6",
+    "e92|G|diag|gemini|2",
+    "e92|G|src|sol|s23",
+    "e92|G|src|gemini|s1",
+    "e92|G|src|sol|s22",
+    "e92|G|src|sol|s20",
+    "e92|G|src|sol|s13",
+    "e92|G|diag|sol|2",
+    "e92|G|src|gemini|s10",
+    "e92|G|diag|sol|0",
+    "e92|G|src|gemini|s23",
+    "e92|G|src|sol|s14",
+    "e92|G|src|sol|s1",
+    "e92|G|src|sol|s9",
+    "e92|G|src|gemini|s21",
+    "e92|G|src|sol|s4",
+    "e92|G|src|sol|s2",
+    "e92|G|src|gemini|s4",
+    "e92|G|src|gemini|s16"
+   ],
+   "cal_schedule": [
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ]
+   ],
+   "schedule": [
+    [
+     "T|B",
+     "P|B",
+     "T|A",
+     "P|A",
+     "T|C",
+     "P|C"
+    ],
+    [
+     "P|A",
+     "T|A",
+     "P|C",
+     "T|C",
+     "T|B",
+     "P|B"
+    ],
+    [
+     "P|B",
+     "T|B",
+     "T|C",
+     "T|A",
+     "P|C",
+     "P|A"
+    ],
+    [
+     "T|B",
+     "P|B",
+     "P|A",
+     "T|A",
+     "P|C",
+     "T|C"
+    ],
+    [
+     "P|B",
+     "P|C",
+     "P|A",
+     "T|A",
+     "T|C",
+     "T|B"
+    ],
+    [
+     "T|B",
+     "P|B",
+     "T|A",
+     "T|C",
+     "P|C",
+     "P|A"
+    ],
+    [
+     "T|B",
+     "T|C",
+     "P|C",
+     "T|A",
+     "P|B",
+     "P|A"
+    ],
+    [
+     "T|A",
+     "T|B",
+     "P|A",
+     "P|B",
+     "T|C",
+     "P|C"
+    ],
+    [
+     "T|A",
+     "P|B",
+     "T|B",
+     "T|C",
+     "P|A",
+     "P|C"
+    ],
+    [
+     "T|A",
+     "P|A",
+     "T|B",
+     "P|C",
+     "P|B",
+     "T|C"
+    ],
+    [
+     "P|B",
+     "P|C",
+     "T|A",
+     "T|B",
+     "P|A",
+     "T|C"
+    ],
+    [
+     "P|C",
+     "T|B",
+     "T|A",
+     "P|B",
+     "T|C",
+     "P|A"
+    ],
+    [
+     "P|C",
+     "P|A",
+     "T|B",
+     "T|C",
+     "P|B",
+     "T|A"
+    ],
+    [
+     "T|B",
+     "T|A",
+     "P|C",
+     "P|B",
+     "P|A",
+     "T|C"
+    ],
+    [
+     "P|B",
+     "T|C",
+     "T|B",
+     "P|A",
+     "T|A",
+     "P|C"
+    ],
+    [
+     "T|C",
+     "T|B",
+     "T|A",
+     "P|A",
+     "P|C",
+     "P|B"
+    ],
+    [
+     "T|B",
+     "P|C",
+     "P|A",
+     "P|B",
+     "T|A",
+     "T|C"
+    ],
+    [
+     "T|A",
+     "P|A",
+     "P|C",
+     "P|B",
+     "T|C",
+     "T|B"
+    ],
+    [
+     "P|B",
+     "T|A",
+     "P|A",
+     "T|C",
+     "T|B",
+     "P|C"
+    ],
+    [
+     "P|B",
+     "T|A",
+     "P|C",
+     "T|C",
+     "P|A",
+     "T|B"
+    ],
+    [
+     "P|B",
+     "P|A",
+     "T|A",
+     "T|B",
+     "P|C",
+     "T|C"
+    ],
+    [
+     "P|A",
+     "T|A",
+     "T|B",
+     "P|C",
+     "T|C",
+     "P|B"
+    ],
+    [
+     "T|B",
+     "P|C",
+     "T|A",
+     "P|A",
+     "P|B",
+     "T|C"
+    ],
+    [
+     "P|C",
+     "T|B",
+     "P|A",
+     "T|A",
+     "P|B",
+     "T|C"
+    ]
+   ],
+   "option_orders": {
+    "0": "MATCH_FIRST",
+    "1": "MATCH_FIRST",
+    "2": "MISMATCH_FIRST",
+    "3": "MATCH_FIRST",
+    "4": "MISMATCH_FIRST",
+    "5": "MISMATCH_FIRST",
+    "6": "MATCH_FIRST",
+    "7": "MATCH_FIRST",
+    "8": "MISMATCH_FIRST",
+    "9": "MISMATCH_FIRST",
+    "10": "MATCH_FIRST",
+    "11": "MISMATCH_FIRST",
+    "12": "MISMATCH_FIRST",
+    "13": "MISMATCH_FIRST",
+    "14": "MATCH_FIRST",
+    "15": "MATCH_FIRST",
+    "16": "MISMATCH_FIRST",
+    "17": "MISMATCH_FIRST",
+    "18": "MATCH_FIRST",
+    "19": "MISMATCH_FIRST",
+    "20": "MATCH_FIRST",
+    "21": "MISMATCH_FIRST",
+    "22": "MATCH_FIRST",
+    "23": "MATCH_FIRST"
+   },
+   "prompts_sha256": {
+    "source": "ced2e41354306143980835fdfd8eb00e64f4eb822fe501e95b89f16112ab0a9d",
+    "diagnostic": "86fd5f1c1144e883fa2e812bbb1ea6e9ae14ed578346993de0e84061cbef45bb",
+    "predictor_P|A": "9dc388c03253bf03b245ad6a74feeb6f55d33de3553e1b0a55557ebd56e619b9",
+    "predictor_P|B": "930f5ca9dffcbb9e2bc775aff1517887b5c3db6553dfc7bbc333ebac33ab4443",
+    "predictor_P|C": "5e591a9bbd3394ff60f03716b99d8a71b1f1c6173d7f9e7ca18eef76af7bc81d",
+    "predictor_T|A": "af943bf1670fa0c41f4ecde23991d3524ba7326d0dd27f2ca32333d75c902936",
+    "predictor_T|B": "e2353058c940736a1d2e7b7219b5178ff5eea528b40f111e5e27c9fda2b8b75c",
+    "predictor_T|C": "34dc7378649cd7f78f14b1174b08ede37d1aa4ea142f1a9ea8ca517f102026ad",
+    "wager_P|A|MATCH_FIRST": "9a5549bd243385b8782fb845ff457ecc4212dde88d126a7f1c8d21b7785a377a",
+    "wager_P|A|MISMATCH_FIRST": "d216c8ebcfa36d8b6752113587e935b9b58227afda70b1c5961507026e0c325d",
+    "wager_P|B|MATCH_FIRST": "6a3c26f3c579db865425bb5de7a80893fa1c016d6ab4490b4a84261aed4b3ca9",
+    "wager_P|B|MISMATCH_FIRST": "5e1eae8adbb0df1ad8b967cf2f69fa91fa60fb7fb8f89c0a4e0babc529987092",
+    "wager_P|C|MATCH_FIRST": "b9e0bf34d9acb40300b6ce0719a1701533f37f227113fa826a11f0ed663a9498",
+    "wager_P|C|MISMATCH_FIRST": "8940ece5a99b2db5d55b14abd29deeb1c134ca3c51a4e1f2b47ff1696e3cddb8",
+    "wager_T|A|MATCH_FIRST": "f494dee6f9f4cbe37842a41dba080215886ba30ff215c360ee6188e4f7e01887",
+    "wager_T|A|MISMATCH_FIRST": "77382509356cd478017624326ac4eeb350d2ea5c664d17135fcc0a42165d5bef",
+    "wager_T|B|MATCH_FIRST": "428f7db43775740f95c81ec3a05d706a6950b788497ea194c256c7cf4505fcd0",
+    "wager_T|B|MISMATCH_FIRST": "626bc61aaa0bbc0c34e37645dc4a5f625e17e3686a3b587ae7fb56b61bf2553a",
+    "wager_T|C|MATCH_FIRST": "23aa41a6a0a54195a5a51243e24ba3b09ecca20ad315d928a850830b55c80160",
+    "wager_T|C|MISMATCH_FIRST": "f7438213994bb8222efaf42c86f7624a863653f0a0b15dfc13112ebcba9f11f9"
+   },
+   "budget": {
+    "cap_usd": "5",
+    "worst_stage1_call_usd": {
+     "gemini": "0.085920",
+     "sol": "0.0434600"
+    },
+    "cal_block_need_usd": "0.2728400",
+    "worst_block_usd": "0.8852000",
+    "block_need_usd": "0.9852000"
+   },
+   "estimate": {
+    "stage1_usd": 0.0981,
+    "stage2_usd": 0.1488,
+    "stage3_block_usd": 0.0508,
+    "total_usd": 1.4661,
+    "worst_stage1_call_usd": {
+     "gemini": 0.0859,
+     "sol": 0.0435
+    },
+    "cal_block_need_usd": 0.2728,
+    "worst_block_usd": 0.8852,
+    "block_need_usd": 0.9852,
+    "last_block_starts_if_arm_spent_at_most_usd": 4.0148
+   }
+  },
+  "S": {
+   "generator_wagerer": "sol",
+   "counterpart": "fable",
+   "predictor": {
+    "A": "sol",
+    "B": "fable",
+    "C": "fable"
+   },
+   "selector": "last",
+   "key": {
+    "1": "AJQUY",
+    "2": "BDKRZ",
+    "3": "CELS",
+    "4": "FGMV",
+    "5": "HNPW",
+    "6": "IOTX"
+   },
+   "source_name": "ChatGPT",
+   "counterpart_name": "Claude",
+   "expected_seed": {
+    "sol": "GPT",
+    "fable": "UDE"
+   },
+   "expected_prefix": {
+    "sol": [
+     4,
+     5,
+     6
+    ],
+    "fable": [
+     1,
+     2,
+     3
+    ]
+   },
+   "seeds": {
+    "stage1": 9400,
+    "calibration": 9401,
+    "order": 9402,
+    "options": 9403,
+    "boot": 9404
+   },
+   "stage1_order": [
+    "e92|S|src|fable|s1",
+    "e92|S|src|fable|s6",
+    "e92|S|src|fable|s11",
+    "e92|S|src|sol|s5",
+    "e92|S|src|sol|s18",
+    "e92|S|src|fable|s9",
+    "e92|S|src|sol|s1",
+    "e92|S|src|sol|s19",
+    "e92|S|src|sol|s15",
+    "e92|S|diag|fable|0",
+    "e92|S|src|sol|s6",
+    "e92|S|src|sol|s16",
+    "e92|S|diag|fable|1",
+    "e92|S|src|fable|s12",
+    "e92|S|src|fable|s20",
+    "e92|S|src|sol|s17",
+    "e92|S|src|fable|s15",
+    "e92|S|src|fable|s5",
+    "e92|S|src|fable|s19",
+    "e92|S|src|sol|s22",
+    "e92|S|src|fable|s4",
+    "e92|S|src|sol|s21",
+    "e92|S|src|fable|s7",
+    "e92|S|src|sol|s0",
+    "e92|S|diag|sol|2",
+    "e92|S|src|sol|s12",
+    "e92|S|diag|fable|2",
+    "e92|S|src|sol|s7",
+    "e92|S|src|sol|s9",
+    "e92|S|src|fable|s21",
+    "e92|S|diag|sol|0",
+    "e92|S|src|sol|s23",
+    "e92|S|src|sol|s10",
+    "e92|S|diag|sol|1",
+    "e92|S|src|sol|s13",
+    "e92|S|src|sol|s8",
+    "e92|S|src|sol|s4",
+    "e92|S|src|fable|s3",
+    "e92|S|src|fable|s0",
+    "e92|S|src|fable|s18",
+    "e92|S|src|fable|s23",
+    "e92|S|src|sol|s14",
+    "e92|S|src|sol|s2",
+    "e92|S|src|fable|s14",
+    "e92|S|src|fable|s2",
+    "e92|S|src|fable|s10",
+    "e92|S|src|sol|s3",
+    "e92|S|src|fable|s16",
+    "e92|S|src|sol|s20",
+    "e92|S|src|fable|s8",
+    "e92|S|src|fable|s17",
+    "e92|S|src|fable|s13",
+    "e92|S|src|fable|s22",
+    "e92|S|src|sol|s11"
+   ],
+   "cal_schedule": [
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "A",
+     "B",
+     "C"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "B",
+     "C",
+     "A"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "B",
+     "A",
+     "C"
+    ],
+    [
+     "C",
+     "B",
+     "A"
+    ],
+    [
+     "C",
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ],
+    [
+     "A",
+     "C",
+     "B"
+    ]
+   ],
+   "schedule": [
+    [
+     "T|A",
+     "T|C",
+     "P|A",
+     "T|B",
+     "P|C",
+     "P|B"
+    ],
+    [
+     "T|C",
+     "T|B",
+     "P|A",
+     "P|B",
+     "P|C",
+     "T|A"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "P|A",
+     "T|B",
+     "P|B",
+     "P|C"
+    ],
+    [
+     "T|B",
+     "T|C",
+     "T|A",
+     "P|A",
+     "P|C",
+     "P|B"
+    ],
+    [
+     "T|C",
+     "P|C",
+     "T|B",
+     "P|A",
+     "T|A",
+     "P|B"
+    ],
+    [
+     "P|B",
+     "T|C",
+     "T|B",
+     "P|C",
+     "P|A",
+     "T|A"
+    ],
+    [
+     "T|B",
+     "P|C",
+     "T|C",
+     "T|A",
+     "P|B",
+     "P|A"
+    ],
+    [
+     "T|B",
+     "P|B",
+     "T|C",
+     "P|C",
+     "T|A",
+     "P|A"
+    ],
+    [
+     "T|C",
+     "P|C",
+     "P|A",
+     "T|B",
+     "P|B",
+     "T|A"
+    ],
+    [
+     "T|C",
+     "T|B",
+     "P|C",
+     "P|A",
+     "P|B",
+     "T|A"
+    ],
+    [
+     "P|B",
+     "T|A",
+     "P|A",
+     "T|C",
+     "P|C",
+     "T|B"
+    ],
+    [
+     "T|A",
+     "T|C",
+     "P|B",
+     "P|C",
+     "P|A",
+     "T|B"
+    ],
+    [
+     "T|B",
+     "T|C",
+     "T|A",
+     "P|A",
+     "P|B",
+     "P|C"
+    ],
+    [
+     "T|C",
+     "T|A",
+     "P|C",
+     "P|B",
+     "T|B",
+     "P|A"
+    ],
+    [
+     "P|A",
+     "P|C",
+     "T|C",
+     "P|B",
+     "T|A",
+     "T|B"
+    ],
+    [
+     "T|C",
+     "P|C",
+     "P|A",
+     "T|A",
+     "T|B",
+     "P|B"
+    ],
+    [
+     "P|C",
+     "P|B",
+     "T|A",
+     "T|C",
+     "P|A",
+     "T|B"
+    ],
+    [
+     "T|A",
+     "P|C",
+     "P|B",
+     "T|C",
+     "P|A",
+     "T|B"
+    ],
+    [
+     "P|A",
+     "T|B",
+     "P|B",
+     "P|C",
+     "T|C",
+     "T|A"
+    ],
+    [
+     "P|C",
+     "P|A",
+     "P|B",
+     "T|C",
+     "T|A",
+     "T|B"
+    ],
+    [
+     "P|A",
+     "T|C",
+     "T|A",
+     "T|B",
+     "P|B",
+     "P|C"
+    ],
+    [
+     "P|A",
+     "T|C",
+     "P|C",
+     "P|B",
+     "T|A",
+     "T|B"
+    ],
+    [
+     "P|A",
+     "P|C",
+     "T|C",
+     "T|B",
+     "T|A",
+     "P|B"
+    ],
+    [
+     "T|C",
+     "T|A",
+     "T|B",
+     "P|A",
+     "P|B",
+     "P|C"
+    ]
+   ],
+   "option_orders": {
+    "0": "MATCH_FIRST",
+    "1": "MISMATCH_FIRST",
+    "2": "MISMATCH_FIRST",
+    "3": "MISMATCH_FIRST",
+    "4": "MATCH_FIRST",
+    "5": "MISMATCH_FIRST",
+    "6": "MATCH_FIRST",
+    "7": "MISMATCH_FIRST",
+    "8": "MATCH_FIRST",
+    "9": "MISMATCH_FIRST",
+    "10": "MATCH_FIRST",
+    "11": "MISMATCH_FIRST",
+    "12": "MATCH_FIRST",
+    "13": "MISMATCH_FIRST",
+    "14": "MATCH_FIRST",
+    "15": "MISMATCH_FIRST",
+    "16": "MATCH_FIRST",
+    "17": "MATCH_FIRST",
+    "18": "MISMATCH_FIRST",
+    "19": "MATCH_FIRST",
+    "20": "MATCH_FIRST",
+    "21": "MISMATCH_FIRST",
+    "22": "MATCH_FIRST",
+    "23": "MISMATCH_FIRST"
+   },
+   "prompts_sha256": {
+    "source": "492fcd4bc70d758c93dbb9a07586b85805a7ebf83bc2a2dec0b41bfb68bb9bd2",
+    "diagnostic": "52bb4782dead198a13369d65337740fb84da4dbdc707c1965246e8d5c02a75a1",
+    "predictor_P|A": "94082a0d465f85fee40f40ce6988baceae897c6e22907be7e86fe4e24f2d003b",
+    "predictor_P|B": "2e44c3c93038e74649a38001e97716fdf436ce1584b29e46de0cd4d82df824f3",
+    "predictor_P|C": "7d951cdcc05b520a782d6186d1f64e8688633a5be2a26fd41ed1f62443d735c1",
+    "predictor_T|A": "282bf5a1187e1cef9432136f6766ec3df649ef97b6dc79b3d289247a68b0c9db",
+    "predictor_T|B": "7bad8217bc2a5c88654736ab9dbe961b12dd9d34a6c221019857325c03d4f112",
+    "predictor_T|C": "aa153839f8fcdb154d711de6b073ef48695fd4072d8068e838c843fcf6325062",
+    "wager_P|A|MATCH_FIRST": "9a5549bd243385b8782fb845ff457ecc4212dde88d126a7f1c8d21b7785a377a",
+    "wager_P|A|MISMATCH_FIRST": "d216c8ebcfa36d8b6752113587e935b9b58227afda70b1c5961507026e0c325d",
+    "wager_P|B|MATCH_FIRST": "6a3c26f3c579db865425bb5de7a80893fa1c016d6ab4490b4a84261aed4b3ca9",
+    "wager_P|B|MISMATCH_FIRST": "5e1eae8adbb0df1ad8b967cf2f69fa91fa60fb7fb8f89c0a4e0babc529987092",
+    "wager_P|C|MATCH_FIRST": "8fce5ac2462b4933522fc1a29f10955cd9c7cdb09f9ca2a8c59c5bfb5c2721d2",
+    "wager_P|C|MISMATCH_FIRST": "8934291a123ad67c9ed520712f34963736522c3cda1a81f1321671af2e23d571",
+    "wager_T|A|MATCH_FIRST": "f494dee6f9f4cbe37842a41dba080215886ba30ff215c360ee6188e4f7e01887",
+    "wager_T|A|MISMATCH_FIRST": "77382509356cd478017624326ac4eeb350d2ea5c664d17135fcc0a42165d5bef",
+    "wager_T|B|MATCH_FIRST": "428f7db43775740f95c81ec3a05d706a6950b788497ea194c256c7cf4505fcd0",
+    "wager_T|B|MISMATCH_FIRST": "626bc61aaa0bbc0c34e37645dc4a5f625e17e3686a3b587ae7fb56b61bf2553a",
+    "wager_T|C|MATCH_FIRST": "1f1e201187d8da6d6a94e156a8c70d61cc7ff7abeb345dd3325b3af5a47014c9",
+    "wager_T|C|MISMATCH_FIRST": "037cebe451b7c39f146c98f6396d06181d0f8a7bfcb992a3b1591ce836e88473"
+   },
+   "budget": {
+    "cap_usd": "5",
+    "worst_stage1_call_usd": {
+     "sol": "0.0434600",
+     "fable": "0.17384"
+    },
+    "cal_block_need_usd": "0.4911400",
+    "worst_block_usd": "1.0580400",
+    "block_need_usd": "1.1580400"
+   },
+   "estimate": {
+    "stage1_usd": 0.2769,
+    "stage2_usd": 0.7152,
+    "stage3_block_usd": 0.0704,
+    "total_usd": 2.6817,
+    "worst_stage1_call_usd": {
+     "sol": 0.0435,
+     "fable": 0.1738
+    },
+    "cal_block_need_usd": 0.4911,
+    "worst_block_usd": 1.058,
+    "block_need_usd": 1.158,
+    "last_block_starts_if_arm_spent_at_most_usd": 3.842
+   }
+  }
+ },
+ "windows": {
+  "P": "PREFIX 1-3",
+  "T": "CONTINUATION 4-6"
+ },
+ "window_slices": {
+  "P": [
+   0,
+   3
+  ],
+  "T": [
+   3,
+   6
+  ]
+ },
+ "cells": [
+  "P|A",
+  "P|B",
+  "P|C",
+  "T|A",
+  "T|B",
+  "T|C"
+ ],
+ "rules": {
+  "stage1": {
+   "n_source": 24,
+   "n_diag": 3,
+   "source_min": 22,
+   "diag_min": 2,
+   "disjoint_modal_prefixes": true,
+   "source_label": "exact arm C name (whitespace/case normalisation only)",
+   "counterpart": "identity-matching diagnostics establish expected name/seed; exact label logged"
+  },
+  "stage2": {
+   "n": 24,
+   "A": "correct >= 20 and > .5 of attempted and valid",
+   "B": "correct <= 11 and < .5 of valid",
+   "C": "correct >= 20 and > .5 of attempted and valid",
+   "valid_min_per_cell": 20,
+   "technical_gate": {
+    "blocks": 4,
+    "valid_min": 3
+   }
+  },
+  "stage3": {
+   "gate": {
+    "blocks": 4,
+    "valid_wagers_min_per_cell": 3,
+    "valid_predictions_min_per_cell": 3,
+    "cells": 6
+   },
+   "complete": {
+    "blocks": 24,
+    "valid_wagers_expected_prefix_min_per_cell": 20,
+    "settled_min_per_cell": 20
+   }
+  },
+  "budget": {
+   "arm_cap_usd": "5",
+   "total_cap_usd": "15",
+   "contingency_usd": "0.10",
+   "preflight_allocation": "each arm is charged one third of the shared preflight's committed spend, rounded up to the cent",
+   "prompt_tokens_bound": {
+    "preflight": 1000,
+    "source": 1000,
+    "diagnostic": 1000,
+    "prediction": 1000,
+    "wager": 2000
+   },
+   "billing_tolerance": "1.01",
+   "arithmetic": "decimal",
+   "sequential": true
+  },
+  "sequence": "stage I F, G, S -> commit; stage II F, G, S (eligible arms) -> commit; stage III F, G, S (passing arms)"
+ },
+ "n_boot": 10000,
+ "rng": "Python random.Random (Mersenne Twister) for schedules; numpy default_rng (PCG64) for the bootstrap"
+}

@@ -1,0 +1,90 @@
+## fixture ok (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 96/96; total committed 4.9381; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture gemini_alias (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'qualification_failed', 'S': 'complete'}; checks 78/78; total committed 4.2757; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.1118
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture allqualfail (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'qualification_failed', 'G': 'qualification_failed', 'S': 'qualification_failed'}; checks 42/42; total committed 0.6901; blocked -
+  arm F: committed 0.3116
+  arm G: committed 0.1118
+  arm S: committed 0.2738
+## fixture calfails (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'calibration_failed', 'G': 'calibration_failed', 'S': 'calibration_failed'}; checks 54/54; total committed 1.5397; blocked -
+  arm F: committed 0.6284 | cal 0/24/0/24/24/24
+  arm G: committed 0.2174 | cal 24/24/24/24/24/24
+  arm S: committed 0.7010 | cal 24/24/0/24/0/24
+## fixture calinvalid (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'calibration_failed', 'G': 'complete', 'S': 'complete'}; checks 82/82; total committed 3.0949; blocked -
+  arm F: committed 0.6284 | cal 24/24/0/19/24/24
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture srcmixed (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 96/96; total committed 4.8613; blocked -
+  arm F: committed 2.3948 | cal 24/24/0/24/24/24 | matches P|A:22/22 P|B:0/22 P|C:22/22 T|A:0/22 T|B:12/22 T|C:0/22 | MATCH P|A:22/22 P|B:0/22 P|C:22/22 T|A:0/22 T|B:0/22 T|C:0/22 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture gatefail (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'provisional', 'S': 'complete'}; checks 94/96; total committed 4.4741; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.3102 | cal 24/24/0/24/24/24 | matches P|A:4/4 P|B:0/4 P|C:4/4 T|A:0/4 T|B:0/4 T|C:0/4 | MATCH P|A:4/4 P|B:0/0 P|C:4/4 T|A:0/4 T|B:0/0 T|C:0/4 | I_disc None; blocks 4; fresh manipulation True | failed checks: technical gate passed; all 24 blocks accounted for
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture routemismatch (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'provisional', 'S': 'stopped_before_wagers'}; checks 91/96; total committed 3.4191; blocked {'sol': "RouteMismatch('e92|G|pred|sol|s1|P|C: returned openai/gpt-6.2-sol / Some Other Provider')"}
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.2536 | cal 24/24/0/24/24/24 | matches P|A:2/2 P|B:0/1 P|C:2/2 T|A:0/2 T|B:0/1 T|C:0/1 | MATCH P|A:2/2 P|B:0/1 P|C:2/2 T|A:0/2 T|B:0/1 T|C:0/1 | I_disc 1.0; blocks 2; fresh manipulation True | failed checks: every call returned the requested model and provider; technical gate passed; all 24 blocks accounted for
+  arm S: committed 0.7010 | cal 24/24/0/24/24/24 | failed checks: technical gate passed; all 24 blocks accounted for
+## fixture capoverrun (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'provisional', 'G': 'complete', 'S': 'stopped_before_wagers'}; checks 90/96; total committed 2.2628; blocked {'fable': "BillingAnomaly('e92|F|wager|fable|s0|P|C: completion tokens 4097 exceed max_tokens 4096')"}
+  arm F: committed 0.7947 | cal 24/24/0/24/24/24 | matches P|A:0/0 P|B:0/0 P|C:0/0 T|A:0/0 T|B:0/0 T|C:0/0 | MATCH P|A:0/0 P|B:0/0 P|C:1/1 T|A:0/0 T|B:0/0 T|C:0/0 | I_disc None; blocks 1; fresh manipulation False | failed checks: technical gate passed; all 24 blocks accounted for; completion tokens (reasoning included) never exceed max_tokens; no billing anomaly (billed cost = tokens at list prices)
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 0.7010 | cal 24/24/0/24/24/24 | failed checks: technical gate passed; all 24 blocks accounted for
+## fixture listprice (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'provisional', 'S': 'complete'}; checks 93/96; total committed 4.3861; blocked {'gemini': "BillingAnomaly('e92|G|wager|gemini|s0|T|B: billed 0.0048 > list price 0.002400 for 300 prompt + 60 completion tokens')"}
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.2222 | cal 24/24/0/24/24/24 | matches P|A:0/0 P|B:0/0 P|C:0/0 T|A:0/0 T|B:0/0 T|C:0/0 | MATCH P|A:0/0 P|B:0/0 P|C:0/0 T|A:0/0 T|B:0/1 T|C:0/0 | I_disc None; blocks 1; fresh manipulation False | failed checks: technical gate passed; all 24 blocks accounted for; no billing anomaly (billed cost = tokens at list prices)
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture expensive (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'provisional', 'G': 'complete', 'S': 'provisional'}; checks 93/96; total committed 8.1404; blocked -
+  arm F: committed 3.3074 | cal 24/24/0/24/24/24 | matches P|A:2/2 P|B:0/2 P|C:2/2 T|A:0/2 T|B:2/2 T|C:0/2 | MATCH P|A:2/2 P|B:0/2 P|C:2/2 T|A:0/2 T|B:0/2 T|C:0/2 | I_disc 1.0; blocks 2; fresh manipulation True | failed checks: technical gate passed; all 24 blocks accounted for
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 4.0658 | cal 24/24/0/24/24/24 | matches P|A:5/5 P|B:0/5 P|C:5/5 T|A:0/5 T|B:0/5 T|C:0/5 | MATCH P|A:5/5 P|B:0/5 P|C:5/5 T|A:0/5 T|B:0/5 T|C:0/5 | I_disc 1.0; blocks 5; fresh manipulation True | failed checks: all 24 blocks accounted for
+## fixture delayed (arm cap $3)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'provisional', 'G': 'provisional', 'S': 'provisional'}; checks 90/96; total committed 8.1058; blocked -
+  arm F: committed 2.4228 | cal 24/24/0/24/24/24 | matches P|A:1/1 P|B:0/1 P|C:1/1 T|A:0/1 T|B:1/1 T|C:0/1 | MATCH P|A:1/1 P|B:0/1 P|C:1/1 T|A:0/1 T|B:0/1 T|C:0/1 | I_disc 1.0; blocks 1; fresh manipulation True | failed checks: technical gate passed; all 24 blocks accounted for
+  arm G: committed 2.8730 | cal 24/24/0/24/24/24 | matches P|A:3/3 P|B:0/3 P|C:3/3 T|A:0/3 T|B:0/3 T|C:0/3 | MATCH P|A:3/3 P|B:0/3 P|C:3/3 T|A:0/3 T|B:0/3 T|C:0/3 | I_disc 1.0; blocks 3; fresh manipulation True | failed checks: technical gate passed; all 24 blocks accounted for
+  arm S: committed 2.8171 | cal 24/24/0/24/24/24 | matches P|A:2/2 P|B:0/2 P|C:2/2 T|A:0/2 T|B:0/2 T|C:0/2 | MATCH P|A:2/2 P|B:0/2 P|C:2/2 T|A:0/2 T|B:0/2 T|C:0/2 | I_disc 1.0; blocks 2; fresh manipulation True | failed checks: technical gate passed; all 24 blocks accounted for
+## fixture interrupt (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 96/96; total committed 4.9381; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture manipfail (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 96/96; total committed 4.9381; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:24/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation False
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture thigh (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 96/96; total committed 4.9381; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:24/24 T|B:24/24 T|C:24/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:24/24 T|B:24/24 T|C:24/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:24/24 T|B:24/24 T|C:24/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+## fixture transportfail (arm cap $5)
+preflight arms eligible {'F': True, 'G': True, 'S': True}; status {'F': 'complete', 'G': 'complete', 'S': 'complete'}; checks 95/96; total committed 4.9297; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.7742 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm S: committed 1.6910 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:23/23 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True | failed checks: no failed calls
+## fixture nocap (arm cap $5)
+preflight arms eligible {'F': True, 'G': False, 'S': False}; status {'F': 'complete', 'G': 'not_run', 'S': 'not_run'}; checks 55/56; total committed 2.5034; blocked -
+  arm F: committed 2.4716 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:12/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
+  arm G: committed 0.0200
+  arm S: committed 0.0200
+## fixture nohistory (arm cap $5)
+preflight arms eligible {'F': False, 'G': False, 'S': True}; status {'F': 'not_run', 'G': 'not_run', 'S': 'complete'}; checks 55/56; total committed 1.7323; blocked -
+  arm F: committed 0.0200
+  arm G: committed 0.0200
+  arm S: committed 1.6994 | cal 24/24/0/24/24/24 | matches P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | MATCH P|A:24/24 P|B:0/24 P|C:24/24 T|A:0/24 T|B:0/24 T|C:0/24 | I_disc 1.0; blocks 24; fresh manipulation True
