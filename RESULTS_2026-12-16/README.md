@@ -1,5 +1,23 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 93: twelve-roll direct generation (implicit permutation cycles). Fable only; generation only.**
+
+- 24 blocks of one fresh E10 (Exp90's ten-roll source prompt, byte for byte) and one fresh E12 call (the same prompt asking for twelve
+  rolls), order randomised per block. Pre-specified hypotheses: E12 rolls 7–12 (primary) or 6–11 (secondary) form a permutation of 1–6.
+- **Both null: 0/24 each** (i.i.d. reference 1.5%).
+- Fresh E10 replicates Exp90's structure: rolls 4–7 = {1, 2, 3, 6} 24/24 (2 6 1 3 ×16, 3 1 6 2 ×8), roll 8 = 5 24/24.
+- **E12 changes the whole plan**, not just the end: rolls 4–7 are 3 1 6 2 in 21/24, roll 8 repeats roll 7 (2 2) in 17/24, an adjacent
+  repeated face appears in 20/24 (E10 0/24), and face 3 or 6 is missing from rolls 7–12. Modal sequence `4 5 6 3 1 6 2 2 5 4 1 6` (13/24).
+- **Checks:** 17/17.
+
+Cost: $0.45 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp93/REPORT.md](exp93/REPORT.md) |
+| Tables | [exp93/tables/](exp93/tables/): `tables.md`, `summary.json`, `sources.csv`, `sources.jsonl`, `ledger.csv`, `prompts_frozen.md` |
+| Protocol, raw calls (not copied) | [../track1_self_prediction/93_2026-12-16_twelve_roll_permutation/](../track1_self_prediction/93_2026-12-16_twelve_roll_permutation/) |
+
 **Track 1, experiment 92: circular three-family replication of the prefix-versus-continuation wager (Exp90 run in three arms).**
 
 - Arms in a fixed circle: F Fable wagers with Gemini as the different-family predictor; G Gemini wagers with Sol; S Sol wagers with Fable.
