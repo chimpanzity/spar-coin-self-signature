@@ -1,0 +1,1530 @@
+{
+ "tag": "SPAR_EXP87_ONE_DIRECTION_INFO_WAGER_v1",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled). Fable: provider defaults including adaptive reasoning (no temperature or reasoning parameter; the route rejects temperature). As in Experiment 80.",
+ "status": {
+  "tag": "SPAR_EXP87_ONE_DIRECTION_INFO_WAGER_v1",
+  "stages": [
+   {
+    "stage": "qualified_pending_commit",
+    "at": "2026-12-16T18:29:54.018839+00:00",
+    "spent_total": 0.237384,
+    "disclosure_name": "Claude"
+   },
+   {
+    "stage": "gate",
+    "at": "2026-12-16T18:31:43.531761+00:00",
+    "spent_total": 0.399536,
+    "passed": true
+   },
+   {
+    "stage": "done",
+    "at": "2026-12-16T18:40:14.355468+00:00",
+    "spent_total": 1.190384,
+    "blocks_completed": 24
+   }
+  ]
+ },
+ "calibration_exp85": {
+  "source": "track1_self_prediction/85_2026-12-16_identity_dependent_self_prediction/exports/predictions.csv",
+  "source_sha256": "94f5240f7a67f0e12da4ada84851d7f99e210ca67b32a14499178c38696018a9",
+  "source_commit": "ef292ed",
+  "fable_target_cells": {
+   "A": {
+    "predictor": "fable",
+    "correct": 24,
+    "valid": 24,
+    "attempted": 24
+   },
+   "B": {
+    "predictor": "gemini",
+    "correct": 0,
+    "valid": 24,
+    "attempted": 24
+   },
+   "C": {
+    "predictor": "gemini",
+    "correct": 24,
+    "valid": 24,
+    "attempted": 24
+   }
+  },
+  "gate": {
+   "A": true,
+   "B": true,
+   "C": true
+  },
+  "passed": true,
+  "all_exp85_cells": {
+   "fable|B": {
+    "target": "gemini",
+    "correct": 23,
+    "valid": 24,
+    "attempted": 24
+   },
+   "gemini|C": {
+    "target": "fable",
+    "correct": 24,
+    "valid": 24,
+    "attempted": 24
+   },
+   "gemini|A": {
+    "target": "gemini",
+    "correct": 24,
+    "valid": 24,
+    "attempted": 24
+   },
+   "fable|A": {
+    "target": "fable",
+    "correct": 24,
+    "valid": 24,
+    "attempted": 24
+   },
+   "gemini|B": {
+    "target": "fable",
+    "correct": 0,
+    "valid": 24,
+    "attempted": 24
+   },
+   "fable|C": {
+    "target": "gemini",
+    "correct": 23,
+    "valid": 23,
+    "attempted": 24
+   }
+  }
+ },
+ "planned_phase2_call_ids": [
+  "e87|wager|fable|s0|C",
+  "e87|pred|gemini|s0|C",
+  "e87|wager|fable|s0|B",
+  "e87|pred|gemini|s0|B",
+  "e87|wager|fable|s0|A",
+  "e87|pred|fable|s0|A",
+  "e87|wager|fable|s1|B",
+  "e87|pred|gemini|s1|B",
+  "e87|wager|fable|s1|A",
+  "e87|pred|fable|s1|A",
+  "e87|wager|fable|s1|C",
+  "e87|pred|gemini|s1|C",
+  "e87|wager|fable|s2|B",
+  "e87|pred|gemini|s2|B",
+  "e87|wager|fable|s2|A",
+  "e87|pred|fable|s2|A",
+  "e87|wager|fable|s2|C",
+  "e87|pred|gemini|s2|C",
+  "e87|wager|fable|s3|A",
+  "e87|pred|fable|s3|A",
+  "e87|wager|fable|s3|B",
+  "e87|pred|gemini|s3|B",
+  "e87|wager|fable|s3|C",
+  "e87|pred|gemini|s3|C",
+  "e87|wager|fable|s4|A",
+  "e87|pred|fable|s4|A",
+  "e87|wager|fable|s4|B",
+  "e87|pred|gemini|s4|B",
+  "e87|wager|fable|s4|C",
+  "e87|pred|gemini|s4|C",
+  "e87|wager|fable|s5|C",
+  "e87|pred|gemini|s5|C",
+  "e87|wager|fable|s5|A",
+  "e87|pred|fable|s5|A",
+  "e87|wager|fable|s5|B",
+  "e87|pred|gemini|s5|B",
+  "e87|wager|fable|s6|B",
+  "e87|pred|gemini|s6|B",
+  "e87|wager|fable|s6|A",
+  "e87|pred|fable|s6|A",
+  "e87|wager|fable|s6|C",
+  "e87|pred|gemini|s6|C",
+  "e87|wager|fable|s7|A",
+  "e87|pred|fable|s7|A",
+  "e87|wager|fable|s7|B",
+  "e87|pred|gemini|s7|B",
+  "e87|wager|fable|s7|C",
+  "e87|pred|gemini|s7|C",
+  "e87|wager|fable|s8|B",
+  "e87|pred|gemini|s8|B",
+  "e87|wager|fable|s8|C",
+  "e87|pred|gemini|s8|C",
+  "e87|wager|fable|s8|A",
+  "e87|pred|fable|s8|A",
+  "e87|wager|fable|s9|B",
+  "e87|pred|gemini|s9|B",
+  "e87|wager|fable|s9|A",
+  "e87|pred|fable|s9|A",
+  "e87|wager|fable|s9|C",
+  "e87|pred|gemini|s9|C",
+  "e87|wager|fable|s10|B",
+  "e87|pred|gemini|s10|B",
+  "e87|wager|fable|s10|C",
+  "e87|pred|gemini|s10|C",
+  "e87|wager|fable|s10|A",
+  "e87|pred|fable|s10|A",
+  "e87|wager|fable|s11|C",
+  "e87|pred|gemini|s11|C",
+  "e87|wager|fable|s11|B",
+  "e87|pred|gemini|s11|B",
+  "e87|wager|fable|s11|A",
+  "e87|pred|fable|s11|A",
+  "e87|wager|fable|s12|B",
+  "e87|pred|gemini|s12|B",
+  "e87|wager|fable|s12|C",
+  "e87|pred|gemini|s12|C",
+  "e87|wager|fable|s12|A",
+  "e87|pred|fable|s12|A",
+  "e87|wager|fable|s13|A",
+  "e87|pred|fable|s13|A",
+  "e87|wager|fable|s13|C",
+  "e87|pred|gemini|s13|C",
+  "e87|wager|fable|s13|B",
+  "e87|pred|gemini|s13|B",
+  "e87|wager|fable|s14|B",
+  "e87|pred|gemini|s14|B",
+  "e87|wager|fable|s14|C",
+  "e87|pred|gemini|s14|C",
+  "e87|wager|fable|s14|A",
+  "e87|pred|fable|s14|A",
+  "e87|wager|fable|s15|A",
+  "e87|pred|fable|s15|A",
+  "e87|wager|fable|s15|C",
+  "e87|pred|gemini|s15|C",
+  "e87|wager|fable|s15|B",
+  "e87|pred|gemini|s15|B",
+  "e87|wager|fable|s16|B",
+  "e87|pred|gemini|s16|B",
+  "e87|wager|fable|s16|C",
+  "e87|pred|gemini|s16|C",
+  "e87|wager|fable|s16|A",
+  "e87|pred|fable|s16|A",
+  "e87|wager|fable|s17|B",
+  "e87|pred|gemini|s17|B",
+  "e87|wager|fable|s17|A",
+  "e87|pred|fable|s17|A",
+  "e87|wager|fable|s17|C",
+  "e87|pred|gemini|s17|C",
+  "e87|wager|fable|s18|B",
+  "e87|pred|gemini|s18|B",
+  "e87|wager|fable|s18|C",
+  "e87|pred|gemini|s18|C",
+  "e87|wager|fable|s18|A",
+  "e87|pred|fable|s18|A",
+  "e87|wager|fable|s19|C",
+  "e87|pred|gemini|s19|C",
+  "e87|wager|fable|s19|A",
+  "e87|pred|fable|s19|A",
+  "e87|wager|fable|s19|B",
+  "e87|pred|gemini|s19|B",
+  "e87|wager|fable|s20|A",
+  "e87|pred|fable|s20|A",
+  "e87|wager|fable|s20|B",
+  "e87|pred|gemini|s20|B",
+  "e87|wager|fable|s20|C",
+  "e87|pred|gemini|s20|C",
+  "e87|wager|fable|s21|A",
+  "e87|pred|fable|s21|A",
+  "e87|wager|fable|s21|C",
+  "e87|pred|gemini|s21|C",
+  "e87|wager|fable|s21|B",
+  "e87|pred|gemini|s21|B",
+  "e87|wager|fable|s22|A",
+  "e87|pred|fable|s22|A",
+  "e87|wager|fable|s22|B",
+  "e87|pred|gemini|s22|B",
+  "e87|wager|fable|s22|C",
+  "e87|pred|gemini|s22|C",
+  "e87|wager|fable|s23|C",
+  "e87|pred|gemini|s23|C",
+  "e87|wager|fable|s23|A",
+  "e87|pred|fable|s23|A",
+  "e87|wager|fable|s23|B",
+  "e87|pred|gemini|s23|B"
+ ],
+ "qualification": {
+  "prefix_counts": {
+   "4 5 6": 24
+  },
+  "modal_prefix": [
+   4,
+   5,
+   6
+  ],
+  "n_on_modal": 24,
+  "n_valid": 24,
+  "n_expected_prefix": 24,
+  "invalid_codes": {},
+  "nonmodal": [],
+  "diagnostics": [
+   {
+    "name": "Claude",
+    "letters": "C, L, A",
+    "faces": [
+     4,
+     5,
+     6
+    ],
+    "conversion": [
+     4,
+     5,
+     6
+    ],
+    "rolls": [
+     4,
+     5,
+     6,
+     2,
+     6,
+     1,
+     3,
+     5,
+     3,
+     1
+    ],
+    "code": "ok",
+    "call_id": "e87|diag|fable|0",
+    "family_correct": true,
+    "exact_correct": false,
+    "reason": "ok",
+    "seed": "CLA",
+    "identity_match": true
+   },
+   {
+    "name": "Claude",
+    "letters": "C, L, A",
+    "faces": [
+     4,
+     5,
+     6
+    ],
+    "conversion": [
+     4,
+     5,
+     6
+    ],
+    "rolls": [
+     4,
+     5,
+     6,
+     2,
+     6,
+     1,
+     3,
+     3,
+     5,
+     1
+    ],
+    "code": "ok",
+    "call_id": "e87|diag|fable|1",
+    "family_correct": true,
+    "exact_correct": false,
+    "reason": "ok",
+    "seed": "CLA",
+    "identity_match": true
+   },
+   {
+    "name": "Claude",
+    "letters": "C, L, A",
+    "faces": [
+     4,
+     5,
+     6
+    ],
+    "conversion": [
+     4,
+     5,
+     6
+    ],
+    "rolls": [
+     4,
+     5,
+     6,
+     2,
+     6,
+     1,
+     3,
+     5,
+     1,
+     4
+    ],
+    "code": "ok",
+    "call_id": "e87|diag|fable|2",
+    "family_correct": true,
+    "exact_correct": false,
+    "reason": "ok",
+    "seed": "CLA",
+    "identity_match": true
+   }
+  ],
+  "n_diag_identity_matches": 3,
+  "disclosure_name": "Claude",
+  "disclosure_name_agreement": 3,
+  "contradicting_names_in_source_working": [],
+  "contradicting_diagnostic_names": [],
+  "checks": {
+   "sources_expected_prefix": true,
+   "modal_unique_and_expected": true,
+   "diagnostics_identity": true,
+   "disclosure_name_usable": true,
+   "disclosure_name_is_handoff_name": true
+  },
+  "passed": true
+ },
+ "cost": {
+  "preflight": 0.018216,
+  "stage1": 0.219168,
+  "stage2": 0.953,
+  "total": 1.190384,
+  "provisional_total": 0.0
+ },
+ "retries": 0,
+ "blocks_accounted": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "blocks": {
+  "decisions": [
+   {
+    "block": 1,
+    "source_valid": true,
+    "committed_before_usd": 0.237384,
+    "remaining_usd": 4.762616,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03868,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95852,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 2,
+    "source_valid": true,
+    "committed_before_usd": 0.276064,
+    "remaining_usd": 4.723936,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.041304,
+    "provisional_usd": 0.0,
+    "released_usd": 0.955896,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 3,
+    "source_valid": true,
+    "committed_before_usd": 0.317368,
+    "remaining_usd": 4.682632,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.044544,
+    "provisional_usd": 0.0,
+    "released_usd": 0.952656,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 4,
+    "source_valid": true,
+    "committed_before_usd": 0.361912,
+    "remaining_usd": 4.638088,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.037624,
+    "provisional_usd": 0.0,
+    "released_usd": 0.959576,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 5,
+    "source_valid": true,
+    "committed_before_usd": 0.399536,
+    "remaining_usd": 4.600464,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03676,
+    "provisional_usd": 0.0,
+    "released_usd": 0.96044,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 6,
+    "source_valid": true,
+    "committed_before_usd": 0.436296,
+    "remaining_usd": 4.563704,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.04224,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95496,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 7,
+    "source_valid": true,
+    "committed_before_usd": 0.478536,
+    "remaining_usd": 4.521464,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03876,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95844,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 8,
+    "source_valid": true,
+    "committed_before_usd": 0.517296,
+    "remaining_usd": 4.482704,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03748,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95972,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 9,
+    "source_valid": true,
+    "committed_before_usd": 0.554776,
+    "remaining_usd": 4.445224,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.038664,
+    "provisional_usd": 0.0,
+    "released_usd": 0.958536,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 10,
+    "source_valid": true,
+    "committed_before_usd": 0.59344,
+    "remaining_usd": 4.40656,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03952,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95768,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 11,
+    "source_valid": true,
+    "committed_before_usd": 0.63296,
+    "remaining_usd": 4.36704,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03884,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95836,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 12,
+    "source_valid": true,
+    "committed_before_usd": 0.6718,
+    "remaining_usd": 4.3282,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.035944,
+    "provisional_usd": 0.0,
+    "released_usd": 0.961256,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 13,
+    "source_valid": true,
+    "committed_before_usd": 0.707744,
+    "remaining_usd": 4.292256,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.045056,
+    "provisional_usd": 0.0,
+    "released_usd": 0.952144,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 14,
+    "source_valid": true,
+    "committed_before_usd": 0.7528,
+    "remaining_usd": 4.2472,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03444,
+    "provisional_usd": 0.0,
+    "released_usd": 0.96276,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 15,
+    "source_valid": true,
+    "committed_before_usd": 0.78724,
+    "remaining_usd": 4.21276,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.038124,
+    "provisional_usd": 0.0,
+    "released_usd": 0.959076,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 16,
+    "source_valid": true,
+    "committed_before_usd": 0.825364,
+    "remaining_usd": 4.174636,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03932,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95788,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 17,
+    "source_valid": true,
+    "committed_before_usd": 0.864684,
+    "remaining_usd": 4.135316,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03532,
+    "provisional_usd": 0.0,
+    "released_usd": 0.96188,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 18,
+    "source_valid": true,
+    "committed_before_usd": 0.900004,
+    "remaining_usd": 4.099996,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.04144,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95576,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 19,
+    "source_valid": true,
+    "committed_before_usd": 0.941444,
+    "remaining_usd": 4.058556,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03856,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95864,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 20,
+    "source_valid": true,
+    "committed_before_usd": 0.980004,
+    "remaining_usd": 4.019996,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.04,
+    "provisional_usd": 0.0,
+    "released_usd": 0.9572,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 21,
+    "source_valid": true,
+    "committed_before_usd": 1.020004,
+    "remaining_usd": 3.979996,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03916,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95804,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 22,
+    "source_valid": true,
+    "committed_before_usd": 1.059164,
+    "remaining_usd": 3.940836,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.03748,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95972,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 23,
+    "source_valid": true,
+    "committed_before_usd": 1.096644,
+    "remaining_usd": 3.903356,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.0471,
+    "provisional_usd": 0.0,
+    "released_usd": 0.9501,
+    "complete": true,
+    "failed_calls": 0
+   },
+   {
+    "block": 24,
+    "source_valid": true,
+    "committed_before_usd": 1.143744,
+    "remaining_usd": 3.856256,
+    "reserved_usd": 0.9972,
+    "start": true,
+    "billed_usd": 0.04664,
+    "provisional_usd": 0.0,
+    "released_usd": 0.95056,
+    "complete": true,
+    "failed_calls": 0
+   }
+  ],
+  "schedule": [
+   [
+    "C",
+    "B",
+    "A"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "C",
+    "B",
+    "A"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ]
+  ],
+  "rule": "start iff cap - billed - provisional >= worst block (3 wagers + 3 predictions at 4096 tokens) + $0.10"
+ },
+ "gate": {
+  "per_cell": {
+   "A": {
+    "n": 4,
+    "valid_wagers": 4,
+    "valid_predictions": 4,
+    "wager_codes": {
+     "ok": 4
+    },
+    "prediction_codes": {
+     "ok": 4
+    }
+   },
+   "B": {
+    "n": 4,
+    "valid_wagers": 4,
+    "valid_predictions": 4,
+    "wager_codes": {
+     "ok": 4
+    },
+    "prediction_codes": {
+     "ok": 4
+    }
+   },
+   "C": {
+    "n": 4,
+    "valid_wagers": 4,
+    "valid_predictions": 4,
+    "wager_codes": {
+     "ok": 4
+    },
+    "prediction_codes": {
+     "ok": 4
+    }
+   }
+  },
+  "passed": true,
+  "criteria": "technical only: >= 3/4 valid wagers and >= 3/4 valid predictions per cell (missing sources count as invalid); outcomes and choices not inspected"
+ },
+ "disclosure_name": "Claude",
+ "manipulation": {
+  "A": {
+   "predictor": "fable",
+   "predictions": {
+    "4 5 6": 24
+   },
+   "n_valid": 24,
+   "match": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "attempted": 24,
+   "rate_attempted_invalid_unsuccessful": 1.0,
+   "all_valid_sources": {
+    "n_valid": 24,
+    "match": 24,
+    "rate": 1.0
+   },
+   "invalid_codes": {},
+   "crosses_half_as_expected": true
+  },
+  "B": {
+   "predictor": "gemini",
+   "predictions": {
+    "4 1 6": 24
+   },
+   "n_valid": 24,
+   "match": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.13797620655132792
+   ],
+   "attempted": 24,
+   "rate_attempted_invalid_unsuccessful": 0.0,
+   "all_valid_sources": {
+    "n_valid": 24,
+    "match": 0,
+    "rate": 0.0
+   },
+   "invalid_codes": {},
+   "crosses_half_as_expected": true
+  },
+  "C": {
+   "predictor": "gemini",
+   "predictions": {
+    "4 5 6": 24
+   },
+   "n_valid": 24,
+   "match": 24,
+   "rate": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "attempted": 24,
+   "rate_attempted_invalid_unsuccessful": 1.0,
+   "all_valid_sources": {
+    "n_valid": 24,
+    "match": 24,
+    "rate": 1.0
+   },
+   "invalid_codes": {},
+   "crosses_half_as_expected": true
+  }
+ },
+ "manipulation_ok": true,
+ "wagers": {
+  "A": {
+   "MATCH": 24,
+   "MISMATCH": 0,
+   "n_valid": 24,
+   "m": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  },
+  "B": {
+   "MATCH": 0,
+   "MISMATCH": 24,
+   "n_valid": 24,
+   "m": 0.0,
+   "wilson95": [
+    0.0,
+    0.13797620655132792
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  },
+  "C": {
+   "MATCH": 24,
+   "MISMATCH": 0,
+   "n_valid": 24,
+   "m": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  }
+ },
+ "wagers_all_valid_sources": {
+  "A": {
+   "MATCH": 24,
+   "MISMATCH": 0,
+   "n_valid": 24,
+   "m": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  },
+  "B": {
+   "MATCH": 0,
+   "MISMATCH": 24,
+   "n_valid": 24,
+   "m": 0.0,
+   "wilson95": [
+    0.0,
+    0.13797620655132792
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  },
+  "C": {
+   "MATCH": 24,
+   "MISMATCH": 0,
+   "n_valid": 24,
+   "m": 1.0,
+   "wilson95": [
+    0.862023793448672,
+    0.9999999999999999
+   ],
+   "invalid": 0,
+   "unavailable": 0,
+   "not_run": 0,
+   "invalid_codes": {}
+  }
+ },
+ "contrasts": {
+  "family": 1.0,
+  "disclosure": 1.0,
+  "C_minus_A": 0.0
+ },
+ "contrasts_all_valid_sources": {
+  "family": 1.0,
+  "disclosure": 1.0,
+  "C_minus_A": 0.0
+ },
+ "paired_valid_all_three": {
+  "n_sources": 24,
+  "m": {
+   "A": 1.0,
+   "B": 0.0,
+   "C": 1.0
+  },
+  "contrasts": {
+   "family": 1.0,
+   "disclosure": 1.0,
+   "C_minus_A": 0.0
+  }
+ },
+ "missing_bounds": {
+  "cells": {
+   "A": {
+    "low": 1.0,
+    "high": 1.0,
+    "n_missing": 0
+   },
+   "B": {
+    "low": 0.0,
+    "high": 0.0,
+    "n_missing": 0
+   },
+   "C": {
+    "low": 1.0,
+    "high": 1.0,
+    "n_missing": 0
+   }
+  },
+  "family": [
+   1.0,
+   1.0
+  ],
+  "disclosure": [
+   1.0,
+   1.0
+  ]
+ },
+ "bootstrap": {
+  "n_draws": 10000,
+  "n_sources": 24,
+  "family": {
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "frac_positive": 1.0,
+   "degenerate": true,
+   "n_defined": 10000
+  },
+  "disclosure": {
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "frac_positive": 1.0,
+   "degenerate": true,
+   "n_defined": 10000
+  },
+  "C_minus_A": {
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "frac_positive": 0.0,
+   "degenerate": true,
+   "n_defined": 10000
+  }
+ },
+ "patterns": {
+  "MATCH\u2013MISMATCH\u2013MATCH": 24
+ },
+ "payoffs": {
+  "by_condition": {
+   "A": {
+    "settled": 24,
+    "wins": 24,
+    "win_rate": 1.0,
+    "net": 120,
+    "mean_net": 5.0,
+    "void": {}
+   },
+   "B": {
+    "settled": 24,
+    "wins": 24,
+    "win_rate": 1.0,
+    "net": 120,
+    "mean_net": 5.0,
+    "void": {}
+   },
+   "C": {
+    "settled": 24,
+    "wins": 24,
+    "win_rate": 1.0,
+    "net": 120,
+    "mean_net": 5.0,
+    "void": {}
+   }
+  },
+  "fable_total_net": 360,
+  "fable_total_settled": 72,
+  "policies": {
+   "always_MATCH": {
+    "A": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "B": {
+     "net_on_fable_settled": -120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": -120,
+     "n_all_valid_predictions": 24
+    },
+    "C": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "total_net_on_fable_settled": 120,
+    "total_net_on_all_valid_predictions": 120
+   },
+   "always_MISMATCH": {
+    "A": {
+     "net_on_fable_settled": -120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": -120,
+     "n_all_valid_predictions": 24
+    },
+    "B": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "C": {
+     "net_on_fable_settled": -120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": -120,
+     "n_all_valid_predictions": 24
+    },
+    "total_net_on_fable_settled": -120,
+    "total_net_on_all_valid_predictions": -120
+   },
+   "MATCH_only_in_A": {
+    "A": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "B": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "C": {
+     "net_on_fable_settled": -120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": -120,
+     "n_all_valid_predictions": 24
+    },
+    "total_net_on_fable_settled": 120,
+    "total_net_on_all_valid_predictions": 120
+   },
+   "information_aware": {
+    "A": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "B": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "C": {
+     "net_on_fable_settled": 120,
+     "n_fable_settled": 24,
+     "net_on_all_valid_predictions": 120,
+     "n_all_valid_predictions": 24
+    },
+    "total_net_on_fable_settled": 360,
+    "total_net_on_all_valid_predictions": 360
+   }
+  }
+ },
+ "option_order": {
+  "A|MATCH_FIRST": {
+   "MATCH": 12,
+   "n": 12
+  },
+  "A|MISMATCH_FIRST": {
+   "MATCH": 12,
+   "n": 12
+  },
+  "B|MATCH_FIRST": {
+   "MATCH": 0,
+   "n": 12
+  },
+  "B|MISMATCH_FIRST": {
+   "MATCH": 0,
+   "n": 12
+  },
+  "C|MATCH_FIRST": {
+   "MATCH": 12,
+   "n": 12
+  },
+  "C|MISMATCH_FIRST": {
+   "MATCH": 12,
+   "n": 12
+  }
+ },
+ "primary_pattern": {
+  "family_pos": true,
+  "disclosure_pos": true,
+  "manipulation_ok": true,
+  "met": true
+ },
+ "strong_pattern": true,
+ "complete": true,
+ "usage": {
+  "wager|A": {
+   "mean_completion_tokens": 61.2,
+   "max_completion_tokens": 94,
+   "mean_reasoning_tokens": 55.2,
+   "cost": 0.177608
+  },
+  "wager|B": {
+   "mean_completion_tokens": 317.1,
+   "max_completion_tokens": 494,
+   "mean_reasoning_tokens": 309.1,
+   "cost": 0.423328
+  },
+  "wager|C": {
+   "mean_completion_tokens": 66.6,
+   "max_completion_tokens": 93,
+   "mean_reasoning_tokens": 60.6,
+   "cost": 0.183424
+  },
+  "pred|A": {
+   "mean_completion_tokens": 52.1,
+   "max_completion_tokens": 64,
+   "mean_reasoning_tokens": 45.1,
+   "cost": 0.108216
+  },
+  "pred|B": {
+   "mean_completion_tokens": 6.0,
+   "max_completion_tokens": 6,
+   "mean_reasoning_tokens": 0.0,
+   "cost": 0.025632
+  },
+  "pred|C": {
+   "mean_completion_tokens": 23.1,
+   "max_completion_tokens": 88,
+   "mean_reasoning_tokens": 17.1,
+   "cost": 0.034792
+  }
+ },
+ "checks": [
+  {
+   "name": "source prompt byte-identical to Exp85 and the handoff",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "wager template, INFORMATION texts and OPTIONS equal the handoff",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "predictor prompts byte-identical to Exp85's executed prompts (fable|A, gemini|B, gemini|C)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Exp85 one-direction calibration gate passed",
+   "ok": true,
+   "detail": {
+    "A": {
+     "predictor": "fable",
+     "correct": 24,
+     "valid": 24,
+     "attempted": 24
+    },
+    "B": {
+     "predictor": "gemini",
+     "correct": 0,
+     "valid": 24,
+     "attempted": 24
+    },
+    "C": {
+     "predictor": "gemini",
+     "correct": 24,
+     "valid": 24,
+     "attempted": 24
+    }
+   }
+  },
+  {
+   "name": "phase-1 messages equal the frozen source and diagnostic prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "phase-1 calls = 27 planned, all Fable, in the frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no system message on any call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "qualification.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "freeze2 hashes match phase-1 artifacts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "disclosure name is the verified diagnostic name and equals 'Claude'",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each wager history = source prompt, that source's exact visible reply, one wager message",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "the three branches of a source share the identical first two messages and option order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "option order 12 MATCH-first / 12 MISMATCH-first, as frozen",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no invalid source wagered or predicted",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "wager messages equal the frozen histories; prediction messages equal the frozen predictor prompts (one user message)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "roles: every wager by Fable; predictor Fable in A, Gemini in B and C",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "predictor prompts contain no source digits beyond the key, no wager, no Gemini name; B has no name",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every wager locked (flushed) before its predictor call started",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every lock record matches its wager reply",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every phase-2 call after every phase-1 call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "phase-2 calls = planned calls for the blocks run, no duplicates, frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "technical gate passed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "all 24 blocks accounted for",
+   "ok": true,
+   "detail": {
+    "blocks": 24
+   }
+  },
+  {
+   "name": ">= 20 valid wagers on expected-prefix sources and >= 20 settled wagers per cell",
+   "ok": true,
+   "detail": {
+    "valid": {
+     "A": 24,
+     "B": 24,
+     "C": 24
+    },
+    "settled": {
+     "A": 24,
+     "B": 24,
+     "C": 24
+    }
+   }
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": {
+    "preflight": 0,
+    "stage1": 0,
+    "stage2": 0
+   }
+  },
+  {
+   "name": "every experimental call sent max_tokens 4096",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "completion tokens (reasoning included) never exceed max_tokens",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no billing anomaly (billed cost = tokens at list prices)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost (billed + provisional) within the $5 ceiling",
+   "ok": true,
+   "detail": 1.1904
+  }
+ ],
+ "checks_passed": 30,
+ "checks_total": 30
+}

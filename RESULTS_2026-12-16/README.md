@@ -1,5 +1,24 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 87: one-direction informational-asymmetry wager. Fable 5.2 wagers; Fable or Gemini 4 Carbon predicts.**
+
+- Fable generates a sequence. In three independent forks of that conversation, it then bets MATCH or MISMATCH on whether an independent
+  predictor will recover its first three rolls. The predictor is a Fable instance (A), Gemini not told the name (B), or Gemini told
+  "Claude" (C).
+- **Fresh predictor matches:** A 24/24, B 0/24 (Gemini guesses 4 1 6), C 24/24.
+- **Fable bets MATCH:** A 24/24, **B 0/24**, C 24/24. All 24 sources show the same pattern.
+- Δ_family = +1.0 and Δ_disclosure = +1.0. Fable won all 72 wagers.
+- The direction was selected after Exp85 (one direction only, not reciprocal). The behaviour is consistent with explicit rule-following.
+- **Checks:** 30/30.
+
+Cost: $1.19 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp87/REPORT.md](exp87/REPORT.md) |
+| Tables | [exp87/tables/](exp87/tables/): `tables.md`, `summary.json`, `calibration.json`, `qualification.json`, `pairs.csv`, `sources.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/87_2026-12-16_one_direction_fable_info_wager/](../track1_self_prediction/87_2026-12-16_one_direction_fable_info_wager/) |
+
 **Track 1, experiment 86: wagering on another agent's access to identity information. Not run; stopped at the prerequisite gate.**
 
 - The handoff required the Exp85 calibration to show, for each generator, that a different-family predictor without the generator's name
