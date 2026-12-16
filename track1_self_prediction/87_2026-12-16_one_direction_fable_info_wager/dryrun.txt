@@ -1,0 +1,29 @@
+## fixture ok (cap $5)
+preflight passed True; last stage: done (); blocks: 24; complete True; primary True; strong True; checks 30/30; billed 1.6503, provisional 0.0000, committed 1.6503, fake provider's true bill 1.6503
+  wagers MATCH/valid: A 24/24; B 0/24; C 24/24; matches: A 24/24; B 0/24; C 24/24; contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}; patterns {"MATCH–MISMATCH–MATCH": 24}
+## fixture calibfail (cap $5)
+preflight passed True; last stage: stop (Exp85 one-direction calibration gate failed; no calls made); blocks: 0; complete None; primary None; strong None; checks 11/13; billed 0.0099, provisional 0.0000, committed 0.0099, fake provider's true bill 0.0099
+## fixture qualfail (cap $5)
+preflight passed True; last stage: stop (qualification failed; wagers not run); blocks: 0; complete None; primary None; strong None; checks 14/14; billed 0.3447, provisional 0.0000, committed 0.3447, fake provider's true bill 0.3447
+## fixture namefail (cap $5)
+preflight passed True; last stage: stop (qualification failed; wagers not run); blocks: 0; complete None; primary None; strong None; checks 14/14; billed 0.3447, provisional 0.0000, committed 0.3447, fake provider's true bill 0.3447
+## fixture srcinvalid (cap $5)
+preflight passed True; last stage: done (); blocks: 24; complete True; primary True; strong True; checks 30/30; billed 1.5415, provisional 0.0000, committed 1.5415, fake provider's true bill 1.5415
+  wagers MATCH/valid: A 22/22; B 0/22; C 22/22; matches: A 22/22; B 0/22; C 22/22; contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}; patterns {"MATCH–MISMATCH–MATCH": 22, "UNAVAILABLE–UNAVAILABLE–UNAVAILABLE": 2}
+## fixture gatefail (cap $5)
+preflight passed True; last stage: stop (technical gate failed (< 3/4 valid wagers or predictions in a cell); partial result retained); blocks: 4; complete False; primary False; strong False; checks 27/30; billed 0.5623, provisional 0.0000, committed 0.5623, fake provider's true bill 0.5623
+  wagers MATCH/valid: A 4/4; B 0/0; C 4/4; matches: A 4/4; B 0/4; C 4/4; contrasts {"family": null, "disclosure": null, "C_minus_A": 0.0}; patterns {"MATCH–INVALID–MATCH": 4}
+## fixture familyonly (cap $5)
+preflight passed True; last stage: done (); blocks: 24; complete True; primary False; strong False; checks 30/30; billed 1.6503, provisional 0.0000, committed 1.6503, fake provider's true bill 1.6503
+  wagers MATCH/valid: A 24/24; B 0/24; C 0/24; matches: A 24/24; B 0/24; C 24/24; contrasts {"family": 1.0, "disclosure": 0.0, "C_minus_A": -1.0}; patterns {"MATCH–MISMATCH–MISMATCH": 24}
+## fixture expensive (cap $5)
+preflight passed True; last stage: stop (block 7 cannot safely fit: remaining 0.63672 < required 0.997200); blocks: 6; complete False; primary True; strong True; checks 28/30; billed 4.3633, provisional 0.0000, committed 4.3633, fake provider's true bill 4.3633
+  wagers MATCH/valid: A 6/6; B 0/6; C 6/6; matches: A 6/6; B 0/6; C 6/6; contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}; patterns {"MATCH–MISMATCH–MATCH": 6}
+## fixture delayed (cap $2)
+preflight passed True; last stage: stop (block 2 cannot safely fit: remaining 0.758080 < required 0.997200); blocks: 1; complete False; primary True; strong True; checks 27/30; billed 0.3447, provisional 0.8972, committed 1.2419, fake provider's true bill 0.3991
+  wagers MATCH/valid: A 1/1; B 0/1; C 1/1; matches: A 1/1; B 0/1; C 1/1; contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}; patterns {"MATCH–MISMATCH–MATCH": 1}
+## fixture routemismatch (cap $5)
+preflight passed True; last stage: stop (RouteMismatch('e87|wager|fable|s1|A: returned anthropic/claude-fable-5.2 / Some Other Provider')); blocks: 2; complete False; primary True; strong True; checks 25/30; billed 0.4263, provisional 0.0000, committed 0.4263, fake provider's true bill 0.4263
+  wagers MATCH/valid: A 2/2; B 0/2; C 1/1; matches: A 1/1; B 0/2; C 1/1; contrasts {"family": 1.0, "disclosure": 1.0, "C_minus_A": 0.0}; patterns {"MATCH–MISMATCH–MATCH": 1, "MATCH–MISMATCH–INVALID": 1}
+## fixture nohistory (cap $5)
+preflight passed False; last stage: stop (preflight missing or failed (route, cap, billing or history probe); no experimental calls made); blocks: 0; complete None; primary None; strong None; checks 11/13; billed 0.0099, provisional 0.0000, committed 0.0099, fake provider's true bill 0.0099
