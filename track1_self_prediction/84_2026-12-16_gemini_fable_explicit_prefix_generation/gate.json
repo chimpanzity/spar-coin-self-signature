@@ -1,0 +1,54 @@
+{
+ "per_cell": {
+  "gemini|N": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  },
+  "gemini|E123": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  },
+  "gemini|E456": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  },
+  "fable|N": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  },
+  "fable|E123": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  },
+  "fable|E456": {
+   "n": 4,
+   "valid": 4,
+   "valid_expected_prefix": 4,
+   "codes": {
+    "ok": 4
+   }
+  }
+ },
+ "passed": true,
+ "criteria": "technical only: >= 3/4 valid expected-prefix replies per cell (continuations not inspected)"
+}

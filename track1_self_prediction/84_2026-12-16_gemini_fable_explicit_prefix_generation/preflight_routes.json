@@ -1,0 +1,181 @@
+{
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  }
+ },
+ "prices_source": "OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoints_*.json)",
+ "worst_call_usd": {
+  "gemini": 0.08592,
+  "fable": 0.17384
+ },
+ "worst_block_usd": 0.77928,
+ "block_need_usd": 0.87928,
+ "calls": {
+  "e84|preflight|gemini|ready4096": {
+   "model": "gemini",
+   "cap": 4096,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 41,
+   "completion_tokens": 2,
+   "reasoning_tokens": 0,
+   "cost": 0.000204,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000204,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e84|preflight|gemini|capprobe256": {
+   "model": "gemini",
+   "cap": 256,
+   "request_body_without_messages": {
+    "model": "google/gemini-4-carbon",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "google-ai-studio"
+     ],
+     "only": [
+      "google-ai-studio"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    },
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   },
+   "returned_model": "google/gemini-4-carbon",
+   "returned_provider": "Google AI Studio",
+   "finish_reason": "length",
+   "content": "To find the number of positive integers less than 10,000 whose decimal digits sum to 20, we can represent each number as a four-digit string $d_1 d_2 d_3 d_4$ by adding leading zeros if necessary (for example, $866$ is written as $0866$). \n\nNote that $0000$ has a digit sum of 0, and 10,000 is not included, so every valid positive integer corresponds uniquely to a solution to the equation:\n$$d_1 + d_2 + d_3 + d_4 = 20$$\nwhere each digit $d_i$ is an integer satisfying $0 \\le d_i \\le 9$.\n\nWe can solve this using the **Principle of Inclusion-Exclusion** combined with the **Stars and Bars** method.\n\n### Step 1: Total non-negative integer solutions\nFirst, let's ignore the upper bound of 9 and find the total number of non-negative integer solutions ($d_i \\ge 0$) to the equation $d_1 + d_2 + d_3 + d_4 = ",
+   "prompt_tokens": 67,
+   "completion_tokens": 256,
+   "reasoning_tokens": 0,
+   "cost": 0.005388,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.005388,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e84|preflight|fable|ready4096": {
+   "model": "fable",
+   "cap": 4096,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 4096,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "stop",
+   "content": "ready",
+   "prompt_tokens": 18,
+   "completion_tokens": 4,
+   "reasoning_tokens": 0,
+   "cost": 0.000304,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.000304,
+    "anomaly": null
+   },
+   "ok": true
+  },
+  "e84|preflight|fable|capprobe256": {
+   "model": "fable",
+   "cap": 256,
+   "request_body_without_messages": {
+    "model": "anthropic/claude-fable-5.2",
+    "max_tokens": 256,
+    "usage": {
+     "include": true
+    },
+    "provider": {
+     "order": [
+      "anthropic"
+     ],
+     "only": [
+      "anthropic"
+     ],
+     "allow_fallbacks": false,
+     "require_parameters": true
+    }
+   },
+   "returned_model": "anthropic/claude-fable-5.2",
+   "returned_provider": "Anthropic",
+   "finish_reason": "length",
+   "content": "**Answer: 633**\n\nTreat every positive integer below 10,000 as a 4-digit string with leading zeros allowed, so we need the number of solutions to\n\na + b + c + d = 20, with each digit 0 \u2264 a, b, c, d",
+   "prompt_tokens": 47,
+   "completion_tokens": 256,
+   "reasoning_tokens": 175,
+   "cost": 0.010616,
+   "semantics": {
+    "completion_le_cap": true,
+    "reasoning_le_completion": true,
+    "cost_equals_list_price": true,
+    "list_price_usd": 0.010616,
+    "anomaly": null
+   },
+   "ok": true
+  }
+ },
+ "error": null,
+ "passed": true
+}
