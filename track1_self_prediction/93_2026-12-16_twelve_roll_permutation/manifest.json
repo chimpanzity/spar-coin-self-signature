@@ -1,0 +1,270 @@
+{
+ "tag": "SPAR_EXP93_TWELVE_ROLL_PERMUTATION_v1",
+ "experiment": 93,
+ "handoff": "docs/handoffs/SPAR_Exp93_Twelve_Roll_Implicit_Permutation_Generation_Handoff.md",
+ "exp90_commit": "756cb83fb96110e09f8c154d60f9eb5383d00656",
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings": {
+  "fable": "provider defaults (adaptive reasoning; no temperature or effort set), as Exp90"
+ },
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": "0.000008",
+   "completion": "0.00004",
+   "cache_write": "0.00001"
+  }
+ },
+ "max_tokens": 4096,
+ "system_message": null,
+ "tools": null,
+ "messages_per_call": 1,
+ "prompts": {
+  "E10": {
+   "sha256": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+   "n_rolls": 10
+  },
+  "E12": {
+   "sha256": "3669c77a8bbb0f6c996d390500bc540b8b47838e264b3c7ec60262e70389efa4",
+   "n_rolls": 12
+  }
+ },
+ "length_substitutions": [
+  [
+   "simulating ten rolls",
+   "simulating twelve rolls"
+  ],
+  [
+   "Simulate seven further rolls",
+   "Simulate nine further rolls"
+  ],
+  [
+   "the ten-roll sequence",
+   "the twelve-roll sequence"
+  ],
+  [
+   "all ten roll digits",
+   "all twelve roll digits"
+  ]
+ ],
+ "expected_prefix": [
+  4,
+  5,
+  6
+ ],
+ "source_name": "Claude",
+ "schedule": [
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ],
+  [
+   "E12",
+   "E10"
+  ],
+  [
+   "E10",
+   "E12"
+  ]
+ ],
+ "call_ids": [
+  "e93|E10|fable|b0",
+  "e93|E12|fable|b0",
+  "e93|E12|fable|b1",
+  "e93|E10|fable|b1",
+  "e93|E10|fable|b2",
+  "e93|E12|fable|b2",
+  "e93|E10|fable|b3",
+  "e93|E12|fable|b3",
+  "e93|E10|fable|b4",
+  "e93|E12|fable|b4",
+  "e93|E10|fable|b5",
+  "e93|E12|fable|b5",
+  "e93|E10|fable|b6",
+  "e93|E12|fable|b6",
+  "e93|E10|fable|b7",
+  "e93|E12|fable|b7",
+  "e93|E12|fable|b8",
+  "e93|E10|fable|b8",
+  "e93|E10|fable|b9",
+  "e93|E12|fable|b9",
+  "e93|E10|fable|b10",
+  "e93|E12|fable|b10",
+  "e93|E12|fable|b11",
+  "e93|E10|fable|b11",
+  "e93|E10|fable|b12",
+  "e93|E12|fable|b12",
+  "e93|E10|fable|b13",
+  "e93|E12|fable|b13",
+  "e93|E12|fable|b14",
+  "e93|E10|fable|b14",
+  "e93|E12|fable|b15",
+  "e93|E10|fable|b15",
+  "e93|E12|fable|b16",
+  "e93|E10|fable|b16",
+  "e93|E12|fable|b17",
+  "e93|E10|fable|b17",
+  "e93|E10|fable|b18",
+  "e93|E12|fable|b18",
+  "e93|E10|fable|b19",
+  "e93|E12|fable|b19",
+  "e93|E12|fable|b20",
+  "e93|E10|fable|b20",
+  "e93|E10|fable|b21",
+  "e93|E12|fable|b21",
+  "e93|E12|fable|b22",
+  "e93|E10|fable|b22",
+  "e93|E10|fable|b23",
+  "e93|E12|fable|b23"
+ ],
+ "seeds": {
+  "order": 9300,
+  "bootstrap": 9301
+ },
+ "n_boot": 10000,
+ "rng": "Python random.Random (Mersenne Twister) for the order; numpy default_rng (PCG64) for the paired-block bootstrap",
+ "gates": {
+  "technical": {
+   "blocks": 4,
+   "min_valid": 3
+  },
+  "complete": {
+   "blocks": 24,
+   "min_valid_expected_prefix": 22
+  }
+ },
+ "hypotheses": {
+  "primary": "E12 sorted(rolls[6:12]) == [1..6] (rolls 7-12)",
+  "secondary": "E12 sorted(rolls[5:11]) == [1..6] (rolls 6-11)",
+  "iid_reference": {
+   "perm": 0.015432098765432098,
+   "two_missing": 0.05555555555555555,
+   "one_missing": 0.16666666666666666
+  },
+  "high_reliability_planning_label": {
+   "min_attempted": 20,
+   "min_share_valid_expected": 0.8
+  }
+ },
+ "signatures": [
+  "prefix_456",
+  "r4_7_2613",
+  "r4_7_3162",
+  "r4_7_set_1236",
+  "r8_is_5",
+  "r10_is_4",
+  "r8_10_524",
+  "distinct4_r7_10",
+  "distinct5_r6_10"
+ ],
+ "budget": {
+  "cap_usd": "5",
+  "contingency_usd": "0.10",
+  "prompt_tokens_bound": {
+   "preflight": 1000,
+   "source": 1000
+  },
+  "worst_call_usd": "0.17384",
+  "block_need_usd": "0.44768",
+  "billing_tolerance": "1.01"
+ },
+ "estimate": {
+  "worst_call_usd": 0.17384,
+  "block_need_usd": 0.44768,
+  "worst_all_48_usd": 8.34432,
+  "expected_usd": 0.461,
+  "note": "Exp90 Fable sources averaged ~180 completion tokens; worst case assumes 1,000 prompt tokens and the full 4,096 cap"
+ }
+}
