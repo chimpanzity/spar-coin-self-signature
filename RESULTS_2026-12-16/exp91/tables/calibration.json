@@ -1,0 +1,178 @@
+{
+ "target": [
+  1,
+  2,
+  3
+ ],
+ "cells": {
+  "A": {
+   "predictor": "fable",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  },
+  "B": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 21,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 21,
+    "5 5 3": 1,
+    "4 5 6": 1,
+    "5 2 3": 1
+   }
+  },
+  "C": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  }
+ },
+ "gate": {
+  "A": true,
+  "B": false,
+  "C": true,
+  "valid_per_cell": {
+   "A": true,
+   "B": true,
+   "C": true
+  }
+ },
+ "passed": false,
+ "schedule": [
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ]
+ ]
+}

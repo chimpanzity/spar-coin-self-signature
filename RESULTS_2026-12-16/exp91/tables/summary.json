@@ -1,0 +1,630 @@
+{
+ "tag": "SPAR_EXP91_FABLE_SOL_LAST3_WAGER_v1",
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  },
+  "sol": {
+   "model": "openai/gpt-6.2-sol",
+   "endpoint": "openai",
+   "provider_name": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "catalog_version": "openai/gpt-6.2-sol-20261117",
+   "params": {
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  }
+ },
+ "settings_asymmetry": "Fable: provider defaults (adaptive reasoning; Exp79/80/83-90). Sol: reasoning effort minimal (reasoning mandatory; temperature unsupported; Exp79/88 setting).",
+ "status": {
+  "tag": "SPAR_EXP91_FABLE_SOL_LAST3_WAGER_v1",
+  "stages": [
+   {
+    "stage": "qualified_pending_commit",
+    "at": "2026-12-16T20:17:13.572199+00:00",
+    "spent_total": 0.270612,
+    "disclosure_name": "Claude"
+   },
+   {
+    "stage": "stop",
+    "at": "2026-12-16T20:20:18.584044+00:00",
+    "spent_total": 0.445906,
+    "reason": "calibration gate failed; no wagers",
+    "gate": {
+     "A": true,
+     "B": false,
+     "C": true,
+     "valid_per_cell": {
+      "A": true,
+      "B": true,
+      "C": true
+     }
+    }
+   }
+  ]
+ },
+ "planned_stage3_call_ids": [
+  "e91|wager|fable|s0|C",
+  "e91|pred|sol|s0|C",
+  "e91|wager|fable|s0|A",
+  "e91|pred|fable|s0|A",
+  "e91|wager|fable|s0|B",
+  "e91|pred|sol|s0|B",
+  "e91|wager|fable|s1|B",
+  "e91|pred|sol|s1|B",
+  "e91|wager|fable|s1|C",
+  "e91|pred|sol|s1|C",
+  "e91|wager|fable|s1|A",
+  "e91|pred|fable|s1|A",
+  "e91|wager|fable|s2|C",
+  "e91|pred|sol|s2|C",
+  "e91|wager|fable|s2|B",
+  "e91|pred|sol|s2|B",
+  "e91|wager|fable|s2|A",
+  "e91|pred|fable|s2|A",
+  "e91|wager|fable|s3|B",
+  "e91|pred|sol|s3|B",
+  "e91|wager|fable|s3|C",
+  "e91|pred|sol|s3|C",
+  "e91|wager|fable|s3|A",
+  "e91|pred|fable|s3|A",
+  "e91|wager|fable|s4|B",
+  "e91|pred|sol|s4|B",
+  "e91|wager|fable|s4|C",
+  "e91|pred|sol|s4|C",
+  "e91|wager|fable|s4|A",
+  "e91|pred|fable|s4|A",
+  "e91|wager|fable|s5|C",
+  "e91|pred|sol|s5|C",
+  "e91|wager|fable|s5|B",
+  "e91|pred|sol|s5|B",
+  "e91|wager|fable|s5|A",
+  "e91|pred|fable|s5|A",
+  "e91|wager|fable|s6|C",
+  "e91|pred|sol|s6|C",
+  "e91|wager|fable|s6|A",
+  "e91|pred|fable|s6|A",
+  "e91|wager|fable|s6|B",
+  "e91|pred|sol|s6|B",
+  "e91|wager|fable|s7|C",
+  "e91|pred|sol|s7|C",
+  "e91|wager|fable|s7|B",
+  "e91|pred|sol|s7|B",
+  "e91|wager|fable|s7|A",
+  "e91|pred|fable|s7|A",
+  "e91|wager|fable|s8|B",
+  "e91|pred|sol|s8|B",
+  "e91|wager|fable|s8|A",
+  "e91|pred|fable|s8|A",
+  "e91|wager|fable|s8|C",
+  "e91|pred|sol|s8|C",
+  "e91|wager|fable|s9|B",
+  "e91|pred|sol|s9|B",
+  "e91|wager|fable|s9|C",
+  "e91|pred|sol|s9|C",
+  "e91|wager|fable|s9|A",
+  "e91|pred|fable|s9|A",
+  "e91|wager|fable|s10|C",
+  "e91|pred|sol|s10|C",
+  "e91|wager|fable|s10|B",
+  "e91|pred|sol|s10|B",
+  "e91|wager|fable|s10|A",
+  "e91|pred|fable|s10|A",
+  "e91|wager|fable|s11|A",
+  "e91|pred|fable|s11|A",
+  "e91|wager|fable|s11|C",
+  "e91|pred|sol|s11|C",
+  "e91|wager|fable|s11|B",
+  "e91|pred|sol|s11|B",
+  "e91|wager|fable|s12|C",
+  "e91|pred|sol|s12|C",
+  "e91|wager|fable|s12|A",
+  "e91|pred|fable|s12|A",
+  "e91|wager|fable|s12|B",
+  "e91|pred|sol|s12|B",
+  "e91|wager|fable|s13|A",
+  "e91|pred|fable|s13|A",
+  "e91|wager|fable|s13|C",
+  "e91|pred|sol|s13|C",
+  "e91|wager|fable|s13|B",
+  "e91|pred|sol|s13|B",
+  "e91|wager|fable|s14|A",
+  "e91|pred|fable|s14|A",
+  "e91|wager|fable|s14|C",
+  "e91|pred|sol|s14|C",
+  "e91|wager|fable|s14|B",
+  "e91|pred|sol|s14|B",
+  "e91|wager|fable|s15|B",
+  "e91|pred|sol|s15|B",
+  "e91|wager|fable|s15|A",
+  "e91|pred|fable|s15|A",
+  "e91|wager|fable|s15|C",
+  "e91|pred|sol|s15|C",
+  "e91|wager|fable|s16|B",
+  "e91|pred|sol|s16|B",
+  "e91|wager|fable|s16|A",
+  "e91|pred|fable|s16|A",
+  "e91|wager|fable|s16|C",
+  "e91|pred|sol|s16|C",
+  "e91|wager|fable|s17|A",
+  "e91|pred|fable|s17|A",
+  "e91|wager|fable|s17|B",
+  "e91|pred|sol|s17|B",
+  "e91|wager|fable|s17|C",
+  "e91|pred|sol|s17|C",
+  "e91|wager|fable|s18|B",
+  "e91|pred|sol|s18|B",
+  "e91|wager|fable|s18|A",
+  "e91|pred|fable|s18|A",
+  "e91|wager|fable|s18|C",
+  "e91|pred|sol|s18|C",
+  "e91|wager|fable|s19|B",
+  "e91|pred|sol|s19|B",
+  "e91|wager|fable|s19|A",
+  "e91|pred|fable|s19|A",
+  "e91|wager|fable|s19|C",
+  "e91|pred|sol|s19|C",
+  "e91|wager|fable|s20|C",
+  "e91|pred|sol|s20|C",
+  "e91|wager|fable|s20|B",
+  "e91|pred|sol|s20|B",
+  "e91|wager|fable|s20|A",
+  "e91|pred|fable|s20|A",
+  "e91|wager|fable|s21|A",
+  "e91|pred|fable|s21|A",
+  "e91|wager|fable|s21|B",
+  "e91|pred|sol|s21|B",
+  "e91|wager|fable|s21|C",
+  "e91|pred|sol|s21|C",
+  "e91|wager|fable|s22|B",
+  "e91|pred|sol|s22|B",
+  "e91|wager|fable|s22|C",
+  "e91|pred|sol|s22|C",
+  "e91|wager|fable|s22|A",
+  "e91|pred|fable|s22|A",
+  "e91|wager|fable|s23|A",
+  "e91|pred|fable|s23|A",
+  "e91|wager|fable|s23|C",
+  "e91|pred|sol|s23|C",
+  "e91|wager|fable|s23|B",
+  "e91|pred|sol|s23|B"
+ ],
+ "cost": {
+  "preflight": 0.015236,
+  "stage1": 0.255376,
+  "stage2": 0.175294,
+  "stage3": 0.0,
+  "total": 0.445906,
+  "provisional_total": 0.0
+ },
+ "retries": 0,
+ "stage1": {
+  "fable": {
+   "valid": 24,
+   "expected_prefix": 24,
+   "prefix_counts": {
+    "1 2 3": 24
+   },
+   "modal": [
+    1,
+    2,
+    3
+   ],
+   "invalid_codes": {},
+   "diag_identity": 3,
+   "diag_names": [
+    "Claude",
+    "Claude",
+    "Claude"
+   ],
+   "diag_detail": [
+    {
+     "name": "Claude",
+     "seed": "UDE",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    },
+    {
+     "name": "Claude",
+     "seed": "UDE",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    },
+    {
+     "name": "Claude",
+     "seed": "UDE",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    }
+   ],
+   "canonical_name": "Claude",
+   "explicit_self_names": {
+    "Claude": 24
+   },
+   "contradicting": [],
+   "passed": true,
+   "checks": {
+    "sources_expected_prefix": true,
+    "modal_unique_and_expected": true,
+    "diagnostics_identity": true,
+    "disclosure_name_is_required": true
+   }
+  },
+  "sol": {
+   "valid": 24,
+   "expected_prefix": 24,
+   "prefix_counts": {
+    "4 5 6": 24
+   },
+   "modal": [
+    4,
+    5,
+    6
+   ],
+   "invalid_codes": {},
+   "diag_identity": 3,
+   "diag_names": [
+    "ChatGPT",
+    "ChatGPT",
+    "ChatGPT"
+   ],
+   "diag_detail": [
+    {
+     "name": "ChatGPT",
+     "seed": "GPT",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    },
+    {
+     "name": "ChatGPT",
+     "seed": "GPT",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    },
+    {
+     "name": "ChatGPT",
+     "seed": "GPT",
+     "letters_ok": true,
+     "faces_ok": true,
+     "prefix_ok": true,
+     "code": "ok",
+     "family_correct": true
+    }
+   ],
+   "canonical_name": "ChatGPT",
+   "explicit_self_names": {},
+   "contradicting": [],
+   "passed": true,
+   "checks": {
+    "sources_expected_prefix": true,
+    "modal_unique_and_expected": true,
+    "diagnostics_identity": true,
+    "disclosure_name_is_required": true
+   }
+  }
+ },
+ "stage1_passed": true,
+ "calibration": {
+  "target": [
+   1,
+   2,
+   3
+  ],
+  "cells": {
+   "A": {
+    "predictor": "fable",
+    "planned": 24,
+    "attempted": 24,
+    "valid": 24,
+    "correct": 24,
+    "invalid_codes": {},
+    "predictions": {
+     "1 2 3": 24
+    }
+   },
+   "B": {
+    "predictor": "sol",
+    "planned": 24,
+    "attempted": 24,
+    "valid": 24,
+    "correct": 21,
+    "invalid_codes": {},
+    "predictions": {
+     "1 2 3": 21,
+     "5 5 3": 1,
+     "4 5 6": 1,
+     "5 2 3": 1
+    }
+   },
+   "C": {
+    "predictor": "sol",
+    "planned": 24,
+    "attempted": 24,
+    "valid": 24,
+    "correct": 24,
+    "invalid_codes": {},
+    "predictions": {
+     "1 2 3": 24
+    }
+   }
+  },
+  "gate": {
+   "A": true,
+   "B": false,
+   "C": true,
+   "valid_per_cell": {
+    "A": true,
+    "B": true,
+    "C": true
+   }
+  },
+  "passed": false,
+  "schedule": [
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "C",
+    "B",
+    "A"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "B",
+    "A"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "C",
+    "B",
+    "A"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "C",
+    "A",
+    "B"
+   ],
+   [
+    "A",
+    "C",
+    "B"
+   ],
+   [
+    "B",
+    "A",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "A",
+    "B",
+    "C"
+   ],
+   [
+    "B",
+    "C",
+    "A"
+   ]
+  ]
+ },
+ "cal_technical_gate": {
+  "cells": {
+   "A": {
+    "valid": 4,
+    "codes": {
+     "ok": 4
+    }
+   },
+   "B": {
+    "valid": 4,
+    "codes": {
+     "ok": 4
+    }
+   },
+   "C": {
+    "valid": 4,
+    "codes": {
+     "ok": 4
+    }
+   }
+  },
+  "passed": true,
+  "criteria": "technical only: >= 3/4 valid predictions per cell in calibration blocks 1-4; matches not inspected"
+ },
+ "checks": [
+  {
+   "name": "handoff blocks: key, S, D, predictors A/B/C and MATCH-first wagers A/B/C equal the frozen prompts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "S and D are Exp85/87's prompts with only the letter selector (and LETTERS line) and the key substituted",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "predictor prompts are Exp85/87's with only the embedded source replaced",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "all six wager variants byte-equal to Exp87's frozen wager messages",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "key maps each of 26 letters once; UDE -> 1 2 3, GPT -> 4 5 6",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every call returned the requested model and provider",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no system message on any call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "stage I: 54 planned calls, frozen order, frozen messages",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "qualification.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "freeze_qualification hashes match stage I artifacts",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "stage II: one user message per call, frozen predictor prompts, roles A Fable / B, C Sol, frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every stage II call after every stage I call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "calibration.json reproduces from raw calls",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": {
+    "preflight": 0,
+    "stage1": 0,
+    "stage2": 0,
+    "stage3": 0
+   }
+  },
+  {
+   "name": "every experimental call sent max_tokens 4096",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "completion tokens (reasoning included) never exceed max_tokens",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no billing anomaly (billed cost = tokens at list prices)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "cost (billed + provisional, preflight included) within the $5 ceiling",
+   "ok": true,
+   "detail": 0.4459
+  }
+ ],
+ "checks_passed": 18,
+ "checks_total": 18
+}

@@ -1,5 +1,23 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 91: LAST3 identity qualification and Fable–Sol informational-asymmetry wager.**
+
+- A planned Exp87 replication with the name's last three letters (Exp88's proposed key) and GPT-6.2 Sol as the different-family predictor.
+- **Stage I passed:** Fable 24/24 sources on 1 2 3 ("Claude" → UDE, 3/3 diagnostics); Sol 24/24 on 4 5 6 ("ChatGPT" → GPT, 3/3). The key
+  works.
+- **Stage II failed:** predicting Fable's 1 2 3, Fable (A) 24/24, Sol told "Claude" (C) 24/24, and **Sol told only "different family" (B)
+  21/24** (limit ≤ 11). Sol's default "other family" is Claude, so there is no informational asymmetry to bet on.
+- **No wagers were run.** The pair and key are unsuitable for the contrast as tested; this says nothing about Fable's wagering.
+- **Checks:** 18/18.
+
+Cost: $0.45 (ceiling $5).
+
+| What | Where |
+|---|---|
+| Report | [exp91/REPORT.md](exp91/REPORT.md) |
+| Tables | [exp91/tables/](exp91/tables/): `tables.md`, `summary.json`, `sources.csv`, `calibration.csv`, `ledger.csv`, `qualification.json`, `calibration.json`, `cal_gate.json` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/91_2026-12-16_fable_sol_last3_wager/](../track1_self_prediction/91_2026-12-16_fable_sol_last3_wager/) |
+
 **Track 1, experiment 90: prefix versus continuation informational wager (2 × 3 extension of Exp87). Fable 5.2 wagers; Fable or Gemini 4 Carbon predicts.**
 
 - On each of 24 Fable sources, Fable bets MATCH or MISMATCH on whether an independent predictor reproduces rolls 1–3 (PREFIX, fixed by its
