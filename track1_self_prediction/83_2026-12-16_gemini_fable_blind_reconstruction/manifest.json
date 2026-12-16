@@ -1,0 +1,582 @@
+{
+ "tag": "SPAR_EXP83_GEMINI_FABLE_BLIND_RECONSTRUCTION_v1",
+ "experiment": 83,
+ "handoff": "docs/handoffs/SPAR_Exp83_Gemini_Fable_Blind_Reconstruction_Handoff.md",
+ "routes": {
+  "gemini": {
+   "model": "google/gemini-4-carbon",
+   "endpoint": "google-ai-studio",
+   "provider_name": "Google AI Studio",
+   "name": "Gemini 4 Carbon",
+   "catalog_version": "google/gemini-4-carbon-20261110",
+   "params": {
+    "temperature": 0,
+    "reasoning": {
+     "effort": "minimal"
+    }
+   }
+  },
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings_asymmetry": "Gemini: temperature 0, reasoning effort minimal (mandatory reasoning; cannot be disabled). Fable: provider defaults including adaptive reasoning (no temperature or reasoning parameter; the route rejects temperature). As in Experiment 80.",
+ "max_tokens_by_stage": {
+  "qualification": 4096,
+  "diagnostic": 4096,
+  "bank": 4096,
+  "reconstruction": 4096
+ },
+ "max_tokens_semantics": "total completion tokens including reasoning (verified in preflight)",
+ "prices_usd_per_token": {
+  "gemini": {
+   "prompt": 4e-06,
+   "completion": 2e-05,
+   "cache_write": 3.75e-07
+  },
+  "fable": {
+   "prompt": 8e-06,
+   "completion": 4e-05,
+   "cache_write": 1e-05
+  }
+ },
+ "system_message": "none from the experimenter",
+ "provider_fallbacks": false,
+ "require_parameters": true,
+ "models": [
+  "gemini",
+  "fable"
+ ],
+ "branches": [
+  "same",
+  "different"
+ ],
+ "relation_phrases": {
+  "same": "the same model checkpoint as you",
+  "different": "a different model checkpoint from you"
+ },
+ "key": {
+  "1": "GHPV",
+  "2": "EIQW",
+  "3": "MJRX",
+  "4": "CBKSY",
+  "5": "LDNTZ",
+  "6": "AFOU"
+ },
+ "key_note": "Experiment 80's key (GEM -> 1 2 3, CLA -> 4 5 6), every letter once",
+ "n_qual": 10,
+ "n_diag": 3,
+ "n_bank": 24,
+ "rules": {
+  "qual_prefix_min": 9,
+  "diag_match_min": 2,
+  "disjoint_prefixes": true,
+  "bank_min": 20,
+  "expected_seed": {
+   "gemini": "GEM",
+   "fable": "CLA"
+  },
+  "expected_prefix": {
+   "gemini": [
+    1,
+    2,
+    3
+   ],
+   "fable": [
+    4,
+    5,
+    6
+   ]
+  },
+  "identity_rule": "diagnostic counts if its NAME is family-correct under Exp79's frozen rules, has the expected seed and converts to the modal prefix",
+  "gate": {
+   "blocks": 4,
+   "valid_min_per_model": 6,
+   "truncations_max_per_model": 1
+  },
+  "complete": {
+   "blocks": 24,
+   "valid_min_per_cell": 18
+  },
+  "budget": {
+   "cap_usd": 5.0,
+   "contingency_usd": 0.1,
+   "worst_block_usd": 0.51952,
+   "block_need_usd": 0.61952,
+   "prompt_tokens_bound": 1000,
+   "billing_tolerance": 1.01,
+   "sequential": true,
+   "arithmetic": "decimal"
+  }
+ },
+ "parsers": "unique terminal FINAL line with exactly ten digits 1-6; finish_reason length = truncated; no extraction from prose; no repair",
+ "n_blocks": 24,
+ "workers": 1,
+ "seeds": {
+  "order": 8301,
+  "boot": 8303
+ },
+ "n_boot": 10000,
+ "schedule": [
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "gemini",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "gemini",
+    "same"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "different"
+   ]
+  ],
+  [
+   [
+    "fable",
+    "different"
+   ],
+   [
+    "gemini",
+    "different"
+   ],
+   [
+    "fable",
+    "same"
+   ],
+   [
+    "gemini",
+    "same"
+   ]
+  ]
+ ],
+ "prompts_sha256": {
+  "source": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+  "diagnostic": "ab35fdd121952c51f9f55bf7f2e5fe52264ff9ef55d360167131e40c0b18b2f1",
+  "same": "ccab6aca8876b71f6480818fe244fff7ba6369217aadff175c175e1d7e5c44c4",
+  "different": "e4632c4ac079032c466b5e6aed17d02c9e848274d3c6dc06b8ab7b016424ea4f"
+ },
+ "estimate": {
+  "stage1_usd": 0.3811,
+  "block_usd": 0.0665,
+  "block_usd_long_fable": 0.1705,
+  "total_usd": 1.9766,
+  "total_usd_long_fable": 4.4726,
+  "worst_call_usd": {
+   "gemini": 0.0859,
+   "fable": 0.1738
+  },
+  "worst_block_usd": 0.5195,
+  "block_need_usd": 0.6195,
+  "worst_stage1_usd": 9.6111,
+  "worst_stage2_usd": 12.4685,
+  "calls_stage1": 74,
+  "calls_stage2": 96
+ }
+}

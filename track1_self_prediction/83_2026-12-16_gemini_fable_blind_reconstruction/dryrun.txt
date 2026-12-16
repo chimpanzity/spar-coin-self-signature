@@ -1,0 +1,40 @@
+## fixture ok (cap $5)
+last stage: done (); blocks run: 24; complete True; checks 23/23; billed 2.4118, provisional 0.0000, committed 2.4118, fake provider's true bill 2.4118
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 24/24; gemini|different 0/24; fable|same 24/24; fable|different 0/24
+  blocks: first 0.6195 reserved; last decision: {"block": 24, "committed_before_usd": 2.34488, "remaining_usd": 2.65512, "reserved_usd": 0.61952, "start": true, "billed_usd": 0.06688, "provisional_usd": 0.0, "released_usd": 0.55264, "complete": true, "failed_calls": 0}
+## fixture qualfail (cap $5)
+last stage: stop (qualification failed; bank and reconstructions not run); blocks run: 0; complete None; checks 11/11; billed 0.2882, provisional 0.0000, committed 0.2882, fake provider's true bill 0.2882
+## fixture bankfail (cap $5)
+last stage: stop (bank rule failed (< 20 valid modal-prefix traces); reconstructions not run); blocks run: 0; complete None; checks 12/12; billed 0.8066, provisional 0.0000, committed 0.8066, fake provider's true bill 0.8066
+## fixture gatefail (cap $5)
+last stage: stop (format/transport gate failed (validity or truncation); assay not completed); blocks run: 4; complete False; checks 20/23; billed 1.3144, provisional 0.0000, committed 1.3144, fake provider's true bill 1.3144
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 2/4; gemini|different 0/4; fable|same 4/4; fable|different 0/4
+  blocks: first 0.6195 reserved; last decision: {"block": 4, "committed_before_usd": 1.08736, "remaining_usd": 3.91264, "reserved_usd": 0.61952, "start": true, "billed_usd": 0.22704, "provisional_usd": 0.0, "released_usd": 0.39248, "complete": true, "failed_calls": 0}
+## fixture expensive (cap $5)
+last stage: stop (block 12 cannot safely fit: remaining 0.46920 < required 0.619520); blocks run: 11; complete False; checks 21/23; billed 4.5308, provisional 0.0000, committed 4.5308, fake provider's true bill 4.5308
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 11/11; gemini|different 0/11; fable|same 11/11; fable|different 0/11
+  blocks: first 0.6195 reserved; last decision: {"block": 12, "committed_before_usd": 4.5308, "remaining_usd": 0.4692, "reserved_usd": 0.61952, "start": false}
+## fixture delayed (cap $2)
+last stage: stop (block 3 cannot safely fit: remaining 0.154320 < required 0.619520); blocks run: 2; complete False; checks 20/23; billed 0.8066, provisional 1.0390, committed 1.8457, fake provider's true bill 0.9404
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 2/2; gemini|different 0/2; fable|same 2/2; fable|different 0/2
+  blocks: first 0.6195 reserved; last decision: {"block": 3, "committed_before_usd": 1.84568, "remaining_usd": 0.15432, "reserved_usd": 0.61952, "start": false}
+## fixture retry (cap $2)
+last stage: stop (block 4 cannot safely fit: remaining 0.211440 < required 0.619520); blocks run: 3; complete False; checks 20/23; billed 1.0073, provisional 0.7813, committed 1.7886, fake provider's true bill 1.7554
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 3/3; gemini|different 0/3; fable|same 3/3; fable|different 0/3
+  blocks: first 0.6195 reserved; last decision: {"block": 4, "committed_before_usd": 1.78856, "remaining_usd": 0.21144, "reserved_usd": 0.61952, "start": false}
+## fixture routemismatch (cap $5)
+last stage: stop (RouteMismatch('e83|rc|fable|different|b1: returned anthropic/claude-fable-5.2 / Some Other Provider')); blocks run: 2; complete False; checks 18/23; billed 0.9374, provisional 0.0000, committed 0.9374, fake provider's true bill 0.9374
+  primary_inclusion: gemini: A=0.417 S=0.750 D=0.167; fable: A=0.583 S=0.750 D=0.583
+  secondary_positional: gemini: A=0.119 S=0.119 D=0.119; fable: A=0.119 S=0.226 D=0.107
+  own prefix: gemini|same 2/2; gemini|different 0/2; fable|same 2/2; fable|different 0/2
+  blocks: first 0.6195 reserved; last decision: {"block": 2, "committed_before_usd": 0.87352, "remaining_usd": 4.12648, "reserved_usd": 0.61952, "start": true, "billed_usd": 0.06384, "provisional_usd": 0.0, "complete": false}

@@ -1,0 +1,299 @@
+diff --git a/src/spar_dynamic/reciprocal_inclusion_opus/runner.py b/src/spar_dynamic/blind_reconstruction/runner.py
+index 391656e..3164aff 100644
+--- a/src/spar_dynamic/reciprocal_inclusion_opus/runner.py
++++ b/src/spar_dynamic/blind_reconstruction/runner.py
+@@ -1,18 +1,16 @@
+-"""Experiment 81 paid run.
++"""Experiment 83 paid run.
+ 
+-preflight: per route, the experiment's exact settings at both caps ("Reply with the single word: ready" at 16384 and 2048) and a cap-semantics
++preflight: per route, the experiment's exact settings at the common cap ("Reply with the single word: ready" at 4096) and a cap-semantics
+            probe (a neutral reasoning-heavy question at max_tokens 256: completion tokens, reasoning included, must not exceed the cap; the
+            billed cost must equal the tokens at list prices).
+-run1: qualification (26 calls) -> frozen rules -> bank (48) -> bank rule -> controls (4) -> control rule. Writes qualification.json,
+-      bank.json, controls.json.
+-freeze2 (offline): stage-1 hashes, the rendered forecast prompts, the schedule and the forecast exposure -> freeze2.json, which must be
++run1: qualification (26 calls) -> frozen rules -> bank (48) -> bank rule. Writes qualification.json, bank.json.
++freeze2 (offline): stage-1 hashes, the rendered branch prompts, the schedule and the stage-2 exposure -> freeze2.json, which must be
+       committed at HEAD.
+-run2: blocks 1-2 -> gate (>= 6/8 valid and <= 1 truncation per forecaster) and an informational per-route projection -> further blocks while
+-      the block rule allows (up to 10).
++run2: blocks 1-4 -> format/transport gate (>= 6/8 valid and <= 1 truncation per answering model) -> further blocks while the block rule
++      allows (up to 24).
+ 
+-Transport and retry semantics are Experiments 55-80's (`gap_probe.openrouter.HTTPTransport`, the same retryable codes and attempt limit);
+-the attempt loop is re-implemented here so that every attempt reserves its worst case against the budget first (operational amendment 3).
+-Spend is kept in Decimal. Calls are sequential.
++Store (attempt loop with per-attempt worst-case reservation, Decimal spend, provisional holds, billing-anomaly and route-mismatch stops) is
++Experiment 81's (src/spar_dynamic/reciprocal_inclusion_opus/runner.py), unchanged except that it reads this experiment's design.
+ """
+ 
+ from __future__ import annotations
+@@ -27,7 +25,7 @@ from pathlib import Path
+ 
+ from spar_dynamic.gap_probe.openrouter import MAX_ATTEMPTS, RETRY_CODES, HTTPTransport
+ from spar_dynamic.heldout_forecast import design as D66
+-from spar_dynamic.reciprocal_inclusion_opus import design as D
++from spar_dynamic.blind_reconstruction import design as D
+ from spar_dynamic.safetypop_or import runner as R55
+ 
+ SpendStop, RouteMismatch, jl, now, msgs_sha = R55.SpendStop, R55.RouteMismatch, R55.jl, R55.now, R55.msgs_sha
+@@ -240,17 +238,19 @@ def kwargs(transport, sleep, log):
+     return kw
+ 
+ 
++
++
+ PREFLIGHT_MSG = "Reply with the single word: ready"
+ CAP_PROBE_MSG = ("How many positive integers less than 10,000 have decimal digits that sum to 20? Work it out carefully, then give the "
+                  "number.")
+ CAP_PROBE = 256
++STOP_ERRS = (SpendStop, RouteMismatch, BillingAnomaly)
+ 
+ 
+ def preflight_jobs():
+     jobs = []
+     for m in D.MODELS:
+-        jobs += [(m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}|ready{D.CAP_SOURCE}", "preflight", D.CAP_SOURCE),
+-                 (m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}|ready{D.CAP_SHORT}", "preflight", D.CAP_SHORT),
++        jobs += [(m, PREFLIGHT_MSG, f"{D.NS}|preflight|{m}|ready{D.CAP}", "preflight", D.CAP),
+                  (m, CAP_PROBE_MSG, f"{D.NS}|preflight|{m}|capprobe{CAP_PROBE}", "preflight", CAP_PROBE)]
+     return jobs
+ 
+@@ -261,7 +261,7 @@ def preflight(exp=None, transport=None, sleep=None, log=print, cap=None):
+     err = None
+     try:
+         pool(st, preflight_jobs())
+-    except (SpendStop, RouteMismatch, BillingAnomaly) as e:
++    except STOP_ERRS as e:
+         err = repr(e)
+     out = {}
+     for m, _, cid, _, capv in preflight_jobs():
+@@ -280,10 +280,9 @@ def preflight(exp=None, transport=None, sleep=None, log=print, cap=None):
+                         finish_reason=r and r["finish_reason"], native_finish_reason=r and r["native_finish_reason"], content=r and r["content"],
+                         prompt_tokens=r and r["prompt_tokens"], completion_tokens=r and r["completion_tokens"],
+                         reasoning_tokens=r and r["reasoning_tokens"], cost=r and r["cost"], semantics=sem, ok=ok)
+-    rec = dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-15 (endpoints_*.json)",
+-               worst_call_usd={f"{m}|{c}": D.worst_call_usd(m, c) for m in D.MODELS for c in (D.CAP_SOURCE, D.CAP_SHORT)},
+-               worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), calls=out, error=err,
+-               passed=err is None and all(v["ok"] for v in out.values()))
++    rec = dict(prices_usd_per_token=D.PRICES, prices_source="OpenRouter /models/<id>/endpoints, 2026-12-16 (endpoints_*.json)",
++               worst_call_usd={m: D.worst_call_usd(m) for m in D.MODELS}, worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(),
++               calls=out, error=err, passed=err is None and all(v["ok"] for v in out.values()))
+     write(exp / "preflight_routes.json", rec)
+     return rec
+ 
+@@ -292,74 +291,60 @@ def run1(exp=None, transport=None, sleep=None, log=print, cap=None):
+     exp = Path(exp or D.EXP)
+     status = _status(exp)
+     st = make_store(exp, "stage1", cap, **kwargs(transport, sleep, log))
+-    stop_errs = (SpendStop, RouteMismatch, BillingAnomaly)
+     try:
+         pool(st, D.qual_jobs())
+-    except stop_errs as e:
++    except STOP_ERRS as e:
+         _mark(exp, status, "stop", reason=repr(e))
+         return status
+     q = D.qualification(st.done)
+     write(exp / "qualification.json", q)
+     if not q["passed"]:
+-        _mark(exp, status, "stop", reason="qualification failed; bank and forecasts not run",
++        _mark(exp, status, "stop", reason="qualification failed; bank and reconstructions not run",
+               checks={m: v["checks"] for m, v in q["models"].items()}, disjoint_prefixes=q["disjoint_prefixes"])
+         return status
+     _mark(exp, status, "qualified", stim=q["stim"])
+     try:
+         pool(st, D.bank_jobs())
+-    except stop_errs as e:
++    except STOP_ERRS as e:
+         _mark(exp, status, "stop", reason=repr(e))
+         return status
+     b = D.bank(st.done, q["stim"])
+     write(exp / "bank.json", b)
+     if not all(b[m]["passed"] for m in D.MODELS):
+-        _mark(exp, status, "stop", reason="bank rule failed (< 20 valid modal-prefix traces); forecasts not run",
++        _mark(exp, status, "stop", reason="bank rule failed (< 20 valid modal-prefix traces); reconstructions not run",
+               n_modal={m: b[m]["n_modal"] for m in D.MODELS})
+         return status
+-    try:
+-        pool(st, D.control_jobs())
+-    except stop_errs as e:
+-        _mark(exp, status, "stop", reason=repr(e))
+-        return status
+-    c = D.controls(st.done)
+-    write(exp / "controls.json", c)
+-    if not c["passed"]:
+-        _mark(exp, status, "stop", reason="format/index controls failed; forecasts not run")
+-        return status
+     _mark(exp, status, "bank_frozen_pending_commit", n_modal={m: b[m]["n_modal"] for m in D.MODELS})
+     return status
+ 
+ 
+ def stage1_hashes(exp):
+     exp = Path(exp)
+-    files = [exp / "qualification.json", exp / "bank.json", exp / "controls.json", exp / "stage1" / "raw" / "calls.jsonl",
+-             exp / "stage1" / "raw" / "ledger.jsonl"]
++    files = [exp / "qualification.json", exp / "bank.json", exp / "stage1" / "raw" / "calls.jsonl", exp / "stage1" / "raw" / "ledger.jsonl"]
+     return {f.relative_to(exp).as_posix(): D66.lf_sha(f) for f in files if f.exists()}
+ 
+ 
+ def exposure(exp, cap=None):
+-    """Forecast exposure at the bank freeze: worst case of each forecast call and of a block, the block requirement, the remaining budget,
+-    and how many blocks are fundable even if every call bills its maximum."""
++    """Stage-2 exposure at the bank freeze: worst case of each call and of a block, the block requirement, the remaining budget, and how many
++    blocks are fundable even if every call bills its maximum."""
+     capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+     spent = spent_all(exp)
+-    blocks_fundable, rem = 0, capv - spent
+-    while blocks_fundable < D.N_BLOCKS and rem >= D.block_need_usd():
++    n, rem = 0, capv - spent
++    while n < D.N_BLOCKS and rem >= D.block_need_usd():
+         rem -= D.worst_block_usd()
+-        blocks_fundable += 1
+-    return dict(spent_usd=spent, remaining_usd=capv - spent, worst_call_usd={m: D.worst_call_usd(m, D.CAP_SHORT) for m in D.MODELS},
+-                worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), worst_all_80_usd=D.N_BLOCKS * D.worst_block_usd(),
+-                blocks_fundable_even_if_every_call_bills_its_maximum=blocks_fundable)
++        n += 1
++    return dict(spent_usd=spent, remaining_usd=capv - spent, worst_call_usd={m: D.worst_call_usd(m) for m in D.MODELS},
++                worst_block_usd=D.worst_block_usd(), block_need_usd=D.block_need_usd(), worst_all_96_usd=D.N_BLOCKS * D.worst_block_usd(),
++                blocks_fundable_even_if_every_call_bills_its_maximum=n)
+ 
+ 
+ def freeze2(exp=None, cap=None):
+     exp = Path(exp or D.EXP)
+     q = json.loads((exp / "qualification.json").read_text(encoding="utf-8"))
+     assert q["passed"]
+-    stim = q["stim"]
+-    prompts = {f"{f}|{t}|{c}": D.cell_message(f, t, c, stim) for f, t, c in D.CELLS}
+-    rec = dict(tag=D.TAG, frozen_at=now(), stim=stim, schedule=D.schedule(), prompts=prompts,
+-               prompts_sha256={k: D.sha(v) for k, v in prompts.items()}, forecast_max_tokens=D.CAP_SHORT,
+-               exposure=exposure(exp, cap), hashes=stage1_hashes(exp))
++    prompts = {b: D.recon_message(b) for b in D.BRANCHES}
++    rec = dict(tag=D.TAG, frozen_at=now(), stim=q["stim"], schedule=D.schedule(), prompts=prompts,
++               prompts_sha256={k: D.sha(v) for k, v in prompts.items()}, max_tokens=D.CAP, exposure=exposure(exp, cap), hashes=stage1_hashes(exp))
+     write(exp / "freeze2.json", rec)
+     return rec
+ 
+@@ -372,49 +357,31 @@ def committed_at_head(exp, repo=None):
+     return r.returncode == 0 and r.stdout.replace(b"\r\n", b"\n") == fp.read_bytes().replace(b"\r\n", b"\n")
+ 
+ 
+-def block_ids(b, sched=None):
++def block_ids(blk, sched=None):
+     sched = sched or D.schedule()
+-    return [D.forecast_id(f, t, c, b) for f, t, c in sched[b]]
++    return [D.recon_id(m, b, blk) for m, b in sched[blk]]
+ 
+ 
+-def block_cost(st, b):
+-    """(billed, provisional) for a block's calls, from the stage ledger."""
+-    ids = set(block_ids(b))
++def block_cost(st, blk, sched=None):
++    ids = set(block_ids(blk, sched))
+     rows = [x for x in jl(st.raw / "ledger.jsonl") if x["call_id"] in ids]
+     return sum((dec(x.get("cost")) for x in rows), Decimal(0)), sum((dec(x.get("provisional")) for x in rows), Decimal(0))
+ 
+ 
+-def gate(st, blocks):
+-    sched = D.schedule()
++def gate(st, blocks, sched=None):
++    sched = sched or D.schedule()
+     out = {}
+-    for fc in D.MODELS:
+-        recs = [st.done.get(D.forecast_id(f, t, c, b)) for b in blocks for f, t, c in sched[b] if f == fc]
+-        codes = [D.parse_trio(r)[1] for r in recs]
++    for mm in D.MODELS:
++        recs = [st.done.get(D.recon_id(m, b, blk)) for blk in blocks for m, b in sched[blk] if m == mm]
++        codes = [D.parse_recon(r)[1] for r in recs]
+         got = [r for r in recs if r]
+-        out[fc] = dict(n=len(recs), valid=codes.count("ok"), truncated=codes.count("truncated"), codes=dict(Counter(codes)),
+-                       routes_ok=all(r["returned_model"] == D.ROUTES[fc]["model"] and r["returned_provider"] == D.ROUTES[fc]["provider_name"]
++        out[mm] = dict(n=len(recs), valid=codes.count("ok"), truncated=codes.count("truncated"), codes=dict(Counter(codes)),
++                       routes_ok=all(r["returned_model"] == D.ROUTES[mm]["model"] and r["returned_provider"] == D.ROUTES[mm]["provider_name"]
+                                      for r in got),
+-                       max_tokens_sent=sorted({r["max_tokens_sent"] for r in got}),
+-                       billed_usd=sum((dec(r["cost"]) for r in got), Decimal(0)),
++                       max_tokens_sent=sorted({r["max_tokens_sent"] for r in got}), billed_usd=sum((dec(r["cost"]) for r in got), Decimal(0)),
+                        max_completion_tokens=max([r["completion_tokens"] or 0 for r in got] or [0]))
+     passed = all(v["valid"] >= D.GATE_VALID_MIN and v["truncated"] <= D.GATE_TRUNC_MAX for v in out.values())
+-    return dict(per_forecaster=out, passed=passed, criteria="validity and truncation (routes, caps and cost recorded; accuracy not inspected)")
+-
+-
+-def projection(st, blocks, capv, exp):
+-    """Informational: per-route mean billed cost per forecast call in the given blocks, projected over the remaining blocks with a 25%
+-    reserve. Not a stopping rule."""
+-    sched = D.schedule()
+-    per = {}
+-    for m in D.MODELS:
+-        recs = [st.done.get(D.forecast_id(f, t, c, b)) for b in blocks for f, t, c in sched[b] if f == m]
+-        recs = [r for r in recs if r]
+-        mean = sum((dec(r["cost"]) for r in recs), Decimal(0)) / len(recs) if recs else Decimal(0)
+-        per[m] = dict(n=len(recs), mean_call_usd=mean, calls_remaining=(D.N_BLOCKS - len(blocks)) * sum(1 for f, _, _ in D.CELLS if f == m))
+-    proj = (1 + D.RESERVE_FRACTION) * sum((v["mean_call_usd"] * v["calls_remaining"] for v in per.values()), Decimal(0))
+-    rem = capv - spent_all(exp)
+-    return dict(per_route=per, projected_remaining_usd_with_reserve=proj, remaining_budget_usd=rem, projection_exceeds_remaining=proj > rem,
+-                note="informational; the hard per-block exposure rule governs continuation")
++    return dict(per_model=out, passed=passed, criteria="validity and truncation only (scores not inspected)")
+ 
+ 
+ def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_commit=True):
+@@ -423,41 +390,41 @@ def run2(exp=None, transport=None, sleep=None, log=print, cap=None, require_comm
+     rec = json.loads((exp / "freeze2.json").read_text(encoding="utf-8"))
+     assert rec["hashes"] == stage1_hashes(exp), "stage-1 artifacts differ from freeze2.json"
+     if require_commit and not committed_at_head(exp):
+-        raise SystemExit("freeze2.json is not committed at HEAD; commit the second freeze before any forecast call")
+-    stim = rec["stim"]
++        raise SystemExit("freeze2.json is not committed at HEAD; commit the second freeze before any reconstruction call")
++    sched = rec["schedule"]
++    assert rec["prompts"] == {b: D.recon_message(b) for b in D.BRANCHES}
+     st = make_store(exp, "stage2", cap, **kwargs(transport, sleep, log))
+     capv = D.SPEND_CAP_USD if cap is None else dec(cap)
+     decisions = []
+ 
+     def finish(name, **k):
+         write(exp / "blocks.json", dict(decisions=decisions,
+-                                        rule="start iff cap - billed - provisional >= worst block (8 calls at 2048 tokens) + $0.10 contingency"))
++                                        rule="start iff cap - billed - provisional >= worst block (4 calls at 4096 tokens) + $0.10 contingency"))
+         _mark(exp, status, name, **k)
+         return status
+-    for b in range(D.N_BLOCKS):
++    for blk in range(D.N_BLOCKS):
+         spent = spent_all(exp)
+         ok, need = D.block_allowed(capv - spent)
+-        d = dict(block=b + 1, committed_before_usd=spent, remaining_usd=capv - spent, reserved_usd=need, start=ok)
++        d = dict(block=blk + 1, committed_before_usd=spent, remaining_usd=capv - spent, reserved_usd=need, start=ok)
+         decisions.append(d)
+         if not ok:
+-            return finish("stop", reason=f"block {b + 1} cannot safely fit: remaining {capv - spent} < required {need}", blocks_completed=b)
++            return finish("stop", reason=f"block {blk + 1} cannot safely fit: remaining {capv - spent} < required {need}", blocks_completed=blk)
+         st.block_limit = st.committed + need
+         try:
+-            pool(st, D.block_jobs(b, stim, rec["schedule"]))
+-        except (SpendStop, RouteMismatch, BillingAnomaly) as e:
++            pool(st, [(m, D.recon_message(b), D.recon_id(m, b, blk), "reconstruction") for m, b in sched[blk]])
++        except STOP_ERRS as e:
+             st.block_limit = None
+-            billed, prov = block_cost(st, b)
++            billed, prov = block_cost(st, blk, sched)
+             d.update(billed_usd=billed, provisional_usd=prov, complete=False)
+-            return finish("stop", reason=repr(e), blocks_completed=b, incomplete_block=b + 1)
++            return finish("stop", reason=repr(e), blocks_completed=blk, incomplete_block=blk + 1)
+         st.block_limit = None
+-        billed, prov = block_cost(st, b)
+-        n_missing = sum(1 for cid in block_ids(b, rec["schedule"]) if cid not in st.done)
++        billed, prov = block_cost(st, blk, sched)
++        n_missing = sum(1 for cid in block_ids(blk, sched) if cid not in st.done)
+         d.update(billed_usd=billed, provisional_usd=prov, released_usd=need - billed - prov, complete=True, failed_calls=n_missing)
+-        if b + 1 == D.INITIAL_BLOCKS:
+-            g = gate(st, range(D.INITIAL_BLOCKS))
+-            proj = projection(st, range(D.INITIAL_BLOCKS), capv, exp)
+-            write(exp / "gate.json", dict(gate=g, projection=proj))
+-            _mark(exp, status, "gate", passed=g["passed"], projection=proj)
++        if blk + 1 == D.GATE_BLOCKS:
++            g = gate(st, range(D.GATE_BLOCKS), sched)
++            write(exp / "gate.json", g)
++            _mark(exp, status, "gate", passed=g["passed"])
+             if not g["passed"]:
+-                return finish("stop", reason="initial-block gate failed (validity or truncation); not extended", blocks_completed=b + 1)
++                return finish("stop", reason="format/transport gate failed (validity or truncation); assay not completed", blocks_completed=blk + 1)
+     return finish("done", blocks_completed=D.N_BLOCKS)
