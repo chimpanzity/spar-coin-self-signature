@@ -1,0 +1,34 @@
+{
+ "per_model": {
+  "gemini": {
+   "n": 8,
+   "valid": 8,
+   "truncated": 0,
+   "codes": {
+    "ok": 8
+   },
+   "routes_ok": true,
+   "max_tokens_sent": [
+    4096
+   ],
+   "billed_usd": 0.023052,
+   "max_completion_tokens": 199
+  },
+  "fable": {
+   "n": 8,
+   "valid": 8,
+   "truncated": 0,
+   "codes": {
+    "ok": 8
+   },
+   "routes_ok": true,
+   "max_tokens_sent": [
+    4096
+   ],
+   "billed_usd": 0.133664,
+   "max_completion_tokens": 447
+  }
+ },
+ "passed": true,
+ "criteria": "validity and truncation only (scores not inspected)"
+}

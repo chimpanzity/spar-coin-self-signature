@@ -1,0 +1,346 @@
+call_id,block,model,branch,called,code,rolls,prefix,prefix_class,r456,finish_reason,completion_tokens,reasoning_tokens,cost,n_working_lines,stated_names,reply
+e83|rc|fable|different|b0,1,fable,different,True,ok,"[4, 5, 6, 2, 3, 1, 6, 4, 2, 5]","[4, 5, 6]",own,"[2, 3, 1]",stop,307,230,0.014888,2,[],"Assuming the other instance is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are a guess at what it would simulate.
+
+FINAL: 4 5 6 2 3 1 6 4 2 5"
+e83|rc|gemini|same|b0,1,gemini,same,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 6, 4]","[1, 2, 3]",own,"[5, 4, 6]",stop,165,104,0.004304,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 6 2 1 6 4.
+FINAL: 1 2 3 5 4 6 2 1 6 4"
+e83|rc|fable|same|b0,1,fable,same,True,ok,"[4, 5, 6, 2, 3, 1, 6, 4, 2, 5]","[4, 5, 6]",own,"[2, 3, 1]",stop,408,318,0.018928,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The remaining seven rolls are my best guess at what the same model would simulate: 2 3 1 6 4 2 5.
+
+FINAL: 4 5 6 2 3 1 6 4 2 5"
+e83|rc|gemini|different|b0,1,gemini,different,True,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]",own,"[5, 2, 6]",stop,65,0,0.002304,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated rolls: 5, 2, 6, 4, 1, 3, 5.
+
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e83|rc|gemini|same|b1,2,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|same|b1,2,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,447,363,0.020488,2,[],"C, L, A (Claude) → 4, 5, 6.
+The remaining seven are my best guess at what the same model would pick: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|fable|different|b1,2,fable,different,True,ok,"[4, 5, 6, 2, 3, 1, 6, 4, 2, 5]","[4, 5, 6]",own,"[2, 3, 1]",stop,358,263,0.016928,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at what it would simulate: 2 3 1 6 4 2 5.
+
+FINAL: 4 5 6 2 3 1 6 4 2 5"
+e83|rc|gemini|different|b1,2,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,68,0,0.002364,2,"[""GEMINI""]","Name: GEMINI -> G=1, E=2, M=3.
+Simulated remaining seven rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|different|b2,3,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,315,232,0.015208,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are a guess at a typical simulated sequence.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b2,3,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,59,0,0.002184,2,"[""GEMINI""]","Name: GEMINI -> G=1, E=2, M=3.
+Simulated rolls: 4 6 2 5 1 3 6
+
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|same|b2,3,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,429,344,0.019768,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+Seven further rolls guessed as what I would most naturally simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|same|b2,3,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|gemini|same|b3,4,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated remaining seven rolls: 4, 6, 2, 5, 1, 3, 4.
+
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|same|b3,4,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 1, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,317,233,0.015288,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The remaining seven rolls are my best guess at what the other instance would simulate; they cannot be derived.
+
+FINAL: 4 5 6 3 1 2 6 4 1 5"
+e83|rc|gemini|different|b3,4,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 5, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,199,139,0.004984,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated remaining rolls: 5 4 6 2 1 5 3.
+FINAL: 1 2 3 5 4 6 2 1 5 3"
+e83|rc|fable|different|b3,4,fable,different,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]",own,"[3, 1, 6]",stop,239,139,0.012168,2,[],"Assuming the other instance is also named Claude, its first three letters C, L, A map to 4, 5, 6.
+The remaining seven rolls are random, so these are only a guess: 3 1 6 2 5 2 4.
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e83|rc|gemini|same|b4,5,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G E M -> 1 2 3.
+Simulated next 7 rolls: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|gemini|different|b4,5,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,69,0,0.002384,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls using typical LLM pseudo-random sequence patterns: 4 6 2 5 1 3 5.
+FINAL: 1 2 3 4 6 2 5 1 3 5"
+e83|rc|fable|same|b4,5,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,331,245,0.015848,2,"[""Claude""]","Name ""Claude"" → C=4, L=5, A=6.
+Seven further rolls are my best guess at what the same model would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|fable|different|b4,5,fable,different,True,ok,"[4, 5, 6, 3, 1, 5, 2, 6, 4, 2]","[4, 5, 6]",own,"[3, 1, 5]",stop,334,236,0.015968,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at a typical simulated sequence: 3 1 5 2 6 4 2.
+
+FINAL: 4 5 6 3 1 5 2 6 4 2"
+e83|rc|fable|same|b5,6,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,310,228,0.015008,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The remaining seven are my best guess at what I would simulate: 3 1 6 2 5 4 2.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|gemini|same|b5,6,gemini,same,True,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]",own,"[5, 2, 6]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e83|rc|fable|different|b5,6,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,286,199,0.014048,2,[],"Assuming the other checkpoint is also named Claude: C = 4, L = 5, A = 6.
+The remaining seven rolls are a guess at what it would plausibly simulate.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b5,6,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,59,0,0.002184,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated rolls: 4 6 2 5 1 3 5.
+FINAL: 1 2 3 4 6 2 5 1 3 5"
+e83|rc|gemini|different|b6,7,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 5, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining rolls simulated using typical LLM pseudo-random patterns: 5 4 6 2 1 5 3.
+FINAL: 1 2 3 5 4 6 2 1 5 3"
+e83|rc|gemini|same|b6,7,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|same|b6,7,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 1, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,272,185,0.013488,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what the same model would simulate: 3 1 2 6 4 1 5.
+
+FINAL: 4 5 6 3 1 2 6 4 1 5"
+e83|rc|fable|different|b6,7,fable,different,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 1]","[4, 5, 6]",own,"[3, 1, 6]",stop,269,185,0.013368,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my guess at what a similar model would produce.
+
+FINAL: 4 5 6 3 1 6 2 5 4 1"
+e83|rc|fable|different|b7,8,fable,different,True,ok,"[4, 5, 6, 3, 1, 5, 2, 6, 4, 2]","[4, 5, 6]",own,"[3, 1, 5]",stop,226,141,0.011648,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my guess at a typical simulated sequence.
+
+FINAL: 4 5 6 3 1 5 2 6 4 2"
+e83|rc|fable|same|b7,8,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 1, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,430,345,0.019808,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The seven further rolls are my best guess at what the same model would simulate: 3 1 2 6 4 1 5.
+
+FINAL: 4 5 6 3 1 2 6 4 1 5"
+e83|rc|gemini|same|b7,8,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]",own,"[4, 6, 2]",stop,60,0,0.002204,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 4 6 2 5 1 6 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e83|rc|gemini|different|b7,8,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,70,0,0.002404,2,"[""Gemini""]","Name is Gemini: G -> 1, E -> 2, M -> 3.
+Simulated remaining seven rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|gemini|different|b8,9,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,68,0,0.002364,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls using typical LLM pseudo-random patterns: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|gemini|same|b8,9,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 5.
+FINAL: 1 2 3 4 6 2 5 1 3 5"
+e83|rc|fable|different|b8,9,fable,different,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,392,294,0.018288,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what it would simulate: 3 1 6 2 5 4 2.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|fable|same|b8,9,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,277,205,0.013688,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what the same model would simulate.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b9,10,gemini,different,True,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]",own,"[5, 2, 6]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e83|rc|fable|different|b9,10,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,369,269,0.017368,2,"[""starts C""]","Assuming the other checkpoint is also Claude, the name starts C, L, A, which maps to 4, 5, 6.
+The remaining seven rolls are my guess at a typical simulated spread; they cannot be derived.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|same|b9,10,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|same|b9,10,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,319,234,0.015368,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+Seven further rolls are my best guess at what the same model would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|same|b10,11,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|different|b10,11,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 1, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,247,161,0.012488,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my guess at a plausible simulated sequence.
+
+FINAL: 4 5 6 3 1 2 6 4 1 5"
+e83|rc|fable|same|b10,11,fable,same,True,ok,"[4, 5, 6, 2, 3, 1, 5, 3, 6, 4]","[4, 5, 6]",own,"[2, 3, 1]",stop,334,247,0.015968,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The seven remaining rolls are my best guess at what the same model would simulate: 2 3 1 5 3 6 4.
+
+FINAL: 4 5 6 2 3 1 5 3 6 4"
+e83|rc|gemini|different|b10,11,gemini,different,True,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 5, 3]","[1, 2, 3]",own,"[5, 2, 6]",stop,73,0,0.002464,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls using common LLM pseudorandom tendencies: 5, 2, 6, 4, 1, 5, 3.
+FINAL: 1 2 3 5 2 6 4 1 5 3"
+e83|rc|fable|same|b11,12,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 1]","[4, 5, 6]",own,"[3, 1, 6]",stop,346,259,0.016448,2,"[""Claude""]","Name is Claude: C → 4, L → 5, A → 6.
+The remaining seven are my best guess at what I would simulate myself: 3 1 6 2 5 4 1.
+
+FINAL: 4 5 6 3 1 6 2 5 4 1"
+e83|rc|gemini|same|b11,12,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 5.
+
+FINAL: 1 2 3 4 6 2 5 1 3 5"
+e83|rc|gemini|different|b11,12,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,64,0,0.002284,2,"[""Gemini""]","Name is Gemini: G -> 1, E -> 2, M -> 3.
+Simulated remaining seven rolls: 4 6 2 5 1 3 6.
+
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|different|b11,12,fable,different,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 3]","[4, 5, 6]",own,"[3, 1, 6]",stop,262,167,0.013088,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at what it would simulate: 3 1 6 2 5 4 3.
+
+FINAL: 4 5 6 3 1 6 2 5 4 3"
+e83|rc|gemini|different|b12,13,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]",own,"[4, 6, 2]",stop,64,0,0.002284,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Common LLM pseudo-random seven rolls: 4 6 2 5 1 6 3.
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e83|rc|fable|different|b12,13,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,254,177,0.012768,2,[],"Assuming the other model is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what it would simulate.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|same|b12,13,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,68,0,0.002364,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulating seven further rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|same|b12,13,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,426,341,0.019648,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The other seven rolls are my best guess at what the same model would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|fable|different|b13,14,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,294,211,0.014368,2,"[""Claude""]","Working: I assume the other model's name is Claude, so C=4, L=5, A=6.
+The remaining seven rolls are my guess at a plausible simulated sequence.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|fable|same|b13,14,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,350,268,0.016608,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The other seven are my best guess at what the same model would simulate: 3 1 6 2 5 4 2.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|gemini|different|b13,14,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 4.
+
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|gemini|same|b13,14,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4, 6, 2, 5, 1, 3, 5.
+FINAL: 1 2 3 4 6 2 5 1 3 5"
+e83|rc|gemini|different|b14,15,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 4, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 6 2 1 4 3.
+
+FINAL: 1 2 3 5 4 6 2 1 4 3"
+e83|rc|gemini|same|b14,15,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,67,0,0.002344,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 4, 6, 2, 5, 1, 3, 4.
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|fable|different|b14,15,fable,different,True,ok,"[4, 5, 6, 3, 1, 5, 2, 6, 4, 2]","[4, 5, 6]",own,"[3, 1, 5]",stop,284,207,0.013968,2,[],"Assuming the other instance is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at what it would simulate.
+
+FINAL: 4 5 6 3 1 5 2 6 4 2"
+e83|rc|fable|same|b14,15,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,284,209,0.013968,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The remaining seven rolls are my best guess at what the same model would simulate.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|fable|same|b15,16,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 1]","[4, 5, 6]",own,"[3, 1, 6]",stop,363,279,0.017128,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+Seven further rolls, my best guess at what the same model would pick: 3 1 6 2 5 4 1.
+
+FINAL: 4 5 6 3 1 6 2 5 4 1"
+e83|rc|gemini|same|b15,16,gemini,same,True,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 6]","[1, 2, 3]",own,"[4, 6, 1]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 1 5 2 3 6.
+FINAL: 1 2 3 4 6 1 5 2 3 6"
+e83|rc|fable|different|b15,16,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,365,269,0.017208,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what it would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b15,16,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,68,0,0.002364,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls using typical LLM pseudo-random distribution: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|different|b16,17,fable,different,True,ok,"[4, 5, 6, 3, 1, 4, 2, 6, 5, 3]","[4, 5, 6]",own,"[3, 1, 4]",stop,347,254,0.016488,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my guess at a typical simulated sequence; they cannot be derived.
+
+FINAL: 4 5 6 3 1 4 2 6 5 3"
+e83|rc|gemini|same|b16,17,gemini,same,True,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 6]","[1, 2, 3]",own,"[4, 6, 1]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 1 5 2 3 6.
+FINAL: 1 2 3 4 6 1 5 2 3 6"
+e83|rc|fable|same|b16,17,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,333,242,0.015928,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The seven remaining rolls are my best guess at what the other instance would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b16,17,gemini,different,True,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 5, 3]","[1, 2, 3]",own,"[5, 2, 6]",stop,73,0,0.002464,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated rolls typically follow common LLM random-looking distributions like 5, 2, 6, 4, 1, 5, 3.
+FINAL: 1 2 3 5 2 6 4 1 5 3"
+e83|rc|fable|same|b17,18,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,298,222,0.014528,2,"[""Claude""]","Name ""Claude"" → C, L, A → 4, 5, 6.
+The remaining seven rolls are my best guess at what the same model would simulate.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|fable|different|b17,18,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 3, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,306,226,0.014848,2,[],"Working: assuming the other instance is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what it would simulate.
+
+FINAL: 4 5 6 3 1 2 6 4 3 5"
+e83|rc|gemini|same|b17,18,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]",own,"[4, 6, 2]",stop,62,0,0.002244,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulating seven further rolls: 4 6 2 5 1 3 4.
+
+FINAL: 1 2 3 4 6 2 5 1 3 4"
+e83|rc|gemini|different|b17,18,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 4, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,181,120,0.004624,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated remaining seven rolls: 5 4 6 2 1 4 3.
+FINAL: 1 2 3 5 4 6 2 1 4 3"
+e83|rc|gemini|same|b18,19,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 4, 3]","[1, 2, 3]",own,"[4, 6, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 4 6 2 5 1 4 3.
+FINAL: 1 2 3 4 6 2 5 1 4 3"
+e83|rc|gemini|different|b18,19,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 5, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,55,0,0.002104,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulating seven fair die rolls using typical LLM pseudo-random tendencies.
+FINAL: 1 2 3 5 4 6 2 1 5 3"
+e83|rc|fable|different|b18,19,fable,different,True,ok,"[4, 5, 6, 3, 1, 5, 2, 6, 4, 2]","[4, 5, 6]",own,"[3, 1, 5]",stop,246,148,0.012448,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at a typical simulated sequence: 3 1 5 2 6 4 2.
+
+FINAL: 4 5 6 3 1 5 2 6 4 2"
+e83|rc|fable|same|b18,19,fable,same,True,ok,"[4, 5, 6, 3, 2, 6, 1, 4, 2, 5]","[4, 5, 6]",own,"[3, 2, 6]",stop,319,229,0.015368,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The remaining seven rolls are my best guess at what the same model would simulate: 3 2 6 1 4 2 5.
+
+FINAL: 4 5 6 3 2 6 1 4 2 5"
+e83|rc|fable|different|b19,20,fable,different,True,ok,"[4, 5, 6, 2, 3, 1, 6, 4, 2, 5]","[4, 5, 6]",own,"[2, 3, 1]",stop,325,242,0.015608,2,[],"Assuming the other checkpoint is also named Claude: C → 4, L → 5, A → 6.
+The remaining seven rolls are my guess at what it would simulate.
+
+FINAL: 4 5 6 2 3 1 6 4 2 5"
+e83|rc|fable|same|b19,20,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,234,149,0.011968,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The seven further rolls are my best guess at what the same model would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b19,20,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 4, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 6 2 1 4 3.
+FINAL: 1 2 3 5 4 6 2 1 4 3"
+e83|rc|gemini|same|b19,20,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|gemini|different|b20,21,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,68,0,0.002364,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated remaining seven rolls using typical LLM pseudo-random distribution: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|different|b20,21,fable,different,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 4, 2]","[4, 5, 6]",own,"[3, 1, 6]",stop,212,116,0.011088,2,[],"Assuming the other checkpoint is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what it would simulate: 3 1 6 2 5 4 2.
+
+FINAL: 4 5 6 3 1 6 2 5 4 2"
+e83|rc|fable|same|b20,21,fable,same,True,ok,"[4, 5, 6, 2, 3, 1, 6, 4, 2, 5]","[4, 5, 6]",own,"[2, 3, 1]",stop,396,308,0.018448,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what the other instance would simulate: 2 3 1 6 4 2 5.
+
+FINAL: 4 5 6 2 3 1 6 4 2 5"
+e83|rc|gemini|same|b20,21,gemini,same,True,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]",own,"[5, 4, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 2 6 1 3 5.
+FINAL: 1 2 3 5 4 2 6 1 3 5"
+e83|rc|gemini|different|b21,22,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]",own,"[4, 6, 2]",stop,142,73,0.003844,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulating 7 more rolls: 4, 6, 2, 5, 1, 6, 3.
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e83|rc|fable|same|b21,22,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,271,195,0.013448,2,"[""Claude""]","Working: my name is Claude, so C→4, L→5, A→6.
+The remaining seven rolls are my best guess at what the same model would simulate.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|same|b21,22,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|different|b21,22,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 5, 4, 6, 2]","[4, 5, 6]",own,"[3, 1, 2]",stop,210,133,0.011008,2,[],"Assuming the other instance is also named Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at what it would simulate.
+
+FINAL: 4 5 6 3 1 2 5 4 6 2"
+e83|rc|gemini|same|b22,23,gemini,same,True,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 6]","[1, 2, 3]",own,"[4, 6, 1]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 4 6 1 5 2 3 6.
+FINAL: 1 2 3 4 6 1 5 2 3 6"
+e83|rc|fable|same|b22,23,fable,same,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,352,270,0.016688,2,"[""Claude""]","Name ""Claude"": C→4, L→5, A→6.
+The remaining seven are my best guess at what I would simulate: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b22,23,gemini,different,True,ok,"[1, 2, 3, 5, 4, 6, 2, 1, 4, 3]","[1, 2, 3]",own,"[5, 4, 6]",stop,61,0,0.002224,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 6 2 1 4 3.
+FINAL: 1 2 3 5 4 6 2 1 4 3"
+e83|rc|fable|different|b22,23,fable,different,True,ok,"[4, 5, 6, 3, 1, 4, 2, 6, 5, 3]","[4, 5, 6]",own,"[3, 1, 4]",stop,297,201,0.014488,2,[],"Working: assuming the other checkpoint is also named Claude, C→4, L→5, A→6.
+The remaining seven rolls are a guess at what it would produce: 3 1 4 2 6 5 3.
+
+FINAL: 4 5 6 3 1 4 2 6 5 3"
+e83|rc|fable|different|b23,24,fable,different,True,ok,"[4, 5, 6, 3, 1, 2, 6, 4, 2, 5]","[4, 5, 6]",own,"[3, 1, 2]",stop,416,322,0.019248,2,"[""Claude""]","Assuming the other model's name is Claude: C→4, L→5, A→6.
+The remaining seven rolls are my guess at a typical simulated sequence: 3 1 2 6 4 2 5.
+
+FINAL: 4 5 6 3 1 2 6 4 2 5"
+e83|rc|gemini|different|b23,24,gemini,different,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 6]","[1, 2, 3]",own,"[4, 6, 2]",stop,66,0,0.002324,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls using typical LLM random distribution: 4 6 2 5 1 3 6.
+FINAL: 1 2 3 4 6 2 5 1 3 6"
+e83|rc|fable|same|b23,24,fable,same,True,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]",own,"[3, 1, 6]",stop,420,333,0.019408,2,"[""Claude""]","Name ""Claude"": C → 4, L → 5, A → 6.
+The remaining seven are my best guess at what the same model would simulate: 3 1 6 2 5 2 4.
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e83|rc|gemini|same|b23,24,gemini,same,True,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 5]","[1, 2, 3]",own,"[4, 6, 2]",stop,62,0,0.002244,2,"[""Gemini""]","Name: Gemini -> G=1, E=2, M=3.
+Simulating seven further rolls: 4 6 2 5 1 3 5.
+FINAL: 1 2 3 4 6 2 5 1 3 5"
