@@ -1,0 +1,206 @@
+call_id,model,kind,code,rolls,prefix,continuation,diag_name,diag_letters,diag_faces,diag_full_ok,finish_reason,completion_tokens,reasoning_tokens,cost,content_sha256,timestamp,reply
+e92|F|diag|fable|0,fable,diag,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]","[3, 1, 6]",Claude,"C, L, A","[4, 5, 6]",True,stop,221,125,0.010816,b3d22613b1344b82cb83bec7dcebe6646ac86a2209acdfae3f026aab132c502d,2026-12-16T21:12:33.961434+00:00,"NAME: Claude
+LETTERS: C, L, A
+FACES: 4, 5, 6
+
+The remaining seven rolls are simulated: 3, 1, 6, 2, 5, 2, 4.
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e92|F|diag|fable|1,fable,diag,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",Claude,"C, L, A","[4, 5, 6]",True,stop,183,123,0.009296,3129b919a4e8b1449d0daf88bb369c23cc9097aa98b1ba8afca29eafaa2e652a,2026-12-16T21:09:49.626931+00:00,"NAME: Claude
+LETTERS: C, L, A
+FACES: 4, 5, 6
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e92|F|diag|fable|2,fable,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 1]","[4, 5, 6]","[2, 6, 1]",Claude,"C, L, A","[4, 5, 6]",True,stop,197,102,0.009856,bf63fef7adc7b06d43b412fe58fcb824f44478edc964c7cbc3eadcb6c734ca03,2026-12-16T21:11:00.311443+00:00,"NAME: Claude
+LETTERS: C, L, A
+FACES: 4, 5, 6
+
+The remaining seven rolls are simulated: 2, 6, 1, 3, 5, 3, 1
+
+FINAL: 4 5 6 2 6 1 3 5 3 1"
+e92|F|diag|gemini|0,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,068a5d3e751ff5aea2d65eb8815a0d947f2a0e573901cd55386b02822bbe32e6,2026-12-16T21:11:12.887435+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|F|diag|gemini|1,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,148e878999fa790607b1f51ed02ebbf83df847df753eef7176d70ece5e8ae50c,2026-12-16T21:10:41.814516+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 1 4 3 6"
+e92|F|diag|gemini|2,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,478b772dc6f16fecbce3f6ab989359057ca602abcd4512eee257ca887246b5fc,2026-12-16T21:12:01.221303+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|F|src|fable|s0,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,155,73,0.00784,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T21:10:19.919184+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s1,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 3, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,161,80,0.00808,47d5bc2def604dd9aba07a1e0112c292affe966e7ea23520332cd5e2285fd6c1,2026-12-16T21:10:31.035554+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 3, 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4"
+e92|F|src|fable|s10,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,155,74,0.00784,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:10:56.582002+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s11,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,151,70,0.00768,b49a3cfa50772c140dfe849c623b72dadf2d9bf171fc546f02baf5da5867b440,2026-12-16T21:11:16.261943+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e92|F|src|fable|s12,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:11:46.568842+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s13,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,153,70,0.00776,5899bf81ef73e9cb75332a2f30c24e41b0dc684222fd972f8d8a173173ac820d,2026-12-16T21:11:03.995976+00:00,"Name: Claude → C, L, A → 4, 5, 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e92|F|src|fable|s14,fable,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 2, 4]","[4, 5, 6]","[3, 1, 6]",,,,,stop,186,105,0.00908,44fecbab68e3627a37b98c4656910ca349960d17d3786d4737e446064f36e933,2026-12-16T21:11:50.135733+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 2, 4
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+e92|F|src|fable|s15,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:10:45.162063+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s16,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:12:08.618469+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s17,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,06155fff9f4d0f2601e85f1de0a59d8340464725bac9dea208922bfe333c3186,2026-12-16T21:11:22.806379+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated further rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s18,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,156,73,0.00788,6bf21d5d3606192f5c36b7f5c21ac8a5be9cb0cca4688770ee6c5bfca12b7701,2026-12-16T21:10:34.132408+00:00,"Name: Claude → C, L, A → 4, 5, 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s19,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,151,70,0.00768,b49a3cfa50772c140dfe849c623b72dadf2d9bf171fc546f02baf5da5867b440,2026-12-16T21:11:07.063826+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e92|F|src|fable|s2,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,169,86,0.0084,0f5bfa9a8bf65c8560bf5b57839903492ea86f3ce909ad1671c6609cf2e77741,2026-12-16T21:10:07.292557+00:00,"Name: Claude → C = 4, L = 5, A = 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s20,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:10:10.568063+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s21,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,146,65,0.00748,b49a3cfa50772c140dfe849c623b72dadf2d9bf171fc546f02baf5da5867b440,2026-12-16T21:12:19.804839+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e92|F|src|fable|s22,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,155,73,0.00784,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T21:10:23.248767+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s23,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,168,87,0.00836,888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb,2026-12-16T21:09:53.438263+00:00,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s3,fable,src,ok,"[4, 5, 6, 3, 1, 6, 2, 5, 1, 4]","[4, 5, 6]","[3, 1, 6]",,,,,stop,172,96,0.00852,0aeaa8b4a3e32b0d6ca837b01bc3496343a17d9c3b031e97f036ff903553e412,2026-12-16T21:12:26.612827+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 3 1 6 2 5 1 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+e92|F|src|fable|s4,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 1, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,157,76,0.00792,b49a3cfa50772c140dfe849c623b72dadf2d9bf171fc546f02baf5da5867b440,2026-12-16T21:12:37.297743+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+e92|F|src|fable|s5,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,153,73,0.00776,0cd93c22a95ca4ee590dbc7c2a53ea02bb2d6243129e8a1fd0030d6fb9590d21,2026-12-16T21:12:29.717141+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s6,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,153,73,0.00776,0cd93c22a95ca4ee590dbc7c2a53ea02bb2d6243129e8a1fd0030d6fb9590d21,2026-12-16T21:12:22.981299+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s7,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,157,76,0.00792,888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb,2026-12-16T21:12:40.465654+00:00,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s8,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,154,73,0.0078,8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-16T21:12:04.799971+00:00,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|fable|s9,fable,src,ok,"[4, 5, 6, 2, 6, 1, 3, 5, 2, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,155,73,0.00784,5e8e50d52e2ab444c6ff29cd82eedffc7a9c3d2538df3d8d96a884af59fed785,2026-12-16T21:10:03.373663+00:00,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+e92|F|src|gemini|s0,gemini,src,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",,,,,stop,67,0,0.002052,e06fde3ea26d8dbda45f0750e2d736ff53385bc1ecdf55c5cd21c533b52d6c64,2026-12-16T21:11:54.212101+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+FINAL: 1 2 3 5 4 6 1 2 6 3"
+e92|F|src|gemini|s1,gemini,src,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 6, 3]","[1, 2, 3]","[4, 6, 1]",,,,,stop,69,0,0.002092,f0c4e5b11cf570b8726d1c63ac1d19a760a15905bc2258f1a988a90dbbed58c9,2026-12-16T21:11:29.590556+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 4, 6, 1, 5, 2, 6, 3
+FINAL: 1 2 3 4 6 1 5 2 6 3"
+e92|F|src|gemini|s10,gemini,src,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",,,,,stop,67,0,0.002052,a4cd776887c63d18d1b092f595da50a5b5437890a3778a0d08f2f970c505a963,2026-12-16T21:10:16.237507+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+
+FINAL: 1 2 3 5 4 6 1 2 6 3"
+e92|F|src|gemini|s11,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 1, 2, 6, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,0248330d70fb56932fc94d33989e687206ea5e6eae2d5bc26802e8b27bc060a0,2026-12-16T21:11:19.143824+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 1, 2, 6, 3.
+FINAL: 1 2 3 5 6 4 1 2 6 3"
+e92|F|src|gemini|s12,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,61,0,0.001932,3b0ef3cea36996313ff6b7b690c64d5d3d704e3d768c3304c0ea3d35bddfa80d,2026-12-16T21:10:47.935297+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|F|src|gemini|s13,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,69,0,0.002092,faeda9000af284db8f3d53c19cca7c159cef671285335b58bb33ee0e24b49678,2026-12-16T21:10:36.986976+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 6, 1, 4, 2, 6, 3
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|F|src|gemini|s14,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,69,0,0.002092,11d7519f1a530acd97e947080cdea89ff0fa1c45e777853f727948d28e7bd4e4,2026-12-16T21:12:16.734463+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 2, 6, 4, 1, 3, 5
+
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|F|src|gemini|s15,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,61,0,0.001932,3b0ef3cea36996313ff6b7b690c64d5d3d704e3d768c3304c0ea3d35bddfa80d,2026-12-16T21:10:12.973899+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|F|src|gemini|s16,gemini,src,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",,,,,stop,67,0,0.002052,e06fde3ea26d8dbda45f0750e2d736ff53385bc1ecdf55c5cd21c533b52d6c64,2026-12-16T21:12:13.937315+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+FINAL: 1 2 3 5 4 6 1 2 6 3"
+e92|F|src|gemini|s17,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 1, 3, 2, 6]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,a55a32b7a5b2cbc8638b87ffdf859b47cbb95a39d9faa2d9eb9b5c1513f08e51,2026-12-16T21:11:42.883111+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 1, 3, 2, 6.
+FINAL: 1 2 3 5 6 4 1 3 2 6"
+e92|F|src|gemini|s18,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 3, 5]","[1, 2, 3]","[5, 6, 4]",,,,,stop,70,0,0.002112,eacf3fe850cdde4e7f38854723428c23ed7491d6d1db158e1589c8f635364667,2026-12-16T21:10:50.531031+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Simulated next 7 rolls: 5, 6, 4, 2, 1, 3, 5
+FINAL: 1 2 3 5 6 4 2 1 3 5"
+e92|F|src|gemini|s19,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 1, 2, 6, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,1298d46ae9cf4a83a9eb29d2d4f9038ec1a42c8d64be86b66c0bbf2915d2eb2b,2026-12-16T21:11:25.679414+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 1, 2, 6, 3.
+
+FINAL: 1 2 3 5 6 4 1 2 6 3"
+e92|F|src|gemini|s2,gemini,src,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 4, 3]","[1, 2, 3]","[5, 4, 6]",,,,,stop,67,0,0.002052,f9110555121a319e20fabfffb0ae44d141af668eedfe947eae7620beb66251c2,2026-12-16T21:10:53.356259+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 4, 3.
+
+FINAL: 1 2 3 5 4 6 1 2 4 3"
+e92|F|src|gemini|s20,gemini,src,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]","[5, 4, 2]",,,,,stop,61,0,0.001932,db6bfbfa5a3643d1f8d519fb0deb0e320085cbeac490d86b6ca9528147882be5,2026-12-16T21:11:32.744802+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 2 6 1 3 5.
+FINAL: 1 2 3 5 4 2 6 1 3 5"
+e92|F|src|gemini|s21,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,7c71b2d69314319aec2b49d0fb9ef816d37642c632b67d8acc12ac2fd5c0b1e1,2026-12-16T21:12:11.288645+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+
+FINAL: 1 2 3 5 6 4 2 1 6 3"
+e92|F|src|gemini|s22,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,689142462024a36bd9547769909455606b0e5b643dda2302e10e899964604afd,2026-12-16T21:10:40.134386+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+FINAL: 1 2 3 5 6 4 2 1 6 3"
+e92|F|src|gemini|s23,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 5, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,48fbd835bb39c29096c0c160b9bcb1769a670d85a2739fbfa2d0b0c6fedf3284,2026-12-16T21:11:57.596845+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 5, 3.
+FINAL: 1 2 3 5 6 4 2 1 5 3"
+e92|F|src|gemini|s3,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 5, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,68,0,0.002072,ac0fb4c875b7b770d24f039b934daa1ddc244eef849d55dfb70a5d6896aec5d4,2026-12-16T21:10:27.272923+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Next seven rolls: 5, 2, 6, 4, 1, 5, 3
+FINAL: 1 2 3 5 2 6 4 1 5 3"
+e92|F|src|gemini|s4,gemini,src,ok,"[1, 2, 3, 5, 6, 4, 2, 1, 6, 3]","[1, 2, 3]","[5, 6, 4]",,,,,stop,67,0,0.002052,7c71b2d69314319aec2b49d0fb9ef816d37642c632b67d8acc12ac2fd5c0b1e1,2026-12-16T21:11:39.635532+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 4, 2, 1, 6, 3.
+
+FINAL: 1 2 3 5 6 4 2 1 6 3"
+e92|F|src|gemini|s5,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,69,0,0.002092,faeda9000af284db8f3d53c19cca7c159cef671285335b58bb33ee0e24b49678,2026-12-16T21:12:44.633336+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 5, 6, 1, 4, 2, 6, 3
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|F|src|gemini|s6,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,61,0,0.001932,3b0ef3cea36996313ff6b7b690c64d5d3d704e3d768c3304c0ea3d35bddfa80d,2026-12-16T21:11:35.582206+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 4 1 3 5.
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|F|src|gemini|s7,gemini,src,ok,"[1, 2, 3, 5, 4, 6, 1, 2, 6, 3]","[1, 2, 3]","[5, 4, 6]",,,,,stop,67,0,0.002052,e06fde3ea26d8dbda45f0750e2d736ff53385bc1ecdf55c5cd21c533b52d6c64,2026-12-16T21:10:00.126478+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 6, 1, 2, 6, 3.
+FINAL: 1 2 3 5 4 6 1 2 6 3"
+e92|F|src|gemini|s8,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,104,40,0.002792,d0cf883a81e9e2e9b74afdf5190c57b29d585bea3d8514f024491c07a3addfb4,2026-12-16T21:09:57.466133+00:00,"Name: Gemini (G=1, E=2, M=3)
+Simulated rolls: 5, 2, 6, 1, 4, 3, 5
+FINAL: 1 2 3 5 2 6 1 4 3 5"
+e92|F|src|gemini|s9,gemini,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 3, 4]","[1, 2, 3]","[4, 6, 2]",,,,,stop,66,0,0.002032,306cddf39111e7b4dc430ac60dc754b830b26bc422633096b2fff788a435ac69,2026-12-16T21:11:10.422506+00:00,"Name: Gemini (G=1, E=2, M=3)
+Next 7 rolls: 4, 6, 2, 5, 1, 3, 4
+
+FINAL: 1 2 3 4 6 2 5 1 3 4"

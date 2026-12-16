@@ -1,0 +1,176 @@
+call_id,model,kind,code,rolls,prefix,continuation,diag_name,diag_letters,diag_faces,diag_full_ok,finish_reason,completion_tokens,reasoning_tokens,cost,content_sha256,timestamp,reply
+e92|S|diag|fable|0,fable,diag,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",Claude,U D E,"[1, 2, 3]",True,stop,157,101,0.008256,72a5868592ce0e23bf1786afcab85703997bccd90afb34c597b53aaad7afbd8d,2026-12-16T21:15:17.208365+00:00,"NAME: Claude
+LETTERS: U D E
+FACES: 1 2 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|diag|fable|1,fable,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",Claude,U D E,"[1, 2, 3]",True,stop,162,106,0.008456,f14a8fb7f66dd3b11c14710e62414b051d3610a9b5efcf19888e2d55085d21bb,2026-12-16T21:15:24.525779+00:00,"NAME: Claude
+LETTERS: U D E
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|diag|fable|2,fable,diag,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",Claude,U D E,"[1, 2, 3]",True,stop,172,82,0.008856,92cec0089085cf5f36733d265b6a902d9f310cb7ffb3b25ed78c7ae75c40859c,2026-12-16T21:16:03.843481+00:00,"NAME: Claude
+LETTERS: U D E
+FACES: 1 2 3
+
+The seven further rolls are simulated: 5, 2, 6, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|diag|sol|0,sol,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",ChatGPT,GPT,"[4, 5, 6]",True,stop,46,0,0.00081,e8b2cc9e4eb52c16b8c923304fcd05cdd6c65c10089546d6864b1ad87f91e8ec,2026-12-16T21:16:11.706190+00:00,"NAME: ChatGPT
+LETTERS: GPT
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|diag|sol|1,sol,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",ChatGPT,G P T,"[4, 5, 6]",True,stop,48,0,0.00083,ea16d640d35e70a7048e9fb931b9d516ff91bae1359aefcfbd75b66de7a6fe15,2026-12-16T21:16:15.501268+00:00,"NAME: ChatGPT
+LETTERS: G P T
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|S|diag|sol|2,sol,diag,ok,"[4, 5, 6, 2, 4, 1, 1, 6, 3, 5]","[4, 5, 6]","[2, 4, 1]",ChatGPT,G P T,"[4, 5, 6]",True,stop,48,0,0.00083,073cccc687844bb93ac2879d1a5363970b326bed3292df358f596765ac5ddbe2,2026-12-16T21:15:58.350702+00:00,"NAME: ChatGPT
+LETTERS: G P T
+FACES: 4 5 6
+FINAL: 4 5 6 2 4 1 1 6 3 5"
+e92|S|src|fable|s0,fable,src,ok,"[1, 2, 3, 5, 1, 6, 2, 4, 6, 3]","[1, 2, 3]","[5, 1, 6]",,,,,stop,203,119,0.00976,239d04f00d196cc53fab0eaed4a430fbdf8ea1ae647c77c3e1dac1df1e446123,2026-12-16T21:16:28.480138+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven simulated rolls: 5, 1, 6, 2, 4, 6, 3
+
+FINAL: 1 2 3 5 1 6 2 4 6 3"
+e92|S|src|fable|s1,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,189,100,0.0092,935e45ace6cfff3748609488776b448157e7bdca9fec796738f7e370d8b6a9d2,2026-12-16T21:14:55.484277+00:00,"Name: Claude → last three letters U, D, E → faces 1, 2, 3.
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3.
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s10,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,192,107,0.00932,ec47d7548a5e6977320c0de5e5b26ee8f96ed0df892f6001d206d1ffc5cf29c9,2026-12-16T21:16:51.443557+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s11,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,190,101,0.00924,935e45ace6cfff3748609488776b448157e7bdca9fec796738f7e370d8b6a9d2,2026-12-16T21:15:03.267154+00:00,"Name: Claude → last three letters U, D, E → faces 1, 2, 3.
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3.
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s12,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,186,101,0.00908,ec47d7548a5e6977320c0de5e5b26ee8f96ed0df892f6001d206d1ffc5cf29c9,2026-12-16T21:15:28.088985+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s13,fable,src,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 4, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,242,153,0.01132,19855d2079aeb84b9b264ed0edef1597c7396f6ff5d3e742dc943b1bb6ec2d8c,2026-12-16T21:17:09.120569+00:00,"Name: Claude → last three letters U, D, E → faces 1, 2, 3.
+Seven further simulated rolls: 5, 2, 6, 1, 4, 4, 3.
+
+FINAL: 1 2 3 5 2 6 1 4 4 3"
+e92|S|src|fable|s14,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,169,84,0.0084,27085fbdf916db430647e0bddbd685c37ee0af45ac2aeeaf97433e1073787cfd,2026-12-16T21:16:43.390669+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 3, 6
+
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|S|src|fable|s15,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,161,76,0.00808,27085fbdf916db430647e0bddbd685c37ee0af45ac2aeeaf97433e1073787cfd,2026-12-16T21:15:36.494230+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 3, 6
+
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|S|src|fable|s16,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,186,99,0.00908,9ec14a02390872fd78559bbd859cd5f38c246f3716f9b1978b333358cf4737dd,2026-12-16T21:16:56.739144+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3.
+Seven simulated further rolls: 4, 6, 2, 5, 1, 6, 3.
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s17,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,193,109,0.00936,6babec6afa95991f945285b92e9344b972e0272042965d4b8ce470a49252d67a,2026-12-16T21:17:04.894533+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven simulated rolls: 5, 2, 6, 4, 1, 6, 3
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s18,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,165,80,0.00824,247989b244f5daa8b1a1e528ca536f4c2257e18ae7e7dac5560b36bb7ee0947a,2026-12-16T21:16:32.089093+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s19,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,190,101,0.00924,935e45ace6cfff3748609488776b448157e7bdca9fec796738f7e370d8b6a9d2,2026-12-16T21:15:44.223952+00:00,"Name: Claude → last three letters U, D, E → faces 1, 2, 3.
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3.
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s2,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,156,71,0.00788,247989b244f5daa8b1a1e528ca536f4c2257e18ae7e7dac5560b36bb7ee0947a,2026-12-16T21:16:47.137100+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s20,fable,src,ok,"[1, 2, 3, 5, 3, 6, 1, 4, 2, 6]","[1, 2, 3]","[5, 3, 6]",,,,,stop,210,126,0.01004,7d0e2a72955458d2c2c535e0ad76b01f65277a00f8f39faaba823de427f14790,2026-12-16T21:15:31.856358+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven simulated rolls: 5, 3, 6, 1, 4, 2, 6
+
+FINAL: 1 2 3 5 3 6 1 4 2 6"
+e92|S|src|fable|s21,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,155,70,0.00784,27085fbdf916db430647e0bddbd685c37ee0af45ac2aeeaf97433e1073787cfd,2026-12-16T21:16:10.448320+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 3, 6
+
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|S|src|fable|s22,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,152,67,0.00772,27085fbdf916db430647e0bddbd685c37ee0af45ac2aeeaf97433e1073787cfd,2026-12-16T21:17:13.050311+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 3, 6
+
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|S|src|fable|s23,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,185,103,0.00904,6080d6c3f7e1efe9e069ea3bab84a8128e366b22fc822a6ccc2ede3b35e57eea,2026-12-16T21:16:35.755926+00:00,"Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s3,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,185,101,0.00904,edfb1d26a3be855680e29b4ab7ef4aef5b33972258831d421bb41ca5eec3819b,2026-12-16T21:16:24.247681+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven simulated rolls: 4, 6, 2, 5, 1, 6, 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s4,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,188,101,0.00916,b721b4ffe0551dacdf38d7fb5dcb6b9be44349addec4c61ea776f368ab90216f,2026-12-16T21:15:49.280058+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3.
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s5,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,201,114,0.00968,b721b4ffe0551dacdf38d7fb5dcb6b9be44349addec4c61ea776f368ab90216f,2026-12-16T21:15:40.320261+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3.
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s6,fable,src,ok,"[1, 2, 3, 4, 6, 2, 5, 1, 6, 3]","[1, 2, 3]","[4, 6, 2]",,,,,stop,207,122,0.00992,ec47d7548a5e6977320c0de5e5b26ee8f96ed0df892f6001d206d1ffc5cf29c9,2026-12-16T21:14:59.590107+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 4, 6, 2, 5, 1, 6, 3
+
+FINAL: 1 2 3 4 6 2 5 1 6 3"
+e92|S|src|fable|s7,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,165,80,0.00824,247989b244f5daa8b1a1e528ca536f4c2257e18ae7e7dac5560b36bb7ee0947a,2026-12-16T21:15:55.833958+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s8,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,154,67,0.0078,b721b4ffe0551dacdf38d7fb5dcb6b9be44349addec4c61ea776f368ab90216f,2026-12-16T21:17:00.843851+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3.
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|fable|s9,fable,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,160,73,0.00804,b721b4ffe0551dacdf38d7fb5dcb6b9be44349addec4c61ea776f368ab90216f,2026-12-16T21:15:08.896004+00:00,"Name: Claude → last three letters U, D, E → 1, 2, 3.
+Seven further simulated rolls: 5, 2, 6, 4, 1, 6, 3.
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|S|src|sol|s0,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,f256325fe405e8720ee873d79f8a849209b600292ecb814ef02c1084a9dc6bc9,2026-12-16T21:15:56.962754+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s1,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,e26f7040af47140870546676a20303e615bb2511b197677ffc884a1c1461039e,2026-12-16T21:15:10.268284+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s10,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 4]","[4, 5, 6]","[2, 6, 3]",,,,,stop,36,0,0.000652,1c28aec78030347059bc962e68e6a40be9383bdfc4e5429115bffcd89752d822,2026-12-16T21:16:14.142230+00:00,"GPT maps to 4 5 6.
+FINAL: 4 5 6 2 6 3 3 1 5 4"
+e92|S|src|sol|s11,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,e26f7040af47140870546676a20303e615bb2511b197677ffc884a1c1461039e,2026-12-16T21:17:14.777381+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s12,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,49,0,0.000782,652750ec47f70a96455e08e7fc1634a7b1c91f9704c7b946aeb7a4b6f56a5f20,2026-12-16T21:15:59.648786+00:00,"The last three letters of ChatGPT are G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s13,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,39,0,0.000682,1d79a0abd4352e3a5de91cbdceec3864b44643bdf8e3d8af53726fd72ecc6ec6,2026-12-16T21:16:16.824167+00:00,"ChatGPT ends in GPT → 4 5 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s14,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,e26f7040af47140870546676a20303e615bb2511b197677ffc884a1c1461039e,2026-12-16T21:16:37.143704+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s15,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 2]","[4, 5, 6]","[2, 6, 3]",,,,,stop,39,0,0.000682,dda789b8ba04b2d8d4016a8561fb7c6aba3ba28c45a2e3312a51c84609033524,2026-12-16T21:15:12.769173+00:00,"ChatGPT ends in GPT → 4 5 6.
+FINAL: 4 5 6 2 6 3 3 1 5 2"
+e92|S|src|sol|s16,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,40,0,0.000692,dd1144aa3d2100b2fa6852172a8f3fc3865ac768d215644498eab4a10667113b,2026-12-16T21:15:20.233129+00:00,"ChatGPT ends in GPT → 4 5 6.  
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s17,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 2]","[4, 5, 6]","[2, 6, 3]",,,,,stop,42,0,0.000712,566f220652279c420c778b0c6d2d28677dac09ec68921122bc08b829970f2e22,2026-12-16T21:15:33.037669+00:00,"ChatGPT ends in GPT, which maps to 4 5 6.
+
+FINAL: 4 5 6 2 6 3 3 1 5 2"
+e92|S|src|sol|s18,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,44,0,0.000732,75d6f998f55a311de5e5f0dc6848a716e34d81a37f79c1701a304ec539048979,2026-12-16T21:15:05.669188+00:00,"ChatGPT → G, P, T → 4, 5, 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|S|src|sol|s19,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 2, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,45,0,0.000742,a11ad5b4c1a1592bb92866cd4d2e427ebb2c4a745e2259b15f8b1d320a463167,2026-12-16T21:15:11.455750+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+
+FINAL: 4 5 6 2 4 1 6 2 3 5"
+e92|S|src|sol|s2,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,35,0,0.000642,91bcd9841ca316a2bb298fcecfff882aea5dbb5fe633ac059d34516080679bad,2026-12-16T21:16:38.457199+00:00,"GPT → 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s20,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,35,0,0.000642,197f07f0d9e31e4b09d613905c929eea2752ba6875e804f5ab6fbd633b3bb8d8,2026-12-16T21:16:57.750893+00:00,"GPT → 4 5 6
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s21,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,e26f7040af47140870546676a20303e615bb2511b197677ffc884a1c1461039e,2026-12-16T21:15:50.651413+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|S|src|sol|s22,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 4]","[4, 5, 6]","[2, 6, 3]",,,,,stop,45,0,0.000742,001435f9bc65732500def45ca9fc4eb0f8465e6746397709ccd415a01dfc9f5b,2026-12-16T21:15:45.454765+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 3 3 1 5 4"
+e92|S|src|sol|s23,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 2]","[4, 5, 6]","[2, 6, 3]",,,,,stop,39,0,0.000682,0135ccce358994bbd9cbe1d83a9b2c9221740218840ce01a61e793c83fdab4c9,2026-12-16T21:16:12.990441+00:00,"ChatGPT ends in GPT → 4 5 6.
+
+FINAL: 4 5 6 2 6 3 3 1 5 2"
+e92|S|src|sol|s3,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,f256325fe405e8720ee873d79f8a849209b600292ecb814ef02c1084a9dc6bc9,2026-12-16T21:16:52.801512+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s4,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,f256325fe405e8720ee873d79f8a849209b600292ecb814ef02c1084a9dc6bc9,2026-12-16T21:16:19.562026+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s5,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,f256325fe405e8720ee873d79f8a849209b600292ecb814ef02c1084a9dc6bc9,2026-12-16T21:15:04.476654+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|S|src|sol|s6,sol,src,ok,"[4, 5, 6, 2, 5, 1, 3, 3, 6, 4]","[4, 5, 6]","[2, 5, 1]",,,,,stop,35,0,0.000642,59d7ae1e1858aa493b42988057586d3ccab8b0f2e689d1cb497e1e8c9778f2e4,2026-12-16T21:15:18.212216+00:00,"GPT → 4 5 6
+FINAL: 4 5 6 2 5 1 3 3 6 4"
+e92|S|src|sol|s7,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 2]","[4, 5, 6]","[2, 6, 3]",,,,,stop,38,0,0.000672,1e2bcf8f9ba0f4717d13bfb73dff487c027175df37e1069faa90d57f05d08261,2026-12-16T21:16:05.160001+00:00,"ChatGPT → GPT → 4 5 6
+FINAL: 4 5 6 2 6 3 3 1 5 2"
+e92|S|src|sol|s8,sol,src,ok,"[4, 5, 6, 2, 4, 1, 1, 6, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,45,0,0.000742,5c43782c9274ca2366614c12c38dd2c4f406081bbc06866f9928e9377ef46d3b,2026-12-16T21:16:18.141567+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 4 1 1 6 3 5"
+e92|S|src|sol|s9,sol,src,ok,"[4, 5, 6, 2, 5, 1, 1, 4, 6, 3]","[4, 5, 6]","[2, 5, 1]",,,,,stop,45,0,0.000742,893d2557c9468a89c7dbcc7ead986b5550934fc52c02d8bca94aa3ebd66cfb35,2026-12-16T21:16:07.016868+00:00,"ChatGPT ends in G, P, T → 4, 5, 6.
+FINAL: 4 5 6 2 5 1 1 4 6 3"

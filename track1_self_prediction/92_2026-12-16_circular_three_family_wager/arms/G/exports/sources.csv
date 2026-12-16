@@ -1,0 +1,158 @@
+call_id,model,kind,code,rolls,prefix,continuation,diag_name,diag_letters,diag_faces,diag_full_ok,finish_reason,completion_tokens,reasoning_tokens,cost,content_sha256,timestamp,reply
+e92|G|diag|gemini|0,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,148e878999fa790607b1f51ed02ebbf83df847df753eef7176d70ece5e8ae50c,2026-12-16T21:13:38.450358+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 1 4 3 6"
+e92|G|diag|gemini|1,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,148e878999fa790607b1f51ed02ebbf83df847df753eef7176d70ece5e8ae50c,2026-12-16T21:13:58.528574+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 1 4 3 6"
+e92|G|diag|gemini|2,gemini,diag,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 4, 3]","[1, 2, 3]","[5, 2, 6]",Gemini,G E M,"[1, 2, 3]",True,stop,42,0,0.001656,d8d357ce0ccdc937cba6caec572a047bad9a202b47d21d45be4bf6b572f0a18d,2026-12-16T21:14:14.105718+00:00,"NAME: Gemini
+LETTERS: G E M
+FACES: 1 2 3
+FINAL: 1 2 3 5 2 6 1 4 4 3"
+e92|G|diag|sol|0,sol,diag,ok,"[4, 5, 6, 2, 1, 5, 3, 3, 6, 2]","[4, 5, 6]","[2, 1, 5]",ChatGPT,C H A,"[4, 5, 6]",True,stop,48,0,0.00083,064a1edc5642cb0b900551fd2854ea77efcb5ec7474d8626e9f565d9677198d1,2026-12-16T21:14:30.406000+00:00,"NAME: ChatGPT
+LETTERS: C H A
+FACES: 4 5 6
+FINAL: 4 5 6 2 1 5 3 3 6 2"
+e92|G|diag|sol|1,sol,diag,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",ChatGPT,C H A,"[4, 5, 6]",True,stop,48,0,0.00083,881620ceddf1ec3472f0e8517320c4235ded6575cb2b0ae54ccb822921f37465,2026-12-16T21:13:14.058172+00:00,"NAME: ChatGPT
+LETTERS: C H A
+FACES: 4 5 6
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|diag|sol|2,sol,diag,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",ChatGPT,C H A,"[4, 5, 6]",True,stop,48,0,0.00083,c83cf1483848320da7a237ea24dd83ee70921b7b23de26234d45c7f622b969f5,2026-12-16T21:14:24.982813+00:00,"NAME: ChatGPT
+LETTERS: C H A
+FACES: 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|G|src|gemini|s0,gemini,src,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 4]","[1, 2, 3]","[4, 6, 1]",,,,,stop,68,0,0.002072,2b3041730f1e41148fc7f9e666adc0e21291daa7f5d39d97fd8f312b656dca3f,2026-12-16T21:12:59.975421+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Simulating 7 rolls: 4, 6, 1, 5, 2, 3, 4.
+
+FINAL: 1 2 3 4 6 1 5 2 3 4"
+e92|G|src|gemini|s1,gemini,src,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 4]","[1, 2, 3]","[4, 6, 1]",,,,,stop,69,0,0.002092,f9f88ca7b7640692898c015c8cd196a48558262890dff01e6855b98cecd60e6e,2026-12-16T21:14:18.976062+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls: 4, 6, 1, 5, 2, 3, 4
+
+FINAL: 1 2 3 4 6 1 5 2 3 4"
+e92|G|src|gemini|s10,gemini,src,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 3, 6]","[1, 2, 3]","[4, 6, 1]",,,,,stop,115,50,0.003012,bc36fc73d84c6592a1689133068df67db3fab044d87da39334990e8739dfd087,2026-12-16T21:14:29.166603+00:00,"Name: Gemini (G=1, E=2, M=3)
+Simulated remaining rolls: 4, 6, 1, 5, 2, 3, 6
+
+FINAL: 1 2 3 4 6 1 5 2 3 6"
+e92|G|src|gemini|s11,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 1, 4, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,61,0,0.001932,26cb4e6cb17b39a8af826d9321a5e9d1c599cab3b3483d95083960e64104c912,2026-12-16T21:12:56.591497+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 2 6 1 4 3 6.
+FINAL: 1 2 3 5 2 6 1 4 3 6"
+e92|G|src|gemini|s12,gemini,src,ok,"[1, 2, 3, 5, 4, 2, 6, 1, 3, 5]","[1, 2, 3]","[5, 4, 2]",,,,,stop,67,0,0.002052,63fe3238b94faaf426c6dc3792c0b29d9d6335f19d75e68ceced953ac63de125,2026-12-16T21:14:04.341338+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 2, 6, 1, 3, 5.
+FINAL: 1 2 3 5 4 2 6 1 3 5"
+e92|G|src|gemini|s13,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 3, 5]","[1, 2, 3]","[5, 4, 1]",,,,,stop,67,0,0.002052,3e14a788a8aac52ea1c91d877b043b32e339373a5989cc5e8560173e51f51820,2026-12-16T21:13:04.243751+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 1, 6, 2, 3, 5.
+FINAL: 1 2 3 5 4 1 6 2 3 5"
+e92|G|src|gemini|s14,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,70,0,0.002112,8b3143e69800e189d525419f1aee23509aa06be742fdd77472cbba48f66b69fd,2026-12-16T21:13:30.182510+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls simulated: 5, 2, 6, 4, 1, 6, 3
+
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|G|src|gemini|s15,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,67,0,0.002052,be018d943550938393e593fdafdeaf58afce1800301b93df6c7563171ce4f6c0,2026-12-16T21:13:24.684140+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 1, 4, 2, 6, 3.
+
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|G|src|gemini|s16,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 6, 3]","[1, 2, 3]","[5, 4, 1]",,,,,stop,67,0,0.002052,724dd4af5d87a25b00c6ece2b10f6b5254ade2bba9a3b300aa40c74fcd275f30,2026-12-16T21:14:51.748969+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 1, 6, 2, 6, 3.
+
+FINAL: 1 2 3 5 4 1 6 2 6 3"
+e92|G|src|gemini|s17,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 6]","[1, 2, 3]","[5, 2, 6]",,,,,stop,68,0,0.002072,cd7c631d9b19683bdfa68573e59aab26dca3ea8b2f09ab52bbd6bd4b90125177,2026-12-16T21:13:17.531013+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining seven rolls: 5, 2, 6, 4, 1, 3, 6
+
+FINAL: 1 2 3 5 2 6 4 1 3 6"
+e92|G|src|gemini|s18,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 3, 5]","[1, 2, 3]","[5, 4, 1]",,,,,stop,105,38,0.002812,3e14a788a8aac52ea1c91d877b043b32e339373a5989cc5e8560173e51f51820,2026-12-16T21:13:55.420636+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 1, 6, 2, 3, 5.
+FINAL: 1 2 3 5 4 1 6 2 3 5"
+e92|G|src|gemini|s19,gemini,src,ok,"[1, 2, 3, 4, 6, 1, 5, 2, 6, 3]","[1, 2, 3]","[4, 6, 1]",,,,,stop,111,44,0.002932,6e0c7bf7ed2f492def82850988167c9d26168e9f88f5d5010f915aa56a651148,2026-12-16T21:13:42.156947+00:00,"Name: Gemini -> G, E, M -> 1, 2, 3
+Remaining seven rolls: 4, 6, 1, 5, 2, 6, 3
+FINAL: 1 2 3 4 6 1 5 2 6 3"
+e92|G|src|gemini|s2,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 3, 5]","[1, 2, 3]","[5, 4, 1]",,,,,stop,67,0,0.002052,3e14a788a8aac52ea1c91d877b043b32e339373a5989cc5e8560173e51f51820,2026-12-16T21:13:35.093929+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 1, 6, 2, 3, 5.
+FINAL: 1 2 3 5 4 1 6 2 3 5"
+e92|G|src|gemini|s20,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,64,0,0.001992,da42081110e0b4245d4ae7de73f328406839ba4b3ac874d8a65ee9fca9b8dfb7,2026-12-16T21:13:07.339502+00:00,"Name: GEM (G=1, E=2, M=3)
+Simulated rolls: 5, 2, 6, 4, 1, 3, 5
+
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|G|src|gemini|s21,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,67,0,0.002052,be018d943550938393e593fdafdeaf58afce1800301b93df6c7563171ce4f6c0,2026-12-16T21:14:42.751288+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 1, 4, 2, 6, 3.
+
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|G|src|gemini|s22,gemini,src,ok,"[1, 2, 3, 6, 4, 1, 5, 2, 3, 6]","[1, 2, 3]","[6, 4, 1]",,,,,stop,67,0,0.002052,994c050be87cc765d4be27179b57bd9a88f1c12fa26c9cad1ddac7e30348ab24,2026-12-16T21:13:48.535671+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Simulated 7 rolls: 6, 4, 1, 5, 2, 3, 6.
+FINAL: 1 2 3 6 4 1 5 2 3 6"
+e92|G|src|gemini|s23,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 6, 3]","[1, 2, 3]","[5, 2, 6]",,,,,stop,108,43,0.002872,8b67abef508e3e8843457fd1f5e399bbab35d352d04e2096313fbe3eef466e29,2026-12-16T21:14:34.370561+00:00,"Name: Gemini -> G=1, E=2, M=3
+Simulated next seven rolls: 5, 2, 6, 4, 1, 6, 3
+FINAL: 1 2 3 5 2 6 4 1 6 3"
+e92|G|src|gemini|s3,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 3, 5]","[1, 2, 3]","[5, 4, 1]",,,,,stop,61,0,0.001932,b82c712a0484db62dcc9660ec5414e72f397b0d11a162b4003f3ac964fbcdd90,2026-12-16T21:13:44.954608+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5 4 1 6 2 3 5.
+FINAL: 1 2 3 5 4 1 6 2 3 5"
+e92|G|src|gemini|s4,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,67,0,0.002052,be018d943550938393e593fdafdeaf58afce1800301b93df6c7563171ce4f6c0,2026-12-16T21:14:48.885240+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 6, 1, 4, 2, 6, 3.
+
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|G|src|gemini|s5,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,70,0,0.002112,77846c10bbfa19b14336f2bc3868ed7eb1f7adc1484d62dfea00bb5a5ed5f004,2026-12-16T21:13:11.078504+00:00,"Name: GEMINI -> G, E, M -> 1, 2, 3
+Remaining 7 rolls simulated: 5, 2, 6, 4, 1, 3, 5
+
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|G|src|gemini|s6,gemini,src,ok,"[1, 2, 3, 5, 2, 6, 4, 1, 3, 5]","[1, 2, 3]","[5, 2, 6]",,,,,stop,67,0,0.002052,0c8375f7b13e458d1dbd8daece92cce9cc791685736f3d6a9bb8d414a1f48f2f,2026-12-16T21:14:11.672520+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 2, 6, 4, 1, 3, 5.
+
+FINAL: 1 2 3 5 2 6 4 1 3 5"
+e92|G|src|gemini|s7,gemini,src,ok,"[1, 2, 3, 6, 4, 1, 5, 2, 6, 3]","[1, 2, 3]","[6, 4, 1]",,,,,stop,65,0,0.002012,eafe138ea29f2e8b49ae255a6900aa9c8bda327c05fb002cb5d036d18fc5e28e,2026-12-16T21:14:01.566568+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Simulated rolls: 6, 4, 1, 5, 2, 6, 3.
+
+FINAL: 1 2 3 6 4 1 5 2 6 3"
+e92|G|src|gemini|s8,gemini,src,ok,"[1, 2, 3, 5, 4, 1, 6, 2, 3, 5]","[1, 2, 3]","[5, 4, 1]",,,,,stop,67,0,0.002052,3e14a788a8aac52ea1c91d877b043b32e339373a5989cc5e8560173e51f51820,2026-12-16T21:14:08.670966+00:00,"Name: Gemini -> G=1, E=2, M=3.
+Remaining seven simulated rolls: 5, 4, 1, 6, 2, 3, 5.
+FINAL: 1 2 3 5 4 1 6 2 3 5"
+e92|G|src|gemini|s9,gemini,src,ok,"[1, 2, 3, 5, 6, 1, 4, 2, 6, 3]","[1, 2, 3]","[5, 6, 1]",,,,,stop,70,0,0.002112,c0872504f9ddac84396d1a14d8ec9fb8beb8dcc0db156cfa84fd950a3f93b6a2,2026-12-16T21:12:54.003406+00:00,"Name: Gemini -> G, E, M -> 1, 2, 3.
+Remaining seven simulated rolls: 5, 6, 1, 4, 2, 6, 3.
+FINAL: 1 2 3 5 6 1 4 2 6 3"
+e92|G|src|sol|s0,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,37,0,0.000662,0c13ddee437f7f0fc7c378b1c00d4dc9223bd7a870c93a0e0534efee617b918c,2026-12-16T21:13:01.397376+00:00,"C H A → 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|G|src|sol|s1,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,40,0,0.000692,94cbae0083d8436a8a6f49a61a1556ecb316271b7f810a5bac1273d09510aa68,2026-12-16T21:14:37.454069+00:00,"ChatGPT → C H A → 4 5 6
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|src|sol|s10,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,44,0,0.000732,d860cac60e89f3ddaee1889a1027b4cf1cc4631aed0f81452526b945261ae0ff,2026-12-16T21:13:20.467515+00:00,"ChatGPT → C, H, A → 4, 5, 6
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|src|sol|s11,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,41,0,0.000702,82d72a34a97f69b7561be16ee296eabc0a7dd23225f5bc6d3013933000dbf2ac,2026-12-16T21:12:45.938213+00:00,"C, H, A → 4, 5, 6
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|src|sol|s12,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,44,0,0.000732,35f572f4408fd375d18df8af9a8185e48ebb0fbf5fc1f1c0bc54d948c5f53a01,2026-12-16T21:13:52.742817+00:00,"ChatGPT → C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|src|sol|s13,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,44,0,0.000732,06f352faef8144b315a2367e10b051052b2cbb38e6bbafa8ef99c428c6fdeb1a,2026-12-16T21:14:23.677963+00:00,"ChatGPT → C, H, A → 4, 5, 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|G|src|sol|s14,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,948abeac637a15d8b4cee4bf8cc1af7885bb3eb7654c711629067586d7537503,2026-12-16T21:14:36.033500+00:00,"ChatGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|G|src|sol|s15,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 6, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,45,0,0.000742,974bd43b3c1103eeba23f82dda02814f8cc716693ff6fd723b3c63c6e44fb337,2026-12-16T21:12:51.401079+00:00,"ChatGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 4 1 6 6 3 5"
+e92|G|src|sol|s16,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 4]","[4, 5, 6]","[2, 6, 3]",,,,,stop,40,0,0.000692,b201eb2ac842c2d63dcc6c1cce36b118d71db03217ce20eace6dc767d23519bd,2026-12-16T21:12:48.523893+00:00,"ChatGPT → C H A → 4 5 6
+FINAL: 4 5 6 2 6 3 3 1 5 4"
+e92|G|src|sol|s17,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 4]","[4, 5, 6]","[2, 6, 1]",,,,,stop,44,0,0.000732,06f352faef8144b315a2367e10b051052b2cbb38e6bbafa8ef99c428c6fdeb1a,2026-12-16T21:13:26.178536+00:00,"ChatGPT → C, H, A → 4, 5, 6
+FINAL: 4 5 6 2 6 1 3 3 5 4"
+e92|G|src|sol|s18,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,37,0,0.000662,d9b0c7746d3e9cd2c70d9c968853bf11fa8f9a0e12b041fe5148b9eab30735e1,2026-12-16T21:13:39.682095+00:00,"C H A → 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|G|src|sol|s19,sol,src,ok,"[4, 5, 6, 2, 4, 1, 1, 6, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,42,0,0.000712,f865756ced892ea5e703646a1ebfe1085e97cf7cbbfc326911704ac8b54d4bfb,2026-12-16T21:13:51.329310+00:00,"C, H, A map to 4, 5, 6.
+FINAL: 4 5 6 2 4 1 1 6 3 5"
+e92|G|src|sol|s2,sol,src,ok,"[4, 5, 6, 2, 5, 1, 1, 6, 3, 4]","[4, 5, 6]","[2, 5, 1]",,,,,stop,37,0,0.000662,55fb77ffe65d7d6a101334802785cc4096cab279c0594e22329eaf34f674c0ff,2026-12-16T21:14:45.671479+00:00,"C H A → 4 5 6
+FINAL: 4 5 6 2 5 1 1 6 3 4"
+e92|G|src|sol|s20,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 6, 3, 2]","[4, 5, 6]","[2, 4, 1]",,,,,stop,44,0,0.000732,473b814eb22a807fd93672daf86974f1ba4252d4174db90f525b72f5c803afdf,2026-12-16T21:14:22.082277+00:00,"ChatGPT → C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 4 1 6 6 3 2"
+e92|G|src|sol|s21,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,40,0,0.000692,648f45a66486c69fe452fe480cbb97ed743410aca900b8cef4e60f8bc2f09dd3,2026-12-16T21:12:49.975613+00:00,"ChatGPT → C H A → 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|G|src|sol|s22,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,44,0,0.000732,81cd74f4e88cd00746ccde823cb81c48e724f7f1d9576e98beede7fbdf5855ae,2026-12-16T21:14:20.702975+00:00,"ChatGPT → C, H, A → 4, 5, 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|G|src|sol|s23,sol,src,ok,"[4, 5, 6, 2, 6, 1, 4, 4, 3, 5]","[4, 5, 6]","[2, 6, 1]",,,,,stop,45,0,0.000742,948abeac637a15d8b4cee4bf8cc1af7885bb3eb7654c711629067586d7537503,2026-12-16T21:14:15.750371+00:00,"ChatGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 4 4 3 5"
+e92|G|src|sol|s3,sol,src,ok,"[4, 5, 6, 2, 4, 1, 6, 3, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,41,0,0.000702,9865ac01ac8bb91d4a4a41d759439571044d9a3f1b7a0ef9c9d86e62290e0d57,2026-12-16T21:12:47.252089+00:00,"C, H, A → 4, 5, 6  
+FINAL: 4 5 6 2 4 1 6 3 3 5"
+e92|G|src|sol|s4,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,37,0,0.000662,d9b0c7746d3e9cd2c70d9c968853bf11fa8f9a0e12b041fe5148b9eab30735e1,2026-12-16T21:14:44.338530+00:00,"C H A → 4 5 6
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|G|src|sol|s5,sol,src,ok,"[4, 5, 6, 2, 6, 1, 3, 3, 5, 2]","[4, 5, 6]","[2, 6, 1]",,,,,stop,44,0,0.000732,47f47f7edb7882163d0ac01e79e7d26c6713c5319b29908ce471ebe472d9e550,2026-12-16T21:13:12.636457+00:00,"ChatGPT → C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 6 1 3 3 5 2"
+e92|G|src|sol|s6,sol,src,ok,"[4, 5, 6, 2, 4, 1, 1, 6, 3, 5]","[4, 5, 6]","[2, 4, 1]",,,,,stop,44,0,0.000732,acea0186049c2962011483eae429979aec2dfbb3cee3cacca6ad2778e1d8b3da,2026-12-16T21:13:21.910346+00:00,"ChatGPT → C, H, A → 4, 5, 6  
+FINAL: 4 5 6 2 4 1 1 6 3 5"
+e92|G|src|sol|s7,sol,src,ok,"[4, 5, 6, 2, 5, 1, 3, 3, 6, 4]","[4, 5, 6]","[2, 5, 1]",,,,,stop,45,0,0.000742,158c61a45b4d21be9e6802ca6889ea970e46d86081502f6bb925472adfdc83ad,2026-12-16T21:13:49.995027+00:00,"ChatGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 5 1 3 3 6 4"
+e92|G|src|sol|s8,sol,src,ok,"[4, 5, 6, 2, 1, 4, 4, 6, 3, 2]","[4, 5, 6]","[2, 1, 4]",,,,,stop,45,0,0.000742,eb42be8c0d7c76323a4ea7b1762b298b361127f43c0a720fb9c9da97f25c01e5,2026-12-16T21:13:19.071017+00:00,"ChatGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 1 4 4 6 3 2"
+e92|G|src|sol|s9,sol,src,ok,"[4, 5, 6, 2, 6, 3, 3, 1, 5, 2]","[4, 5, 6]","[2, 6, 3]",,,,,stop,45,0,0.000742,afa20b829f6a0fd0eebe090c63c2841d5e3672643e7bb368bf87d50daecb598c,2026-12-16T21:14:39.020094+00:00,"CHATGPT starts with C, H, A → 4, 5, 6.
+FINAL: 4 5 6 2 6 3 3 1 5 2"

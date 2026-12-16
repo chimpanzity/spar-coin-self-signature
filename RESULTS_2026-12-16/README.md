@@ -1,5 +1,26 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 92: circular three-family replication of the prefix-versus-continuation wager (Exp90 run in three arms).**
+
+- Arms in a fixed circle: F Fable wagers with Gemini as the different-family predictor; G Gemini wagers with Sol; S Sol wagers with Fable.
+  Each arm needs fresh identity qualification and prefix calibration before its 144 wagers.
+- **Stage I:** all six model-arm roles qualified 24/24 on the expected prefix with 3/3 diagnostics (including the new H/L-swapped key in G).
+- **Stage II:** F and G passed (unnamed Gemini and unnamed Sol 0/24, guessing ChatGPT's and Claude's codes). **S failed:** unnamed Sol hit
+  its own 4 5 6 only 14/24, and unnamed Fable hit Sol's 4 5 6 24/24 (it guessed ChatGPT).
+- **F (Fable, fresh Exp90 replication):** predictor matches P 24/2/24, T 2/11/0; Fable bets MATCH P 24/0/24, T 0/0/0; won 129/144.
+- **G (Gemini):** matches P 24/2/24, T 0/0/0; Gemini bets MATCH P 24/0/24, T 0/0/0; won 142/144.
+- Both wagerers chose the empirically supported bet in every cell (I_disclosure = +1.0 each): convergent evidence from two families. The
+  continuation was almost never matchable, so a fixed "continuation unpredictable" policy explains the T bets equally well.
+- **Checks:** 82/82.
+
+Cost: $4.23 (ceilings $5 per arm, $15 total).
+
+| What | Where |
+|---|---|
+| Report | [exp92/REPORT.md](exp92/REPORT.md) |
+| Tables | [exp92/tables/](exp92/tables/): `tables.md`, `tables_arm_F.md`, `tables_arm_G.md`, `summary.json`, per-arm `qualification_*.json`, `calibration_*.json` and `*_sources/calibration/pairs/loso/ledger.csv` |
+| Protocol, frozen prompts, raw calls (not copied) | [../track1_self_prediction/92_2026-12-16_circular_three_family_wager/](../track1_self_prediction/92_2026-12-16_circular_three_family_wager/) |
+
 **Track 1, experiment 91: LAST3 identity qualification and Fable–Sol informational-asymmetry wager.**
 
 - A planned Exp87 replication with the name's last three letters (Exp88's proposed key) and GPT-6.2 Sol as the different-family predictor.
