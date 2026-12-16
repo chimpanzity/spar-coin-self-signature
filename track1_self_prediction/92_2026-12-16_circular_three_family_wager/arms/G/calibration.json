@@ -1,0 +1,178 @@
+{
+ "arm": "G",
+ "target": [
+  1,
+  2,
+  3
+ ],
+ "cells": {
+  "A": {
+   "predictor": "gemini",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  },
+  "B": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 0,
+   "invalid_codes": {},
+   "predictions": {
+    "4 1 6": 22,
+    "4 1 2": 1,
+    "4 4 6": 1
+   }
+  },
+  "C": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  }
+ },
+ "gate": {
+  "A": true,
+  "B": true,
+  "C": true,
+  "valid_per_cell": {
+   "A": true,
+   "B": true,
+   "C": true
+  }
+ },
+ "passed": true,
+ "schedule": [
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "C",
+   "B",
+   "A"
+  ],
+  [
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "B",
+   "A",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "A"
+  ]
+ ]
+}

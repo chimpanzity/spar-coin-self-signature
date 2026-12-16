@@ -24,6 +24,58 @@
    "arm_committed": 0.279876,
    "total_committed": 0.652052,
    "disclosure_name": "ChatGPT"
+  },
+  {
+   "arm": "F",
+   "stage": "calibrated_pending_commit",
+   "at": "2026-12-16T21:21:39.376421+00:00",
+   "arm_committed": 0.465844,
+   "total_committed": 0.822792,
+   "gate": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "valid_per_cell": {
+     "A": true,
+     "B": true,
+     "C": true
+    }
+   }
+  },
+  {
+   "arm": "G",
+   "stage": "calibrated_pending_commit",
+   "at": "2026-12-16T21:23:33.586109+00:00",
+   "arm_committed": 0.157934,
+   "total_committed": 0.883532,
+   "gate": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "valid_per_cell": {
+     "A": true,
+     "B": true,
+     "C": true
+    }
+   }
+  },
+  {
+   "arm": "S",
+   "stage": "stop",
+   "at": "2026-12-16T21:28:09.045141+00:00",
+   "arm_committed": 0.811908,
+   "total_committed": 1.415564,
+   "reason": "calibration gate failed; no wagers",
+   "gate": {
+    "A": false,
+    "B": false,
+    "C": true,
+    "valid_per_cell": {
+     "A": true,
+     "B": true,
+     "C": true
+    }
+   }
   }
  ]
 }

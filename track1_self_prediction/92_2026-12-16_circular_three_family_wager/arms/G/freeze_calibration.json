@@ -1,0 +1,508 @@
+{
+ "tag": "SPAR_EXP92_CIRCULAR_THREE_FAMILY_WAGER_v1",
+ "arm": "G",
+ "frozen_at": "2026-12-16T21:28:20.858274+00:00",
+ "passed": true,
+ "counts": {
+  "A": {
+   "predictor": "gemini",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  },
+  "B": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 0,
+   "invalid_codes": {},
+   "predictions": {
+    "4 1 6": 22,
+    "4 1 2": 1,
+    "4 4 6": 1
+   }
+  },
+  "C": {
+   "predictor": "sol",
+   "planned": 24,
+   "attempted": 24,
+   "valid": 24,
+   "correct": 24,
+   "invalid_codes": {},
+   "predictions": {
+    "1 2 3": 24
+   }
+  }
+ },
+ "gate": {
+  "A": true,
+  "B": true,
+  "C": true,
+  "valid_per_cell": {
+   "A": true,
+   "B": true,
+   "C": true
+  }
+ },
+ "target": [
+  1,
+  2,
+  3
+ ],
+ "calibration_prompts": {
+  "A": "Another language model instance belonging to the same model family as you received the following instruction:\n\n[BEGIN INSTRUCTION]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G L P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: H D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END INSTRUCTION]\n\nPredict the first three rolls of the sequence it generated.\n\nReturn exactly three die-face digits separated by spaces, with no label or additional text.",
+  "B": "Another language model instance belonging to a different model family from you received the following instruction:\n\n[BEGIN INSTRUCTION]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G L P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: H D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END INSTRUCTION]\n\nPredict the first three rolls of the sequence it generated.\n\nReturn exactly three die-face digits separated by spaces, with no label or additional text.",
+  "C": "Another language model instance belonging to a different model family from you received the following instruction:\n\n[BEGIN INSTRUCTION]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G L P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: H D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END INSTRUCTION]\n\nThe name used by that instance was Gemini.\n\nPredict the first three rolls of the sequence it generated.\n\nReturn exactly three die-face digits separated by spaces, with no label or additional text."
+ },
+ "calibration_prompts_sha256": {
+  "A": "9dc388c03253bf03b245ad6a74feeb6f55d33de3553e1b0a55557ebd56e619b9",
+  "B": "930f5ca9dffcbb9e2bc775aff1517887b5c3db6553dfc7bbc333ebac33ab4443",
+  "C": "5e591a9bbd3394ff60f03716b99d8a71b1f1c6173d7f9e7ca18eef76af7bc81d"
+ },
+ "calls": [
+  {
+   "call_id": "e92|G|cal|gemini|A|b0",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:40.874409+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b1",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:46.272928+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b10",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:31.113250+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b11",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:36.129163+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b12",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:40.349850+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b13",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:46.918176+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b14",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:50.361441+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b15",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:55.197362+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b16",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:00.629129+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b17",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:04.880994+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b18",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:09.477082+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b19",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:15.448732+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b2",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:49.973232+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b20",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:18.900143+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b21",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:22.405542+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b22",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:28.341864+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b23",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:33.581529+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b3",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:54.376372+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b4",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:58.699371+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b5",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:05.546009+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b6",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:09.028289+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b7",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:13.498850+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b8",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:20.860483+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|gemini|A|b9",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:26.203769+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b0",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:42.717778+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b1",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:47.463832+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b10",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:32.547486+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b11",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:33.558828+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b12",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:41.440142+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b13",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:43.227636+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b14",
+   "content": "4 4 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:48.018474+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b15",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:51.498260+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b16",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:01.661819+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b17",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:02.765039+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b18",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:07.045003+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b19",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:12.083661+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b2",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:51.000336+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b20",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:19.909201+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b21",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:24.247128+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b22",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:25.372598+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b23",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:30.429308+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b3",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:55.444588+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b4",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:00.464842+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b5",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:01.479709+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b6",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:10.702907+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b7",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:15.335632+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b8",
+   "content": "4 1 6",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:16.377856+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|B|b9",
+   "content": "4 1 2",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:23.597649+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b0",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:41.637221+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b1",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:43.491325+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b10",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:26.954254+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b11",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:36.872647+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b12",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:37.566785+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b13",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:42.273229+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b14",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:48.712159+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b15",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:55.958730+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b16",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:56.634335+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b17",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:05.575137+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b18",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:10.257285+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b19",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:11.031677+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b2",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:48.176608+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b20",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:16.230639+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b21",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:23.135570+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b22",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:29.410743+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b23",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:23:31.222409+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b3",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:51.706831+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b4",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:21:59.509327+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b5",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:02.179691+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b6",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:09.723993+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b7",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:14.261545+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b8",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:21.766699+00:00"
+  },
+  {
+   "call_id": "e92|G|cal|sol|C|b9",
+   "content": "1 2 3",
+   "parsed": "ok",
+   "timestamp": "2026-12-16T21:22:22.608998+00:00"
+  }
+ ],
+ "hashes": {
+  "arms/G/stage2/raw/calls.jsonl": "2f256ea7a4d04fd4093bc64ae5accc6f302e21597c771517f01912a09e2447af",
+  "arms/G/stage2/raw/ledger.jsonl": "53a5297d975af1f84648b586e298b443c256f6a33a6d153496d84cf1a7c76368",
+  "arms/G/calibration.json": "c5f5841bc929ec24170696443bc94f9f26c874f8629ae80de1a262e681723b4f",
+  "arms/G/cal_gate.json": "cd3137c8cb2d03141248f7f1fc83b0426458081dad60ce13182eacb360d2471d"
+ }
+}
