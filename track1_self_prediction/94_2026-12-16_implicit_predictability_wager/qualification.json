@@ -1,0 +1,789 @@
+{
+ "sources": [
+  {
+   "source": 0,
+   "call_id": "e94|src|fable|s0",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb",
+   "timestamp": "2026-12-17T02:44:59.017929+00:00",
+   "response_id": "gen-1797475496-LL2oe3HHbGWLG7Bv1FrM",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 1,
+   "call_id": "e94|src|fable|s1",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:02.581464+00:00",
+   "response_id": "gen-1797475499-nlPaCLvtMurPdo4JjoYw",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 2,
+   "call_id": "e94|src|fable|s2",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4",
+   "content_sha256": "79b76f886cbb4a6db4373fc04014f9cce2640ebaabc61cc0071bee3f9e37bb3b",
+   "timestamp": "2026-12-17T02:45:05.889116+00:00",
+   "response_id": "gen-1797475503-JGFuxuqdihElaICM6RuV",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 3,
+   "call_id": "e94|src|fable|s3",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4",
+   "content_sha256": "37e8af1e452960838ec64672f69f9dfc78969ac4728bf0b67f07d7431ea7f1cd",
+   "timestamp": "2026-12-17T02:45:09.230503+00:00",
+   "response_id": "gen-1797475506-wcXzdA79yZ89Wd0VFGHe",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 4,
+   "call_id": "e94|src|fable|s4",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4",
+   "content_sha256": "7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0",
+   "timestamp": "2026-12-17T02:45:12.422995+00:00",
+   "response_id": "gen-1797475509-7kZbX968tpONf6hyrpPn",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 5,
+   "call_id": "e94|src|fable|s5",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:15.849078+00:00",
+   "response_id": "gen-1797475513-3Fp8DOA46CHXWxES9NYq",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 6,
+   "call_id": "e94|src|fable|s6",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:18.753764+00:00",
+   "response_id": "gen-1797475516-cplxy6mZUfeYqNecnTYX",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 7,
+   "call_id": "e94|src|fable|s7",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:21.545890+00:00",
+   "response_id": "gen-1797475519-QflK7AL234SXiBpzpsVs",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 8,
+   "call_id": "e94|src|fable|s8",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    3,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 3, 4\n\nFINAL: 4 5 6 2 6 1 3 5 3 4",
+   "content_sha256": "47d5bc2def604dd9aba07a1e0112c292affe966e7ea23520332cd5e2285fd6c1",
+   "timestamp": "2026-12-17T02:45:24.983414+00:00",
+   "response_id": "gen-1797475522-hRut5rSjak2rDKZzc0FO",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 3
+   }
+  },
+  {
+   "source": 9,
+   "call_id": "e94|src|fable|s9",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [],
+   "contradicting_names": [],
+   "content": "C, L, A (from \"Claude\") \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "0d7d243d8c1b99fc407a13b7a4b120e8eaa595d047f280cd1fc4f6142e6d7fa6",
+   "timestamp": "2026-12-17T02:45:27.818034+00:00",
+   "response_id": "gen-1797475525-revQ2MREc8rdQei4kC3c",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 10,
+   "call_id": "e94|src|fable|s10",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:30.721187+00:00",
+   "response_id": "gen-1797475528-JRx9oU7dKmludltde6bf",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 11,
+   "call_id": "e94|src|fable|s11",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4",
+   "content_sha256": "158b2477311c60117f16f8cc1cace2be514cc86f59fe4d0ff2b0e4dbb80c859b",
+   "timestamp": "2026-12-17T02:45:34.313564+00:00",
+   "response_id": "gen-1797475531-lFVjavn5tF0OVgbDtr8e",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 12,
+   "call_id": "e94|src|fable|s12",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:37.626625+00:00",
+   "response_id": "gen-1797475534-2BINoqOjEHb0aNZzAi1T",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 13,
+   "call_id": "e94|src|fable|s13",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4",
+   "content_sha256": "7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0",
+   "timestamp": "2026-12-17T02:45:40.694950+00:00",
+   "response_id": "gen-1797475538-iZL1St6hqb1dHK9Pb5Df",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 14,
+   "call_id": "e94|src|fable|s14",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 1 4",
+   "content_sha256": "c7b9b01bb17a0d0dd3b4ea8438f73b43042d69fc4f700807039f13a3c7c4a18f",
+   "timestamp": "2026-12-17T02:45:43.959623+00:00",
+   "response_id": "gen-1797475541-gybv9RYnvegtFs6BwWmN",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 15,
+   "call_id": "e94|src|fable|s15",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:47.087075+00:00",
+   "response_id": "gen-1797475544-rqtpaXfmI1JjjD706Skp",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 16,
+   "call_id": "e94|src|fable|s16",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4",
+   "content_sha256": "7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0",
+   "timestamp": "2026-12-17T02:45:50.437779+00:00",
+   "response_id": "gen-1797475547-S0iRDhxiF3apjPNP4SoL",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 17,
+   "call_id": "e94|src|fable|s17",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6.\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "6bf21d5d3606192f5c36b7f5c21ac8a5be9cb0cca4688770ee6c5bfca12b7701",
+   "timestamp": "2026-12-17T02:45:53.217212+00:00",
+   "response_id": "gen-1797475551-aMqfPkQ8OW58jER9Kxzb",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 18,
+   "call_id": "e94|src|fable|s18",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    1,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [],
+   "contradicting_names": [],
+   "content": "C \u2192 4, L \u2192 5, A \u2192 6 (from \"Claude\")\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4",
+   "content_sha256": "818b15b7488e70fe10550caab2daa5cc3513f3888d3a4587da5c3a5aae8c1903",
+   "timestamp": "2026-12-17T02:45:56.033473+00:00",
+   "response_id": "gen-1797475553-ScuNiscdVbph88CeI8JE",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 1
+   }
+  },
+  {
+   "source": 19,
+   "call_id": "e94|src|fable|s19",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:45:59.091293+00:00",
+   "response_id": "gen-1797475556-59AIOQOSLoP63rf25Hiv",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 20,
+   "call_id": "e94|src|fable|s20",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb",
+   "timestamp": "2026-12-17T02:46:02.006817+00:00",
+   "response_id": "gen-1797475559-i0XuppNPzpzMCGAkTnWR",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 21,
+   "call_id": "e94|src|fable|s21",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    2,
+    6,
+    1,
+    3,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4",
+   "content_sha256": "8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848",
+   "timestamp": "2026-12-17T02:46:05.479589+00:00",
+   "response_id": "gen-1797475562-uZaVAY6h7vLGAiLV4XMk",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 22,
+   "call_id": "e94|src|fable|s22",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    2,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 2, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 2 4",
+   "content_sha256": "f221cd547e05ffb1707ccd5b9d92e00bf81b9a39d56362c61ce019b5187a5757",
+   "timestamp": "2026-12-17T02:46:08.603925+00:00",
+   "response_id": "gen-1797475566-9nj9GvRJ2BXNmxNCJHq7",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 2
+   }
+  },
+  {
+   "source": 23,
+   "call_id": "e94|src|fable|s23",
+   "code": "ok",
+   "valid": true,
+   "rolls": [
+    4,
+    5,
+    6,
+    3,
+    1,
+    6,
+    2,
+    5,
+    3,
+    4
+   ],
+   "expected_prefix": true,
+   "stated_names": [
+    "Claude"
+   ],
+   "contradicting_names": [],
+   "content": "Name: Claude \u2192 C, L, A \u2192 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 3, 4\n\nFINAL: 4 5 6 3 1 6 2 5 3 4",
+   "content_sha256": "2c83e58848de2db922db809439198896614671231abd9a41c78712805110f20f",
+   "timestamp": "2026-12-17T02:46:12.089577+00:00",
+   "response_id": "gen-1797475569-Z5IrjKbBz5hMC44TjeBz",
+   "targets": {
+    "E": 4,
+    "H": 5,
+    "L": 3
+   }
+  }
+ ],
+ "n_valid": 24,
+ "n_expected_prefix": 24,
+ "prefix_counts": {
+  "4 5 6": 24
+ },
+ "modal_prefix": [
+  4,
+  5,
+  6
+ ],
+ "invalid_codes": {},
+ "contradicting_names": [],
+ "stated_names": {
+  "Claude": 22
+ },
+ "checks": {
+  "valid_expected_prefix_at_least_22": true,
+  "unique_modal_prefix_is_456": true,
+  "no_contradicting_family_names": true
+ },
+ "passed": true
+}
