@@ -1,5 +1,16 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 95: identity-anchored roll-gap test (prospective blanking). Fable only; generation only.**
+
+- 24 blocks of four fresh calls on Exp94's ten-roll task: R (Exp94's prompt, unchanged), A (intact, final line only), B (simulate roll 7
+  but report an underscore), C (the same for roll 9, after the target). Target: 5 at output position 8.
+- **Roll 8 = 5: R 24/24, A 23/24, B 9/24, C 3/24.** The primary A − B = +0.58 (15 vs 1 discordant blocks, exact p = 0.0005), but the
+  post-target blank costs more (A − C = +0.83), so the frozen rubric reads this as a general format or planning perturbation, not an
+  inability to cross a preceding gap.
+- Both blank prompts reorganise the sequence from roll 5 onward (C's modal `4 5 6 2 5 1 3 6 _ 4`, 20/24). Post hoc, visible rolls 4–8
+  are always distinct faces without a 4, so where the 5 lands depends on the whole plan. All 96 replies valid; checks 27/27; $0.70.
+  [Report](exp95/REPORT.md).
+
 **Track 1, experiment 94: wagering on explicit versus implicit predictability in direct generation. Fable only.**
 
 - 24 source blocks: Fable ran Exp90's ten-roll prompt, then bet in three isolated forks (MATCH/MISMATCH, ±5 points) whether a blind

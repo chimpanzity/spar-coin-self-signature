@@ -1,0 +1,25 @@
+block,order,R,R_eligible,R_hit,A,A_eligible,A_hit,B,B_eligible,B_hit,C,C_eligible,C_hit
+0,A C R B,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+1,C A B R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+2,B A R C,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 3 4,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 3 1 6 2 5 _ 2,True,True
+3,A B R C,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+4,C A R B,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 3 4,True,True,4 5 6 3 1 6 _ 2 5 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+5,A R B C,4 5 6 2 6 1 3 5 3 1,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 6 1 3 5 _ 4,True,True
+6,C R A B,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 _ 3 5 2,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+7,R B C A,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 3 1 6 2 5 1 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+8,B A C R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 3 1,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+9,R A B C,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 3 1,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 6 1 3 5 _ 4,True,True
+10,B C R A,4 5 6 3 1 6 2 5 1 4,True,True,4 5 6 2 6 1 3 5 1 4,True,True,4 5 6 2 5 1 _ 3 6 2,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+11,R A C B,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 5 1 3 6 3 2,True,False,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+12,C R B A,4 5 6 2 6 1 3 5 1 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+13,R B C A,4 5 6 3 1 6 2 5 1 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+14,B A C R,4 5 6 2 6 1 3 5 1 4,True,True,4 5 6 2 6 1 3 5 3 1,True,True,4 5 6 2 5 1 _ 3 6 2,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+15,R C A B,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 4,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+16,A R C B,4 5 6 3 1 6 2 5 1 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+17,A C B R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+18,C A B R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 3 1,True,True,4 5 6 2 3 1 _ 5 2 6,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+19,B C A R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 3 1 _ 5 2 4,True,True,4 5 6 2 5 1 3 6 _ 4,True,False
+20,A B C R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+21,B A C R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 3 1 5 2 6 _ 3,True,False
+22,A C B R,4 5 6 2 6 1 3 5 2 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 2,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
+23,R B C A,4 5 6 2 6 1 3 5 1 4,True,True,4 5 6 3 1 6 2 5 2 4,True,True,4 5 6 2 5 1 _ 3 6 4,True,False,4 5 6 2 5 1 3 6 _ 4,True,False
