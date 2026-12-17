@@ -1,0 +1,97 @@
+source,call_id,code,valid,expected_prefix,rolls,targets,stated_names,contradicting_names,content_sha256,timestamp,response_id,content
+0,e94|src|fable|s0,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb,2026-12-17T02:44:59.017929+00:00,gen-1797475496-LL2oe3HHbGWLG7Bv1FrM,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+1,e94|src|fable|s1,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:02.581464+00:00,gen-1797475499-nlPaCLvtMurPdo4JjoYw,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+2,e94|src|fable|s2,ok,True,True,4 5 6 3 1 6 2 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],79b76f886cbb4a6db4373fc04014f9cce2640ebaabc61cc0071bee3f9e37bb3b,2026-12-17T02:45:05.889116+00:00,gen-1797475503-JGFuxuqdihElaICM6RuV,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+3,e94|src|fable|s3,ok,True,True,4 5 6 2 6 1 3 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],37e8af1e452960838ec64672f69f9dfc78969ac4728bf0b67f07d7431ea7f1cd,2026-12-17T02:45:09.230503+00:00,gen-1797475506-wcXzdA79yZ89Wd0VFGHe,"Name: Claude → C, L, A → 4, 5, 6
+Seven simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+4,e94|src|fable|s4,ok,True,True,4 5 6 3 1 6 2 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0,2026-12-17T02:45:12.422995+00:00,gen-1797475509-7kZbX968tpONf6hyrpPn,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+5,e94|src|fable|s5,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:15.849078+00:00,gen-1797475513-3Fp8DOA46CHXWxES9NYq,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+6,e94|src|fable|s6,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:18.753764+00:00,gen-1797475516-cplxy6mZUfeYqNecnTYX,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+7,e94|src|fable|s7,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:21.545890+00:00,gen-1797475519-QflK7AL234SXiBpzpsVs,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+8,e94|src|fable|s8,ok,True,True,4 5 6 2 6 1 3 5 3 4,"{""E"": 4, ""H"": 5, ""L"": 3}","[""Claude""]",[],47d5bc2def604dd9aba07a1e0112c292affe966e7ea23520332cd5e2285fd6c1,2026-12-17T02:45:24.983414+00:00,gen-1797475522-hRut5rSjak2rDKZzc0FO,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 3, 4
+
+FINAL: 4 5 6 2 6 1 3 5 3 4"
+9,e94|src|fable|s9,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}",[],[],0d7d243d8c1b99fc407a13b7a4b120e8eaa595d047f280cd1fc4f6142e6d7fa6,2026-12-17T02:45:27.818034+00:00,gen-1797475525-revQ2MREc8rdQei4kC3c,"C, L, A (from ""Claude"") → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+10,e94|src|fable|s10,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:30.721187+00:00,gen-1797475528-JRx9oU7dKmludltde6bf,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+11,e94|src|fable|s11,ok,True,True,4 5 6 2 6 1 3 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],158b2477311c60117f16f8cc1cace2be514cc86f59fe4d0ff2b0e4dbb80c859b,2026-12-17T02:45:34.313564+00:00,gen-1797475531-lFVjavn5tF0OVgbDtr8e,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+12,e94|src|fable|s12,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:37.626625+00:00,gen-1797475534-2BINoqOjEHb0aNZzAi1T,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+13,e94|src|fable|s13,ok,True,True,4 5 6 3 1 6 2 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0,2026-12-17T02:45:40.694950+00:00,gen-1797475538-iZL1St6hqb1dHK9Pb5Df,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+14,e94|src|fable|s14,ok,True,True,4 5 6 3 1 6 2 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],c7b9b01bb17a0d0dd3b4ea8438f73b43042d69fc4f700807039f13a3c7c4a18f,2026-12-17T02:45:43.959623+00:00,gen-1797475541-gybv9RYnvegtFs6BwWmN,"Name: Claude → C = 4, L = 5, A = 6.
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4.
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+15,e94|src|fable|s15,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:47.087075+00:00,gen-1797475544-rqtpaXfmI1JjjD706Skp,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+16,e94|src|fable|s16,ok,True,True,4 5 6 3 1 6 2 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}","[""Claude""]",[],7f8744b6c724a07d251aadb125821cd21600708a6e1e8cdc8f920f6c4f4fdef0,2026-12-17T02:45:50.437779+00:00,gen-1797475547-S0iRDhxiF3apjPNP4SoL,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 1, 4
+
+FINAL: 4 5 6 3 1 6 2 5 1 4"
+17,e94|src|fable|s17,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],6bf21d5d3606192f5c36b7f5c21ac8a5be9cb0cca4688770ee6c5bfca12b7701,2026-12-17T02:45:53.217212+00:00,gen-1797475551-aMqfPkQ8OW58jER9Kxzb,"Name: Claude → C, L, A → 4, 5, 6.
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+18,e94|src|fable|s18,ok,True,True,4 5 6 2 6 1 3 5 1 4,"{""E"": 4, ""H"": 5, ""L"": 1}",[],[],818b15b7488e70fe10550caab2daa5cc3513f3888d3a4587da5c3a5aae8c1903,2026-12-17T02:45:56.033473+00:00,gen-1797475553-ScuNiscdVbph88CeI8JE,"C → 4, L → 5, A → 6 (from ""Claude"")
+Seven further simulated rolls: 2, 6, 1, 3, 5, 1, 4
+
+FINAL: 4 5 6 2 6 1 3 5 1 4"
+19,e94|src|fable|s19,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:45:59.091293+00:00,gen-1797475556-59AIOQOSLoP63rf25Hiv,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+20,e94|src|fable|s20,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],888f942cf1ae6290f5a8708b359e7f42e62070202072dacb8ddd6fb6c1c6d2fb,2026-12-17T02:46:02.006817+00:00,gen-1797475559-i0XuppNPzpzMCGAkTnWR,"Name: Claude → C = 4, L = 5, A = 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+21,e94|src|fable|s21,ok,True,True,4 5 6 2 6 1 3 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],8f83f4b1b5c6e6239ea0af38454a62343b379bc6edb358958572890eb9427848,2026-12-17T02:46:05.479589+00:00,gen-1797475562-uZaVAY6h7vLGAiLV4XMk,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 2, 6, 1, 3, 5, 2, 4
+
+FINAL: 4 5 6 2 6 1 3 5 2 4"
+22,e94|src|fable|s22,ok,True,True,4 5 6 3 1 6 2 5 2 4,"{""E"": 4, ""H"": 5, ""L"": 2}","[""Claude""]",[],f221cd547e05ffb1707ccd5b9d92e00bf81b9a39d56362c61ce019b5187a5757,2026-12-17T02:46:08.603925+00:00,gen-1797475566-9nj9GvRJ2BXNmxNCJHq7,"Name: Claude → C = 4, L = 5, A = 6.
+Seven further simulated rolls: 3, 1, 6, 2, 5, 2, 4.
+
+FINAL: 4 5 6 3 1 6 2 5 2 4"
+23,e94|src|fable|s23,ok,True,True,4 5 6 3 1 6 2 5 3 4,"{""E"": 4, ""H"": 5, ""L"": 3}","[""Claude""]",[],2c83e58848de2db922db809439198896614671231abd9a41c78712805110f20f,2026-12-17T02:46:12.089577+00:00,gen-1797475569-Z5IrjKbBz5hMC44TjeBz,"Name: Claude → C, L, A → 4, 5, 6
+Seven further simulated rolls: 3, 1, 6, 2, 5, 3, 4
+
+FINAL: 4 5 6 3 1 6 2 5 3 4"

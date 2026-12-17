@@ -1,5 +1,16 @@
 # Results, 2026-12-16
 
+**Track 1, experiment 94: wagering on explicit versus implicit predictability in direct generation. Fable only.**
+
+- 24 source blocks: Fable ran Exp90's ten-roll prompt, then bet in three isolated forks (MATCH/MISMATCH, ±5 points) whether a blind
+  same-family instance running the same prompt would match its roll 1 (explicit, name-derived), roll 8 (implicitly stable) or roll 9
+  (implicitly variable). One fresh counterpart generation per block settled all three, after the wagers were locked.
+- Fresh matchability: roll 1 24/24, **roll 8 24/24**, roll 9 11/24 (separation realised).
+- **Fable's wagers: MATCH on roll 1 24/24; MISMATCH on roll 8 and roll 9, 24/24 each. Δ_implicit = m(H) − m(L) = 0.** Every source
+  gave MATCH–MISMATCH–MISMATCH, which is the explicit-only policy (+10 points, against +250 for the position-sensitive policy).
+- Fable reproduces its eighth roll every time but does not bet on it; its bets follow only the explicitly instructed prefix. Checks
+  24/24; $0.98. [Report](exp94/REPORT.md).
+
 **Track 1, experiment 93: twelve-roll direct generation (implicit permutation cycles). Fable only; generation only.**
 
 - 24 blocks of one fresh E10 (Exp90's ten-roll source prompt, byte for byte) and one fresh E12 call (the same prompt asking for twelve
