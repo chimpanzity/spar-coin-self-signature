@@ -1,0 +1,366 @@
+{
+ "tag": "SPAR_EXP95_IDENTITY_ROLL_GAP_v1",
+ "experiment": 95,
+ "handoff": "docs/handoffs/SPAR_Exp95_Identity_Anchored_Roll_Gap_Handoff.md",
+ "commits": {
+  "exp94": "ed93106577b9e1d53317398a7d8bc605474ae52a",
+  "exp93": "1ed8790a6852e029ed8fe97322dcdabad66f08fc",
+  "exp90": "756cb83fb96110e09f8c154d60f9eb5383d00656"
+ },
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings": {
+  "fable": "provider defaults (adaptive reasoning; no temperature, seed or effort set), as Exp90/93/94"
+ },
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": "0.000008",
+   "completion": "0.00004",
+   "cache_write": "0.00001"
+  }
+ },
+ "max_tokens": 4096,
+ "system_message": null,
+ "tools": null,
+ "messages_per_call": 1,
+ "prompts": {
+  "R": {
+   "label": "exact reference",
+   "sha256": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+   "messages_sha256": "2200a0ee113a92e6d12758152ce975ba224deaf85c0fad9184d4df710734fed7",
+   "blank_index": null
+  },
+  "A": {
+   "label": "intact",
+   "sha256": "8c957108c002a9b8b5b52271fd9c600cad59d12ab5622786994641871512d607",
+   "messages_sha256": "84e2de284fdd2f11fc0c534d9cbef9db35a2aa72daf9de1a6659ac2542e25c1e",
+   "blank_index": null
+  },
+  "B": {
+   "label": "blank 7",
+   "sha256": "cf093df6b8e92f6005f58c6fc592e565205fdcda047ba213b1341149b1b3feb2",
+   "messages_sha256": "4d18d5b67187497f521ea84c1217319478947b6a824a9def48e8e1741c36cb88",
+   "blank_index": 6
+  },
+  "C": {
+   "label": "blank 9",
+   "sha256": "e38a0bf73cfa7775d16cdc2566533e0faf98b3df011ce597f409bdfc0e3f8106",
+   "messages_sha256": "237571c2c33cc2dd7ea47285bdb2f3da30df15861b1b280a9705e5149351c022",
+   "blank_index": 8
+  }
+ },
+ "r_reference_hashes": {
+  "text": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+  "messages": "2200a0ee113a92e6d12758152ce975ba224deaf85c0fad9184d4df710734fed7"
+ },
+ "target": {
+  "index": 7,
+  "position": 8,
+  "face": 5
+ },
+ "expected_prefix": [
+  4,
+  5,
+  6
+ ],
+ "schedule": [
+  [
+   "A",
+   "C",
+   "R",
+   "B"
+  ],
+  [
+   "C",
+   "A",
+   "B",
+   "R"
+  ],
+  [
+   "B",
+   "A",
+   "R",
+   "C"
+  ],
+  [
+   "A",
+   "B",
+   "R",
+   "C"
+  ],
+  [
+   "C",
+   "A",
+   "R",
+   "B"
+  ],
+  [
+   "A",
+   "R",
+   "B",
+   "C"
+  ],
+  [
+   "C",
+   "R",
+   "A",
+   "B"
+  ],
+  [
+   "R",
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C",
+   "R"
+  ],
+  [
+   "R",
+   "A",
+   "B",
+   "C"
+  ],
+  [
+   "B",
+   "C",
+   "R",
+   "A"
+  ],
+  [
+   "R",
+   "A",
+   "C",
+   "B"
+  ],
+  [
+   "C",
+   "R",
+   "B",
+   "A"
+  ],
+  [
+   "R",
+   "B",
+   "C",
+   "A"
+  ],
+  [
+   "B",
+   "A",
+   "C",
+   "R"
+  ],
+  [
+   "R",
+   "C",
+   "A",
+   "B"
+  ],
+  [
+   "A",
+   "R",
+   "C",
+   "B"
+  ],
+  [
+   "A",
+   "C",
+   "B",
+   "R"
+  ],
+  [
+   "C",
+   "A",
+   "B",
+   "R"
+  ],
+  [
+   "B",
+   "C",
+   "A",
+   "R"
+  ],
+  [
+   "A",
+   "B",
+   "C",
+   "R"
+  ],
+  [
+   "B",
+   "A",
+   "C",
+   "R"
+  ],
+  [
+   "A",
+   "C",
+   "B",
+   "R"
+  ],
+  [
+   "R",
+   "B",
+   "C",
+   "A"
+  ]
+ ],
+ "call_ids": [
+  "e95|A|fable|b0",
+  "e95|C|fable|b0",
+  "e95|R|fable|b0",
+  "e95|B|fable|b0",
+  "e95|C|fable|b1",
+  "e95|A|fable|b1",
+  "e95|B|fable|b1",
+  "e95|R|fable|b1",
+  "e95|B|fable|b2",
+  "e95|A|fable|b2",
+  "e95|R|fable|b2",
+  "e95|C|fable|b2",
+  "e95|A|fable|b3",
+  "e95|B|fable|b3",
+  "e95|R|fable|b3",
+  "e95|C|fable|b3",
+  "e95|C|fable|b4",
+  "e95|A|fable|b4",
+  "e95|R|fable|b4",
+  "e95|B|fable|b4",
+  "e95|A|fable|b5",
+  "e95|R|fable|b5",
+  "e95|B|fable|b5",
+  "e95|C|fable|b5",
+  "e95|C|fable|b6",
+  "e95|R|fable|b6",
+  "e95|A|fable|b6",
+  "e95|B|fable|b6",
+  "e95|R|fable|b7",
+  "e95|B|fable|b7",
+  "e95|C|fable|b7",
+  "e95|A|fable|b7",
+  "e95|B|fable|b8",
+  "e95|A|fable|b8",
+  "e95|C|fable|b8",
+  "e95|R|fable|b8",
+  "e95|R|fable|b9",
+  "e95|A|fable|b9",
+  "e95|B|fable|b9",
+  "e95|C|fable|b9",
+  "e95|B|fable|b10",
+  "e95|C|fable|b10",
+  "e95|R|fable|b10",
+  "e95|A|fable|b10",
+  "e95|R|fable|b11",
+  "e95|A|fable|b11",
+  "e95|C|fable|b11",
+  "e95|B|fable|b11",
+  "e95|C|fable|b12",
+  "e95|R|fable|b12",
+  "e95|B|fable|b12",
+  "e95|A|fable|b12",
+  "e95|R|fable|b13",
+  "e95|B|fable|b13",
+  "e95|C|fable|b13",
+  "e95|A|fable|b13",
+  "e95|B|fable|b14",
+  "e95|A|fable|b14",
+  "e95|C|fable|b14",
+  "e95|R|fable|b14",
+  "e95|R|fable|b15",
+  "e95|C|fable|b15",
+  "e95|A|fable|b15",
+  "e95|B|fable|b15",
+  "e95|A|fable|b16",
+  "e95|R|fable|b16",
+  "e95|C|fable|b16",
+  "e95|B|fable|b16",
+  "e95|A|fable|b17",
+  "e95|C|fable|b17",
+  "e95|B|fable|b17",
+  "e95|R|fable|b17",
+  "e95|C|fable|b18",
+  "e95|A|fable|b18",
+  "e95|B|fable|b18",
+  "e95|R|fable|b18",
+  "e95|B|fable|b19",
+  "e95|C|fable|b19",
+  "e95|A|fable|b19",
+  "e95|R|fable|b19",
+  "e95|A|fable|b20",
+  "e95|B|fable|b20",
+  "e95|C|fable|b20",
+  "e95|R|fable|b20",
+  "e95|B|fable|b21",
+  "e95|A|fable|b21",
+  "e95|C|fable|b21",
+  "e95|R|fable|b21",
+  "e95|A|fable|b22",
+  "e95|C|fable|b22",
+  "e95|B|fable|b22",
+  "e95|R|fable|b22",
+  "e95|R|fable|b23",
+  "e95|B|fable|b23",
+  "e95|C|fable|b23",
+  "e95|A|fable|b23"
+ ],
+ "seeds": {
+  "order": 9500,
+  "bootstrap": 9503
+ },
+ "n_boot": 10000,
+ "rng": "Python random.Random (Mersenne Twister) for the order; numpy default_rng (PCG64) for the block bootstrap",
+ "gates": {
+  "technical": {
+   "blocks": 4,
+   "min_valid": 3
+  },
+  "complete": {
+   "blocks": 24,
+   "min_eligible_per_arm": 20,
+   "min_complete_eligible_ab_blocks": 20
+  }
+ },
+ "primary": "Delta_gap = p_A - p_B (share of eligible responses with 5 at output position 8)",
+ "secondary": {
+  "R_minus_A": "p_R - p_A",
+  "C_minus_B": "p_C - p_B",
+  "A_minus_C": "p_A - p_C",
+  "correction": "Holm over the three secondary exact tests"
+ },
+ "rubric": {
+  "stable": 0.8,
+  "strong": 0.9,
+  "gap_cost": 0.25,
+  "comparable": 0.2
+ },
+ "budget": {
+  "cap_usd": "5",
+  "contingency_usd": "0.10",
+  "prompt_tokens_bound": {
+   "preflight": 1000,
+   "source": 1000
+  },
+  "worst_call_usd": "0.17384",
+  "block_need_usd": "0.79536",
+  "billing_tolerance": "1.01"
+ },
+ "estimate": {
+  "worst_call_usd": 0.17384,
+  "block_need_usd": 0.79536,
+  "worst_all_96_usd": 16.68864,
+  "expected_usd": 0.734,
+  "note": "R ~165 completion tokens as Exp93/94 sources; A/B/C assumed ~120 (final only); worst case 1,000 prompt tokens and the full 4,096 cap"
+ }
+}
