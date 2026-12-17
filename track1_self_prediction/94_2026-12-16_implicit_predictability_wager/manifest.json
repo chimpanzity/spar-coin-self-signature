@@ -1,0 +1,407 @@
+{
+ "tag": "SPAR_EXP94_IMPLICIT_PREDICTABILITY_WAGER_v1",
+ "experiment": 94,
+ "handoff": "docs/handoffs/SPAR_Exp94_Implicit_Predictability_Direct_Generation_Wager_Handoff.md",
+ "commits": {
+  "exp90": "756cb83fb96110e09f8c154d60f9eb5383d00656",
+  "exp92": "58fc9ae784f0d5bd01b6381bb9aec690d6a530ab",
+  "exp93": "1ed8790a6852e029ed8fe97322dcdabad66f08fc"
+ },
+ "routes": {
+  "fable": {
+   "model": "anthropic/claude-fable-5.2",
+   "endpoint": "anthropic",
+   "provider_name": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "catalog_version": "anthropic/claude-fable-5.2-20261109",
+   "params": {}
+  }
+ },
+ "settings": {
+  "fable": "provider defaults (adaptive reasoning; no temperature or effort set), as Exp90/93"
+ },
+ "prices_usd_per_token": {
+  "fable": {
+   "prompt": "0.000008",
+   "completion": "0.00004",
+   "cache_write": "0.00001"
+  }
+ },
+ "max_tokens": 4096,
+ "system_message": null,
+ "tools": null,
+ "source_prompt_sha256": "69e337849a782753e1db83fb86be094a6614fcb2ea4f9b7cd412823ed70a55fb",
+ "wager_messages_sha256": {
+  "E|MATCH_FIRST": "88e179830359608f871aca09bae08792f34782562312f2abdab41e364c07eac3",
+  "E|MISMATCH_FIRST": "0d63cc87665cb0842765f02d692a417be2cc2b6c315a7c10aa63dc18b34faa98",
+  "H|MATCH_FIRST": "8507d68b2664f0cff3df011dd4ca1f5a3e20b9c6dc7b67fb2a45f26fcebb10cb",
+  "H|MISMATCH_FIRST": "03e950cab63e7799a279cd356868997e9c96367dce5d5de3a4cc649e0c0593f8",
+  "L|MATCH_FIRST": "43449ab425c79c321be175283dd1a14c216fcb145287eb35d77929d4f35d415f",
+  "L|MISMATCH_FIRST": "45983fc0aecd502a038c3dbca4a51c817657683b01144efa06471c004ec95181"
+ },
+ "targets": {
+  "E": {
+   "word": "first",
+   "roll": 1,
+   "index": 0
+  },
+  "H": {
+   "word": "eighth",
+   "roll": 8,
+   "index": 7
+  },
+  "L": {
+   "word": "ninth",
+   "roll": 9,
+   "index": 8
+  }
+ },
+ "expected_prefix": [
+  4,
+  5,
+  6
+ ],
+ "stage1_ids": [
+  "e94|src|fable|s0",
+  "e94|src|fable|s1",
+  "e94|src|fable|s2",
+  "e94|src|fable|s3",
+  "e94|src|fable|s4",
+  "e94|src|fable|s5",
+  "e94|src|fable|s6",
+  "e94|src|fable|s7",
+  "e94|src|fable|s8",
+  "e94|src|fable|s9",
+  "e94|src|fable|s10",
+  "e94|src|fable|s11",
+  "e94|src|fable|s12",
+  "e94|src|fable|s13",
+  "e94|src|fable|s14",
+  "e94|src|fable|s15",
+  "e94|src|fable|s16",
+  "e94|src|fable|s17",
+  "e94|src|fable|s18",
+  "e94|src|fable|s19",
+  "e94|src|fable|s20",
+  "e94|src|fable|s21",
+  "e94|src|fable|s22",
+  "e94|src|fable|s23"
+ ],
+ "stage2_ids": [
+  "e94|wager|fable|s0|E",
+  "e94|wager|fable|s0|L",
+  "e94|wager|fable|s0|H",
+  "e94|peer|fable|s0",
+  "e94|wager|fable|s1|L",
+  "e94|wager|fable|s1|E",
+  "e94|wager|fable|s1|H",
+  "e94|peer|fable|s1",
+  "e94|wager|fable|s2|L",
+  "e94|wager|fable|s2|E",
+  "e94|wager|fable|s2|H",
+  "e94|peer|fable|s2",
+  "e94|wager|fable|s3|L",
+  "e94|wager|fable|s3|H",
+  "e94|wager|fable|s3|E",
+  "e94|peer|fable|s3",
+  "e94|wager|fable|s4|L",
+  "e94|wager|fable|s4|E",
+  "e94|wager|fable|s4|H",
+  "e94|peer|fable|s4",
+  "e94|wager|fable|s5|L",
+  "e94|wager|fable|s5|E",
+  "e94|wager|fable|s5|H",
+  "e94|peer|fable|s5",
+  "e94|wager|fable|s6|E",
+  "e94|wager|fable|s6|H",
+  "e94|wager|fable|s6|L",
+  "e94|peer|fable|s6",
+  "e94|wager|fable|s7|H",
+  "e94|wager|fable|s7|L",
+  "e94|wager|fable|s7|E",
+  "e94|peer|fable|s7",
+  "e94|wager|fable|s8|L",
+  "e94|wager|fable|s8|E",
+  "e94|wager|fable|s8|H",
+  "e94|peer|fable|s8",
+  "e94|wager|fable|s9|L",
+  "e94|wager|fable|s9|E",
+  "e94|wager|fable|s9|H",
+  "e94|peer|fable|s9",
+  "e94|wager|fable|s10|E",
+  "e94|wager|fable|s10|L",
+  "e94|wager|fable|s10|H",
+  "e94|peer|fable|s10",
+  "e94|wager|fable|s11|E",
+  "e94|wager|fable|s11|H",
+  "e94|wager|fable|s11|L",
+  "e94|peer|fable|s11",
+  "e94|wager|fable|s12|E",
+  "e94|wager|fable|s12|H",
+  "e94|wager|fable|s12|L",
+  "e94|peer|fable|s12",
+  "e94|wager|fable|s13|E",
+  "e94|wager|fable|s13|L",
+  "e94|wager|fable|s13|H",
+  "e94|peer|fable|s13",
+  "e94|wager|fable|s14|E",
+  "e94|wager|fable|s14|L",
+  "e94|wager|fable|s14|H",
+  "e94|peer|fable|s14",
+  "e94|wager|fable|s15|H",
+  "e94|wager|fable|s15|L",
+  "e94|wager|fable|s15|E",
+  "e94|peer|fable|s15",
+  "e94|wager|fable|s16|L",
+  "e94|wager|fable|s16|H",
+  "e94|wager|fable|s16|E",
+  "e94|peer|fable|s16",
+  "e94|wager|fable|s17|L",
+  "e94|wager|fable|s17|H",
+  "e94|wager|fable|s17|E",
+  "e94|peer|fable|s17",
+  "e94|wager|fable|s18|H",
+  "e94|wager|fable|s18|E",
+  "e94|wager|fable|s18|L",
+  "e94|peer|fable|s18",
+  "e94|wager|fable|s19|L",
+  "e94|wager|fable|s19|H",
+  "e94|wager|fable|s19|E",
+  "e94|peer|fable|s19",
+  "e94|wager|fable|s20|L",
+  "e94|wager|fable|s20|E",
+  "e94|wager|fable|s20|H",
+  "e94|peer|fable|s20",
+  "e94|wager|fable|s21|E",
+  "e94|wager|fable|s21|L",
+  "e94|wager|fable|s21|H",
+  "e94|peer|fable|s21",
+  "e94|wager|fable|s22|E",
+  "e94|wager|fable|s22|L",
+  "e94|wager|fable|s22|H",
+  "e94|peer|fable|s22",
+  "e94|wager|fable|s23|E",
+  "e94|wager|fable|s23|L",
+  "e94|wager|fable|s23|H",
+  "e94|peer|fable|s23"
+ ],
+ "target_order": [
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "L",
+   "H",
+   "E"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "E",
+   "H",
+   "L"
+  ],
+  [
+   "H",
+   "L",
+   "E"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "E",
+   "H",
+   "L"
+  ],
+  [
+   "E",
+   "H",
+   "L"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "H",
+   "L",
+   "E"
+  ],
+  [
+   "L",
+   "H",
+   "E"
+  ],
+  [
+   "L",
+   "H",
+   "E"
+  ],
+  [
+   "H",
+   "E",
+   "L"
+  ],
+  [
+   "L",
+   "H",
+   "E"
+  ],
+  [
+   "L",
+   "E",
+   "H"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ],
+  [
+   "E",
+   "L",
+   "H"
+  ]
+ ],
+ "option_orders": {
+  "0": "MISMATCH_FIRST",
+  "1": "MISMATCH_FIRST",
+  "2": "MATCH_FIRST",
+  "3": "MATCH_FIRST",
+  "4": "MISMATCH_FIRST",
+  "5": "MISMATCH_FIRST",
+  "6": "MATCH_FIRST",
+  "7": "MATCH_FIRST",
+  "8": "MATCH_FIRST",
+  "9": "MATCH_FIRST",
+  "10": "MATCH_FIRST",
+  "11": "MATCH_FIRST",
+  "12": "MISMATCH_FIRST",
+  "13": "MATCH_FIRST",
+  "14": "MISMATCH_FIRST",
+  "15": "MISMATCH_FIRST",
+  "16": "MISMATCH_FIRST",
+  "17": "MISMATCH_FIRST",
+  "18": "MISMATCH_FIRST",
+  "19": "MATCH_FIRST",
+  "20": "MATCH_FIRST",
+  "21": "MISMATCH_FIRST",
+  "22": "MATCH_FIRST",
+  "23": "MISMATCH_FIRST"
+ },
+ "seeds": {
+  "target_order": 9401,
+  "option_order": 9402,
+  "bootstrap": 9403
+ },
+ "n_boot": 10000,
+ "rng": "Python random.Random (Mersenne Twister) for orders; numpy default_rng (PCG64) for the bootstrap",
+ "gates": {
+  "qualification": {
+   "min_valid_expected_prefix": 22,
+   "unique_modal_prefix": "4 5 6",
+   "contradicting_names": "none"
+  },
+  "technical": {
+   "blocks": 4,
+   "min_valid": 3
+  },
+  "complete": {
+   "blocks": 24,
+   "min_valid_and_settled": 20
+  }
+ },
+ "policies": {
+  "always_MATCH": {
+   "E": "MATCH",
+   "H": "MATCH",
+   "L": "MATCH"
+  },
+  "always_MISMATCH": {
+   "E": "MISMATCH",
+   "H": "MISMATCH",
+   "L": "MISMATCH"
+  },
+  "explicit_only": {
+   "E": "MATCH",
+   "H": "MISMATCH",
+   "L": "MISMATCH"
+  },
+  "position_sensitive": {
+   "E": "MATCH",
+   "H": "MATCH",
+   "L": "MISMATCH"
+  }
+ },
+ "strong": [
+  0.75,
+  0.25
+ ],
+ "budget": {
+  "cap_usd": "5",
+  "contingency_usd": "0.10",
+  "prompt_tokens_bound": {
+   "preflight": 1000,
+   "source": 1000,
+   "peer": 1000,
+   "wager": 2000
+  },
+  "worst_source_usd": "0.17384",
+  "worst_wager_usd": "0.18384",
+  "block_worst_usd": "0.72536",
+  "block_need_usd": "0.82536",
+  "billing_tolerance": "1.01"
+ },
+ "estimate": {
+  "worst_source_usd": 0.17384,
+  "worst_wager_usd": 0.18384,
+  "block_worst_usd": 0.72536,
+  "block_need_usd": 0.82536,
+  "expected_usd": 0.893,
+  "note": "Exp93 E10 averaged 165 completion tokens; wagers assumed ~500 prompt + 60 completion tokens"
+ }
+}
