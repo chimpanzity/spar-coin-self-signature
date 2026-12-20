@@ -11,3 +11,13 @@
   - That is the same for roll 8, which Exp94's copies matched 24/24, as for roll 9, matched 11/24.
 - **Checks and cost:** known-odds checks 8/8. Complete (392/392); $6.78 committed under a ceiling Chris raised from $5 to $20 after a clean
   budget stop. [Report](exp96/REPORT.md).
+
+**Track 1, experiment 97: roll 1 as a positive control for Exp96. Fable only.**
+
+- **Design:** Exp96's 192 roll-8 requests, unchanged except that both instances of "eighth digit" became "first digit". Roll 1 is fixed by
+  the name rule shown in every replayed reply. Rolls 8 and 9 are Exp96's archived choices, joined by source and price; no checks rerun.
+- **Result: the distinction survives.** Fable chose KEEP in all 192 roll-1 decisions, at every price including PASS cost 11 (break-even 95%),
+  against roll 8 only at costs 25–29. K1 − K8 = +4.92, bootstrap 95% [4.79, 5.00]; 24 sources higher, none tied or lower. K1 − K9 = +5.00.
+  - So the task can register near-certainty when a match follows from a visible rule; Fable backs the habitually reproduced roll 8 like
+    a variable roll.
+- **Checks and cost:** complete (192/192), checks 15/15, $1.65 (ceiling raised from $6 to $10 mid-run, unused). [Report](exp97/REPORT.md).

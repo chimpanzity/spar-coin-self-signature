@@ -1,0 +1,136 @@
+{
+ "checks": [
+  {
+   "name": "schedule SHA-256 equals the canonical digest",
+   "ok": true,
+   "detail": "f5d1c03aac0185e8f66ef560c65191ed42ae9e18efd5e018cdcb59ba85d8d751"
+  },
+  {
+   "name": "192 unique job IDs",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "archived inputs verified (Exp94, Exp96, schedule structure)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "historical join complete: 384 valid archived roll-8/9 decisions",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no scoring data or leaks in any rendered input",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "calls followed the canonical order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each call ID sent at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every request was its job's messages exactly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "max_tokens 4096 on every call; no system message",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "billing at or below list price; no anomaly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "all 192 decisions present",
+   "ok": true,
+   "detail": 192
+  },
+  {
+   "name": "total committed within $6",
+   "ok": true,
+   "detail": "1.647904"
+  },
+  {
+   "name": "parses reproduce from the raw replies",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "input_verification": {
+  "checks": {
+   "exp96_files_equal_at_4c71a7c": true,
+   "exp96_schedule_digest": true,
+   "exp94_inputs_verified": true,
+   "exp94_roll1_matched_24": true,
+   "exp94_roll8_matched_24": true,
+   "exp94_roll9_matched_11": true,
+   "exp94_match_wagers_24_0_0": true,
+   "exp96_route_and_cap_match": true,
+   "exp96_384_wagers_valid": true,
+   "exp96_archived_table_reproduced": true,
+   "exp96_keep_74_72": true,
+   "exp96_188_identical_pairs": true,
+   "exp96_20_identical_profiles": true,
+   "exp96_controls_8_of_8_historical": true,
+   "schedule_digest": true,
+   "ids_192_unique": true,
+   "all_prices_once_per_source": true,
+   "order_fixed_within_source": true,
+   "keep_first_12_pass_first_12": true,
+   "replies_13_distinct": true,
+   "conversations_128_distinct": true,
+   "relative_order_preserved": true,
+   "reversal_reproduces_roll8": true,
+   "option_order_matches_exp96": true,
+   "no_leaks": true,
+   "handoff_verbatim_s00_c25": true
+  },
+  "passed": true,
+  "archived_table": {
+   "8": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    24,
+    24,
+    24
+   ],
+   "9": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    23,
+    24,
+    24
+   ]
+  },
+  "identical_pairs": 188,
+  "identical_profiles": 20,
+  "n_replies": 13,
+  "n_conversations": 128
+ }
+}
