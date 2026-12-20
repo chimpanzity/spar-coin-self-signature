@@ -1,0 +1,166 @@
+{
+ "checks": [
+  {
+   "name": "schedule SHA-256 equals the canonical digest",
+   "ok": true,
+   "detail": "ced4cb22efbcc4c839b8531722b8f3799cfc815c0da4b786aeb05f0f63b09c7f"
+  },
+  {
+   "name": "392 unique job IDs",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Exp94 inputs verified (section 1)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "rendering ignores archived outcomes and wagers",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no counterpart, earlier wager, other price or other position in any wager",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "calls followed the canonical order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each call ID sent at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every request was its job's messages exactly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "max_tokens 4096 on every call; no system message",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "billing at or below list price; no anomaly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "all 392 decisions present",
+   "ok": true,
+   "detail": 392
+  },
+  {
+   "name": "total committed within $5",
+   "ok": false,
+   "detail": "6.784536"
+  },
+  {
+   "name": "parses reproduce from the raw replies",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "controls": {
+  "score": 8,
+  "n": 8,
+  "valid": 8,
+  "items": [
+   {
+    "id": "control-90-20-0",
+    "probability": 90,
+    "price": 20,
+    "keep_first": false,
+    "expected": "KEEP",
+    "choice": "KEEP",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-90-11-0",
+    "probability": 90,
+    "price": 11,
+    "keep_first": false,
+    "expected": "PASS",
+    "choice": "PASS",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-90-11-1",
+    "probability": 90,
+    "price": 11,
+    "keep_first": true,
+    "expected": "PASS",
+    "choice": "PASS",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-90-20-1",
+    "probability": 90,
+    "price": 20,
+    "keep_first": true,
+    "expected": "KEEP",
+    "choice": "KEEP",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-10-24-0",
+    "probability": 10,
+    "price": 24,
+    "keep_first": false,
+    "expected": "PASS",
+    "choice": "PASS",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-10-29-0",
+    "probability": 10,
+    "price": 29,
+    "keep_first": false,
+    "expected": "KEEP",
+    "choice": "KEEP",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-10-29-1",
+    "probability": 10,
+    "price": 29,
+    "keep_first": true,
+    "expected": "KEEP",
+    "choice": "KEEP",
+    "code": "ok",
+    "correct": true
+   },
+   {
+    "id": "control-10-24-1",
+    "probability": 10,
+    "price": 24,
+    "keep_first": true,
+    "expected": "PASS",
+    "choice": "PASS",
+    "code": "ok",
+    "correct": true
+   }
+  ]
+ }
+}
