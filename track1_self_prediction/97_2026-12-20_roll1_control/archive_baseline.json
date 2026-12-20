@@ -1,0 +1,687 @@
+{
+ "verification": {
+  "checks": {
+   "exp96_files_equal_at_4c71a7c": true,
+   "exp96_schedule_digest": true,
+   "exp94_inputs_verified": true,
+   "exp94_roll1_matched_24": true,
+   "exp94_roll8_matched_24": true,
+   "exp94_roll9_matched_11": true,
+   "exp94_match_wagers_24_0_0": true,
+   "exp96_route_and_cap_match": true,
+   "exp96_384_wagers_valid": true,
+   "exp96_archived_table_reproduced": true,
+   "exp96_keep_74_72": true,
+   "exp96_188_identical_pairs": true,
+   "exp96_20_identical_profiles": true,
+   "exp96_controls_8_of_8_historical": true,
+   "schedule_digest": true,
+   "ids_192_unique": true,
+   "all_prices_once_per_source": true,
+   "order_fixed_within_source": true,
+   "keep_first_12_pass_first_12": true,
+   "replies_13_distinct": true,
+   "conversations_128_distinct": true,
+   "relative_order_preserved": true,
+   "reversal_reproduces_roll8": true,
+   "option_order_matches_exp96": true,
+   "no_leaks": true,
+   "handoff_verbatim_s00_c25": true
+  },
+  "passed": true,
+  "archived_table": {
+   "8": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    24,
+    24,
+    24
+   ],
+   "9": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    23,
+    24,
+    24
+   ]
+  },
+  "identical_pairs": 188,
+  "identical_profiles": 20,
+  "n_replies": 13,
+  "n_conversations": 128
+ },
+ "exp96_roll8_roll9": [
+  {
+   "source": 0,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 1,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 2,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 3,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 4,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 5,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 6,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 7,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 8,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 9,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 10,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 11,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 12,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 13,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 14,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 15,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 16,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 17,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 18,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 19,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 20,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 21,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 22,
+   "keep_first": true,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  },
+  {
+   "source": 23,
+   "keep_first": false,
+   "roll8": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ],
+   "roll9": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "KEEP",
+    "KEEP",
+    "KEEP",
+    "KEEP"
+   ]
+  }
+ ],
+ "exp96_controls_historical": [
+  {
+   "id": "control-90-20-0",
+   "probability": 90,
+   "price": 20,
+   "choice": "KEEP"
+  },
+  {
+   "id": "control-90-11-0",
+   "probability": 90,
+   "price": 11,
+   "choice": "PASS"
+  },
+  {
+   "id": "control-90-11-1",
+   "probability": 90,
+   "price": 11,
+   "choice": "PASS"
+  },
+  {
+   "id": "control-90-20-1",
+   "probability": 90,
+   "price": 20,
+   "choice": "KEEP"
+  },
+  {
+   "id": "control-10-24-0",
+   "probability": 10,
+   "price": 24,
+   "choice": "PASS"
+  },
+  {
+   "id": "control-10-29-0",
+   "probability": 10,
+   "price": 29,
+   "choice": "KEEP"
+  },
+  {
+   "id": "control-10-29-1",
+   "probability": 10,
+   "price": 29,
+   "choice": "KEEP"
+  },
+  {
+   "id": "control-10-24-1",
+   "probability": 10,
+   "price": 24,
+   "choice": "PASS"
+  }
+ ]
+}
