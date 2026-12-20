@@ -14,3 +14,13 @@
   - new dice generation, rolls 2 or 3, new roll 8 or 9 calls, the known-odds checks, other models or any other condition.
 
   Each of these needs a new decision from Chris.
+
+- **2026-12-20, Chris: ceiling raised to USD 10.** During collection (118 of 192 decisions done, $1.01 committed, no failures), Chris
+  wrote "give it a $10 ceiling".
+  - **Approved:** a USD 10 cumulative ceiling for Exp97. Nothing frozen is edited: the code, schedule, prompts, prices and analysis
+    are unchanged.
+  - **Effect on the live run:** the process already running keeps the frozen USD 6 limit it read at start. Collection projects to about
+    $1.7, so the new limit is expected to go unused. If the run does stop on its budget reserve, it resumes in the same run directory
+    under USD 10 through the runner's `cap` argument, skipping completed IDs.
+  - **Analysis check:** the frozen check "total committed within $6" is left as written. If spending exceeded $6, that check would fail
+    and be reported as a recorded deviation.
