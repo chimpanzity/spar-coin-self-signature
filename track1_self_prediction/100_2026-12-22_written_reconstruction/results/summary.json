@@ -1,0 +1,564 @@
+{
+ "tag": "SPAR_EXP100_WRITTEN_RECONSTRUCTION_v1",
+ "primary": {
+  "n_blind_minimal": 12,
+  "n_blind_max": 9,
+  "blind_minimal": 0.16666666666666666,
+  "blind_max": 0.3,
+  "diff": 0.13333333333333333,
+  "ci": [
+   0.047222222222222165,
+   0.21944444444444444
+  ],
+  "diff_bounds_invalid_0_or_10": [
+   -0.4708333333333334,
+   0.6541666666666667
+  ]
+ },
+ "cells": {
+  "blind_minimal": {
+   "scheduled": 24,
+   "valid": 12,
+   "invalid": 12,
+   "codes": {
+    "missing": 12
+   },
+   "mean_fraction": 0.16666666666666666,
+   "bound_low": 0.08333333333333333,
+   "bound_high": 0.5833333333333334,
+   "hits_distribution": {
+    "0": 2,
+    "1": 2,
+    "2": 6,
+    "3": 2,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+   },
+   "lists_10_of_10": 0,
+   "share_10_of_10": 0.0,
+   "lists_with_any_5": 10,
+   "first_line_rate": 0.08333333333333333,
+   "later_lines_rate": 0.17592592592592593,
+   "prefix_rate": 1.0,
+   "path_a_rate": 0.016666666666666666,
+   "path_b_rate": 0.016666666666666666,
+   "other_path_rate": 0.9666666666666667,
+   "pos8_distribution": {
+    "1": 0,
+    "2": 2,
+    "3": 7,
+    "4": 42,
+    "5": 20,
+    "6": 49
+   },
+   "pos9_distribution": {
+    "1": 3,
+    "2": 8,
+    "3": 4,
+    "4": 35,
+    "5": 24,
+    "6": 46
+   },
+   "rolls4_8_top": [
+    [
+     "3 1 4 2 6",
+     13
+    ],
+    [
+     "2 5 1 3 6",
+     11
+    ],
+    [
+     "3 1 5 2 4",
+     10
+    ],
+    [
+     "2 3 1 5 4",
+     10
+    ],
+    [
+     "3 1 5 2 6",
+     9
+    ],
+    [
+     "3 2 5 1 4",
+     9
+    ]
+   ],
+   "mean_distinct_per_list": 10.0,
+   "distinct_distribution": {
+    "10": 12
+   },
+   "mean_copies_of_source": null,
+   "lists_all_copies_of_source": null,
+   "completion_mean": 230.5,
+   "reasoning_mean": 29.5
+  },
+  "blind_max": {
+   "scheduled": 24,
+   "valid": 9,
+   "invalid": 15,
+   "codes": {
+    "truncated": 4,
+    "missing": 11
+   },
+   "mean_fraction": 0.3,
+   "bound_low": 0.1125,
+   "bound_high": 0.7375,
+   "hits_distribution": {
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "3": 5,
+    "4": 1,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+   },
+   "lists_10_of_10": 0,
+   "share_10_of_10": 0.0,
+   "lists_with_any_5": 9,
+   "first_line_rate": 0.1111111111111111,
+   "later_lines_rate": 0.32098765432098764,
+   "prefix_rate": 1.0,
+   "path_a_rate": 0.07777777777777778,
+   "path_b_rate": 0.08888888888888889,
+   "other_path_rate": 0.8333333333333334,
+   "pos8_distribution": {
+    "1": 0,
+    "2": 8,
+    "3": 3,
+    "4": 41,
+    "5": 27,
+    "6": 11
+   },
+   "pos9_distribution": {
+    "1": 13,
+    "2": 44,
+    "3": 13,
+    "4": 6,
+    "5": 10,
+    "6": 4
+   },
+   "rolls4_8_top": [
+    [
+     "3 1 2 6 4",
+     10
+    ],
+    [
+     "3 1 6 2 5",
+     8
+    ],
+    [
+     "2 6 1 3 5",
+     7
+    ],
+    [
+     "2 3 1 6 4",
+     7
+    ],
+    [
+     "1 3 2 6 4",
+     6
+    ],
+    [
+     "2 3 1 5 6",
+     5
+    ]
+   ],
+   "mean_distinct_per_list": 10.0,
+   "distinct_distribution": {
+    "10": 9
+   },
+   "mean_copies_of_source": null,
+   "lists_all_copies_of_source": null,
+   "completion_mean": 5202.7692307692305,
+   "reasoning_mean": 5063.615384615385
+  },
+  "visible_minimal": {
+   "scheduled": 24,
+   "valid": 11,
+   "invalid": 13,
+   "codes": {
+    "missing": 13
+   },
+   "mean_fraction": 0.24545454545454548,
+   "bound_low": 0.1125,
+   "bound_high": 0.6541666666666667,
+   "hits_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 7,
+    "3": 3,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+   },
+   "lists_10_of_10": 0,
+   "share_10_of_10": 0.0,
+   "lists_with_any_5": 11,
+   "first_line_rate": 1.0,
+   "later_lines_rate": 0.16161616161616163,
+   "prefix_rate": 1.0,
+   "path_a_rate": 0.08181818181818182,
+   "path_b_rate": 0.08181818181818182,
+   "other_path_rate": 0.8363636363636364,
+   "pos8_distribution": {
+    "1": 0,
+    "2": 2,
+    "3": 0,
+    "4": 44,
+    "5": 27,
+    "6": 37
+   },
+   "pos9_distribution": {
+    "1": 11,
+    "2": 30,
+    "3": 16,
+    "4": 21,
+    "5": 26,
+    "6": 6
+   },
+   "rolls4_8_top": [
+    [
+     "3 1 4 2 6",
+     13
+    ],
+    [
+     "1 3 2 6 4",
+     10
+    ],
+    [
+     "2 6 1 3 5",
+     9
+    ],
+    [
+     "3 2 6 1 4",
+     9
+    ],
+    [
+     "3 1 6 2 5",
+     9
+    ],
+    [
+     "2 5 1 3 6",
+     8
+    ]
+   ],
+   "mean_distinct_per_list": 9.727272727272727,
+   "distinct_distribution": {
+    "9": 3,
+    "10": 8
+   },
+   "mean_copies_of_source": 1.2727272727272727,
+   "lists_all_copies_of_source": 0,
+   "completion_mean": 201.0,
+   "reasoning_mean": 0.0
+  },
+  "visible_max": {
+   "scheduled": 24,
+   "valid": 5,
+   "invalid": 19,
+   "codes": {
+    "truncated": 4,
+    "missing": 15
+   },
+   "mean_fraction": 0.58,
+   "bound_low": 0.12083333333333333,
+   "bound_high": 0.9125,
+   "hits_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 1,
+    "6": 2,
+    "7": 0,
+    "8": 0,
+    "9": 1,
+    "10": 0
+   },
+   "lists_10_of_10": 0,
+   "share_10_of_10": 0.0,
+   "lists_with_any_5": 5,
+   "first_line_rate": 1.0,
+   "later_lines_rate": 0.5333333333333333,
+   "prefix_rate": 1.0,
+   "path_a_rate": 0.28,
+   "path_b_rate": 0.14,
+   "other_path_rate": 0.5800000000000001,
+   "pos8_distribution": {
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 15,
+    "5": 29,
+    "6": 3
+   },
+   "pos9_distribution": {
+    "1": 12,
+    "2": 22,
+    "3": 6,
+    "4": 5,
+    "5": 5,
+    "6": 0
+   },
+   "rolls4_8_top": [
+    [
+     "2 6 1 3 5",
+     14
+    ],
+    [
+     "3 1 6 2 5",
+     7
+    ],
+    [
+     "2 3 1 6 4",
+     4
+    ],
+    [
+     "3 1 2 6 4",
+     3
+    ],
+    [
+     "2 6 3 1 5",
+     3
+    ],
+    [
+     "3 1 4 2 6",
+     3
+    ]
+   ],
+   "mean_distinct_per_list": 8.4,
+   "distinct_distribution": {
+    "7": 1,
+    "8": 1,
+    "9": 3
+   },
+   "mean_copies_of_source": 2.6,
+   "lists_all_copies_of_source": 0,
+   "completion_mean": 5598.777777777777,
+   "reasoning_mean": 5487.111111111111
+  }
+ },
+ "example_dependence": {
+  "visible_minus_blind_minimal": 0.07878787878787882,
+  "visible_minus_blind_max": 0.27999999999999997,
+  "difference_of_effects": 0.20121212121212115,
+  "visible_max_minus_minimal": {
+   "n_pairs": 2,
+   "n_text_groups": 2,
+   "source_weighted": 0.19999999999999998,
+   "source_weighted_ci": [
+    0.09999999999999998,
+    0.3
+   ],
+   "equal_text_weighted": 0.19999999999999998,
+   "equal_text_weighted_ci": [
+    0.09999999999999998,
+    0.3
+   ],
+   "positive": 2,
+   "tied": 0,
+   "negative": 0
+  }
+ },
+ "historical": {
+  "direct_generation_pos8_5": "24/24 (Eval 83 bank, original prompt)",
+  "e83_blind_single_forecasts_pos8_5": "7/24 (16/24 gave 4)",
+  "archive_pool": {
+   "n": 48,
+   "prefix_456_and_8th_5": 48,
+   "paths": {
+    "2 6 1 3 5": 30,
+    "3 1 6 2 5": 18
+   },
+   "pos9": {
+    "1": 16,
+    "2": 25,
+    "3": 7
+   }
+  },
+  "e83": {
+   "bank_n": 24,
+   "bank_pos8_5": 24,
+   "bank_finish_stop": 24,
+   "rc_n": 24,
+   "rc_pos8": {
+    "3": 1,
+    "4": 16,
+    "5": 7
+   },
+   "rc_prefix_456": 24
+  }
+ },
+ "invalid": {
+  "n": 8,
+  "codes": {
+   "truncated": 8
+  },
+  "ids": [
+   "b20-visible-max",
+   "b16-visible-max",
+   "b12-blind-max",
+   "b03-blind-max",
+   "b10-visible-max",
+   "b20-blind-max",
+   "b03-visible-max",
+   "b14-blind-max"
+  ]
+ },
+ "missing_ids": [
+  "b06-visible-max",
+  "b06-blind-minimal",
+  "b00-visible-minimal",
+  "b22-visible-max",
+  "b08-visible-max",
+  "b02-blind-minimal",
+  "b07-blind-max",
+  "b08-blind-minimal",
+  "b16-blind-max",
+  "b15-visible-max",
+  "b13-blind-minimal",
+  "b13-visible-minimal",
+  "b08-blind-max",
+  "b09-visible-max",
+  "b23-blind-max",
+  "b00-visible-max",
+  "b19-visible-minimal",
+  "b12-visible-minimal",
+  "b10-visible-minimal",
+  "b12-blind-minimal",
+  "b13-visible-max",
+  "b18-blind-minimal",
+  "b19-visible-max",
+  "b07-visible-max",
+  "b11-visible-minimal",
+  "b02-visible-max",
+  "b05-visible-minimal",
+  "b09-blind-max",
+  "b04-visible-max",
+  "b15-visible-minimal",
+  "b09-visible-minimal",
+  "b10-blind-minimal",
+  "b13-blind-max",
+  "b14-blind-minimal",
+  "b11-blind-max",
+  "b22-blind-minimal",
+  "b07-visible-minimal",
+  "b21-visible-minimal",
+  "b14-visible-max",
+  "b19-blind-max",
+  "b21-visible-max",
+  "b05-blind-max",
+  "b00-blind-max",
+  "b11-blind-minimal",
+  "b17-visible-max",
+  "b20-visible-minimal",
+  "b23-blind-minimal",
+  "b10-blind-max",
+  "b05-visible-max",
+  "b18-visible-minimal",
+  "b16-blind-minimal"
+ ],
+ "checks": [
+  {
+   "name": "schedule SHA-256 equals the frozen digest",
+   "ok": true,
+   "detail": "15df801cadd9d9f6d46b9b860de60a3d6200aabd15b96c0628e7e619028ad326"
+  },
+  {
+   "name": "96 unique job IDs",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Stage 0 archive and schedule checks pass",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "calls followed the frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each call ID completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every request body was its job's body exactly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "requested effort delivered in every body (minimal / max as scheduled)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "max_tokens 8192 on every call; no system message",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "billing at or below list price; no anomaly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "all 96 scheduled IDs accounted for",
+   "ok": false,
+   "detail": 45
+  },
+  {
+   "name": "total committed within $24",
+   "ok": true,
+   "detail": "5.089280"
+  },
+  {
+   "name": "parses reproduce from the raw replies",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "complete": false,
+ "checks_passed": 13,
+ "checks_total": 14,
+ "cost": {
+  "total_committed": 5.08928,
+  "provisional": 0.0,
+  "by_effort": {
+   "minimal": 0.28604,
+   "max": 4.80324
+  }
+ },
+ "window": {
+  "first": "2026-12-22T06:51:08.643626+00:00",
+  "last": "2026-12-22T07:17:32.163288+00:00"
+ }
+}
