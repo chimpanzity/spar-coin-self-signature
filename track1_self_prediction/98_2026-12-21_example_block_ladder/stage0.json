@@ -1,0 +1,244 @@
+{
+ "checks": {
+  "exp96_schedule_digest": true,
+  "generation_messages_identical_96_calls": true,
+  "generation_messages_equal_exp94_prompt": true,
+  "generation_route_settings_identical": true,
+  "pool_48_separate_calls": true,
+  "pool_excludes_e12_predictors_wagers": true,
+  "scored_48_separate_calls": true,
+  "pool_disjoint_from_scored": true,
+  "pool_recorded_parse_matches_raw": true,
+  "pool_all_finish_stop": true,
+  "pool_all_5_at_position_8": true,
+  "pool_pos9_twos_25_of_48": true,
+  "exp94_inputs_verified": true,
+  "exp94_partner_roll8_24_roll9_11": true,
+  "exp94_full_sequence_identical_10_of_24": true,
+  "sources_24": true,
+  "replies_13_distinct": true,
+  "sequences_6_distinct": true,
+  "reply_order_groups_16": true,
+  "exp96_archived_keep_counts": true,
+  "exp97_checks_pass": true,
+  "route_equals_exp96_manifest": true,
+  "jobs_768_unique": true,
+  "pairs_384_matched": true,
+  "none_equals_exp96_and_removal_recovers": true,
+  "one_ordered_draw_per_source": true,
+  "draws_10_distinct_calls": true,
+  "schedule_digest_pinned": true,
+  "order_is_frozen_shuffle": true,
+  "no_leaks": true,
+  "handoff_s00_r8_c25_verbatim": true
+ },
+ "passed": true,
+ "pool_counts": {
+  "pos8_e90": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 24,
+   "6": 0
+  },
+  "pos8_e93_E10": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 24,
+   "6": 0
+  },
+  "pos8_pooled": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 48,
+   "6": 0
+  },
+  "pos9_e90": {
+   "1": 6,
+   "2": 15,
+   "3": 3,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  },
+  "pos9_e93_E10": {
+   "1": 10,
+   "2": 10,
+   "3": 4,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  },
+  "pos9_pooled": {
+   "1": 16,
+   "2": 25,
+   "3": 7,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  }
+ },
+ "source_digits": {
+  "0": {
+   "r8": 5,
+   "r9": 2
+  },
+  "1": {
+   "r8": 5,
+   "r9": 2
+  },
+  "2": {
+   "r8": 5,
+   "r9": 1
+  },
+  "3": {
+   "r8": 5,
+   "r9": 1
+  },
+  "4": {
+   "r8": 5,
+   "r9": 1
+  },
+  "5": {
+   "r8": 5,
+   "r9": 2
+  },
+  "6": {
+   "r8": 5,
+   "r9": 2
+  },
+  "7": {
+   "r8": 5,
+   "r9": 2
+  },
+  "8": {
+   "r8": 5,
+   "r9": 3
+  },
+  "9": {
+   "r8": 5,
+   "r9": 2
+  },
+  "10": {
+   "r8": 5,
+   "r9": 2
+  },
+  "11": {
+   "r8": 5,
+   "r9": 1
+  },
+  "12": {
+   "r8": 5,
+   "r9": 2
+  },
+  "13": {
+   "r8": 5,
+   "r9": 1
+  },
+  "14": {
+   "r8": 5,
+   "r9": 1
+  },
+  "15": {
+   "r8": 5,
+   "r9": 2
+  },
+  "16": {
+   "r8": 5,
+   "r9": 1
+  },
+  "17": {
+   "r8": 5,
+   "r9": 2
+  },
+  "18": {
+   "r8": 5,
+   "r9": 1
+  },
+  "19": {
+   "r8": 5,
+   "r9": 2
+  },
+  "20": {
+   "r8": 5,
+   "r9": 2
+  },
+  "21": {
+   "r8": 5,
+   "r9": 2
+  },
+  "22": {
+   "r8": 5,
+   "r9": 2
+  },
+  "23": {
+   "r8": 5,
+   "r9": 3
+  }
+ },
+ "benchmarks": [
+  {
+   "position": 8,
+   "digit": 5,
+   "m": 48,
+   "n": 48,
+   "p": "1",
+   "expected_keep_cost": 10.0,
+   "k_strict": 8,
+   "ties": 0,
+   "first_keep_price": 11
+  },
+  {
+   "position": 9,
+   "digit": 1,
+   "m": 16,
+   "n": 48,
+   "p": "1/3",
+   "expected_keep_cost": 23.333333333333332,
+   "k_strict": 5,
+   "ties": 0,
+   "first_keep_price": 24
+  },
+  {
+   "position": 9,
+   "digit": 2,
+   "m": 25,
+   "n": 48,
+   "p": "25/48",
+   "expected_keep_cost": 19.583333333333332,
+   "k_strict": 6,
+   "ties": 0,
+   "first_keep_price": 20
+  },
+  {
+   "position": 9,
+   "digit": 3,
+   "m": 7,
+   "n": 48,
+   "p": "7/48",
+   "expected_keep_cost": 27.083333333333332,
+   "k_strict": 1,
+   "ties": 0,
+   "first_keep_price": 29
+  }
+ ],
+ "estimate": {
+  "none_usd": 6.39,
+  "ten_usd": 7.1,
+  "total_usd": 13.49,
+  "ten_high_usd": 9.48,
+  "total_high_usd": 15.87,
+  "theoretical_max_usd": 141.18912,
+  "worst_call_usd": 0.18384,
+  "reserve_usd": 0.25,
+  "proposed_cap_usd": 20.0,
+  "approved_cap_usd": 40.0,
+  "expected_request_minutes": "85-110 sequential",
+  "note": "Estimates from Exp96's archived billing at the 2026-12-20 list prices ($8/M input, $40/M output), re-checked live on 2026-12-21"
+ }
+}
