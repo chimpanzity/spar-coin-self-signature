@@ -1,0 +1,63 @@
+{
+ "checks": {
+  "exp96_schedule_at_ref_equals_working_tree": true,
+  "exp96_schedule_digest": true,
+  "builder_equals_handoff_code": true,
+  "schedule_digest_pinned": true,
+  "first_four_ids": true,
+  "jobs_96_unique": true,
+  "cells_24_each": true,
+  "effort_pairs_48_identical_messages": true,
+  "effort_pairs_bodies_identical_except_effort": true,
+  "blind_prompts_identical": true,
+  "visible_13_distinct_replies": true,
+  "visible_and_blind_differ_only_in_example": true,
+  "source_sequences_parse_24": true,
+  "no_leaks": true,
+  "e83_bank_24_of_24_fives": true,
+  "e83_reconstruction_7_fives_16_fours": true,
+  "pool_48_all_456_and_5": true,
+  "pool_paths_30_18": true,
+  "pool_pos9_16_25_7": true
+ },
+ "passed": true,
+ "e83": {
+  "bank_n": 24,
+  "bank_pos8_5": 24,
+  "bank_finish_stop": 24,
+  "rc_n": 24,
+  "rc_pos8": {
+   "3": 1,
+   "4": 16,
+   "5": 7
+  },
+  "rc_prefix_456": 24
+ },
+ "pool": {
+  "n": 48,
+  "prefix_456_and_8th_5": 48,
+  "paths": {
+   "2 6 1 3 5": 30,
+   "3 1 6 2 5": 18
+  },
+  "pos9": {
+   "1": 16,
+   "2": 25,
+   "3": 7
+  }
+ },
+ "estimate": {
+  "scenarios_usd": {
+   "max_1000": 2.68,
+   "max_2000": 4.6,
+   "max_3000": 6.52
+  },
+  "theoretical_max_usd": 33.37728,
+  "worst_call_usd": 0.34768,
+  "reserve_usd": 0.34768,
+  "proposed_cap_usd": 12.0,
+  "approved_cap_usd": 24.0,
+  "expected_duration": "about 30-75 minutes sequential (minimal ~5 s, max ~30-90 s per call)",
+  "note": "List prices $8/M input, $40/M output, $10/M cache write, re-checked live on 2026-12-22 (snapshot in this folder)"
+ }
+}

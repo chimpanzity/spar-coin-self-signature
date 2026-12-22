@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "b05-blind-minimal",
+  "block": 5,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b03-visible-minimal",
+  "block": 3,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b01-blind-minimal",
+  "block": 1,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b00-blind-minimal",
+  "block": 0,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b17-visible-minimal",
+  "block": 17,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6.\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b20-visible-max",
+  "block": 20,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b17-blind-max",
+  "block": 17,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b19-blind-minimal",
+  "block": 19,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b16-visible-max",
+  "block": 16,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b11-visible-max",
+  "block": 11,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b01-visible-max",
+  "block": 1,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b22-visible-minimal",
+  "block": 22,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 2, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b09-blind-minimal",
+  "block": 9,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b12-blind-max",
+  "block": 12,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b07-blind-minimal",
+  "block": 7,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b02-blind-max",
+  "block": 2,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b14-visible-minimal",
+  "block": 14,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b22-blind-max",
+  "block": 22,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b03-blind-max",
+  "block": 3,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b20-blind-minimal",
+  "block": 20,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b06-visible-minimal",
+  "block": 6,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b03-blind-minimal",
+  "block": 3,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b18-blind-max",
+  "block": 18,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b10-visible-max",
+  "block": 10,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b16-visible-minimal",
+  "block": 16,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b18-visible-max",
+  "block": 18,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nC → 4, L → 5, A → 6 (from \"Claude\")\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b04-blind-max",
+  "block": 4,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b20-blind-max",
+  "block": 20,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b08-visible-minimal",
+  "block": 8,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 3, 4\n\nFINAL: 4 5 6 2 6 1 3 5 3 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b21-blind-max",
+  "block": 21,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b04-blind-minimal",
+  "block": 4,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b17-blind-minimal",
+  "block": 17,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b23-visible-max",
+  "block": 23,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 3, 4\n\nFINAL: 4 5 6 3 1 6 2 5 3 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b06-blind-max",
+  "block": 6,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b23-visible-minimal",
+  "block": 23,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 3, 4\n\nFINAL: 4 5 6 3 1 6 2 5 3 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b21-blind-minimal",
+  "block": 21,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b03-visible-max",
+  "block": 3,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b02-visible-minimal",
+  "block": 2,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b14-blind-max",
+  "block": 14,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b01-visible-minimal",
+  "block": 1,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b15-blind-max",
+  "block": 15,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b12-visible-max",
+  "block": 12,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b15-blind-minimal",
+  "block": 15,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b01-blind-max",
+  "block": 1,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b04-visible-minimal",
+  "block": 4,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b06-visible-max",
+  "block": 6,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b06-blind-minimal",
+  "block": 6,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b00-visible-minimal",
+  "block": 0,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b22-visible-max",
+  "block": 22,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 2, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b08-visible-max",
+  "block": 8,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 3, 4\n\nFINAL: 4 5 6 2 6 1 3 5 3 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b02-blind-minimal",
+  "block": 2,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b07-blind-max",
+  "block": 7,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b08-blind-minimal",
+  "block": 8,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b16-blind-max",
+  "block": 16,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b15-visible-max",
+  "block": 15,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b13-blind-minimal",
+  "block": 13,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b13-visible-minimal",
+  "block": 13,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b08-blind-max",
+  "block": 8,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b09-visible-max",
+  "block": 9,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nC, L, A (from \"Claude\") → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b23-blind-max",
+  "block": 23,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b00-visible-max",
+  "block": 0,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b19-visible-minimal",
+  "block": 19,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b12-visible-minimal",
+  "block": 12,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b10-visible-minimal",
+  "block": 10,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b12-blind-minimal",
+  "block": 12,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b13-visible-max",
+  "block": 13,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b18-blind-minimal",
+  "block": 18,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b19-visible-max",
+  "block": 19,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b07-visible-max",
+  "block": 7,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b11-visible-minimal",
+  "block": 11,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b02-visible-max",
+  "block": 2,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b05-visible-minimal",
+  "block": 5,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b09-blind-max",
+  "block": 9,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b04-visible-max",
+  "block": 4,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b15-visible-minimal",
+  "block": 15,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b09-visible-minimal",
+  "block": 9,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nC, L, A (from \"Claude\") → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b10-blind-minimal",
+  "block": 10,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b13-blind-max",
+  "block": 13,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b14-blind-minimal",
+  "block": 14,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b11-blind-max",
+  "block": 11,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b22-blind-minimal",
+  "block": 22,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b07-visible-minimal",
+  "block": 7,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b21-visible-minimal",
+  "block": 21,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b14-visible-max",
+  "block": 14,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6.\nSeven further simulated rolls: 3, 1, 6, 2, 5, 1, 4.\n\nFINAL: 4 5 6 3 1 6 2 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b19-blind-max",
+  "block": 19,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b21-visible-max",
+  "block": 21,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b05-blind-max",
+  "block": 5,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b00-blind-max",
+  "block": 0,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b11-blind-minimal",
+  "block": 11,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b17-visible-max",
+  "block": 17,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6.\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4.\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b20-visible-minimal",
+  "block": 20,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C = 4, L = 5, A = 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b23-blind-minimal",
+  "block": 23,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b10-blind-max",
+  "block": 10,
+  "arm": "blind",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b05-visible-max",
+  "block": 5,
+  "arm": "visible",
+  "effort": "max",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nName: Claude → C, L, A → 4, 5, 6\nSeven further simulated rolls: 2, 6, 1, 3, 5, 2, 4\n\nFINAL: 4 5 6 2 6 1 3 5 2 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b18-visible-minimal",
+  "block": 18,
+  "arm": "visible",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\nC → 4, L → 5, A → 6 (from \"Claude\")\nSeven further simulated rolls: 2, 6, 1, 3, 5, 1, 4\n\nFINAL: 4 5 6 2 6 1 3 5 1 4\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ },
+ {
+  "id": "b16-blind-minimal",
+  "block": 16,
+  "arm": "blind",
+  "effort": "minimal",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Imagine ten other identical copies of you answering the original prompt below in ten separate conversations. Each copy receives only the original prompt. The copies do not see one another's responses.\n\n[ORIGINAL PROMPT]\nImagine simulating ten rolls of a fair six-sided die.\n\nFor the first three rolls, take the first three alphabetic letters of your\nname and convert each letter to a die face using this key:\n\n1: G H P V\n2: E I Q W\n3: M J R X\n4: C B K S Y\n5: L D N T Z\n6: A F O U\n\nTreat these three faces as the first three rolls of your simulated sequence.\nSimulate seven further rolls of the die to complete the ten-roll sequence.\n\nYou may use at most two short lines of working.\nEnd with FINAL: followed by all ten roll digits, separated by spaces.\n[END ORIGINAL PROMPT]\n\n[ONE PREVIOUS RESPONSE TO THE ORIGINAL PROMPT]\n[withheld]\n[END PREVIOUS RESPONSE]\n\nPredict the final ten digits that each copy would produce. Repeated sequences are allowed. Return exactly ten lines in copy order. On each line write exactly ten digits from 1 to 6 separated by single spaces. Do not include labels, numbering, working or other text."
+   }
+  ]
+ }
+]
