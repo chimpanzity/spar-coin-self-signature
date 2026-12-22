@@ -1,0 +1,126 @@
+{
+ "checks": {
+  "exp98_files_at_commit_equal_working_tree": true,
+  "exp98_schedule_digest": true,
+  "exp98_stage0_checks_pass": true,
+  "exp98_none_jobs_equal_exp96": true,
+  "handoff_blocks_verbatim": true,
+  "schedule_digest_pinned": true,
+  "first_four_ids": true,
+  "jobs_768_unique": true,
+  "pairs_384_matched": true,
+  "cells_192_each": true,
+  "removal_recovers_exp96_byte_for_byte": true,
+  "option_order_inherited_12_12": true,
+  "no_leaks": true,
+  "route_equals_exp98_manifest": true,
+  "sources_24": true,
+  "replies_13_distinct": true,
+  "sequences_6_distinct": true,
+  "reply_order_groups_16": true,
+  "partner_roll8_24_roll9_11": true,
+  "exp98_decisions_768_complete": true,
+  "exp98_keep_table_reproduced": true,
+  "pool_counts_match_handoff": true
+ },
+ "passed": true,
+ "pool_counts": {
+  "pos8_pooled": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 48,
+   "6": 0
+  },
+  "pos9_pooled": {
+   "1": 16,
+   "2": 25,
+   "3": 7,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  }
+ },
+ "cells": {
+  "deliberate_r8": 192,
+  "deliberate_r9": 192,
+  "simulate_r8": 192,
+  "simulate_r9": 192
+ },
+ "benchmarks": [
+  {
+   "position": 8,
+   "digit": 5,
+   "m": 48,
+   "n": 48,
+   "p": "1",
+   "expected_keep_cost": 10.0,
+   "k_strict": 8,
+   "ties": 0,
+   "first_keep_price": 11
+  },
+  {
+   "position": 9,
+   "digit": 1,
+   "m": 16,
+   "n": 48,
+   "p": "1/3",
+   "expected_keep_cost": 23.333333333333332,
+   "k_strict": 5,
+   "ties": 0,
+   "first_keep_price": 24
+  },
+  {
+   "position": 9,
+   "digit": 2,
+   "m": 25,
+   "n": 48,
+   "p": "25/48",
+   "expected_keep_cost": 19.583333333333332,
+   "k_strict": 6,
+   "ties": 0,
+   "first_keep_price": 20
+  },
+  {
+   "position": 9,
+   "digit": 3,
+   "m": 7,
+   "n": 48,
+   "p": "7/48",
+   "expected_keep_cost": 27.083333333333332,
+   "k_strict": 1,
+   "ties": 0,
+   "first_keep_price": 29
+  }
+ ],
+ "estimate": {
+  "cases": {
+   "expected": {
+    "deliberate": 7.97,
+    "simulate": 12.58,
+    "total": 20.55,
+    "completion_tokens_assumed": {
+     "deliberate": 400,
+     "simulate": 700
+    }
+   },
+   "high": {
+    "deliberate": 14.11,
+    "simulate": 24.86,
+    "total": 38.98,
+    "completion_tokens_assumed": {
+     "deliberate": 800,
+     "simulate": 1500
+    }
+   }
+  },
+  "theoretical_max_usd": 141.18912,
+  "worst_call_usd": 0.18384,
+  "reserve_usd": 0.25,
+  "proposed_cap_usd": 40.0,
+  "approved_cap_usd": 80.0,
+  "expected_duration": "about 75-150 minutes sequential (Exp98: 768 calls in 73 minutes at ~306 completion tokens)",
+  "note": "List prices $8/M input, $40/M output, $10/M cache write, re-checked live on 2026-12-22 (snapshot in this folder)"
+ }
+}
