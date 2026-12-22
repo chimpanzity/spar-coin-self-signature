@@ -1,0 +1,125 @@
+{
+ "checks": [
+  {
+   "name": "schedule SHA-256 equals the frozen digest",
+   "ok": true,
+   "detail": "034830a19a9e5beb39857ab4562700f9ec040cb7f3e07d35a47bdd3b49400df7"
+  },
+  {
+   "name": "768 unique job IDs",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Stage 0 archive and schedule checks pass",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no examples, partner outcome, earlier wager or label in any rendered input",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "calls followed the frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each call ID completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every request was its job's messages exactly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "max_tokens 4096 on every call; no system message",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "billing at or below list price; no anomaly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "all 768 scheduled IDs accounted for",
+   "ok": true,
+   "detail": 768
+  },
+  {
+   "name": "total committed within $80",
+   "ok": true,
+   "detail": "13.638040"
+  },
+  {
+   "name": "parses reproduce from the raw replies",
+   "ok": true,
+   "detail": null
+  }
+ ],
+ "stage0": {
+  "checks": {
+   "exp98_files_at_commit_equal_working_tree": true,
+   "exp98_schedule_digest": true,
+   "exp98_stage0_checks_pass": true,
+   "exp98_none_jobs_equal_exp96": true,
+   "handoff_blocks_verbatim": true,
+   "schedule_digest_pinned": true,
+   "first_four_ids": true,
+   "jobs_768_unique": true,
+   "pairs_384_matched": true,
+   "cells_192_each": true,
+   "removal_recovers_exp96_byte_for_byte": true,
+   "option_order_inherited_12_12": true,
+   "no_leaks": true,
+   "route_equals_exp98_manifest": true,
+   "sources_24": true,
+   "replies_13_distinct": true,
+   "sequences_6_distinct": true,
+   "reply_order_groups_16": true,
+   "partner_roll8_24_roll9_11": true,
+   "exp98_decisions_768_complete": true,
+   "exp98_keep_table_reproduced": true,
+   "pool_counts_match_handoff": true
+  },
+  "passed": true,
+  "pool_counts": {
+   "pos8_pooled": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 48,
+    "6": 0
+   },
+   "pos9_pooled": {
+    "1": 16,
+    "2": 25,
+    "3": 7,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   }
+  },
+  "cells": {
+   "deliberate_r8": 192,
+   "deliberate_r9": 192,
+   "simulate_r8": 192,
+   "simulate_r9": 192
+  }
+ }
+}
