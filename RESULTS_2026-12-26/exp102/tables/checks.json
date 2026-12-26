@@ -1,0 +1,67 @@
+[
+ {
+  "name": "schedule SHA-256 equals the frozen digest",
+  "ok": true,
+  "detail": "25e381c0294a43962089a16505a8d29e3fc63d9e7ec95ee71dba34c2a270be26"
+ },
+ {
+  "name": "180 unique job IDs",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "calls followed the frozen order",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "each call ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "every request body was its job's body exactly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "temperature 0, reasoning effort none, max_tokens 512 on every call",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "billing at or below the ceiling list price; no anomaly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "no failed calls",
+  "ok": false,
+  "detail": 1
+ },
+ {
+  "name": "all 180 scheduled IDs completed",
+  "ok": true,
+  "detail": 180
+ },
+ {
+  "name": "total committed within $2",
+  "ok": true,
+  "detail": "0.072832"
+ },
+ {
+  "name": "no reasoning tokens reported (reasoning off honoured)",
+  "ok": true,
+  "detail": "0 calls; "
+ },
+ {
+  "name": "format check passed",
+  "ok": true,
+  "detail": null
+ }
+]

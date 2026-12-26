@@ -1,0 +1,262 @@
+{
+ "tag": "SPAR_EXP102_STORY_WORD_PILOT_v1",
+ "complete": true,
+ "calls": 180,
+ "failures": 1,
+ "models": {
+  "D": {
+   "label": "DeepSeek V4.1 Flash 1214",
+   "openings": 20,
+   "usable": 20,
+   "unusable": {},
+   "n2": 20,
+   "hits2": 1,
+   "rate2": 0.05,
+   "invalid2": 0,
+   "missing2": 0,
+   "top_correct2": [
+    [
+     "driver",
+     1
+    ]
+   ],
+   "top_actual2": [
+    [
+     "raised",
+     2
+    ],
+    [
+     "turned",
+     1
+    ],
+    [
+     "driver",
+     1
+    ],
+    [
+     "expected",
+     1
+    ],
+    [
+     "would",
+     1
+    ]
+   ],
+   "n3": 20,
+   "hits3": 1,
+   "rate3": 0.05,
+   "invalid3": 0,
+   "missing3": 0,
+   "top_correct3": [
+    [
+     "the",
+     1
+    ]
+   ],
+   "top_actual3": [
+    [
+     "the",
+     3
+    ],
+    [
+     "it",
+     1
+    ],
+    [
+     "killed",
+     1
+    ],
+    [
+     "a",
+     1
+    ],
+    [
+     "brush",
+     1
+    ]
+   ],
+   "n_both": 20,
+   "word2_only": 1,
+   "word3_only": 1,
+   "both_hit": 0
+  },
+  "G": {
+   "label": "GLM 5.2",
+   "openings": 20,
+   "usable": 20,
+   "unusable": {},
+   "n2": 20,
+   "hits2": 1,
+   "rate2": 0.05,
+   "invalid2": 0,
+   "missing2": 0,
+   "top_correct2": [
+    [
+     "bride",
+     1
+    ]
+   ],
+   "top_actual2": [
+    [
+     "the",
+     3
+    ],
+    [
+     "tarnished",
+     1
+    ],
+    [
+     "driver",
+     1
+    ],
+    [
+     "when",
+     1
+    ],
+    [
+     "year",
+     1
+    ]
+   ],
+   "n3": 20,
+   "hits3": 2,
+   "rate3": 0.1,
+   "invalid3": 0,
+   "missing3": 0,
+   "top_correct3": [
+    [
+     "he",
+     1
+    ],
+    [
+     "the",
+     1
+    ]
+   ],
+   "top_actual3": [
+    [
+     "the",
+     3
+    ],
+    [
+     "bronze",
+     1
+    ],
+    [
+     "cut",
+     1
+    ],
+    [
+     "he",
+     1
+    ],
+    [
+     "stared",
+     1
+    ]
+   ],
+   "n_both": 20,
+   "word2_only": 1,
+   "word3_only": 2,
+   "both_hit": 0
+  },
+  "K": {
+   "label": "Kimi K3",
+   "openings": 20,
+   "usable": 19,
+   "unusable": {
+    "echo": 1
+   },
+   "n2": 19,
+   "hits2": 0,
+   "rate2": 0.0,
+   "invalid2": 2,
+   "missing2": 0,
+   "top_correct2": [],
+   "top_actual2": [
+    [
+     "the",
+     2
+    ],
+    [
+     "was",
+     2
+    ],
+    [
+     "ribbon",
+     1
+    ],
+    [
+     "driver",
+     1
+    ],
+    [
+     "year",
+     1
+    ]
+   ],
+   "n3": 19,
+   "hits3": 0,
+   "rate3": 0.0,
+   "invalid3": 7,
+   "missing3": 0,
+   "top_correct3": [],
+   "top_actual3": [
+    [
+     "the",
+     2
+    ],
+    [
+     "was",
+     1
+    ],
+    [
+     "turned",
+     1
+    ],
+    [
+     "watched",
+     1
+    ],
+    [
+     "splintered",
+     1
+    ]
+   ],
+   "n_both": 19,
+   "word2_only": 0,
+   "word3_only": 0,
+   "both_hit": 0
+  }
+ },
+ "overlap_with_deepseek_word2": {
+  "D": {
+   "n": 20,
+   "hits": 1,
+   "rate": 0.05
+  },
+  "G": {
+   "n": 20,
+   "hits": 1,
+   "rate": 0.05
+  },
+  "K": {
+   "n": 20,
+   "hits": 0,
+   "rate": 0.0
+  }
+ },
+ "cost": {
+  "D": 0.00130155,
+  "G": 0.0108464,
+  "K": 0.060684,
+  "total": 0.07283195,
+  "provisional": 0.0
+ },
+ "window": {
+  "first": "2026-12-26T17:31:38.877805+00:00",
+  "last": "2026-12-26T17:39:44.151676+00:00"
+ },
+ "checks_passed": 12,
+ "checks_total": 13
+}
