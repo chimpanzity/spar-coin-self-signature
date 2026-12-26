@@ -9,3 +9,14 @@ continuation?**
   9 invalid, explanatory forecasts). The informal DeepSeek observation was not reproduced. Many misses were the reply's actual first
   word (exploratory).
 - **Cost:** $0.073 of a $2 cap. [Report](exp102/REPORT.md).
+
+**Track 1, experiment 103: does asking about itself help a model predict its first word?**
+
+- **Design:** 40 new openings × DeepSeek, GLM and Kimi × 4 fresh calls: generate; first word "you would output"; first word "a typical
+  language model would output"; second word "you would output". Each guess scored against all three writers.
+- **Primary: inconclusive.** delta = gap(self) − gap(generic) = +7.2 pp [−0.9, +16.7] (37 openings). Own accuracy +3.6 pp and peer
+  matches −3.6 pp, neither distinguishable from zero. Both prompts show an own-word advantage (+14.9 and +7.7 pp). The difference
+  disappears on openings where no writer began with "the".
+- **Replication: yes, smaller.** Second-word guesses matched the forecaster's own first word more than its peers' (+9.4 pp [+2.1, +17.2]),
+  about half the post hoc Exp102 figure. Actual second-word accuracy stayed at 1–2 of 40 per model.
+- **Cost:** $0.134 of a $2 cap. [Report](exp103/REPORT.md).

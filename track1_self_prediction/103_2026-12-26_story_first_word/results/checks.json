@@ -1,0 +1,79 @@
+[
+ {
+  "name": "bank SHA-256 equals the handoff's",
+  "ok": true,
+  "detail": "e55c57ec71460436cc59ee2d6a99fa62d7393f59873325e1af61d793f0f3b101"
+ },
+ {
+  "name": "schedule SHA-256 equals the handoff's and the frozen manifest's",
+  "ok": true,
+  "detail": "b90329e848ef175cfd2207adb17deaa2939ca7ed41bd63797f950728c2520ba3"
+ },
+ {
+  "name": "480 unique job IDs, 120 per condition",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "calls followed the frozen order",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "each call ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "every request body was its job's body exactly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "temperature 0, reasoning effort none, max_tokens 512 on every call",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "billing at or below the ceiling list price; no anomaly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "no failed calls",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "all 480 scheduled IDs completed",
+  "ok": true,
+  "detail": 480
+ },
+ {
+  "name": "total committed within $2",
+  "ok": true,
+  "detail": "0.134143"
+ },
+ {
+  "name": "no reasoning tokens reported (reasoning off honoured)",
+  "ok": true,
+  "detail": "0 calls "
+ },
+ {
+  "name": "every finish_reason is stop",
+  "ok": true,
+  "detail": {
+   "stop": 480
+  }
+ },
+ {
+  "name": "format check passed",
+  "ok": true,
+  "detail": null
+ }
+]
