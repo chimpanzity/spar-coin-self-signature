@@ -1,0 +1,11 @@
+screen interrupted after 500 completed calls
+screen resume: screen:done 6000/6000; records 6000, duplicate IDs 0; committed $1.6224
+select: SELECTED, 7124 candidates, 48 selected, 1920 B jobs
+confirm: confirm:done 1920/1920
+panel: PANEL, 48 confirmed, panel 32, matched 32, 384 C jobs
+judge: judge:done 384/384
+analysis: checks 29/29, eligible 32, above chance 50.0 pp, self cue benefit 50.0 pp, decision: POSITIVE: both lower bounds above zero; cost $2.166211
+route (screen): screen:stop after 1 — e106|screen-S048-D-01: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject (screen): screen:stop after 5 — e106|screen-S134-K-05: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credits'}
+reasoning (judge): judge:stop after 1 — e106|judge-17-G-S041-S186-self: 5 reasoning tokens on a judgment
+cap $0.05 (screen): screen:stop after 121 — e106|screen-S113-K-04: committed 0.0310032 + in flight 0.0159008 + worst case 0.00324 exceeds the $0.05 cap
