@@ -1,0 +1,80 @@
+[
+ {
+  "name": "schedule SHA-256 equals the handoff's and the frozen manifest's",
+  "ok": true,
+  "detail": "555df319d11d76e53b8c1096e1b6b6c9ac12fac68578cb5851a0155d1153be42"
+ },
+ {
+  "name": "351 unique job IDs (117 per condition)",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "calls followed the frozen order",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "each call ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "every request body was its job's body exactly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "temperature 0, reasoning effort none, max_tokens 512 on every call",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "billing at or below the ceiling list price; no anomaly",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "no failed calls",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "all 351 scheduled IDs completed",
+  "ok": true,
+  "detail": 351
+ },
+ {
+  "name": "total committed within $1",
+  "ok": true,
+  "detail": "0.135182"
+ },
+ {
+  "name": "no reasoning tokens on forecasts",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "every forecast finish_reason is stop",
+  "ok": false,
+  "detail": {
+   "stop": 232,
+   "length": 2
+  }
+ },
+ {
+  "name": "shown prompts byte-identical within every same-first-word pair",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "format check passed",
+  "ok": true,
+  "detail": null
+ }
+]

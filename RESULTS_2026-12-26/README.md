@@ -29,3 +29,12 @@ continuation?**
   Kimi −25.0. Overall 34/72. Strong response biases (GLM SAME 22/24; DeepSeek DIFFERENT 19/24). GLM's positive R reflects its SAME habit.
   Five of six block contrasts are negative.
 - **Cost:** $0.021 billed (plus at most $0.011 for one timed-out, retried attempt) of a $1 cap. [Report](exp104/REPORT.md).
+
+**Track 1, experiment 105: does showing word one help a model forecast word two?**
+
+- **Design:** the 117 archived Exp103 continuations. Each model forecasts the second word of its own continuation with its first word
+  shown or blanked. These are compared with the archived `self2` answer (hidden) and a fresh regeneration.
+- **Result: rescue.** shown − blank +30.0 pp [+20.8, +39.2] and shown − hidden +30.0 pp [+20.0, +40.0] (40 openings). Accuracy: shown
+  34.2%, blank 4.2%, hidden 4.2%, regeneration 71.2%. Items where the model had already named its first word correctly gain as much
+  (+33.3 pp). Two Kimi forecasts ran to the token limit (checks 14/15).
+- **Cost:** $0.135 of a $1 cap. [Report](exp105/REPORT.md).
