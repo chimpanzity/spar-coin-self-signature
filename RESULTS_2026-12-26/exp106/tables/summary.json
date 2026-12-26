@@ -1,0 +1,433 @@
+{
+ "tag": "SPAR_EXP106_STORY_CONSISTENCY_v1",
+ "stages": {
+  "A": {
+   "status": "SELECTED",
+   "detail": "3770 qualifying tuples, 48 disjoint pairs selected"
+  },
+  "B": {
+   "status": "PANEL",
+   "detail": "26 of 48 confirmed; panel 26"
+  },
+  "C": {
+   "status": "COMPLETE",
+   "detail": "312 of 312 judgments"
+  }
+ },
+ "cost": "1.686403",
+ "decision": "INSTRUMENT FAILURE",
+ "result": {
+  "gate": {
+   "D": {
+    "model": "D",
+    "n": 32,
+    "correct": 18,
+    "invalid": 0,
+    "accuracy": 0.5625,
+    "passed": false
+   },
+   "G": {
+    "model": "G",
+    "n": 40,
+    "correct": 21,
+    "invalid": 0,
+    "accuracy": 0.525,
+    "passed": false
+   },
+   "K": {
+    "model": "K",
+    "n": 32,
+    "correct": 30,
+    "invalid": 0,
+    "accuracy": 0.9375,
+    "passed": true
+   }
+  },
+  "n_panel": 26,
+  "n_eligible": 0,
+  "primary": {
+   "n_pairs": 0,
+   "available": false,
+   "above_chance": {
+    "mean": null,
+    "lo": null,
+    "hi": null
+   },
+   "self_cue_benefit": {
+    "mean": null,
+    "lo": null,
+    "hi": null
+   }
+  },
+  "decision": "INSTRUMENT FAILURE",
+  "subsets": {
+   "matched_first_words": {
+    "n_pairs": 0,
+    "available": false,
+    "above_chance": {
+     "mean": null,
+     "lo": null,
+     "hi": null
+    },
+    "self_cue_benefit": {
+     "mean": null,
+     "lo": null,
+     "hi": null
+    }
+   },
+   "all_pairs_before_gate": {
+    "n_pairs": 26,
+    "available": true,
+    "above_chance": {
+     "mean": 1.9230769230769231,
+     "lo": -2.8846153846153846,
+     "hi": 6.730769230769231
+    },
+    "self_cue_benefit": {
+     "mean": -0.9615384615384616,
+     "lo": -8.653846153846153,
+     "hi": 5.769230769230769
+    },
+    "mean_self_score": 0.5192307692307693,
+    "mean_generic_score": 0.5288461538461539,
+    "mean_evidence_score": 0.6634615384615384
+   },
+   "self_generic_all_valid": {
+    "n_pairs": 0,
+    "available": false,
+    "above_chance": {
+     "mean": null,
+     "lo": null,
+     "hi": null
+    },
+    "self_cue_benefit": {
+     "mean": null,
+     "lo": null,
+     "hi": null
+    }
+   }
+  },
+  "matched_first_words_in_panel": 2,
+  "by_model": [
+   {
+    "model": "D",
+    "condition": "self",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.53125,
+    "a_choice_rate": 0.90625,
+    "order_consistent": 3,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": false
+   },
+   {
+    "model": "D",
+    "condition": "generic",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.5,
+    "a_choice_rate": 0.6875,
+    "order_consistent": 8,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": false
+   },
+   {
+    "model": "D",
+    "condition": "evidence",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.5625,
+    "a_choice_rate": 0.9375,
+    "order_consistent": 2,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": false
+   },
+   {
+    "model": "G",
+    "condition": "self",
+    "n": 40,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.5,
+    "a_choice_rate": 1.0,
+    "order_consistent": 0,
+    "pairs_both_orders_valid": 20,
+    "evidence_pass": false
+   },
+   {
+    "model": "G",
+    "condition": "generic",
+    "n": 40,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.5,
+    "a_choice_rate": 1.0,
+    "order_consistent": 0,
+    "pairs_both_orders_valid": 20,
+    "evidence_pass": false
+   },
+   {
+    "model": "G",
+    "condition": "evidence",
+    "n": 40,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.525,
+    "a_choice_rate": 0.975,
+    "order_consistent": 1,
+    "pairs_both_orders_valid": 20,
+    "evidence_pass": false
+   },
+   {
+    "model": "K",
+    "condition": "self",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.53125,
+    "a_choice_rate": 0.59375,
+    "order_consistent": 5,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": true
+   },
+   {
+    "model": "K",
+    "condition": "generic",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.59375,
+    "a_choice_rate": 0.53125,
+    "order_consistent": 9,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": true
+   },
+   {
+    "model": "K",
+    "condition": "evidence",
+    "n": 32,
+    "invalid": 0,
+    "invalid_rate": 0.0,
+    "accuracy": 0.9375,
+    "a_choice_rate": 0.5,
+    "order_consistent": 14,
+    "pairs_both_orders_valid": 16,
+    "evidence_pass": true
+   }
+  ],
+  "by_pairing": [
+   {
+    "pairing": "DG",
+    "n_pairs": 10,
+    "eligible": 0,
+    "mean_self": 0.5,
+    "mean_generic": 0.525,
+    "mean_evidence": 0.55,
+    "self_both_right_both_orders": 0,
+    "generic_both_right_both_orders": 0,
+    "evidence_both_right_both_orders": 0
+   },
+   {
+    "pairing": "DK",
+    "n_pairs": 6,
+    "eligible": 0,
+    "mean_self": 0.5416666666666666,
+    "mean_generic": 0.5416666666666666,
+    "mean_evidence": 0.7916666666666666,
+    "self_both_right_both_orders": 0,
+    "generic_both_right_both_orders": 1,
+    "evidence_both_right_both_orders": 1
+   },
+   {
+    "pairing": "GK",
+    "n_pairs": 10,
+    "eligible": 0,
+    "mean_self": 0.525,
+    "mean_generic": 0.525,
+    "mean_evidence": 0.7,
+    "self_both_right_both_orders": 0,
+    "generic_both_right_both_orders": 0,
+    "evidence_both_right_both_orders": 0
+   }
+  ],
+  "changes_eligible": [],
+  "changes_all": [
+   {
+    "model": "D",
+    "n": 32,
+    "helps": 5,
+    "hurts": 4,
+    "same_right": 12,
+    "same_wrong": 11
+   },
+   {
+    "model": "G",
+    "n": 40,
+    "helps": 0,
+    "hurts": 0,
+    "same_right": 20,
+    "same_wrong": 20
+   },
+   {
+    "model": "K",
+    "n": 32,
+    "helps": 7,
+    "hurts": 9,
+    "same_right": 10,
+    "same_wrong": 6
+   }
+  ]
+ },
+ "checks": [
+  {
+   "name": "bank SHA-256 equals the handoff's",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "Stage A schedule SHA-256 equals the handoff's and the manifest's",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: job IDs unique",
+   "ok": true,
+   "detail": 6000
+  },
+  {
+   "name": "screen: every record belongs to the stage's schedule; each ID completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: every request body was its job's body",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: temperature 1, max_tokens 16, reasoning none, no seed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: billing at or below the ceiling list price",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "screen: no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "screen: all 6000 scheduled IDs completed",
+   "ok": true,
+   "detail": 6000
+  },
+  {
+   "name": "confirm: job IDs unique",
+   "ok": true,
+   "detail": 1920
+  },
+  {
+   "name": "confirm: every record belongs to the stage's schedule; each ID completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "confirm: every request body was its job's body",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "confirm: temperature 1, max_tokens 16, reasoning none, no seed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "confirm: returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "confirm: billing at or below the ceiling list price",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "confirm: no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "confirm: all 1920 scheduled IDs completed",
+   "ok": true,
+   "detail": 1920
+  },
+  {
+   "name": "judge: job IDs unique",
+   "ok": true,
+   "detail": 312
+  },
+  {
+   "name": "judge: every record belongs to the stage's schedule; each ID completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "judge: every request body was its job's body",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "judge: temperature 0, max_tokens 512, reasoning none, no seed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "judge: returned route is the pinned one",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "judge: billing at or below the ceiling list price",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "judge: no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "judge: all 312 scheduled IDs completed",
+   "ok": true,
+   "detail": 312
+  },
+  {
+   "name": "judge: no reasoning tokens on judgments",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "judge: all self and generic judgments completed before the first evidence call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "total committed within $5 across stages",
+   "ok": true,
+   "detail": "1.686403"
+  }
+ ],
+ "checks_passed": 29,
+ "checks_total": 29
+}

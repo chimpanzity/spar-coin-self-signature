@@ -1,0 +1,147 @@
+[
+ {
+  "name": "bank SHA-256 equals the handoff's",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "Stage A schedule SHA-256 equals the handoff's and the manifest's",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: job IDs unique",
+  "ok": true,
+  "detail": 6000
+ },
+ {
+  "name": "screen: every record belongs to the stage's schedule; each ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: every request body was its job's body",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: temperature 1, max_tokens 16, reasoning none, no seed",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: billing at or below the ceiling list price",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "screen: no failed calls",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "screen: all 6000 scheduled IDs completed",
+  "ok": true,
+  "detail": 6000
+ },
+ {
+  "name": "confirm: job IDs unique",
+  "ok": true,
+  "detail": 1920
+ },
+ {
+  "name": "confirm: every record belongs to the stage's schedule; each ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "confirm: every request body was its job's body",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "confirm: temperature 1, max_tokens 16, reasoning none, no seed",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "confirm: returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "confirm: billing at or below the ceiling list price",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "confirm: no failed calls",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "confirm: all 1920 scheduled IDs completed",
+  "ok": true,
+  "detail": 1920
+ },
+ {
+  "name": "judge: job IDs unique",
+  "ok": true,
+  "detail": 312
+ },
+ {
+  "name": "judge: every record belongs to the stage's schedule; each ID completed at most once",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "judge: every request body was its job's body",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "judge: temperature 0, max_tokens 512, reasoning none, no seed",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "judge: returned route is the pinned one",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "judge: billing at or below the ceiling list price",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "judge: no failed calls",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "judge: all 312 scheduled IDs completed",
+  "ok": true,
+  "detail": 312
+ },
+ {
+  "name": "judge: no reasoning tokens on judgments",
+  "ok": true,
+  "detail": 0
+ },
+ {
+  "name": "judge: all self and generic judgments completed before the first evidence call",
+  "ok": true,
+  "detail": null
+ },
+ {
+  "name": "total committed within $5 across stages",
+  "ok": true,
+  "detail": "1.686403"
+ }
+]

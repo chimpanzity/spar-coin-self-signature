@@ -38,3 +38,14 @@ continuation?**
   34.2%, blank 4.2%, hidden 4.2%, regeneration 71.2%. Items where the model had already named its first word correctly gain as much
   (+33.3 pp). Two Kimi forecasts ran to the token limit (checks 14/15).
 - **Cost:** $0.135 of a $1 cap. [Report](exp105/REPORT.md).
+
+**Track 1, experiment 106: does a model know which first words it produces consistently?**
+
+- **Design:** 200 story openings sampled 10 times per model at temperature 1. 48 crossover pairs were selected and 26 confirmed on fresh
+  samples. Both models of each pair judged which story gives them the more consistent first word, in self, generic and evidence
+  wording.
+- **Result: instrument failure.** Only Kimi passed the evidence gate (94%; DeepSeek 56%, GLM 52%), so no pair is eligible.
+  - Descriptive, all 26 pairs: above chance +1.9 pp [−2.9, +6.7], self cue benefit −1.0 pp [−8.7, +5.8].
+  - GLM answered "A" to 119 of 120 questions.
+  - Kimi was 94% with its samples shown but 53% when asked about itself.
+- **Cost:** $1.686 committed ($1.663 billed) of a $5 cap. [Report](exp106/REPORT.md).

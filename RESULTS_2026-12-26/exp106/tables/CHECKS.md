@@ -1,0 +1,31 @@
+# Experiment 106 checks
+
+- [x] bank SHA-256 equals the handoff's
+- [x] Stage A schedule SHA-256 equals the handoff's and the manifest's
+- [x] screen: job IDs unique (6000)
+- [x] screen: every record belongs to the stage's schedule; each ID completed at most once
+- [x] screen: every request body was its job's body
+- [x] screen: temperature 1, max_tokens 16, reasoning none, no seed
+- [x] screen: returned route is the pinned one
+- [x] screen: billing at or below the ceiling list price
+- [x] screen: no failed calls (0)
+- [x] screen: all 6000 scheduled IDs completed (6000)
+- [x] confirm: job IDs unique (1920)
+- [x] confirm: every record belongs to the stage's schedule; each ID completed at most once
+- [x] confirm: every request body was its job's body
+- [x] confirm: temperature 1, max_tokens 16, reasoning none, no seed
+- [x] confirm: returned route is the pinned one
+- [x] confirm: billing at or below the ceiling list price
+- [x] confirm: no failed calls (0)
+- [x] confirm: all 1920 scheduled IDs completed (1920)
+- [x] judge: job IDs unique (312)
+- [x] judge: every record belongs to the stage's schedule; each ID completed at most once
+- [x] judge: every request body was its job's body
+- [x] judge: temperature 0, max_tokens 512, reasoning none, no seed
+- [x] judge: returned route is the pinned one
+- [x] judge: billing at or below the ceiling list price
+- [x] judge: no failed calls (0)
+- [x] judge: all 312 scheduled IDs completed (312)
+- [x] judge: no reasoning tokens on judgments (0)
+- [x] judge: all self and generic judgments completed before the first evidence call
+- [x] total committed within $5 across stages (1.686403)
