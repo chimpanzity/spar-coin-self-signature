@@ -20,3 +20,12 @@ continuation?**
 - **Replication: yes, smaller.** Second-word guesses matched the forecaster's own first word more than its peers' (+9.4 pp [+2.1, +17.2]),
   about half the post hoc Exp102 figure. Actual second-word accuracy stayed at 1–2 of 40 per model.
 - **Cost:** $0.134 of a $2 cap. [Report](exp103/REPORT.md).
+
+**Track 1, experiment 104: can a model recognize its own first words?**
+
+- **Design:** six fixed pairs of Exp103 story openings × four writer crossings (24 items), each judged by DeepSeek, GLM and Kimi: shown two
+  openings and the archived first word of each continuation, answer SAME or DIFFERENT model.
+- **Result: no self-recognition.** Primary R (own minus other balanced accuracy, mean of judges) = −8.3 pp: DeepSeek −12.5, GLM +12.5,
+  Kimi −25.0. Overall 34/72. Strong response biases (GLM SAME 22/24; DeepSeek DIFFERENT 19/24). GLM's positive R reflects its SAME habit.
+  Five of six block contrasts are negative.
+- **Cost:** $0.021 billed (plus at most $0.011 for one timed-out, retried attempt) of a $1 cap. [Report](exp104/REPORT.md).
