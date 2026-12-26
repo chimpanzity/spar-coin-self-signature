@@ -1,0 +1,8 @@
+interrupted after 50 calls
+resume: 301 calls, completed IDs re-sent: 0; status done
+analysis: checks 15/15, calls 351, items 117, shown-blank 0.942, shown-hidden 0.958, decision: RESCUE: both lower bounds exceed zero; regen word-2 agreement 1.0; pairs diff 1.000
+route: stop after 1 — e105|01-D-shown: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: stop after 4 — e105|01-G-blank: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credi
+echo: stop after 9 — format check failed: 01-D-regenerate: regeneration echo; 01-G-regenerate: regeneration ech
+reasoning: stop after 1 — e105|01-D-shown: 5 reasoning tokens reported on a forecast
+cap $0.05: stop after 150 — e105|17-K-shown: committed 0.0397512 + worst case 0.01068 exceeds the $0.05 cap
