@@ -1,0 +1,35 @@
+stage 1 interrupted after 300 completed calls
+partial Stage 1 refused at freeze2: Stage 1 incomplete: 360 unresolved jobs (technical omissions are never misses)
+unfrozen Stage 2 refused: Stage 2 is not frozen (no manifest_stage2.json)
+stage 1 resume: 108:stage1:done 660/660, sent 360, duplicate IDs 0
+stage 1 complete resume: 108:stage1:complete (read-only; nothing sent), outgoing requests 0
+freeze2 on fake keys: 626 keys (fewer than 660: 34 dropped), 6260 Stage 2 jobs, per model {'D': 214, 'G': 206, 'K': 206}
+stage 2 interrupted; 1560 records in the shared log
+stage 2 resume: 108:stage2:done 6260/6260, sent 5360
+stage 2 complete resume: 108:stage2:complete (read-only; nothing sent), outgoing requests 0
+analysis on fake data: AWAITING_108_REVIEW, checks 28/28, H1 +0.3 pp, decision {'H1': 'not supported', 'H2': 'descriptive (H1 not supported)'}
+synthetic allhit: ok; T1 100.0%, S1 100.0%, H1 +0.0 pp, checks 28/28
+synthetic allmiss: ok; T1 0.0%, S1 0.0%, H1 +0.0 pp, checks 28/28
+synthetic first: ok; T1 10.5%, S1 10.5%, H1 +0.0 pp, checks 28/28
+synthetic h1: ok; T1 0.0%, S1 100.0%, H1 +100.0 pp, checks 28/28
+invalid G on DeepSeek menu 02: freeze2 refused: key gate failed: empty menu x model cell: {'D': 203, 'G': 204, 'K': 207}
+stage 2 quality pause (every reply prose, 626 keys): 108:stage2:stop after 505 — quality check: stage 2 D/F1: no compliant reply among 17 {'format': 17}; stage 2 D/G2: no compliant 
+resume after the pause refused: halted: {'stage': 2, 'reason': "quality check: stage 2 D/F1: no compliant reply 
+route: 108:stage1:stop after 1 — e108|02|07|D|G: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: 108:stage1:stop after 7 — e108|18|04|G|G: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credits'}
+reasoning: 108:stage1:stop after 1 — e108|02|07|D|G: reasoning reported (4 tokens) with reasoning effort none
+replay: 108:stage1:stop after 10 — e108|14|05|D|G: repeated provider response ID gen-replayed (possible replay)
+noprov: 108:stage1:stop after 5 — e108|23|10|D|G: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', provider None)
+technical omission (HTTP 500 x5): 108:stage1:incomplete 659/660, failures 1
+intermittent transport errors: 108:stage1:done 660/660, sent 754, retried jobs 94, failures 0
+unknown bills: 108:stage1:done; 132 held at worst case, provisional $0.3332, committed 0.502576
+cap $0.05: 108:stage1:stop after 99 — e108|12|06|K|G: committed 0.0299328 + in flight 0.0161832 + worst case 0.00492 exceeds the
+resume after the cap stop refused: halted: {'stage': 1, 'reason': 'e108|12|06|K|G: committed 0.
+explicit clearance with the same cap: 108:stage1:stop after 115, sent 16
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP108_WORD_PATHS_CONFIRM_v1' is not
+refused changed prompt before any request (0 sent): Outside the frozen 108 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused unknown ID before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused Stage A job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused mixed manifests (0 sent): raw/calls.jsonl holds 1 records outside the frozen manifests

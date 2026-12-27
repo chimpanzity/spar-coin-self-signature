@@ -1,0 +1,105 @@
+{
+ "ok": true,
+ "problems": [],
+ "held_out_menus": [
+  "02",
+  "04",
+  "05",
+  "07",
+  "08",
+  "10",
+  "11",
+  "12",
+  "14",
+  "16",
+  "17",
+  "18",
+  "19",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29"
+ ],
+ "transmitted": {
+  "107_2026-12-26_word_paths_pilot": {
+   "dispatched": 2400,
+   "completed": 2400,
+   "failed_jobs": 0,
+   "menu_ids": {
+    "01": 300,
+    "03": 300,
+    "06": 300,
+    "09": 300,
+    "13": 300,
+    "15": 300,
+    "20": 300,
+    "30": 300
+   },
+   "held_out_tree_lines": 0,
+   "held_out_complete_word_sets": 0,
+   "pilot_tree_lines_positive_control": 4320
+  },
+  "107b_2026-12-26_word_paths_followup": {
+   "dispatched": 1920,
+   "completed": 1920,
+   "failed_jobs": 0,
+   "menu_ids": {
+    "01": 240,
+    "03": 240,
+    "06": 240,
+    "09": 240,
+    "13": 240,
+    "15": 240,
+    "20": 240,
+    "30": 240
+   },
+   "held_out_tree_lines": 0,
+   "held_out_complete_word_sets": 0,
+   "pilot_tree_lines_positive_control": 8640
+  },
+  "107c_2026-12-27_word_paths_distributional": {
+   "dispatched": 960,
+   "completed": 960,
+   "failed_jobs": 0,
+   "menu_ids": {
+    "01": 120,
+    "03": 120,
+    "06": 120,
+    "09": 120,
+    "13": 120,
+    "15": 120,
+    "20": 120,
+    "30": 120
+   },
+   "held_out_tree_lines": 0,
+   "held_out_complete_word_sets": 0,
+   "pilot_tree_lines_positive_control": 8640
+  },
+  "107d_2026-12-27_word_paths_hidden_step": {
+   "dispatched": 1920,
+   "completed": 1920,
+   "failed_jobs": 0,
+   "menu_ids": {
+    "01": 240,
+    "03": 240,
+    "06": 240,
+    "09": 240,
+    "13": 240,
+    "15": 240,
+    "20": 240,
+    "30": 240
+   },
+   "held_out_tree_lines": 0,
+   "held_out_complete_word_sets": 0,
+   "pilot_tree_lines_positive_control": 17280
+  }
+ },
+ "files_scanned": 6339,
+ "files_with_held_out_tree_lines": {},
+ "note": "src/, tests/, docs/handoffs/ and the menu bank are excluded from the file scan: they hold the bank and offline builders, not transmitted text."
+}
