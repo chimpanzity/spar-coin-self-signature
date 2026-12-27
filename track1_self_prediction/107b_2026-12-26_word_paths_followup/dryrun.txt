@@ -1,0 +1,15 @@
+interrupted after 500 completed calls
+resume: followup:done 1920/1920, sent 1420, duplicate IDs 0
+complete resume: followup:complete (read-only; nothing sent), outgoing requests 0
+analysis: status AWAITING_STAGE_A_FOLLOWUP_REVIEW, checks 27/27, invalid 58, max modal by condition {'3F': 16, '3R': 17, '2F': 16, '2R': 20}, cost $0.530304
+route: followup:stop after 1 — e107f|w1|b01|06|G|2F: returned z-ai/glm-5.2 / Elsewhere
+reject: followup:stop after 6 — e107f|w1|b01|30|D|3R: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credits'}
+reasoning: followup:stop after 1 — e107f|w1|b01|06|G|2F: reasoning reported (4 tokens) with reasoning effort none
+prose: followup:stop after 192 — early parse check: model D condition 2F: none of its first ten scheduled replies parses; model D condition 2R:
+replay: followup:stop after 6 — e107f|w1|b01|13|K|2R: repeated provider response ID gen-replayed (possible replay)
+noprov: followup:stop after 6 — e107f|w1|b01|30|D|3R: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', provider None)
+cap $0.05: followup:stop after 106 — e107f|w1|b02|30|K|2R: committed 0.0278166 + in flight 0.0195936 + worst case 0.00492 exceeds the $0.05 cap
+guard refused Stage A job before any request (0 sent): Outside the frozen follow-up or changed row
+guard refused modified prompt before any request (0 sent): Outside the frozen follow-up or changed row
+guard refused unknown ID before any request (0 sent): Outside the frozen follow-up or changed row
+modified body: followup:stop after 7, sent 7 — guard: e107f|w1|b01|06|G|2F: provider body differs from the frozen body

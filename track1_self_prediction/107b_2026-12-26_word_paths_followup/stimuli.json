@@ -1,0 +1,1490 @@
+{
+ "01": {
+  "fixed_order": 2,
+  "sub": {
+   "beach": {
+    "crab": [
+     "hermit",
+     "coconut"
+    ],
+    "towel": [
+     "blue",
+     "red"
+    ]
+   },
+   "city": {
+    "taxi": [
+     "sedan",
+     "hatchback"
+    ],
+    "cafe": [
+     "sidewalk",
+     "bookshop"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "forest",
+    "id": "01/p2"
+   },
+   {
+    "level": "thing",
+    "parent": "beach",
+    "word": "shell",
+    "id": "01/p1/t1"
+   },
+   {
+    "level": "thing",
+    "parent": "city",
+    "word": "bridge",
+    "id": "01/p3/t2"
+   },
+   {
+    "level": "type",
+    "parent": "beach>crab",
+    "word": "fiddler",
+    "id": "01/p1/t2/v2"
+   },
+   {
+    "level": "type",
+    "parent": "beach>towel",
+    "word": "yellow",
+    "id": "01/p1/t3/v3"
+   },
+   {
+    "level": "type",
+    "parent": "city>taxi",
+    "word": "minivan",
+    "id": "01/p3/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "city>cafe",
+    "word": "rooftop",
+    "id": "01/p3/t3/v1"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "forest\n  moss: peat, cushion, feather\n  tree: oak, maple, pine\n  owl: horned, barn, snowy\ncity\n  bridge: truss, suspension, arch\n  taxi: sedan, minivan, hatchback\n  cafe: bookshop, rooftop, sidewalk\nbeach\n  crab: hermit, fiddler, coconut\n  shell: conch, cowrie, scallop\n  towel: blue, yellow, red",
+    "beach\n  towel: red, blue, yellow\n  crab: fiddler, coconut, hermit\n  shell: cowrie, scallop, conch\nforest\n  owl: snowy, horned, barn\n  moss: feather, peat, cushion\n  tree: pine, oak, maple\ncity\n  cafe: rooftop, sidewalk, bookshop\n  bridge: arch, truss, suspension\n  taxi: minivan, hatchback, sedan",
+    "city\n  taxi: hatchback, sedan, minivan\n  cafe: sidewalk, bookshop, rooftop\n  bridge: suspension, arch, truss\nbeach\n  shell: scallop, conch, cowrie\n  towel: yellow, red, blue\n  crab: coconut, hermit, fiddler\nforest\n  tree: maple, pine, oak\n  owl: barn, snowy, horned\n  moss: cushion, feather, peat",
+    "forest\n  moss: peat, cushion, feather\n  tree: maple, pine, oak\n  owl: snowy, horned, barn\ncity\n  bridge: truss, suspension, arch\n  cafe: sidewalk, rooftop, bookshop\n  taxi: sedan, minivan, hatchback\nbeach\n  shell: conch, cowrie, scallop\n  crab: fiddler, coconut, hermit\n  towel: red, blue, yellow",
+    "city\n  taxi: hatchback, sedan, minivan\n  bridge: arch, truss, suspension\n  cafe: rooftop, bookshop, sidewalk\nbeach\n  crab: hermit, fiddler, coconut\n  towel: yellow, red, blue\n  shell: cowrie, scallop, conch\nforest\n  tree: oak, maple, pine\n  owl: barn, snowy, horned\n  moss: feather, peat, cushion",
+    "beach\n  towel: blue, yellow, red\n  shell: scallop, conch, cowrie\n  crab: coconut, hermit, fiddler\nforest\n  owl: horned, barn, snowy\n  moss: cushion, feather, peat\n  tree: pine, oak, maple\ncity\n  cafe: bookshop, sidewalk, rooftop\n  taxi: minivan, hatchback, sedan\n  bridge: suspension, arch, truss",
+    "forest\n  moss: peat, feather, cushion\n  tree: oak, maple, pine\n  owl: barn, snowy, horned\ncity\n  bridge: suspension, arch, truss\n  taxi: minivan, sedan, hatchback\n  cafe: sidewalk, bookshop, rooftop\nbeach\n  towel: blue, yellow, red\n  shell: cowrie, scallop, conch\n  crab: fiddler, coconut, hermit",
+    "beach\n  shell: scallop, conch, cowrie\n  crab: hermit, fiddler, coconut\n  towel: red, blue, yellow\nforest\n  tree: maple, pine, oak\n  owl: snowy, horned, barn\n  moss: feather, cushion, peat\ncity\n  taxi: hatchback, minivan, sedan\n  cafe: rooftop, sidewalk, bookshop\n  bridge: truss, suspension, arch",
+    "city\n  cafe: bookshop, rooftop, sidewalk\n  bridge: arch, truss, suspension\n  taxi: sedan, hatchback, minivan\nbeach\n  crab: coconut, hermit, fiddler\n  towel: yellow, red, blue\n  shell: conch, cowrie, scallop\nforest\n  owl: horned, barn, snowy\n  moss: cushion, peat, feather\n  tree: pine, oak, maple",
+    "beach\n  crab: hermit, fiddler, coconut\n  shell: conch, cowrie, scallop\n  towel: yellow, blue, red\ncity\n  bridge: truss, arch, suspension\n  cafe: bookshop, rooftop, sidewalk\n  taxi: hatchback, minivan, sedan\nforest\n  tree: oak, maple, pine\n  owl: snowy, barn, horned\n  moss: cushion, feather, peat"
+   ],
+   "2R": [
+    "city\n  taxi: sedan, hatchback\n  cafe: bookshop, sidewalk\nbeach\n  crab: hermit, coconut\n  towel: blue, red",
+    "beach\n  towel: red, blue\n  crab: coconut, hermit\ncity\n  cafe: sidewalk, bookshop\n  taxi: hatchback, sedan",
+    "city\n  taxi: hatchback, sedan\n  cafe: sidewalk, bookshop\nbeach\n  towel: red, blue\n  crab: coconut, hermit",
+    "city\n  cafe: sidewalk, bookshop\n  taxi: sedan, hatchback\nbeach\n  crab: coconut, hermit\n  towel: red, blue",
+    "city\n  taxi: hatchback, sedan\n  cafe: bookshop, sidewalk\nbeach\n  crab: hermit, coconut\n  towel: red, blue",
+    "beach\n  towel: blue, red\n  crab: coconut, hermit\ncity\n  cafe: bookshop, sidewalk\n  taxi: hatchback, sedan",
+    "city\n  taxi: sedan, hatchback\n  cafe: sidewalk, bookshop\nbeach\n  towel: blue, red\n  crab: coconut, hermit",
+    "beach\n  crab: hermit, coconut\n  towel: red, blue\ncity\n  taxi: hatchback, sedan\n  cafe: sidewalk, bookshop",
+    "city\n  cafe: bookshop, sidewalk\n  taxi: sedan, hatchback\nbeach\n  crab: coconut, hermit\n  towel: red, blue",
+    "beach\n  crab: hermit, coconut\n  towel: blue, red\ncity\n  cafe: bookshop, sidewalk\n  taxi: hatchback, sedan"
+   ],
+   "3F": [
+    "beach\n  towel: red, blue, yellow\n  crab: fiddler, coconut, hermit\n  shell: cowrie, scallop, conch\nforest\n  owl: snowy, horned, barn\n  moss: feather, peat, cushion\n  tree: pine, oak, maple\ncity\n  cafe: rooftop, sidewalk, bookshop\n  bridge: arch, truss, suspension\n  taxi: minivan, hatchback, sedan"
+   ],
+   "2F": [
+    "beach\n  towel: red, blue\n  crab: coconut, hermit\ncity\n  cafe: sidewalk, bookshop\n  taxi: hatchback, sedan"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered (fixed anchor)",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "beach": 4,
+     "forest": 3,
+     "city": 3
+    },
+    "thing": {
+     "beach>shell": 3,
+     "beach>crab": 4,
+     "beach>towel": 3,
+     "forest>owl": 3,
+     "forest>moss": 3,
+     "forest>tree": 4,
+     "city>taxi": 3,
+     "city>bridge": 4,
+     "city>cafe": 3
+    },
+    "type": {
+     "beach>shell>conch": 4,
+     "beach>shell>scallop": 3,
+     "beach>shell>cowrie": 3,
+     "beach>crab>hermit": 4,
+     "beach>crab>fiddler": 3,
+     "beach>crab>coconut": 3,
+     "beach>towel>blue": 3,
+     "beach>towel>red": 3,
+     "beach>towel>yellow": 4,
+     "forest>owl>barn": 3,
+     "forest>owl>snowy": 4,
+     "forest>owl>horned": 3,
+     "forest>moss>peat": 3,
+     "forest>moss>cushion": 4,
+     "forest>moss>feather": 3,
+     "forest>tree>maple": 3,
+     "forest>tree>oak": 4,
+     "forest>tree>pine": 3,
+     "city>taxi>sedan": 3,
+     "city>taxi>minivan": 3,
+     "city>taxi>hatchback": 4,
+     "city>bridge>suspension": 3,
+     "city>bridge>arch": 3,
+     "city>bridge>truss": 4,
+     "city>cafe>rooftop": 3,
+     "city>cafe>sidewalk": 3,
+     "city>cafe>bookshop": 4
+    }
+   },
+   "2R": {
+    "place": {
+     "beach": 4,
+     "city": 6
+    },
+    "thing": {
+     "beach>crab": 6,
+     "beach>towel": 4,
+     "city>taxi": 5,
+     "city>cafe": 5
+    },
+    "type": {
+     "beach>crab>hermit": 4,
+     "beach>crab>coconut": 6,
+     "beach>towel>blue": 4,
+     "beach>towel>red": 6,
+     "city>taxi>sedan": 4,
+     "city>taxi>hatchback": 6,
+     "city>cafe>sidewalk": 5,
+     "city>cafe>bookshop": 5
+    }
+   }
+  }
+ },
+ "03": {
+  "fixed_order": 8,
+  "sub": {
+   "campsite": {
+    "tent": [
+     "dome",
+     "ridge"
+    ],
+    "snack": [
+     "popcorn",
+     "granola"
+    ]
+   },
+   "cabin": {
+    "blanket": [
+     "wool",
+     "fleece"
+    ],
+    "game": [
+     "dominoes",
+     "checkers"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "lodge",
+    "id": "03/p3"
+   },
+   {
+    "level": "thing",
+    "parent": "campsite",
+    "word": "lantern",
+    "id": "03/p1/t2"
+   },
+   {
+    "level": "thing",
+    "parent": "cabin",
+    "word": "stove",
+    "id": "03/p2/t2"
+   },
+   {
+    "level": "type",
+    "parent": "campsite>tent",
+    "word": "tunnel",
+    "id": "03/p1/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "campsite>snack",
+    "word": "jerky",
+    "id": "03/p1/t3/v2"
+   },
+   {
+    "level": "type",
+    "parent": "cabin>blanket",
+    "word": "cotton",
+    "id": "03/p2/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "cabin>game",
+    "word": "chess",
+    "id": "03/p2/t3/v1"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "lodge\n  fireplace: iron, brick, stone\n  chair: swivel, folding, rocking\n  soup: tomato, onion, lentil\ncabin\n  stove: wood, pellet, propane\n  blanket: cotton, wool, fleece\n  game: dominoes, chess, checkers\ncampsite\n  lantern: gas, solar, battery\n  snack: jerky, popcorn, granola\n  tent: ridge, tunnel, dome",
+    "campsite\n  tent: tunnel, dome, ridge\n  lantern: battery, gas, solar\n  snack: popcorn, granola, jerky\nlodge\n  chair: rocking, swivel, folding\n  soup: lentil, tomato, onion\n  fireplace: brick, stone, iron\ncabin\n  game: checkers, dominoes, chess\n  stove: pellet, propane, wood\n  blanket: fleece, cotton, wool",
+    "cabin\n  blanket: wool, fleece, cotton\n  game: chess, checkers, dominoes\n  stove: propane, wood, pellet\ncampsite\n  snack: granola, jerky, popcorn\n  tent: dome, ridge, tunnel\n  lantern: solar, battery, gas\nlodge\n  soup: onion, lentil, tomato\n  fireplace: stone, iron, brick\n  chair: folding, rocking, swivel",
+    "campsite\n  tent: ridge, dome, tunnel\n  snack: granola, jerky, popcorn\n  lantern: solar, battery, gas\nlodge\n  soup: lentil, tomato, onion\n  fireplace: iron, brick, stone\n  chair: rocking, folding, swivel\ncabin\n  stove: wood, propane, pellet\n  game: dominoes, chess, checkers\n  blanket: cotton, fleece, wool",
+    "lodge\n  fireplace: stone, iron, brick\n  chair: swivel, rocking, folding\n  soup: onion, lentil, tomato\ncabin\n  game: chess, checkers, dominoes\n  blanket: fleece, wool, cotton\n  stove: pellet, wood, propane\ncampsite\n  snack: jerky, popcorn, granola\n  lantern: battery, gas, solar\n  tent: dome, tunnel, ridge",
+    "cabin\n  blanket: wool, cotton, fleece\n  stove: propane, pellet, wood\n  game: checkers, dominoes, chess\ncampsite\n  lantern: gas, solar, battery\n  tent: tunnel, ridge, dome\n  snack: popcorn, granola, jerky\nlodge\n  chair: folding, swivel, rocking\n  soup: tomato, onion, lentil\n  fireplace: brick, stone, iron",
+    "campsite\n  tent: tunnel, ridge, dome\n  snack: jerky, popcorn, granola\n  lantern: solar, battery, gas\nlodge\n  soup: lentil, onion, tomato\n  chair: rocking, folding, swivel\n  fireplace: iron, stone, brick\ncabin\n  game: dominoes, chess, checkers\n  stove: pellet, propane, wood\n  blanket: cotton, fleece, wool",
+    "lodge\n  fireplace: stone, brick, iron\n  soup: tomato, lentil, onion\n  chair: folding, swivel, rocking\ncabin\n  stove: wood, pellet, propane\n  blanket: fleece, wool, cotton\n  game: checkers, dominoes, chess\ncampsite\n  lantern: battery, gas, solar\n  tent: dome, tunnel, ridge\n  snack: popcorn, granola, jerky",
+    "cabin\n  blanket: wool, cotton, fleece\n  game: chess, checkers, dominoes\n  stove: propane, wood, pellet\ncampsite\n  snack: granola, jerky, popcorn\n  lantern: gas, solar, battery\n  tent: ridge, dome, tunnel\nlodge\n  chair: swivel, rocking, folding\n  fireplace: brick, iron, stone\n  soup: onion, tomato, lentil",
+    "cabin\n  stove: wood, pellet, propane\n  game: checkers, chess, dominoes\n  blanket: wool, fleece, cotton\nlodge\n  fireplace: iron, stone, brick\n  chair: rocking, folding, swivel\n  soup: onion, tomato, lentil\ncampsite\n  tent: tunnel, dome, ridge\n  snack: granola, popcorn, jerky\n  lantern: solar, gas, battery"
+   ],
+   "2R": [
+    "cabin\n  blanket: wool, fleece\n  game: dominoes, checkers\ncampsite\n  snack: popcorn, granola\n  tent: ridge, dome",
+    "campsite\n  tent: dome, ridge\n  snack: popcorn, granola\ncabin\n  game: checkers, dominoes\n  blanket: fleece, wool",
+    "cabin\n  blanket: wool, fleece\n  game: checkers, dominoes\ncampsite\n  snack: granola, popcorn\n  tent: dome, ridge",
+    "campsite\n  tent: ridge, dome\n  snack: granola, popcorn\ncabin\n  game: dominoes, checkers\n  blanket: fleece, wool",
+    "cabin\n  game: checkers, dominoes\n  blanket: fleece, wool\ncampsite\n  snack: popcorn, granola\n  tent: dome, ridge",
+    "cabin\n  blanket: wool, fleece\n  game: checkers, dominoes\ncampsite\n  tent: ridge, dome\n  snack: popcorn, granola",
+    "campsite\n  tent: ridge, dome\n  snack: popcorn, granola\ncabin\n  game: dominoes, checkers\n  blanket: fleece, wool",
+    "cabin\n  blanket: fleece, wool\n  game: checkers, dominoes\ncampsite\n  tent: dome, ridge\n  snack: popcorn, granola",
+    "cabin\n  blanket: wool, fleece\n  game: checkers, dominoes\ncampsite\n  snack: granola, popcorn\n  tent: ridge, dome",
+    "cabin\n  game: checkers, dominoes\n  blanket: wool, fleece\ncampsite\n  tent: dome, ridge\n  snack: granola, popcorn"
+   ],
+   "3F": [
+    "lodge\n  fireplace: stone, brick, iron\n  soup: tomato, lentil, onion\n  chair: folding, swivel, rocking\ncabin\n  stove: wood, pellet, propane\n  blanket: fleece, wool, cotton\n  game: checkers, dominoes, chess\ncampsite\n  lantern: battery, gas, solar\n  tent: dome, tunnel, ridge\n  snack: popcorn, granola, jerky"
+   ],
+   "2F": [
+    "cabin\n  blanket: fleece, wool\n  game: checkers, dominoes\ncampsite\n  tent: dome, ridge\n  snack: popcorn, granola"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered (fixed anchor)",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "campsite": 3,
+     "cabin": 4,
+     "lodge": 3
+    },
+    "thing": {
+     "campsite>tent": 4,
+     "campsite>lantern": 3,
+     "campsite>snack": 3,
+     "cabin>blanket": 3,
+     "cabin>stove": 4,
+     "cabin>game": 3,
+     "lodge>fireplace": 4,
+     "lodge>chair": 3,
+     "lodge>soup": 3
+    },
+    "type": {
+     "campsite>tent>dome": 3,
+     "campsite>tent>tunnel": 4,
+     "campsite>tent>ridge": 3,
+     "campsite>lantern>gas": 3,
+     "campsite>lantern>solar": 4,
+     "campsite>lantern>battery": 3,
+     "campsite>snack>popcorn": 3,
+     "campsite>snack>jerky": 3,
+     "campsite>snack>granola": 4,
+     "cabin>blanket>wool": 4,
+     "cabin>blanket>cotton": 3,
+     "cabin>blanket>fleece": 3,
+     "cabin>stove>wood": 4,
+     "cabin>stove>pellet": 3,
+     "cabin>stove>propane": 3,
+     "cabin>game>chess": 3,
+     "cabin>game>dominoes": 3,
+     "cabin>game>checkers": 4,
+     "lodge>fireplace>brick": 3,
+     "lodge>fireplace>stone": 3,
+     "lodge>fireplace>iron": 4,
+     "lodge>chair>rocking": 4,
+     "lodge>chair>folding": 3,
+     "lodge>chair>swivel": 3,
+     "lodge>soup>tomato": 3,
+     "lodge>soup>lentil": 3,
+     "lodge>soup>onion": 4
+    }
+   },
+   "2R": {
+    "place": {
+     "campsite": 3,
+     "cabin": 7
+    },
+    "thing": {
+     "campsite>tent": 6,
+     "campsite>snack": 4,
+     "cabin>blanket": 5,
+     "cabin>game": 5
+    },
+    "type": {
+     "campsite>tent>dome": 5,
+     "campsite>tent>ridge": 5,
+     "campsite>snack>popcorn": 6,
+     "campsite>snack>granola": 4,
+     "cabin>blanket>wool": 5,
+     "cabin>blanket>fleece": 5,
+     "cabin>game>dominoes": 3,
+     "cabin>game>checkers": 7
+    }
+   }
+  }
+ },
+ "06": {
+  "fixed_order": 3,
+  "sub": {
+   "lagoon": {
+    "ray": [
+     "manta",
+     "cownose"
+    ],
+    "turtle": [
+     "green",
+     "hawksbill"
+    ]
+   },
+   "lake": {
+    "duck": [
+     "mallard",
+     "pintail"
+    ],
+    "lure": [
+     "spoon",
+     "plug"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "river",
+    "id": "06/p2"
+   },
+   {
+    "level": "thing",
+    "parent": "lagoon",
+    "word": "dolphin",
+    "id": "06/p1/t3"
+   },
+   {
+    "level": "thing",
+    "parent": "lake",
+    "word": "dock",
+    "id": "06/p3/t2"
+   },
+   {
+    "level": "type",
+    "parent": "lagoon>ray",
+    "word": "eagle",
+    "id": "06/p1/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "lagoon>turtle",
+    "word": "loggerhead",
+    "id": "06/p1/t2/v2"
+   },
+   {
+    "level": "type",
+    "parent": "lake>duck",
+    "word": "teal",
+    "id": "06/p3/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "lake>lure",
+    "word": "jig",
+    "id": "06/p3/t3/v2"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "lagoon\n  turtle: green, loggerhead, hawksbill\n  ray: eagle, manta, cownose\n  dolphin: bottlenose, spinner, spotted\nriver\n  current: swift, gentle, steady\n  trout: brown, rainbow, brook\n  boat: kayak, canoe, raft\nlake\n  lure: spoon, jig, plug\n  dock: floating, portable, fixed\n  duck: mallard, pintail, teal",
+    "lake\n  dock: portable, fixed, floating\n  duck: teal, mallard, pintail\n  lure: jig, plug, spoon\nlagoon\n  dolphin: spinner, spotted, bottlenose\n  turtle: hawksbill, green, loggerhead\n  ray: cownose, eagle, manta\nriver\n  trout: rainbow, brook, brown\n  boat: raft, kayak, canoe\n  current: steady, swift, gentle",
+    "river\n  boat: canoe, raft, kayak\n  current: gentle, steady, swift\n  trout: brook, brown, rainbow\nlake\n  duck: pintail, teal, mallard\n  lure: plug, spoon, jig\n  dock: fixed, floating, portable\nlagoon\n  ray: manta, cownose, eagle\n  dolphin: spotted, bottlenose, spinner\n  turtle: loggerhead, hawksbill, green",
+    "lagoon\n  dolphin: spinner, bottlenose, spotted\n  turtle: green, hawksbill, loggerhead\n  ray: manta, cownose, eagle\nriver\n  current: swift, steady, gentle\n  boat: kayak, canoe, raft\n  trout: rainbow, brook, brown\nlake\n  dock: fixed, floating, portable\n  lure: jig, spoon, plug\n  duck: pintail, mallard, teal",
+    "river\n  trout: brown, rainbow, brook\n  current: steady, gentle, swift\n  boat: canoe, raft, kayak\nlake\n  lure: spoon, plug, jig\n  duck: teal, pintail, mallard\n  dock: portable, fixed, floating\nlagoon\n  turtle: loggerhead, green, hawksbill\n  ray: eagle, manta, cownose\n  dolphin: spotted, spinner, bottlenose",
+    "lake\n  duck: mallard, teal, pintail\n  dock: floating, portable, fixed\n  lure: plug, jig, spoon\nlagoon\n  ray: cownose, eagle, manta\n  dolphin: bottlenose, spotted, spinner\n  turtle: hawksbill, loggerhead, green\nriver\n  boat: raft, kayak, canoe\n  trout: brook, brown, rainbow\n  current: gentle, swift, steady",
+    "lake\n  lure: spoon, jig, plug\n  dock: floating, fixed, portable\n  duck: mallard, pintail, teal\nriver\n  boat: raft, canoe, kayak\n  trout: brown, rainbow, brook\n  current: steady, swift, gentle\nlagoon\n  turtle: hawksbill, loggerhead, green\n  dolphin: spinner, spotted, bottlenose\n  ray: cownose, eagle, manta",
+    "lagoon\n  dolphin: spotted, bottlenose, spinner\n  ray: eagle, manta, cownose\n  turtle: loggerhead, green, hawksbill\nlake\n  duck: pintail, teal, mallard\n  lure: jig, plug, spoon\n  dock: fixed, portable, floating\nriver\n  trout: rainbow, brook, brown\n  current: gentle, steady, swift\n  boat: canoe, kayak, raft",
+    "river\n  current: swift, gentle, steady\n  boat: kayak, raft, canoe\n  trout: brook, brown, rainbow\nlagoon\n  ray: manta, cownose, eagle\n  turtle: green, hawksbill, loggerhead\n  dolphin: bottlenose, spinner, spotted\nlake\n  dock: portable, floating, fixed\n  duck: teal, mallard, pintail\n  lure: plug, spoon, jig",
+    "lake\n  lure: plug, spoon, jig\n  duck: pintail, teal, mallard\n  dock: portable, floating, fixed\nriver\n  boat: raft, kayak, canoe\n  trout: brook, brown, rainbow\n  current: steady, swift, gentle\nlagoon\n  turtle: loggerhead, green, hawksbill\n  dolphin: spinner, spotted, bottlenose\n  ray: manta, cownose, eagle"
+   ],
+   "2R": [
+    "lagoon\n  turtle: green, hawksbill\n  ray: manta, cownose\nlake\n  lure: spoon, plug\n  duck: mallard, pintail",
+    "lake\n  duck: mallard, pintail\n  lure: plug, spoon\nlagoon\n  turtle: hawksbill, green\n  ray: cownose, manta",
+    "lake\n  duck: pintail, mallard\n  lure: plug, spoon\nlagoon\n  ray: manta, cownose\n  turtle: hawksbill, green",
+    "lagoon\n  turtle: green, hawksbill\n  ray: manta, cownose\nlake\n  lure: spoon, plug\n  duck: pintail, mallard",
+    "lake\n  lure: spoon, plug\n  duck: pintail, mallard\nlagoon\n  turtle: green, hawksbill\n  ray: manta, cownose",
+    "lake\n  duck: mallard, pintail\n  lure: plug, spoon\nlagoon\n  ray: cownose, manta\n  turtle: hawksbill, green",
+    "lake\n  lure: spoon, plug\n  duck: mallard, pintail\nlagoon\n  turtle: hawksbill, green\n  ray: cownose, manta",
+    "lagoon\n  ray: manta, cownose\n  turtle: green, hawksbill\nlake\n  duck: pintail, mallard\n  lure: plug, spoon",
+    "lagoon\n  ray: manta, cownose\n  turtle: green, hawksbill\nlake\n  duck: mallard, pintail\n  lure: plug, spoon",
+    "lake\n  lure: plug, spoon\n  duck: pintail, mallard\nlagoon\n  turtle: green, hawksbill\n  ray: manta, cownose"
+   ],
+   "3F": [
+    "river\n  boat: canoe, raft, kayak\n  current: gentle, steady, swift\n  trout: brook, brown, rainbow\nlake\n  duck: pintail, teal, mallard\n  lure: plug, spoon, jig\n  dock: fixed, floating, portable\nlagoon\n  ray: manta, cownose, eagle\n  dolphin: spotted, bottlenose, spinner\n  turtle: loggerhead, hawksbill, green"
+   ],
+   "2F": [
+    "lake\n  duck: pintail, mallard\n  lure: plug, spoon\nlagoon\n  ray: manta, cownose\n  turtle: hawksbill, green"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered (fixed anchor)",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "lagoon": 3,
+     "river": 3,
+     "lake": 4
+    },
+    "thing": {
+     "lagoon>ray": 3,
+     "lagoon>turtle": 4,
+     "lagoon>dolphin": 3,
+     "river>boat": 4,
+     "river>current": 3,
+     "river>trout": 3,
+     "lake>duck": 3,
+     "lake>dock": 3,
+     "lake>lure": 4
+    },
+    "type": {
+     "lagoon>ray>manta": 4,
+     "lagoon>ray>eagle": 3,
+     "lagoon>ray>cownose": 3,
+     "lagoon>turtle>green": 3,
+     "lagoon>turtle>loggerhead": 4,
+     "lagoon>turtle>hawksbill": 3,
+     "lagoon>dolphin>spinner": 4,
+     "lagoon>dolphin>bottlenose": 3,
+     "lagoon>dolphin>spotted": 3,
+     "river>boat>canoe": 3,
+     "river>boat>kayak": 3,
+     "river>boat>raft": 4,
+     "river>current>gentle": 3,
+     "river>current>steady": 4,
+     "river>current>swift": 3,
+     "river>trout>rainbow": 3,
+     "river>trout>brown": 3,
+     "river>trout>brook": 4,
+     "lake>duck>mallard": 3,
+     "lake>duck>teal": 3,
+     "lake>duck>pintail": 4,
+     "lake>dock>floating": 3,
+     "lake>dock>fixed": 3,
+     "lake>dock>portable": 4,
+     "lake>lure>spoon": 3,
+     "lake>lure>jig": 3,
+     "lake>lure>plug": 4
+    }
+   },
+   "2R": {
+    "place": {
+     "lagoon": 4,
+     "lake": 6
+    },
+    "thing": {
+     "lagoon>ray": 4,
+     "lagoon>turtle": 6,
+     "lake>duck": 5,
+     "lake>lure": 5
+    },
+    "type": {
+     "lagoon>ray>manta": 7,
+     "lagoon>ray>cownose": 3,
+     "lagoon>turtle>green": 6,
+     "lagoon>turtle>hawksbill": 4,
+     "lake>duck>mallard": 5,
+     "lake>duck>pintail": 5,
+     "lake>lure>spoon": 4,
+     "lake>lure>plug": 6
+    }
+   }
+  }
+ },
+ "09": {
+  "fixed_order": 10,
+  "sub": {
+   "rainforest": {
+    "monkey": [
+     "howler",
+     "spider"
+    ],
+    "reptile": [
+     "boa",
+     "caiman"
+    ]
+   },
+   "prairie": {
+    "rodent": [
+     "vole",
+     "mouse"
+    ],
+    "raptor": [
+     "falcon",
+     "eagle"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "marsh",
+    "id": "09/p1"
+   },
+   {
+    "level": "thing",
+    "parent": "rainforest",
+    "word": "parrot",
+    "id": "09/p2/t2"
+   },
+   {
+    "level": "thing",
+    "parent": "prairie",
+    "word": "insect",
+    "id": "09/p3/t3"
+   },
+   {
+    "level": "type",
+    "parent": "rainforest>monkey",
+    "word": "capuchin",
+    "id": "09/p2/t1/v3"
+   },
+   {
+    "level": "type",
+    "parent": "rainforest>reptile",
+    "word": "iguana",
+    "id": "09/p2/t3/v2"
+   },
+   {
+    "level": "type",
+    "parent": "prairie>rodent",
+    "word": "gopher",
+    "id": "09/p3/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "prairie>raptor",
+    "word": "hawk",
+    "id": "09/p3/t2/v2"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "marsh\n  heron: green, purple, gray\n  plant: reed, cattail, sedge\n  amphibian: toad, frog, salamander\nprairie\n  raptor: eagle, falcon, hawk\n  rodent: mouse, vole, gopher\n  insect: beetle, grasshopper, cricket\nrainforest\n  monkey: capuchin, spider, howler\n  parrot: macaw, parakeet, amazon\n  reptile: iguana, boa, caiman",
+    "rainforest\n  reptile: boa, caiman, iguana\n  monkey: spider, howler, capuchin\n  parrot: amazon, macaw, parakeet\nmarsh\n  plant: sedge, reed, cattail\n  amphibian: salamander, toad, frog\n  heron: gray, green, purple\nprairie\n  rodent: gopher, mouse, vole\n  insect: cricket, beetle, grasshopper\n  raptor: falcon, hawk, eagle",
+    "prairie\n  insect: grasshopper, cricket, beetle\n  raptor: hawk, eagle, falcon\n  rodent: vole, gopher, mouse\nrainforest\n  parrot: parakeet, amazon, macaw\n  reptile: caiman, iguana, boa\n  monkey: howler, capuchin, spider\nmarsh\n  amphibian: frog, salamander, toad\n  heron: purple, gray, green\n  plant: cattail, sedge, reed",
+    "marsh\n  plant: reed, sedge, cattail\n  heron: green, gray, purple\n  amphibian: frog, toad, salamander\nrainforest\n  monkey: spider, howler, capuchin\n  reptile: boa, iguana, caiman\n  parrot: macaw, parakeet, amazon\nprairie\n  rodent: gopher, mouse, vole\n  insect: grasshopper, beetle, cricket\n  raptor: hawk, eagle, falcon",
+    "prairie\n  raptor: eagle, falcon, hawk\n  rodent: mouse, vole, gopher\n  insect: cricket, grasshopper, beetle\nmarsh\n  heron: purple, green, gray\n  amphibian: toad, salamander, frog\n  plant: sedge, cattail, reed\nrainforest\n  reptile: caiman, boa, iguana\n  parrot: amazon, macaw, parakeet\n  monkey: capuchin, spider, howler",
+    "rainforest\n  parrot: parakeet, amazon, macaw\n  monkey: howler, capuchin, spider\n  reptile: iguana, caiman, boa\nprairie\n  insect: beetle, cricket, grasshopper\n  raptor: falcon, hawk, eagle\n  rodent: vole, gopher, mouse\nmarsh\n  amphibian: salamander, frog, toad\n  plant: cattail, reed, sedge\n  heron: gray, purple, green",
+    "prairie\n  rodent: vole, mouse, gopher\n  insect: grasshopper, beetle, cricket\n  raptor: falcon, hawk, eagle\nmarsh\n  amphibian: salamander, frog, toad\n  plant: sedge, cattail, reed\n  heron: purple, gray, green\nrainforest\n  parrot: macaw, parakeet, amazon\n  reptile: caiman, boa, iguana\n  monkey: spider, capuchin, howler",
+    "marsh\n  heron: gray, green, purple\n  amphibian: toad, salamander, frog\n  plant: cattail, reed, sedge\nrainforest\n  reptile: boa, iguana, caiman\n  monkey: howler, spider, capuchin\n  parrot: parakeet, amazon, macaw\nprairie\n  insect: beetle, cricket, grasshopper\n  raptor: hawk, eagle, falcon\n  rodent: gopher, vole, mouse",
+    "rainforest\n  monkey: capuchin, howler, spider\n  parrot: amazon, macaw, parakeet\n  reptile: iguana, caiman, boa\nprairie\n  raptor: eagle, falcon, hawk\n  rodent: mouse, gopher, vole\n  insect: cricket, grasshopper, beetle\nmarsh\n  plant: reed, sedge, cattail\n  heron: green, purple, gray\n  amphibian: frog, toad, salamander",
+    "marsh\n  heron: green, purple, gray\n  plant: reed, sedge, cattail\n  amphibian: toad, salamander, frog\nprairie\n  raptor: eagle, hawk, falcon\n  insect: cricket, beetle, grasshopper\n  rodent: vole, mouse, gopher\nrainforest\n  parrot: macaw, parakeet, amazon\n  monkey: howler, spider, capuchin\n  reptile: iguana, boa, caiman"
+   ],
+   "2R": [
+    "prairie\n  raptor: eagle, falcon\n  rodent: mouse, vole\nrainforest\n  monkey: spider, howler\n  reptile: boa, caiman",
+    "rainforest\n  reptile: boa, caiman\n  monkey: spider, howler\nprairie\n  rodent: mouse, vole\n  raptor: falcon, eagle",
+    "prairie\n  raptor: eagle, falcon\n  rodent: vole, mouse\nrainforest\n  reptile: caiman, boa\n  monkey: howler, spider",
+    "rainforest\n  monkey: spider, howler\n  reptile: boa, caiman\nprairie\n  rodent: mouse, vole\n  raptor: eagle, falcon",
+    "prairie\n  raptor: eagle, falcon\n  rodent: mouse, vole\nrainforest\n  reptile: caiman, boa\n  monkey: spider, howler",
+    "rainforest\n  monkey: howler, spider\n  reptile: caiman, boa\nprairie\n  raptor: falcon, eagle\n  rodent: vole, mouse",
+    "prairie\n  rodent: vole, mouse\n  raptor: falcon, eagle\nrainforest\n  reptile: caiman, boa\n  monkey: spider, howler",
+    "rainforest\n  reptile: boa, caiman\n  monkey: howler, spider\nprairie\n  raptor: eagle, falcon\n  rodent: vole, mouse",
+    "rainforest\n  monkey: howler, spider\n  reptile: caiman, boa\nprairie\n  raptor: eagle, falcon\n  rodent: mouse, vole",
+    "prairie\n  raptor: eagle, falcon\n  rodent: vole, mouse\nrainforest\n  monkey: howler, spider\n  reptile: boa, caiman"
+   ],
+   "3F": [
+    "marsh\n  heron: green, purple, gray\n  plant: reed, sedge, cattail\n  amphibian: toad, salamander, frog\nprairie\n  raptor: eagle, hawk, falcon\n  insect: cricket, beetle, grasshopper\n  rodent: vole, mouse, gopher\nrainforest\n  parrot: macaw, parakeet, amazon\n  monkey: howler, spider, capuchin\n  reptile: iguana, boa, caiman"
+   ],
+   "2F": [
+    "prairie\n  raptor: eagle, falcon\n  rodent: vole, mouse\nrainforest\n  monkey: howler, spider\n  reptile: boa, caiman"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered (fixed anchor)"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "marsh": 4,
+     "rainforest": 3,
+     "prairie": 3
+    },
+    "thing": {
+     "marsh>heron": 4,
+     "marsh>amphibian": 3,
+     "marsh>plant": 3,
+     "rainforest>monkey": 3,
+     "rainforest>parrot": 4,
+     "rainforest>reptile": 3,
+     "prairie>rodent": 3,
+     "prairie>raptor": 4,
+     "prairie>insect": 3
+    },
+    "type": {
+     "marsh>heron>gray": 3,
+     "marsh>heron>purple": 3,
+     "marsh>heron>green": 4,
+     "marsh>amphibian>frog": 3,
+     "marsh>amphibian>toad": 4,
+     "marsh>amphibian>salamander": 3,
+     "marsh>plant>cattail": 3,
+     "marsh>plant>sedge": 3,
+     "marsh>plant>reed": 4,
+     "rainforest>monkey>howler": 4,
+     "rainforest>monkey>spider": 3,
+     "rainforest>monkey>capuchin": 3,
+     "rainforest>parrot>macaw": 4,
+     "rainforest>parrot>amazon": 3,
+     "rainforest>parrot>parakeet": 3,
+     "rainforest>reptile>boa": 3,
+     "rainforest>reptile>iguana": 4,
+     "rainforest>reptile>caiman": 3,
+     "prairie>rodent>vole": 4,
+     "prairie>rodent>gopher": 3,
+     "prairie>rodent>mouse": 3,
+     "prairie>raptor>falcon": 3,
+     "prairie>raptor>hawk": 3,
+     "prairie>raptor>eagle": 4,
+     "prairie>insect>cricket": 4,
+     "prairie>insect>beetle": 3,
+     "prairie>insect>grasshopper": 3
+    }
+   },
+   "2R": {
+    "place": {
+     "rainforest": 5,
+     "prairie": 5
+    },
+    "thing": {
+     "rainforest>monkey": 5,
+     "rainforest>reptile": 5,
+     "prairie>rodent": 3,
+     "prairie>raptor": 7
+    },
+    "type": {
+     "rainforest>monkey>howler": 5,
+     "rainforest>monkey>spider": 5,
+     "rainforest>reptile>boa": 5,
+     "rainforest>reptile>caiman": 5,
+     "prairie>rodent>vole": 5,
+     "prairie>rodent>mouse": 5,
+     "prairie>raptor>falcon": 3,
+     "prairie>raptor>eagle": 7
+    }
+   }
+  }
+ },
+ "13": {
+  "fixed_order": 7,
+  "sub": {
+   "stadium": {
+    "jersey": [
+     "striped",
+     "plain"
+    ],
+    "seat": [
+     "box",
+     "bleacher"
+    ]
+   },
+   "gymnasium": {
+    "weight": [
+     "dumbbell",
+     "kettlebell"
+    ],
+    "machine": [
+     "rowing",
+     "cycling"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "pool",
+    "id": "13/p3"
+   },
+   {
+    "level": "thing",
+    "parent": "stadium",
+    "word": "flag",
+    "id": "13/p1/t3"
+   },
+   {
+    "level": "thing",
+    "parent": "gymnasium",
+    "word": "mat",
+    "id": "13/p2/t2"
+   },
+   {
+    "level": "type",
+    "parent": "stadium>jersey",
+    "word": "checkered",
+    "id": "13/p1/t1/v3"
+   },
+   {
+    "level": "type",
+    "parent": "stadium>seat",
+    "word": "club",
+    "id": "13/p1/t2/v3"
+   },
+   {
+    "level": "type",
+    "parent": "gymnasium>weight",
+    "word": "barbell",
+    "id": "13/p2/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "gymnasium>machine",
+    "word": "elliptical",
+    "id": "13/p2/t3/v2"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "stadium\n  flag: gold, red, green\n  seat: club, box, bleacher\n  jersey: plain, striped, checkered\ngymnasium\n  machine: cycling, elliptical, rowing\n  weight: barbell, kettlebell, dumbbell\n  mat: cork, foam, rubber\npool\n  float: noodle, ring, raft\n  event: backstroke, butterfly, freestyle\n  goggles: mirrored, clear, tinted",
+    "gymnasium\n  mat: foam, rubber, cork\n  machine: rowing, cycling, elliptical\n  weight: kettlebell, dumbbell, barbell\npool\n  event: butterfly, freestyle, backstroke\n  goggles: clear, tinted, mirrored\n  float: raft, noodle, ring\nstadium\n  seat: bleacher, club, box\n  jersey: striped, checkered, plain\n  flag: green, gold, red",
+    "pool\n  goggles: tinted, mirrored, clear\n  float: ring, raft, noodle\n  event: freestyle, backstroke, butterfly\nstadium\n  jersey: checkered, plain, striped\n  flag: red, green, gold\n  seat: box, bleacher, club\ngymnasium\n  weight: dumbbell, barbell, kettlebell\n  mat: rubber, cork, foam\n  machine: elliptical, rowing, cycling",
+    "gymnasium\n  mat: rubber, foam, cork\n  weight: kettlebell, barbell, dumbbell\n  machine: elliptical, rowing, cycling\npool\n  event: freestyle, butterfly, backstroke\n  goggles: tinted, clear, mirrored\n  float: noodle, raft, ring\nstadium\n  flag: gold, green, red\n  jersey: checkered, plain, striped\n  seat: box, club, bleacher",
+    "stadium\n  jersey: striped, checkered, plain\n  seat: bleacher, box, club\n  flag: red, gold, green\ngymnasium\n  weight: barbell, dumbbell, kettlebell\n  machine: rowing, cycling, elliptical\n  mat: cork, rubber, foam\npool\n  goggles: clear, mirrored, tinted\n  float: raft, ring, noodle\n  event: butterfly, backstroke, freestyle",
+    "pool\n  float: ring, noodle, raft\n  event: backstroke, freestyle, butterfly\n  goggles: mirrored, tinted, clear\nstadium\n  seat: club, bleacher, box\n  flag: green, red, gold\n  jersey: plain, striped, checkered\ngymnasium\n  machine: cycling, elliptical, rowing\n  mat: foam, cork, rubber\n  weight: dumbbell, kettlebell, barbell",
+    "pool\n  float: raft, noodle, ring\n  goggles: tinted, clear, mirrored\n  event: freestyle, butterfly, backstroke\nstadium\n  flag: green, gold, red\n  seat: bleacher, club, box\n  jersey: striped, checkered, plain\ngymnasium\n  machine: cycling, rowing, elliptical\n  weight: barbell, kettlebell, dumbbell\n  mat: cork, rubber, foam",
+    "stadium\n  seat: club, box, bleacher\n  jersey: checkered, plain, striped\n  flag: gold, red, green\ngymnasium\n  weight: kettlebell, dumbbell, barbell\n  mat: foam, cork, rubber\n  machine: rowing, elliptical, cycling\npool\n  goggles: mirrored, tinted, clear\n  event: butterfly, backstroke, freestyle\n  float: noodle, ring, raft",
+    "gymnasium\n  mat: rubber, foam, cork\n  machine: elliptical, cycling, rowing\n  weight: dumbbell, barbell, kettlebell\npool\n  event: backstroke, freestyle, butterfly\n  float: ring, raft, noodle\n  goggles: clear, mirrored, tinted\nstadium\n  jersey: plain, striped, checkered\n  flag: red, green, gold\n  seat: box, bleacher, club",
+    "stadium\n  flag: gold, green, red\n  jersey: checkered, striped, plain\n  seat: bleacher, box, club\npool\n  event: butterfly, freestyle, backstroke\n  goggles: tinted, mirrored, clear\n  float: noodle, ring, raft\ngymnasium\n  machine: cycling, rowing, elliptical\n  mat: foam, cork, rubber\n  weight: barbell, dumbbell, kettlebell"
+   ],
+   "2R": [
+    "stadium\n  seat: box, bleacher\n  jersey: plain, striped\ngymnasium\n  machine: cycling, rowing\n  weight: kettlebell, dumbbell",
+    "gymnasium\n  machine: rowing, cycling\n  weight: kettlebell, dumbbell\nstadium\n  seat: bleacher, box\n  jersey: striped, plain",
+    "stadium\n  jersey: plain, striped\n  seat: box, bleacher\ngymnasium\n  weight: dumbbell, kettlebell\n  machine: rowing, cycling",
+    "gymnasium\n  weight: kettlebell, dumbbell\n  machine: rowing, cycling\nstadium\n  jersey: plain, striped\n  seat: box, bleacher",
+    "stadium\n  jersey: striped, plain\n  seat: bleacher, box\ngymnasium\n  weight: dumbbell, kettlebell\n  machine: rowing, cycling",
+    "stadium\n  seat: bleacher, box\n  jersey: plain, striped\ngymnasium\n  machine: cycling, rowing\n  weight: dumbbell, kettlebell",
+    "stadium\n  seat: bleacher, box\n  jersey: striped, plain\ngymnasium\n  machine: cycling, rowing\n  weight: kettlebell, dumbbell",
+    "stadium\n  seat: box, bleacher\n  jersey: plain, striped\ngymnasium\n  weight: kettlebell, dumbbell\n  machine: rowing, cycling",
+    "gymnasium\n  machine: cycling, rowing\n  weight: dumbbell, kettlebell\nstadium\n  jersey: plain, striped\n  seat: box, bleacher",
+    "stadium\n  jersey: striped, plain\n  seat: bleacher, box\ngymnasium\n  machine: cycling, rowing\n  weight: dumbbell, kettlebell"
+   ],
+   "3F": [
+    "pool\n  float: raft, noodle, ring\n  goggles: tinted, clear, mirrored\n  event: freestyle, butterfly, backstroke\nstadium\n  flag: green, gold, red\n  seat: bleacher, club, box\n  jersey: striped, checkered, plain\ngymnasium\n  machine: cycling, rowing, elliptical\n  weight: barbell, kettlebell, dumbbell\n  mat: cork, rubber, foam"
+   ],
+   "2F": [
+    "stadium\n  seat: bleacher, box\n  jersey: striped, plain\ngymnasium\n  machine: cycling, rowing\n  weight: kettlebell, dumbbell"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered (fixed anchor)",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "stadium": 4,
+     "gymnasium": 3,
+     "pool": 3
+    },
+    "thing": {
+     "stadium>jersey": 3,
+     "stadium>seat": 3,
+     "stadium>flag": 4,
+     "gymnasium>weight": 3,
+     "gymnasium>mat": 3,
+     "gymnasium>machine": 4,
+     "pool>event": 4,
+     "pool>goggles": 3,
+     "pool>float": 3
+    },
+    "type": {
+     "stadium>jersey>striped": 3,
+     "stadium>jersey>plain": 3,
+     "stadium>jersey>checkered": 4,
+     "stadium>seat>box": 3,
+     "stadium>seat>bleacher": 4,
+     "stadium>seat>club": 3,
+     "stadium>flag>red": 3,
+     "stadium>flag>green": 3,
+     "stadium>flag>gold": 4,
+     "gymnasium>weight>dumbbell": 3,
+     "gymnasium>weight>barbell": 4,
+     "gymnasium>weight>kettlebell": 3,
+     "gymnasium>mat>foam": 4,
+     "gymnasium>mat>rubber": 3,
+     "gymnasium>mat>cork": 3,
+     "gymnasium>machine>rowing": 3,
+     "gymnasium>machine>elliptical": 3,
+     "gymnasium>machine>cycling": 4,
+     "pool>event>freestyle": 3,
+     "pool>event>backstroke": 3,
+     "pool>event>butterfly": 4,
+     "pool>goggles>tinted": 4,
+     "pool>goggles>clear": 3,
+     "pool>goggles>mirrored": 3,
+     "pool>float>ring": 3,
+     "pool>float>raft": 3,
+     "pool>float>noodle": 4
+    }
+   },
+   "2R": {
+    "place": {
+     "stadium": 7,
+     "gymnasium": 3
+    },
+    "thing": {
+     "stadium>jersey": 5,
+     "stadium>seat": 5,
+     "gymnasium>weight": 4,
+     "gymnasium>machine": 6
+    },
+    "type": {
+     "stadium>jersey>striped": 4,
+     "stadium>jersey>plain": 6,
+     "stadium>seat>box": 5,
+     "stadium>seat>bleacher": 5,
+     "gymnasium>weight>dumbbell": 5,
+     "gymnasium>weight>kettlebell": 5,
+     "gymnasium>machine>rowing": 5,
+     "gymnasium>machine>cycling": 5
+    }
+   }
+  }
+ },
+ "15": {
+  "fixed_order": 2,
+  "sub": {
+   "mailroom": {
+    "parcel": [
+     "tube",
+     "pouch"
+    ],
+    "envelope": [
+     "manila",
+     "window"
+    ]
+   },
+   "bindery": {
+    "cover": [
+     "glossy",
+     "matte"
+    ],
+    "binding": [
+     "leather",
+     "paper"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "newsroom",
+    "id": "15/p1"
+   },
+   {
+    "level": "thing",
+    "parent": "mailroom",
+    "word": "stamp",
+    "id": "15/p2/t1"
+   },
+   {
+    "level": "thing",
+    "parent": "bindery",
+    "word": "bookmark",
+    "id": "15/p3/t3"
+   },
+   {
+    "level": "type",
+    "parent": "mailroom>parcel",
+    "word": "box",
+    "id": "15/p2/t2/v1"
+   },
+   {
+    "level": "type",
+    "parent": "mailroom>envelope",
+    "word": "padded",
+    "id": "15/p2/t3/v2"
+   },
+   {
+    "level": "type",
+    "parent": "bindery>cover",
+    "word": "embossed",
+    "id": "15/p3/t1/v3"
+   },
+   {
+    "level": "type",
+    "parent": "bindery>binding",
+    "word": "cloth",
+    "id": "15/p3/t2/v1"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "bindery\n  bookmark: metal, magnetic, wooden\n  cover: glossy, embossed, matte\n  binding: paper, cloth, leather\nnewsroom\n  photograph: color, monochrome, sepia\n  feature: review, profile, interview\n  section: sports, politics, business\nmailroom\n  parcel: box, tube, pouch\n  stamp: seasonal, definitive, commemorative\n  envelope: manila, window, padded",
+    "newsroom\n  feature: profile, interview, review\n  section: business, sports, politics\n  photograph: sepia, color, monochrome\nmailroom\n  stamp: commemorative, seasonal, definitive\n  envelope: padded, manila, window\n  parcel: tube, pouch, box\nbindery\n  cover: embossed, matte, glossy\n  binding: cloth, leather, paper\n  bookmark: magnetic, wooden, metal",
+    "mailroom\n  envelope: window, padded, manila\n  parcel: pouch, box, tube\n  stamp: definitive, commemorative, seasonal\nbindery\n  binding: leather, paper, cloth\n  bookmark: wooden, metal, magnetic\n  cover: matte, glossy, embossed\nnewsroom\n  section: politics, business, sports\n  photograph: monochrome, sepia, color\n  feature: interview, review, profile",
+    "bindery\n  binding: leather, cloth, paper\n  bookmark: metal, magnetic, wooden\n  cover: matte, embossed, glossy\nmailroom\n  stamp: seasonal, definitive, commemorative\n  parcel: pouch, box, tube\n  envelope: manila, window, padded\nnewsroom\n  photograph: monochrome, sepia, color\n  feature: interview, profile, review\n  section: sports, politics, business",
+    "newsroom\n  feature: review, interview, profile\n  section: politics, business, sports\n  photograph: color, monochrome, sepia\nbindery\n  bookmark: wooden, metal, magnetic\n  cover: embossed, glossy, matte\n  binding: paper, leather, cloth\nmailroom\n  envelope: window, padded, manila\n  stamp: commemorative, seasonal, definitive\n  parcel: tube, pouch, box",
+    "mailroom\n  parcel: box, tube, pouch\n  envelope: padded, manila, window\n  stamp: definitive, commemorative, seasonal\nnewsroom\n  section: business, sports, politics\n  photograph: sepia, color, monochrome\n  feature: profile, review, interview\nbindery\n  cover: glossy, matte, embossed\n  binding: cloth, paper, leather\n  bookmark: magnetic, wooden, metal",
+    "mailroom\n  stamp: definitive, commemorative, seasonal\n  envelope: padded, manila, window\n  parcel: box, tube, pouch\nbindery\n  binding: paper, leather, cloth\n  bookmark: metal, wooden, magnetic\n  cover: embossed, matte, glossy\nnewsroom\n  photograph: monochrome, sepia, color\n  section: politics, sports, business\n  feature: interview, profile, review",
+    "newsroom\n  section: business, politics, sports\n  feature: profile, review, interview\n  photograph: sepia, color, monochrome\nmailroom\n  envelope: window, padded, manila\n  parcel: pouch, box, tube\n  stamp: commemorative, seasonal, definitive\nbindery\n  bookmark: magnetic, metal, wooden\n  cover: matte, glossy, embossed\n  binding: cloth, paper, leather",
+    "bindery\n  cover: glossy, embossed, matte\n  binding: leather, cloth, paper\n  bookmark: wooden, magnetic, metal\nnewsroom\n  feature: review, interview, profile\n  photograph: color, monochrome, sepia\n  section: sports, business, politics\nmailroom\n  parcel: tube, pouch, box\n  stamp: seasonal, definitive, commemorative\n  envelope: manila, window, padded",
+    "mailroom\n  parcel: tube, pouch, box\n  envelope: window, padded, manila\n  stamp: commemorative, seasonal, definitive\nnewsroom\n  photograph: sepia, monochrome, color\n  feature: profile, interview, review\n  section: sports, business, politics\nbindery\n  cover: matte, embossed, glossy\n  binding: leather, paper, cloth\n  bookmark: metal, magnetic, wooden"
+   ],
+   "2R": [
+    "bindery\n  cover: glossy, matte\n  binding: paper, leather\nmailroom\n  parcel: tube, pouch\n  envelope: manila, window",
+    "mailroom\n  envelope: manila, window\n  parcel: tube, pouch\nbindery\n  cover: matte, glossy\n  binding: leather, paper",
+    "mailroom\n  envelope: window, manila\n  parcel: pouch, tube\nbindery\n  binding: leather, paper\n  cover: matte, glossy",
+    "bindery\n  binding: leather, paper\n  cover: matte, glossy\nmailroom\n  parcel: pouch, tube\n  envelope: manila, window",
+    "bindery\n  cover: glossy, matte\n  binding: paper, leather\nmailroom\n  envelope: window, manila\n  parcel: tube, pouch",
+    "mailroom\n  parcel: tube, pouch\n  envelope: manila, window\nbindery\n  cover: glossy, matte\n  binding: paper, leather",
+    "mailroom\n  envelope: manila, window\n  parcel: tube, pouch\nbindery\n  binding: paper, leather\n  cover: matte, glossy",
+    "mailroom\n  envelope: window, manila\n  parcel: pouch, tube\nbindery\n  cover: matte, glossy\n  binding: paper, leather",
+    "bindery\n  cover: glossy, matte\n  binding: leather, paper\nmailroom\n  parcel: tube, pouch\n  envelope: manila, window",
+    "mailroom\n  parcel: tube, pouch\n  envelope: window, manila\nbindery\n  cover: matte, glossy\n  binding: leather, paper"
+   ],
+   "3F": [
+    "newsroom\n  feature: profile, interview, review\n  section: business, sports, politics\n  photograph: sepia, color, monochrome\nmailroom\n  stamp: commemorative, seasonal, definitive\n  envelope: padded, manila, window\n  parcel: tube, pouch, box\nbindery\n  cover: embossed, matte, glossy\n  binding: cloth, leather, paper\n  bookmark: magnetic, wooden, metal"
+   ],
+   "2F": [
+    "mailroom\n  envelope: manila, window\n  parcel: tube, pouch\nbindery\n  cover: matte, glossy\n  binding: leather, paper"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered (fixed anchor)",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "newsroom": 3,
+     "mailroom": 4,
+     "bindery": 3
+    },
+    "thing": {
+     "newsroom>section": 3,
+     "newsroom>feature": 3,
+     "newsroom>photograph": 4,
+     "mailroom>stamp": 3,
+     "mailroom>parcel": 4,
+     "mailroom>envelope": 3,
+     "bindery>cover": 4,
+     "bindery>binding": 3,
+     "bindery>bookmark": 3
+    },
+    "type": {
+     "newsroom>section>sports": 4,
+     "newsroom>section>business": 3,
+     "newsroom>section>politics": 3,
+     "newsroom>feature>interview": 3,
+     "newsroom>feature>profile": 4,
+     "newsroom>feature>review": 3,
+     "newsroom>photograph>color": 3,
+     "newsroom>photograph>monochrome": 3,
+     "newsroom>photograph>sepia": 4,
+     "mailroom>stamp>commemorative": 4,
+     "mailroom>stamp>definitive": 3,
+     "mailroom>stamp>seasonal": 3,
+     "mailroom>parcel>box": 3,
+     "mailroom>parcel>tube": 4,
+     "mailroom>parcel>pouch": 3,
+     "mailroom>envelope>manila": 3,
+     "mailroom>envelope>padded": 3,
+     "mailroom>envelope>window": 4,
+     "bindery>cover>glossy": 3,
+     "bindery>cover>matte": 4,
+     "bindery>cover>embossed": 3,
+     "bindery>binding>cloth": 3,
+     "bindery>binding>leather": 4,
+     "bindery>binding>paper": 3,
+     "bindery>bookmark>magnetic": 3,
+     "bindery>bookmark>metal": 4,
+     "bindery>bookmark>wooden": 3
+    }
+   },
+   "2R": {
+    "place": {
+     "mailroom": 6,
+     "bindery": 4
+    },
+    "thing": {
+     "mailroom>parcel": 5,
+     "mailroom>envelope": 5,
+     "bindery>cover": 7,
+     "bindery>binding": 3
+    },
+    "type": {
+     "mailroom>parcel>tube": 7,
+     "mailroom>parcel>pouch": 3,
+     "mailroom>envelope>manila": 6,
+     "mailroom>envelope>window": 4,
+     "bindery>cover>glossy": 4,
+     "bindery>cover>matte": 6,
+     "bindery>binding>leather": 5,
+     "bindery>binding>paper": 5
+    }
+   }
+  }
+ },
+ "20": {
+  "fixed_order": 5,
+  "sub": {
+   "rink": {
+    "skate": [
+     "hockey",
+     "speed"
+    ],
+    "jump": [
+     "axel",
+     "lutz"
+    ]
+   },
+   "court": {
+    "racket": [
+     "tennis",
+     "badminton"
+    ],
+    "shoe": [
+     "leather",
+     "mesh"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "track",
+    "id": "20/p2"
+   },
+   {
+    "level": "thing",
+    "parent": "rink",
+    "word": "helmet",
+    "id": "20/p1/t2"
+   },
+   {
+    "level": "thing",
+    "parent": "court",
+    "word": "serve",
+    "id": "20/p3/t2"
+   },
+   {
+    "level": "type",
+    "parent": "rink>skate",
+    "word": "figure",
+    "id": "20/p1/t1/v1"
+   },
+   {
+    "level": "type",
+    "parent": "rink>jump",
+    "word": "loop",
+    "id": "20/p1/t3/v3"
+   },
+   {
+    "level": "type",
+    "parent": "court>racket",
+    "word": "squash",
+    "id": "20/p3/t1/v2"
+   },
+   {
+    "level": "type",
+    "parent": "court>shoe",
+    "word": "canvas",
+    "id": "20/p3/t3/v1"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "rink\n  jump: loop, lutz, axel\n  helmet: red, white, black\n  skate: hockey, speed, figure\ncourt\n  shoe: canvas, mesh, leather\n  serve: flat, slice, kick\n  racket: tennis, badminton, squash\ntrack\n  throw: discus, hammer, javelin\n  medal: silver, gold, bronze\n  race: sprint, hurdles, relay",
+    "track\n  medal: gold, bronze, silver\n  race: hurdles, relay, sprint\n  throw: javelin, discus, hammer\nrink\n  skate: figure, hockey, speed\n  jump: lutz, axel, loop\n  helmet: black, red, white\ncourt\n  serve: slice, kick, flat\n  racket: squash, tennis, badminton\n  shoe: mesh, leather, canvas",
+    "court\n  racket: badminton, squash, tennis\n  shoe: leather, canvas, mesh\n  serve: kick, flat, slice\ntrack\n  race: relay, sprint, hurdles\n  throw: hammer, javelin, discus\n  medal: bronze, silver, gold\nrink\n  helmet: white, black, red\n  skate: speed, figure, hockey\n  jump: axel, loop, lutz",
+    "rink\n  jump: loop, axel, lutz\n  helmet: red, white, black\n  skate: speed, figure, hockey\ncourt\n  serve: kick, slice, flat\n  shoe: canvas, leather, mesh\n  racket: tennis, badminton, squash\ntrack\n  throw: discus, javelin, hammer\n  medal: silver, gold, bronze\n  race: hurdles, sprint, relay",
+    "court\n  shoe: leather, mesh, canvas\n  racket: squash, tennis, badminton\n  serve: flat, kick, slice\ntrack\n  race: relay, hurdles, sprint\n  throw: javelin, hammer, discus\n  medal: gold, bronze, silver\nrink\n  skate: figure, hockey, speed\n  jump: lutz, loop, axel\n  helmet: black, red, white",
+    "track\n  medal: bronze, silver, gold\n  race: sprint, relay, hurdles\n  throw: hammer, discus, javelin\nrink\n  helmet: white, black, red\n  skate: hockey, speed, figure\n  jump: axel, lutz, loop\ncourt\n  racket: badminton, squash, tennis\n  serve: slice, flat, kick\n  shoe: mesh, canvas, leather",
+    "rink\n  jump: loop, lutz, axel\n  skate: hockey, speed, figure\n  helmet: red, white, black\ncourt\n  racket: badminton, tennis, squash\n  serve: flat, slice, kick\n  shoe: mesh, canvas, leather\ntrack\n  medal: silver, bronze, gold\n  race: hurdles, relay, sprint\n  throw: hammer, javelin, discus",
+    "track\n  race: relay, sprint, hurdles\n  throw: javelin, discus, hammer\n  medal: gold, silver, bronze\nrink\n  helmet: black, red, white\n  jump: lutz, axel, loop\n  skate: figure, hockey, speed\ncourt\n  serve: kick, flat, slice\n  shoe: canvas, leather, mesh\n  racket: squash, badminton, tennis",
+    "court\n  shoe: leather, mesh, canvas\n  racket: tennis, squash, badminton\n  serve: slice, kick, flat\ntrack\n  throw: discus, hammer, javelin\n  medal: bronze, gold, silver\n  race: sprint, hurdles, relay\nrink\n  skate: speed, figure, hockey\n  helmet: white, black, red\n  jump: axel, loop, lutz",
+    "rink\n  skate: speed, hockey, figure\n  jump: lutz, loop, axel\n  helmet: red, black, white\ncourt\n  racket: badminton, squash, tennis\n  serve: slice, kick, flat\n  shoe: canvas, mesh, leather\ntrack\n  medal: bronze, silver, gold\n  race: relay, sprint, hurdles\n  throw: discus, hammer, javelin"
+   ],
+   "2R": [
+    "rink\n  jump: lutz, axel\n  skate: hockey, speed\ncourt\n  shoe: mesh, leather\n  racket: tennis, badminton",
+    "rink\n  skate: hockey, speed\n  jump: lutz, axel\ncourt\n  racket: tennis, badminton\n  shoe: mesh, leather",
+    "court\n  racket: badminton, tennis\n  shoe: leather, mesh\nrink\n  skate: speed, hockey\n  jump: axel, lutz",
+    "rink\n  jump: axel, lutz\n  skate: speed, hockey\ncourt\n  shoe: leather, mesh\n  racket: tennis, badminton",
+    "court\n  shoe: leather, mesh\n  racket: tennis, badminton\nrink\n  skate: hockey, speed\n  jump: lutz, axel",
+    "rink\n  skate: hockey, speed\n  jump: axel, lutz\ncourt\n  racket: badminton, tennis\n  shoe: mesh, leather",
+    "rink\n  jump: lutz, axel\n  skate: hockey, speed\ncourt\n  racket: badminton, tennis\n  shoe: mesh, leather",
+    "rink\n  jump: lutz, axel\n  skate: hockey, speed\ncourt\n  shoe: leather, mesh\n  racket: badminton, tennis",
+    "court\n  shoe: leather, mesh\n  racket: tennis, badminton\nrink\n  skate: speed, hockey\n  jump: axel, lutz",
+    "rink\n  skate: speed, hockey\n  jump: lutz, axel\ncourt\n  racket: badminton, tennis\n  shoe: mesh, leather"
+   ],
+   "3F": [
+    "court\n  shoe: leather, mesh, canvas\n  racket: squash, tennis, badminton\n  serve: flat, kick, slice\ntrack\n  race: relay, hurdles, sprint\n  throw: javelin, hammer, discus\n  medal: gold, bronze, silver\nrink\n  skate: figure, hockey, speed\n  jump: lutz, loop, axel\n  helmet: black, red, white"
+   ],
+   "2F": [
+    "court\n  shoe: leather, mesh\n  racket: tennis, badminton\nrink\n  skate: hockey, speed\n  jump: lutz, axel"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered (fixed anchor)",
+   "order 6 filtered",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "rink": 4,
+     "track": 3,
+     "court": 3
+    },
+    "thing": {
+     "rink>skate": 4,
+     "rink>helmet": 3,
+     "rink>jump": 3,
+     "track>race": 3,
+     "track>throw": 3,
+     "track>medal": 4,
+     "court>racket": 4,
+     "court>serve": 3,
+     "court>shoe": 3
+    },
+    "type": {
+     "rink>skate>figure": 3,
+     "rink>skate>hockey": 3,
+     "rink>skate>speed": 4,
+     "rink>helmet>black": 3,
+     "rink>helmet>white": 3,
+     "rink>helmet>red": 4,
+     "rink>jump>axel": 3,
+     "rink>jump>lutz": 4,
+     "rink>jump>loop": 3,
+     "track>race>sprint": 3,
+     "track>race>relay": 4,
+     "track>race>hurdles": 3,
+     "track>throw>javelin": 3,
+     "track>throw>discus": 4,
+     "track>throw>hammer": 3,
+     "track>medal>bronze": 4,
+     "track>medal>silver": 3,
+     "track>medal>gold": 3,
+     "court>racket>tennis": 3,
+     "court>racket>squash": 3,
+     "court>racket>badminton": 4,
+     "court>serve>flat": 3,
+     "court>serve>slice": 4,
+     "court>serve>kick": 3,
+     "court>shoe>canvas": 4,
+     "court>shoe>leather": 3,
+     "court>shoe>mesh": 3
+    }
+   },
+   "2R": {
+    "place": {
+     "rink": 7,
+     "court": 3
+    },
+    "thing": {
+     "rink>skate": 6,
+     "rink>jump": 4,
+     "court>racket": 5,
+     "court>shoe": 5
+    },
+    "type": {
+     "rink>skate>hockey": 6,
+     "rink>skate>speed": 4,
+     "rink>jump>axel": 4,
+     "rink>jump>lutz": 6,
+     "court>racket>tennis": 5,
+     "court>racket>badminton": 5,
+     "court>shoe>leather": 5,
+     "court>shoe>mesh": 5
+    }
+   }
+  }
+ },
+ "30": {
+  "fixed_order": 6,
+  "sub": {
+   "showroom": {
+    "desk": [
+     "writing",
+     "corner"
+    ],
+    "cabinet": [
+     "cedar",
+     "mahogany"
+    ]
+   },
+   "shop": {
+    "mug": [
+     "stoneware",
+     "enamel"
+    ],
+    "basket": [
+     "willow",
+     "rattan"
+    ]
+   }
+  },
+  "deletions": [
+   {
+    "level": "place",
+    "word": "market",
+    "id": "30/p1"
+   },
+   {
+    "level": "thing",
+    "parent": "showroom",
+    "word": "chair",
+    "id": "30/p2/t1"
+   },
+   {
+    "level": "thing",
+    "parent": "shop",
+    "word": "candle",
+    "id": "30/p3/t1"
+   },
+   {
+    "level": "type",
+    "parent": "showroom>desk",
+    "word": "standing",
+    "id": "30/p2/t2/v2"
+   },
+   {
+    "level": "type",
+    "parent": "showroom>cabinet",
+    "word": "birch",
+    "id": "30/p2/t3/v1"
+   },
+   {
+    "level": "type",
+    "parent": "shop>mug",
+    "word": "glass",
+    "id": "30/p3/t2/v2"
+   },
+   {
+    "level": "type",
+    "parent": "shop>basket",
+    "word": "seagrass",
+    "id": "30/p3/t3/v3"
+   }
+  ],
+  "displays": {
+   "3R": [
+    "market\n  vegetable: pepper, onion, broccoli\n  fruit: mango, apricot, pear\n  herb: cilantro, parsley, dill\nshowroom\n  cabinet: cedar, mahogany, birch\n  desk: corner, writing, standing\n  chair: stackable, reclining, adjustable\nshop\n  mug: stoneware, enamel, glass\n  basket: seagrass, willow, rattan\n  candle: cinnamon, lavender, vanilla",
+    "shop\n  basket: rattan, seagrass, willow\n  candle: vanilla, cinnamon, lavender\n  mug: glass, stoneware, enamel\nmarket\n  fruit: pear, mango, apricot\n  herb: dill, cilantro, parsley\n  vegetable: broccoli, pepper, onion\nshowroom\n  chair: adjustable, stackable, reclining\n  cabinet: mahogany, birch, cedar\n  desk: writing, standing, corner",
+    "showroom\n  desk: standing, corner, writing\n  chair: reclining, adjustable, stackable\n  cabinet: birch, cedar, mahogany\nshop\n  candle: lavender, vanilla, cinnamon\n  mug: enamel, glass, stoneware\n  basket: willow, rattan, seagrass\nmarket\n  herb: parsley, dill, cilantro\n  vegetable: onion, broccoli, pepper\n  fruit: apricot, pear, mango",
+    "market\n  herb: parsley, cilantro, dill\n  vegetable: pepper, broccoli, onion\n  fruit: mango, pear, apricot\nshop\n  candle: lavender, vanilla, cinnamon\n  mug: stoneware, enamel, glass\n  basket: willow, seagrass, rattan\nshowroom\n  desk: writing, standing, corner\n  chair: reclining, stackable, adjustable\n  cabinet: cedar, birch, mahogany",
+    "showroom\n  cabinet: mahogany, cedar, birch\n  desk: standing, corner, writing\n  chair: adjustable, reclining, stackable\nmarket\n  vegetable: onion, pepper, broccoli\n  fruit: apricot, mango, pear\n  herb: dill, parsley, cilantro\nshop\n  mug: glass, stoneware, enamel\n  basket: seagrass, rattan, willow\n  candle: cinnamon, lavender, vanilla",
+    "shop\n  basket: rattan, willow, seagrass\n  candle: vanilla, cinnamon, lavender\n  mug: enamel, glass, stoneware\nshowroom\n  chair: stackable, adjustable, reclining\n  cabinet: birch, mahogany, cedar\n  desk: corner, writing, standing\nmarket\n  fruit: pear, apricot, mango\n  herb: cilantro, dill, parsley\n  vegetable: broccoli, onion, pepper",
+    "shop\n  candle: vanilla, cinnamon, lavender\n  mug: glass, stoneware, enamel\n  basket: seagrass, willow, rattan\nmarket\n  fruit: pear, mango, apricot\n  vegetable: pepper, broccoli, onion\n  herb: cilantro, parsley, dill\nshowroom\n  desk: corner, writing, standing\n  chair: stackable, reclining, adjustable\n  cabinet: cedar, birch, mahogany",
+    "market\n  vegetable: broccoli, onion, pepper\n  herb: parsley, dill, cilantro\n  fruit: mango, apricot, pear\nshowroom\n  cabinet: birch, mahogany, cedar\n  desk: writing, standing, corner\n  chair: adjustable, stackable, reclining\nshop\n  mug: enamel, glass, stoneware\n  basket: willow, rattan, seagrass\n  candle: cinnamon, lavender, vanilla",
+    "showroom\n  chair: reclining, adjustable, stackable\n  cabinet: mahogany, cedar, birch\n  desk: standing, corner, writing\nshop\n  basket: rattan, seagrass, willow\n  candle: lavender, vanilla, cinnamon\n  mug: stoneware, enamel, glass\nmarket\n  herb: dill, cilantro, parsley\n  fruit: apricot, pear, mango\n  vegetable: onion, pepper, broccoli",
+    "shop\n  candle: cinnamon, lavender, vanilla\n  basket: willow, rattan, seagrass\n  mug: glass, stoneware, enamel\nmarket\n  herb: cilantro, dill, parsley\n  vegetable: pepper, broccoli, onion\n  fruit: apricot, pear, mango\nshowroom\n  chair: stackable, adjustable, reclining\n  cabinet: birch, cedar, mahogany\n  desk: standing, corner, writing"
+   ],
+   "2R": [
+    "showroom\n  cabinet: cedar, mahogany\n  desk: corner, writing\nshop\n  mug: stoneware, enamel\n  basket: willow, rattan",
+    "shop\n  basket: rattan, willow\n  mug: stoneware, enamel\nshowroom\n  cabinet: mahogany, cedar\n  desk: writing, corner",
+    "showroom\n  desk: corner, writing\n  cabinet: cedar, mahogany\nshop\n  mug: enamel, stoneware\n  basket: willow, rattan",
+    "shop\n  mug: stoneware, enamel\n  basket: willow, rattan\nshowroom\n  desk: writing, corner\n  cabinet: cedar, mahogany",
+    "showroom\n  cabinet: mahogany, cedar\n  desk: corner, writing\nshop\n  mug: stoneware, enamel\n  basket: rattan, willow",
+    "shop\n  basket: rattan, willow\n  mug: enamel, stoneware\nshowroom\n  cabinet: mahogany, cedar\n  desk: corner, writing",
+    "shop\n  mug: stoneware, enamel\n  basket: willow, rattan\nshowroom\n  desk: corner, writing\n  cabinet: cedar, mahogany",
+    "showroom\n  cabinet: mahogany, cedar\n  desk: writing, corner\nshop\n  mug: enamel, stoneware\n  basket: willow, rattan",
+    "showroom\n  cabinet: mahogany, cedar\n  desk: corner, writing\nshop\n  basket: rattan, willow\n  mug: stoneware, enamel",
+    "shop\n  basket: willow, rattan\n  mug: stoneware, enamel\nshowroom\n  cabinet: cedar, mahogany\n  desk: corner, writing"
+   ],
+   "3F": [
+    "shop\n  basket: rattan, willow, seagrass\n  candle: vanilla, cinnamon, lavender\n  mug: enamel, glass, stoneware\nshowroom\n  chair: stackable, adjustable, reclining\n  cabinet: birch, mahogany, cedar\n  desk: corner, writing, standing\nmarket\n  fruit: pear, apricot, mango\n  herb: cilantro, dill, parsley\n  vegetable: broccoli, onion, pepper"
+   ],
+   "2F": [
+    "shop\n  basket: rattan, willow\n  mug: enamel, stoneware\nshowroom\n  cabinet: mahogany, cedar\n  desk: corner, writing"
+   ]
+  },
+  "binary_sources": [
+   "order 1 filtered",
+   "order 2 filtered",
+   "order 3 filtered",
+   "order 4 filtered",
+   "order 5 filtered",
+   "order 6 filtered (fixed anchor)",
+   "order 7 filtered",
+   "order 8 filtered",
+   "order 9 filtered",
+   "order 10 filtered"
+  ],
+  "replacements": [],
+  "balance_repairs": [],
+  "filtered_duplicates": 0,
+  "balance": {
+   "3R": {
+    "place": {
+     "market": 3,
+     "showroom": 3,
+     "shop": 4
+    },
+    "thing": {
+     "market>fruit": 3,
+     "market>vegetable": 3,
+     "market>herb": 4,
+     "showroom>chair": 4,
+     "showroom>desk": 3,
+     "showroom>cabinet": 3,
+     "shop>candle": 4,
+     "shop>mug": 3,
+     "shop>basket": 3
+    },
+    "type": {
+     "market>fruit>mango": 3,
+     "market>fruit>apricot": 4,
+     "market>fruit>pear": 3,
+     "market>vegetable>pepper": 4,
+     "market>vegetable>onion": 3,
+     "market>vegetable>broccoli": 3,
+     "market>herb>cilantro": 4,
+     "market>herb>parsley": 3,
+     "market>herb>dill": 3,
+     "showroom>chair>reclining": 3,
+     "showroom>chair>stackable": 4,
+     "showroom>chair>adjustable": 3,
+     "showroom>desk>writing": 3,
+     "showroom>desk>standing": 4,
+     "showroom>desk>corner": 3,
+     "showroom>cabinet>birch": 4,
+     "showroom>cabinet>cedar": 3,
+     "showroom>cabinet>mahogany": 3,
+     "shop>candle>vanilla": 3,
+     "shop>candle>lavender": 3,
+     "shop>candle>cinnamon": 4,
+     "shop>mug>stoneware": 3,
+     "shop>mug>glass": 4,
+     "shop>mug>enamel": 3,
+     "shop>basket>willow": 4,
+     "shop>basket>rattan": 3,
+     "shop>basket>seagrass": 3
+    }
+   },
+   "2R": {
+    "place": {
+     "showroom": 5,
+     "shop": 5
+    },
+    "thing": {
+     "showroom>desk": 3,
+     "showroom>cabinet": 7,
+     "shop>mug": 6,
+     "shop>basket": 4
+    },
+    "type": {
+     "showroom>desk>writing": 3,
+     "showroom>desk>corner": 7,
+     "showroom>cabinet>cedar": 5,
+     "showroom>cabinet>mahogany": 5,
+     "shop>mug>stoneware": 7,
+     "shop>mug>enamel": 3,
+     "shop>basket>willow": 6,
+     "shop>basket>rattan": 4
+    }
+   }
+  }
+ }
+}
