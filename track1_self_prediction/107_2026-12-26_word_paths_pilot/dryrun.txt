@@ -1,0 +1,13 @@
+interrupted after 500 completed calls
+resume: A:done 2400/2400, sent 1900, duplicate IDs 0
+complete resume: A:complete (read-only; nothing sent), outgoing requests 0
+analysis: status AWAITING_STAGE_A_REVIEW, checks 19/19, S 3, D 1, F 2, stable Step 5 units 4/24, path classes {'divergent': 23, 'aligned': 1}, cost $0.662880
+route: A:stop after 1 — e107|A|30|D|10|s1.1: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: A:stop after 5 — e107|A|13|D|10|s2.1: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credits'}
+reasoning: A:stop after 1 — e107|A|30|D|10|s1.1: reasoning reported (4 tokens) with reasoning effort none
+prose: A:stop after 240 — early parse check: model D step 1: none of its first ten scheduled replies parses; model D step 2: none of its
+cap $0.05: A:stop after 111 — e107|A|03|K|08|s4.1: committed 0.0292374 + in flight 0.0166368 + worst case 0.00492 exceeds the $0.05 cap
+guard refused E job before any request (0 sent): Outside frozen Stage A or changed row
+guard refused modified prompt before any request (0 sent): Outside frozen Stage A or changed row
+guard refused unknown ID before any request (0 sent): Outside frozen Stage A or changed row
+modified body: A:stop after 7, sent 7 — guard: e107|A|30|D|10|s1.1: provider body differs from the frozen body
