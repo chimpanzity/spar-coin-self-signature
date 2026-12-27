@@ -1,0 +1,81 @@
+{
+ "ok": true,
+ "problems": [],
+ "digests": {
+  "bank": "0608ad7157603c72656a5c77c44cfdd7685879ded3337d6286423c2061d3fec8",
+  "reference": "5e371e30b2bd3004894128f4db43be14d3deefcac4e46da048746d2155ebf994",
+  "schedule": "79f289616b3694015b458e8c7836d758a209459fb880331629e33afa67a2b3f5",
+  "requests": "cecb92f5e1c6754b536a98797da1ccff5b0ca2542fe2a61effb3dca814a6b178"
+ },
+ "expected": {
+  "bank": "0608ad7157603c72656a5c77c44cfdd7685879ded3337d6286423c2061d3fec8",
+  "reference": "5e371e30b2bd3004894128f4db43be14d3deefcac4e46da048746d2155ebf994",
+  "schedule": "79f289616b3694015b458e8c7836d758a209459fb880331629e33afa67a2b3f5",
+  "requests": "cecb92f5e1c6754b536a98797da1ccff5b0ca2542fe2a61effb3dca814a6b178"
+ },
+ "benchmarks": {
+  "same": [
+   [
+    193,
+    958
+   ],
+   [
+    227,
+    1916
+   ]
+  ],
+  "other": [
+   [
+    1122,
+    8622
+   ],
+   [
+    1841,
+    17244
+   ]
+  ]
+ },
+ "benchmark_rates": {
+  "same_display": {
+   "same_model": 0.20146137787056367,
+   "other_models": 0.11847599164926931,
+   "difference_pp": 8.298538622129437
+  },
+  "other_display": {
+   "same_model": 0.1301322199025748,
+   "other_models": 0.10676177221062398,
+   "difference_pp": 2.3370447691950833
+  }
+ },
+ "per_menu_same_display_advantage": {
+  "01": 0.1416666666666667,
+  "03": 0.07500000000000001,
+  "06": 0.08092105263157894,
+  "09": 0.1,
+  "13": 0.09583333333333334,
+  "15": 0.02083333333333334,
+  "20": 0.10416666666666667,
+  "30": 0.045833333333333316
+ },
+ "n_records": 960,
+ "n_valid": 959,
+ "invalid": [
+  "e107|A|06|G|05|s5.1"
+ ],
+ "valid_paths_per_reference": {
+  "4": 239,
+  "3": 1
+ },
+ "excluded_rows": {
+  "A step 1": 480,
+  "A step 4": 480,
+  "A step 3": 480,
+  "A step 2": 480,
+  "F 2F": 480,
+  "F 2R": 480,
+  "F 3F with a Stage A Step 5 prompt hash": 480,
+  "F 3F": 480
+ },
+ "provenance_sha256": "e3bb68134257ddf1fa80165709cc4b8769143c938977ed48c78a45f68b25fbf2",
+ "counts_sha256": "c45eb2c14a1f1251333c967a6569ef40183c84e11779b043494b1b14fc4e6d6f"
+}

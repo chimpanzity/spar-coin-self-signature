@@ -1,0 +1,19 @@
+interrupted after 300 completed calls
+resume: 107c:done 960/960, sent 660, duplicate IDs 0
+complete resume: 107c:complete (read-only; nothing sent), outgoing requests 0
+analysis on fake data: status AWAITING_107C_REVIEW, checks 33/33, invalid 44, valid by condition {'T2': 221, 'W': 231, 'S': 231, 'G': 233}
+route: 107c:stop after 1 — e107cv2|30|10|D|T2: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: 107c:stop after 5 — e107cv2|06|02|K|S: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credits'}
+reasoning: 107c:stop after 1 — e107cv2|30|10|D|T2: reasoning reported (4 tokens) with reasoning effort none
+prose: 107c:stop after 96 — early parse check: model D condition G: none of its first 8 scheduled replies is valid; model D condition S: n
+replay: 107c:stop after 6 — e107cv2|20|03|D|W: repeated provider response ID gen-replayed (possible replay)
+noprov: 107c:stop after 6 — e107cv2|06|02|K|S: missing provenance (model 'moonshotai/kimi-k3', provider None)
+missing technical request (HTTP 500 x5 on one job): 107c:incomplete 959/960; analysis status INCOMPLETE, missing 1
+cap $0.05: 107c:stop after 71 — e107cv2|06|05|K|T2: committed 0.0195636 + in flight 0.0255696 + worst case 0.00492 exceeds the $0.05 cap
+refused Stage A job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missing)
+refused modified prompt before any request (0 sent): Outside the frozen 107c schedule or changed row
+refused swapped model and condition codes before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missing)
+refused duplicate job before any request (0 sent): duplicate jobs in the schedule
+refused extra job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 0 missing)
+refused other protocol before any request (0 sent): manifest protocol 'SPAR_EXP107C_WORD_PATHS_DISTRIBUTIONAL_v1' is not S
+modified body: 107c:stop after 7, sent 7 — guard: e107cv2|30|10|D|T2: provider body differs from the frozen body
