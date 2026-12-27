@@ -1,0 +1,29 @@
+{
+ "tag": "SPAR_EXP108_WORD_PATHS_CONFIRM_v2",
+ "status": "AWAITING_108_REVIEW",
+ "decision": {
+  "H1": "supported",
+  "H2": "not supported"
+ },
+ "head_at_analysis": "dd4a254",
+ "calls_stage1": 660,
+ "calls_stage2": 6570,
+ "retries": 1,
+ "failures": 0,
+ "timing": {
+  "first": "2026-12-27T21:56:38.898694+00:00",
+  "last": "2026-12-27T22:45:38.284078+00:00"
+ },
+ "cost_billed": "2.463298",
+ "cost_committed": "2.468218",
+ "checks": "28/28",
+ "commands": [
+  "python -m spar_dynamic.word_paths_confirm exposure",
+  "python -m spar_dynamic.word_paths_confirm freeze1",
+  "python -m spar_dynamic.word_paths_confirm dryrun",
+  "python -m spar_dynamic.word_paths_confirm run1",
+  "python -m spar_dynamic.word_paths_confirm freeze2",
+  "python -m spar_dynamic.word_paths_confirm run2",
+  "python -m spar_dynamic.word_paths_confirm analyse"
+ ]
+}

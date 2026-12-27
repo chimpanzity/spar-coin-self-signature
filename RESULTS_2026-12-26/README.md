@@ -108,3 +108,19 @@ continuation?**
 - **Next:** a written two-step forecast ("thing, type" given the place) would show whether the T1 loss is about not stating the
   intermediate step. Nothing further runs without Chris's decision.
 - **Cost:** $0.602 billed (107 total $1.856 committed of $16). [Report](exp107d/REPORT.md).
+
+**Track 1, experiment 108: held-out confirmation of the hidden-step gap (awaiting review)**
+
+- **Design:** 22 held-out menus (exposure audit clean). Stage 1: each model's full path G on 220 displays (657 valid keys). Stage 2: ten
+  conditions per key at temperature 0 (6,570 calls): G2, T1/S1, T0/S0, matched-wording forecast and respond-now (F1/X1), written
+  thing-and-type forecast (W1), and T1/W1 after a "mentally predict" instruction (I1/IW1).
+- **H1 supported:** (S1 − T1) − (S0 − T0) = +12.9 pp [+7.4, +18.2], 18 of 22 menus positive. S1 − T1 +12.1 [+7.6, +16.8]; S0 − T0
+  −0.8 [−5.0, +3.1]. By model: DeepSeek +20.0, GLM +10.5, Kimi +8.1 (includes zero).
+- **H2 not supported:** X1 − F1 −1.1 pp [−4.1, +2.0]. Matched two-step wording raises the forecast (F1 − T1 +8.3) and lowers direct
+  choice (S1 − X1 +4.9), so no forecasting deficit remains under it.
+- **Four forecasts:** T1 20.4%, I1 28.8%, W1 37.1%, IW1 39.2% (S1 32.5%). The instruction helps one-word forecasts (+8.5) but equally
+  toward a partner model's endpoint; writing the thing helps more (+16.7) and is own-specific (own − partner IW1 +24.6, W1 +15.9).
+- G2 repeated G on 429/657 (Kimi 59/217). 59/6,570 Stage 2 replies non-compliant (32 DeepSeek I1). Checks 28/28.
+- 107d comparison (not pooled): H1 +15.0 there, +12.9 here.
+- **Next:** if pursued, separate which wording feature in F1/X1 removes the gap. Nothing further runs without Chris's decision.
+- **Cost:** $2.463 billed ($2.468 committed of $6). [Report](exp108/REPORT.md).
