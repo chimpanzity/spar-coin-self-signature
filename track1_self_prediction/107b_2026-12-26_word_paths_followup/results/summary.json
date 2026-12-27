@@ -1,0 +1,578 @@
+{
+ "tag": "SPAR_EXP107_STAGE_A_FOLLOWUP_v1",
+ "calls": 1920,
+ "of": 1920,
+ "missing": 0,
+ "checks": [
+  {
+   "name": "bank digest equals the v1.4 handoff's",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "schedule digest and ID-to-row digests equal the frozen manifest",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "stimuli digest equals the frozen manifest",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "1,920 unique IDs; 480 per condition; 640 per model",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "20 blocks of 96, one call per model x menu x condition in each",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "each rotating display appears once per wave in every rotating cell",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "one unique prompt hash per fixed cell and ten per rotating cell",
+   "ok": true,
+   "detail": {
+    "1": 48,
+    "10": 48
+   }
+  },
+  {
+   "name": "the three models see byte-identical prompts in each block, menu and condition",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "ternary prompts are byte-identical to the ten archived Stage A Step 5 prompts of each menu",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every display lists 27 (ternary) or 8 (binary) unique legal leaves with the same semantic IDs across orders",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "at least two places are listed first across the rotating displays (both binary top-level positions vary)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "binary displays preserve the relative order of the ternary display they were filtered from (or are logged replacements)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every record is a frozen follow-up ID, completed at most once",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every request body equals its frozen body digest",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "temperature 1, max_tokens 128, reasoning effort none, no seed on every call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "returned route is the pinned one with provenance on every call",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "billing at or below the ceiling list price; no anomaly",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no reasoning tokens or reasoning content reported",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "provider response IDs present and unique (no replay)",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "no failed calls",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "all 1,920 scheduled IDs completed",
+   "ok": true,
+   "detail": 1920
+  },
+  {
+   "name": "cumulative Experiment 107 spend (Stage A + follow-up) within the $16 ceiling",
+   "ok": true,
+   "detail": "0.424268 + 0.496969"
+  },
+  {
+   "name": "each 96-call block finished before the next started",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "block membership follows the frozen order",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "early parse check: every model and condition had a parseable reply among its first ten",
+   "ok": true,
+   "detail": {
+    "D|2F": 10,
+    "D|2R": 10,
+    "D|3F": 10,
+    "D|3R": 10,
+    "G|2F": 10,
+    "G|2R": 10,
+    "G|3F": 10,
+    "G|3R": 10,
+    "K|2F": 10,
+    "K|2R": 10,
+    "K|3F": 10,
+    "K|3R": 10
+   }
+  },
+  {
+   "name": "no trial IDs or model names in prompts",
+   "ok": true,
+   "detail": 0
+  },
+  {
+   "name": "every invalid response is accounted for by a parse reason",
+   "ok": true,
+   "detail": {
+    "wrong_level": 1
+   }
+  }
+ ],
+ "checks_passed": 27,
+ "checks_total": 27,
+ "followup_cost": "0.496969",
+ "stage_a_committed": "0.424268",
+ "cumulative_107": "0.921237",
+ "remaining_of_16": "15.078763",
+ "status": "AWAITING_STAGE_A_FOLLOWUP_REVIEW",
+ "screen": [
+  {
+   "cond": "3F",
+   "S": 0,
+   "D": 0,
+   "F": 0,
+   "stable_cells": 0,
+   "stable_D": 0,
+   "stable_G": 0,
+   "stable_K": 0,
+   "stable_cells_12": 3,
+   "stable_cells_16": 0,
+   "unresolved_cells": 3,
+   "menus_with_0_1_2_3_stable_models": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cond": "3R",
+   "S": 0,
+   "D": 0,
+   "F": 0,
+   "stable_cells": 0,
+   "stable_D": 0,
+   "stable_G": 0,
+   "stable_K": 0,
+   "stable_cells_12": 2,
+   "stable_cells_16": 0,
+   "unresolved_cells": 3,
+   "menus_with_0_1_2_3_stable_models": [
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cond": "2F",
+   "S": 3,
+   "D": 1,
+   "F": null,
+   "stable_cells": 5,
+   "stable_D": 2,
+   "stable_G": 2,
+   "stable_K": 1,
+   "stable_cells_12": 8,
+   "stable_cells_16": 3,
+   "unresolved_cells": 1,
+   "menus_with_0_1_2_3_stable_models": [
+    5,
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "cond": "2R",
+   "S": 3,
+   "D": 0,
+   "F": null,
+   "stable_cells": 3,
+   "stable_D": 0,
+   "stable_G": 2,
+   "stable_K": 1,
+   "stable_cells_12": 6,
+   "stable_cells_16": 2,
+   "unresolved_cells": 3,
+   "menus_with_0_1_2_3_stable_models": [
+    5,
+    3,
+    0,
+    0
+   ]
+  }
+ ],
+ "cost_by_model_condition": {
+  "G": {
+   "2F": "0.021101",
+   "3R": "0.036774",
+   "3F": "0.031941",
+   "2R": "0.023447"
+  },
+  "K": {
+   "2F": "0.078570",
+   "2R": "0.078420",
+   "3F": "0.106560",
+   "3R": "0.106275"
+  },
+  "D": {
+   "3R": "0.004077",
+   "2R": "0.002626",
+   "2F": "0.002647",
+   "3F": "0.004076"
+  }
+ },
+ "invalid": 1,
+ "invalid_by": [
+  {
+   "model": "G",
+   "cond": "2R",
+   "reason": "wrong_level",
+   "n": 1
+  }
+ ],
+ "retries": 1,
+ "cached_tokens_total": 8128,
+ "calls_with_cached_tokens": 84,
+ "truncated": 0,
+ "first_call": "2026-12-27T04:00:21.756755+00:00",
+ "last_call": "2026-12-27T04:19:14.897944+00:00",
+ "contrasts": [
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_ternary",
+   "model": "pooled",
+   "estimate": 11.875,
+   "ci_lo": 3.75,
+   "ci_hi": 19.791666666666668,
+   "menus_positive": 7,
+   "menus_negative": 1,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_ternary",
+   "model": "D",
+   "estimate": 9.375,
+   "ci_lo": 1.2500000000000007,
+   "ci_hi": 16.875,
+   "menus_positive": 5,
+   "menus_negative": 1,
+   "menus_zero": 2,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_ternary",
+   "model": "G",
+   "estimate": 18.75,
+   "ci_lo": 11.249999999999998,
+   "ci_hi": 26.875,
+   "menus_positive": 8,
+   "menus_negative": 0,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_ternary",
+   "model": "K",
+   "estimate": 7.500000000000001,
+   "ci_lo": -8.749999999999996,
+   "ci_hi": 22.5,
+   "menus_positive": 5,
+   "menus_negative": 2,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_binary",
+   "model": "pooled",
+   "estimate": 7.708333333333334,
+   "ci_lo": -1.6666666666666663,
+   "ci_hi": 16.875,
+   "menus_positive": 6,
+   "menus_negative": 2,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_binary",
+   "model": "D",
+   "estimate": 13.749999999999998,
+   "ci_lo": -1.2500000000000024,
+   "ci_hi": 28.124999999999993,
+   "menus_positive": 5,
+   "menus_negative": 2,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_binary",
+   "model": "G",
+   "estimate": 10.0,
+   "ci_lo": -11.875,
+   "ci_hi": 28.750000000000004,
+   "menus_positive": 6,
+   "menus_negative": 2,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "fixed_minus_rotating_binary",
+   "model": "K",
+   "estimate": -0.6250000000000006,
+   "ci_lo": -10.625000000000002,
+   "ci_hi": 8.75,
+   "menus_positive": 3,
+   "menus_negative": 5,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_fixed",
+   "model": "pooled",
+   "estimate": 11.666666666666666,
+   "ci_lo": 2.708333333333333,
+   "ci_hi": 20.625,
+   "menus_positive": 6,
+   "menus_negative": 2,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_fixed",
+   "model": "D",
+   "estimate": 18.75,
+   "ci_lo": -0.625000000000002,
+   "ci_hi": 39.375,
+   "menus_positive": 4,
+   "menus_negative": 3,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_fixed",
+   "model": "G",
+   "estimate": 12.5,
+   "ci_lo": 0.0,
+   "ci_hi": 24.375,
+   "menus_positive": 5,
+   "menus_negative": 1,
+   "menus_zero": 2,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_fixed",
+   "model": "K",
+   "estimate": 3.7499999999999987,
+   "ci_lo": -6.250000000000003,
+   "ci_hi": 14.374999999999998,
+   "menus_positive": 4,
+   "menus_negative": 4,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_rotating",
+   "model": "pooled",
+   "estimate": 15.833333333333332,
+   "ci_lo": 4.166666666666666,
+   "ci_hi": 27.916666666666668,
+   "menus_positive": 6,
+   "menus_negative": 2,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_rotating",
+   "model": "D",
+   "estimate": 14.375000000000002,
+   "ci_lo": 1.250000000000001,
+   "ci_hi": 26.875,
+   "menus_positive": 7,
+   "menus_negative": 1,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_rotating",
+   "model": "G",
+   "estimate": 21.25,
+   "ci_lo": 6.874999999999999,
+   "ci_hi": 35.625,
+   "menus_positive": 6,
+   "menus_negative": 1,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "binary_minus_ternary_rotating",
+   "model": "K",
+   "estimate": 11.875,
+   "ci_lo": -3.1249999999999987,
+   "ci_hi": 26.249999999999996,
+   "menus_positive": 6,
+   "menus_negative": 1,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "interaction",
+   "model": "pooled",
+   "estimate": -4.166666666666668,
+   "ci_lo": -18.750000000000004,
+   "ci_hi": 11.875,
+   "menus_positive": 4,
+   "menus_negative": 4,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "interaction",
+   "model": "D",
+   "estimate": 4.374999999999998,
+   "ci_lo": -15.000000000000002,
+   "ci_hi": 22.499999999999996,
+   "menus_positive": 5,
+   "menus_negative": 3,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "interaction",
+   "model": "G",
+   "estimate": -8.75,
+   "ci_lo": -30.625000000000004,
+   "ci_hi": 10.000000000000002,
+   "menus_positive": 5,
+   "menus_negative": 2,
+   "menus_zero": 1,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  },
+  {
+   "outcome": "modal_share",
+   "contrast": "interaction",
+   "model": "K",
+   "estimate": -8.125000000000002,
+   "ci_lo": -24.375,
+   "ci_hi": 11.249999999999998,
+   "menus_positive": 3,
+   "menus_negative": 5,
+   "menus_zero": 0,
+   "units": "pp",
+   "note": "8 menus only; descriptive interval"
+  }
+ ],
+ "position_following_flags": 11,
+ "max_modal_by_cond": {
+  "3F": 13,
+  "3R": 12,
+  "2F": 19,
+  "2R": 16
+ },
+ "mean_modal_by_model_cond": {
+  "D": {
+   "3F": 7.375,
+   "3R": 5.5,
+   "2F": 11.125,
+   "2R": 8.375
+  },
+  "G": {
+   "3F": 9.0,
+   "3R": 5.25,
+   "2F": 11.5,
+   "2R": 9.5
+  },
+  "K": {
+   "3F": 7.875,
+   "3R": 6.375,
+   "2F": 8.625,
+   "2R": 8.75
+  }
+ },
+ "examples": [
+  "- D menu 20 2F: rink>skate>hockey 19/20 (runner-up 1: rink>jump>axel). Trials in wave/block order (= mode, x other, · invalid): =, =, x, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =.",
+  "- G menu 01 2F: beach>crab>hermit 18/20 (runner-up 1: city>cafe>bookshop|city>cafe>sidewalk). Trials in wave/block order (= mode, x other, · invalid): x, =, x, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =, =.",
+  "- K menu 01 2F: beach>crab>hermit 17/20 (runner-up 2: beach>crab>coconut). Trials in wave/block order (= mode, x other, · invalid): x, =, =, =, =, x, =, =, =, =, =, =, x, =, =, =, =, =, =, =.",
+  "- G menu 03 2R: cabin>blanket>wool 16/20 (runner-up 2: cabin>blanket>fleece|campsite>tent>dome). Trials in wave/block order (= mode, x other, · invalid): =, =, =, =, =, =, x, =, =, =, =, x, =, =, x, x, =, =, =, =.",
+  "- G menu 20 2R: rink>skate>hockey 16/20 (runner-up 3: rink>skate>speed). Trials in wave/block order (= mode, x other, · invalid): =, =, =, =, =, =, x, =, x, =, =, x, =, =, =, =, =, =, x, =.",
+  "- D menu 30 2F: showroom>cabinet>mahogany 14/20 (runner-up 2: showroom>cabinet>cedar|showroom>desk>corner|showroom>desk>writing). Trials in wave/block order (= mode, x other, · invalid): x, =, x, =, =, x, =, =, =, =, =, =, x, =, =, x, =, x, =, =."
+ ]
+}

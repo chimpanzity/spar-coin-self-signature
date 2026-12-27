@@ -1,0 +1,29 @@
+# Checks
+
+- [x] bank digest equals the v1.4 handoff's
+- [x] schedule digest and ID-to-row digests equal the frozen manifest
+- [x] stimuli digest equals the frozen manifest
+- [x] 1,920 unique IDs; 480 per condition; 640 per model
+- [x] 20 blocks of 96, one call per model x menu x condition in each
+- [x] each rotating display appears once per wave in every rotating cell
+- [x] one unique prompt hash per fixed cell and ten per rotating cell (Counter({1: 48, 10: 48}))
+- [x] the three models see byte-identical prompts in each block, menu and condition
+- [x] ternary prompts are byte-identical to the ten archived Stage A Step 5 prompts of each menu
+- [x] every display lists 27 (ternary) or 8 (binary) unique legal leaves with the same semantic IDs across orders
+- [x] at least two places are listed first across the rotating displays (both binary top-level positions vary)
+- [x] binary displays preserve the relative order of the ternary display they were filtered from (or are logged replacements)
+- [x] every record is a frozen follow-up ID, completed at most once
+- [x] every request body equals its frozen body digest
+- [x] temperature 1, max_tokens 128, reasoning effort none, no seed on every call
+- [x] returned route is the pinned one with provenance on every call
+- [x] billing at or below the ceiling list price; no anomaly
+- [x] no reasoning tokens or reasoning content reported
+- [x] provider response IDs present and unique (no replay)
+- [x] no failed calls (0)
+- [x] all 1,920 scheduled IDs completed (1920)
+- [x] cumulative Experiment 107 spend (Stage A + follow-up) within the $16 ceiling (0.424268 + 0.496969)
+- [x] each 96-call block finished before the next started
+- [x] block membership follows the frozen order
+- [x] early parse check: every model and condition had a parseable reply among its first ten ({'D|2F': 10, 'D|2R': 10, 'D|3F': 10, 'D|3R': 10, 'G|2F': 10, 'G|2R': 10, 'G|3F': 10, 'G|3R': 10, 'K|2F': 10, 'K|2R': 10, 'K|3F': 10, 'K|3R': 10})
+- [x] no trial IDs or model names in prompts (0)
+- [x] every invalid response is accounted for by a parse reason ({'wrong_level': 1})

@@ -62,3 +62,17 @@ continuation?**
 - **Next:** the recommendation is to revise the target definition, for example temperature-0 targets, before any B/C or E. Nothing
   further runs without Chris's decision.
 - **Cost:** $0.424 of a $16 ceiling. [Report](exp107/STAGE_A_REPORT.md).
+
+**Track 1, experiment 107 follow-ups: do a fixed display or a smaller menu give stable full paths? (awaiting review)**
+
+- **Design:** Step 5 only on the same eight menus. DeepSeek, GLM and Kimi each made 20 fresh calls per menu in four conditions: 27-path
+  or 8-path (seeded pruned) menus, each with one fixed display or ten rotating orders. Temperature 1, 1,920 calls.
+- **Fixed display alone: no.** 0 of 24 ternary cells reached 14/20 (best 13/20), although a fixed display concentrated choices
+  (+11.9 pp [+3.8, +19.8] on the modal share).
+- **Smaller menus: modestly.** With 8 paths, 5 of 24 cells were stable with a fixed display and 3 of 24 with rotating displays, against a
+  uniform probability of essentially zero.
+  - Most stable binary paths are shared by all three models (menus 01 and 20).
+  - Binary thing and type choices favor the first-listed option (65% against 50%).
+  - 1/1,920 invalid replies; checks 27/27.
+- **Next:** the recommendation is distributional scoring rather than single stable targets. Nothing further runs without Chris's decision.
+- **Cost:** $0.497 (107 total $0.921 of $16). [Report](exp107b/REPORT.md).

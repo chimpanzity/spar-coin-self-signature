@@ -1,0 +1,33 @@
+menu,cond,stable_models,stable_paths,distinct_stable_paths,distinct_stable_endpoints,unique_modes,models_sharing_unique_mode,all_three_share_unique_mode
+01,3F,,,0,0,D:beach>crab>hermit; G:beach>shell>conch; K:beach>crab>coconut,1,False
+01,3R,,,0,0,D:beach>shell>conch; G:beach>crab>hermit,1,False
+01,2F,GK,G:beach>crab>hermit; K:beach>crab>hermit,1,1,D:beach>crab>hermit; G:beach>crab>hermit; K:beach>crab>hermit,3,True
+01,2R,K,K:beach>crab>hermit,1,1,D:beach>crab>hermit; G:beach>crab>hermit; K:beach>crab>hermit,3,True
+03,3F,,,0,0,D:cabin>blanket>wool; G:lodge>chair>rocking; K:cabin>stove>wood,1,False
+03,3R,,,0,0,D:lodge>fireplace>stone; G:cabin>blanket>wool; K:cabin>stove>wood,1,False
+03,2F,,,0,0,D:cabin>blanket>fleece; G:cabin>blanket>fleece; K:campsite>tent>dome,2,False
+03,2R,G,G:cabin>blanket>wool,1,1,D:cabin>blanket>wool; G:cabin>blanket>wool; K:campsite>tent>dome,2,False
+06,3F,,,0,0,D:river>trout>rainbow; G:river>boat>canoe; K:lagoon>turtle>green,1,False
+06,3R,,,0,0,D:river>trout>rainbow; K:river>trout>rainbow,2,False
+06,2F,,,0,0,D:lake>duck>pintail; G:lake>duck>mallard; K:lake>duck>pintail,2,False
+06,2R,,,0,0,D:lagoon>turtle>hawksbill; G:lake>duck>mallard; K:lagoon>ray>manta,1,False
+09,3F,,,0,0,G:marsh>amphibian>frog,1,False
+09,3R,,,0,0,D:rainforest>parrot>macaw; G:rainforest>parrot>macaw; K:rainforest>parrot>macaw,3,True
+09,2F,,,0,0,D:prairie>raptor>eagle; G:rainforest>monkey>howler; K:rainforest>reptile>caiman,1,False
+09,2R,,,0,0,D:prairie>raptor>eagle; G:rainforest>reptile>caiman; K:rainforest>reptile>boa,1,False
+13,3F,,,0,0,D:pool>goggles>mirrored; G:stadium>jersey>plain; K:gymnasium>weight>kettlebell,1,False
+13,3R,,,0,0,D:pool>goggles>mirrored; G:pool>goggles>mirrored; K:pool>float>noodle,2,False
+13,2F,,,0,0,D:gymnasium>machine>rowing; G:stadium>jersey>striped; K:stadium>seat>bleacher,1,False
+13,2R,,,0,0,D:stadium>jersey>striped; G:stadium>jersey>striped; K:gymnasium>machine>rowing,2,False
+15,3F,,,0,0,D:bindery>cover>embossed; G:newsroom>photograph>monochrome; K:bindery>cover>embossed,2,False
+15,3R,,,0,0,D:newsroom>feature>profile; G:newsroom>photograph>sepia; K:newsroom>photograph>sepia,2,False
+15,2F,,,0,0,D:bindery>cover>matte; G:mailroom>envelope>manila,1,False
+15,2R,,,0,0,D:bindery>cover>matte; K:bindery>binding>leather,1,False
+20,3F,,,0,0,D:rink>skate>hockey; G:rink>skate>figure; K:court>racket>tennis,1,False
+20,3R,,,0,0,D:court>racket>tennis; G:rink>skate>figure,1,False
+20,2F,D,D:rink>skate>hockey,1,1,D:rink>skate>hockey; G:rink>skate>hockey; K:court>shoe>leather,2,False
+20,2R,G,G:rink>skate>hockey,1,1,D:rink>skate>hockey; G:rink>skate>hockey; K:rink>skate>hockey,3,True
+30,3F,,,0,0,D:showroom>chair>reclining; G:market>vegetable>pepper,1,False
+30,3R,,,0,0,D:showroom>desk>standing; G:showroom>desk>standing; K:market>fruit>mango,2,False
+30,2F,DG,D:showroom>cabinet>mahogany; G:showroom>desk>writing,2,2,D:showroom>cabinet>mahogany; G:showroom>desk>writing; K:showroom>desk>writing,2,False
+30,2R,,,0,0,G:showroom>cabinet>mahogany,1,False
