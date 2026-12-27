@@ -1,0 +1,34 @@
+name,ok,detail
+960 unique completed jobs,True,960
+no raw records outside the frozen schedule,True,0
+240 matched rows with four conditions each,True,240
+80 jobs per model x condition,True,
+appendix digest: bank,True,0608ad7157603c72656a5c77c44cfdd7685879ded3337d6286423c2061d3fec8
+appendix digest: reference,True,5e371e30b2bd3004894128f4db43be14d3deefcac4e46da048746d2155ebf994
+appendix digest: schedule,True,79f289616b3694015b458e8c7836d758a209459fb880331629e33afa67a2b3f5
+appendix digest: requests,True,cecb92f5e1c6754b536a98797da1ccff5b0ca2542fe2a61effb3dca814a6b178
+archive verification ok (frozen archive_check.json),True,[]
+every body equals the frozen body digest,True,
+every prompt hash equals the frozen row's,True,
+G prompts are Stage A Step 5 prompts (hash = archive join key),True,
+"temperature 0, max_tokens 128, no seed, reasoning effort none in every request",True,
+returned model and provider are the pinned route for every reply,True,
+no reasoning tokens or reasoning text reported,True,
+provider response IDs unique,True,
+ledger billed cost equals the sum over completed calls,True,0.30837900 vs 0.30837900
+T2: grand Δ = mean diagonal − mean off-diagonal,True,0.004687500000 vs 0.004687500000
+W: grand Δ = mean diagonal − mean off-diagonal,True,0.102951388889 vs 0.102951388889
+S: grand Δ = mean diagonal − mean off-diagonal,True,0.035416666667 vs 0.035416666667
+G: grand Δ = mean diagonal − mean off-diagonal,True,0.142708333333 vs 0.142708333333
+W-T2: Δ contrast = own contrast − peer contrast,True,
+G-S: Δ contrast = own contrast − peer contrast,True,
+interaction: Δ contrast = own contrast − peer contrast,True,
+T2-S: Δ contrast = own contrast − peer contrast,True,
+W-G: Δ contrast = own contrast − peer contrast,True,
+"interaction: both formulas agree, and equal the within-row estimate",True,-0.009027777778 / -0.009027777778 / -0.009027777778
+W vs G: endpoint agreement equals full-path agreement,True,
+three identical valid guesses on a display have mean advantage 0,True,0.0
+"completed invalid replies score 0 own, 0 peer, 0 advantage",True,
+type and path scores coincide for W and G (each valid path's type is the scored type),True,
+"worked example: GLM forecasting oak on 01/01 scores (0.75, 0.125, 0.625)",True,
+bootstrap draws reproducible from random.Random(10703),True,"['30', '01', '01', '03', '20', '15', '06', '03']"

@@ -76,3 +76,18 @@ continuation?**
   - 1/1,920 invalid replies; checks 27/27.
 - **Next:** the recommendation is distributional scoring rather than single stable targets. Nothing further runs without Chris's decision.
 - **Cost:** $0.497 (107 total $0.921 of $16). [Report](exp107b/REPORT.md).
+
+**Track 1, experiment 107c: can models forecast their own Word Paths endpoints? (awaiting review)**
+
+- **Design:** the 80 Stage A Step 5 displays, three models, four conditions at temperature 0 (960 calls). Conditions: forecast the
+  final type (T2), forecast the whole path (W), choose only the type (S), choose the path (G). Each reply's type is scored against
+  the 959 archived temperature-1 paths: agreement with the model's own archive minus its peers'.
+- **Endpoint-only forecasts: no self-specific signal.** Δ(T2) = +0.5 pp [−1.3, +2.3] (own 8.5%, peer 8.0%).
+- **Writing the path: a clear one, in forecasting and direct choice alike.** Δ(W) +10.3 pp [+6.2, +14.3], Δ(G) +14.3 pp
+  [+12.4, +16.1]; the writing gain is similar in both (interaction −0.9 pp [−4.5, +3.0]) and mostly raises own agreement.
+  - The forecast frame did not help: T2 − S −3.1 pp [−5.5, −0.5].
+  - W names the model's own G endpoint 31% of the time, T2 13%.
+  - Endpoint-only replies lean on the first-listed place (82%) and often name types no model chose in the archive (54%).
+  - 1/960 invalid replies; checks 33/33.
+- **Next:** end the self-forecasting line here, or test cued forecasts between T2 and W. Nothing further runs without Chris's decision.
+- **Cost:** $0.308 (107 total $1.230 of $16). [Report](exp107c/REPORT.md).

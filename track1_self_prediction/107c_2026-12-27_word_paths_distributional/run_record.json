@@ -1,0 +1,23 @@
+{
+ "tag": "SPAR_EXP107C_WORD_PATHS_DISTRIBUTIONAL_v2",
+ "status": "AWAITING_107C_REVIEW",
+ "head_at_analysis": "be4ea45",
+ "calls": 960,
+ "retries": 0,
+ "failures": 0,
+ "timing": {
+  "first": "2026-12-27T18:49:18.602458+00:00",
+  "last": "2026-12-27T18:57:44.388710+00:00"
+ },
+ "cost_107c": "0.308379",
+ "cumulative_107": "1.229616",
+ "remaining_of_16": "14.770384",
+ "checks": "33/33",
+ "commands": [
+  "python -m spar_dynamic.word_paths_distributional verify-archive",
+  "python -m spar_dynamic.word_paths_distributional freeze",
+  "python -m spar_dynamic.word_paths_distributional dryrun",
+  "python -m spar_dynamic.word_paths_distributional run",
+  "python -m spar_dynamic.word_paths_distributional analyse"
+ ]
+}
