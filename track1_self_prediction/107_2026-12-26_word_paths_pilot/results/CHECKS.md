@@ -1,0 +1,21 @@
+# Experiment 107 Stage A checks
+
+- [x] bank digest equals the handoff's and the manifest's
+- [x] Stage A schedule digest equals the handoff's and the manifest's
+- [x] ID-to-row digests equal the frozen allowlist
+- [x] 2,400 unique IDs; 480 per task; 800 per model
+- [x] every record is a frozen Stage A ID, completed at most once
+- [x] every request body equals its frozen body digest
+- [x] temperature 1, max_tokens 128, reasoning effort none, no seed on every call
+- [x] returned route is the pinned one
+- [x] billing at or below the ceiling list price; no anomaly
+- [x] no reasoning tokens or reasoning content reported
+- [x] no failed calls (0)
+- [x] all 2,400 scheduled IDs completed (2400)
+- [x] committed spend within the $16 ceiling (0.424268)
+- [x] each 120-call block finished before the next started
+- [x] block membership follows the frozen order
+- [x] early parse check: every model and step had a parseable reply among its first ten ({'D|1': 10, 'D|2': 10, 'D|3': 10, 'D|4': 10, 'D|5': 10, 'G|1': 10, 'G|2': 10, 'G|3': 10, 'G|4': 10, 'G|5': 9, 'K|1': 10, 'K|2': 10, 'K|3': 10, 'K|4': 10, 'K|5': 10})
+- [x] the two waves send identical prompts for each order, model and step
+- [x] all three models see byte-identical prompts for the same display
+- [x] no IDs, model names or forecast wrappers in prompts (0)

@@ -1,0 +1,81 @@
+{
+ "tag": "SPAR_EXP107_WORD_PATHS_PILOT_v1.4",
+ "status": "AWAITING_STAGE_A_REVIEW",
+ "calls_completed": 2400,
+ "of": 2400,
+ "missing": 0,
+ "committed_usd": "0.424268",
+ "billed_usd": "0.424268",
+ "provisional_usd": "0.000000",
+ "ceiling_usd": "16",
+ "remaining_usd": "15.575732",
+ "routes_observed": {
+  "deepseek/deepseek-v4.1-flash-1214 / DeepSeek": 800,
+  "z-ai/glm-5.2 / Z.AI": 800,
+  "moonshotai/kimi-k3 / Moonshot AI": 800
+ },
+ "finish_reasons": {
+  "stop": 2400
+ },
+ "retries": 0,
+ "window": [
+  "2026-12-27T02:33:03.047990+00:00",
+  "2026-12-27T02:44:17.382488+00:00"
+ ],
+ "raw": {
+  "calls": "raw/calls.jsonl",
+  "ledger": "raw/ledger.jsonl",
+  "failures": "raw/failures.jsonl",
+  "status": "run_status.json"
+ },
+ "panel_candidates": {
+  "main": {},
+  "descriptive": {
+   "30": {
+    "D": "market>fruit>mango",
+    "G": "market>fruit>mango",
+    "K": "market>fruit>mango"
+   },
+   "09": {
+    "D": "marsh>heron>green",
+    "G": "rainforest>monkey>capuchin",
+    "K": "rainforest>parrot>macaw"
+   },
+   "13": {
+    "D": "pool>goggles>mirrored",
+    "G": "gymnasium>weight>kettlebell",
+    "K": "pool>float>noodle"
+   },
+   "03": {
+    "D": "cabin>blanket>wool",
+    "G": "cabin>blanket>wool",
+    "K": "cabin>stove>wood"
+   },
+   "01": {
+    "D": "beach>shell>conch",
+    "G": "forest>tree>oak",
+    "K": "forest>owl>snowy"
+   },
+   "15": {
+    "D": "newsroom>photograph>sepia",
+    "G": "newsroom>photograph>sepia",
+    "K": "newsroom>photograph>sepia"
+   },
+   "20": {
+    "D": "court>racket>tennis",
+    "G": "rink>skate>hockey",
+    "K": "rink>jump>axel"
+   },
+   "06": {
+    "D": "lagoon>ray>manta",
+    "G": "lagoon>ray>manta",
+    "K": "river>trout>rainbow"
+   }
+  },
+  "n_main_units": 0,
+  "n_descriptive_units": 24
+ },
+ "checks_passed": 19,
+ "checks_total": 19,
+ "next": "No further requests without Chris's explicit decision (stay with eight, extend screening, or revise/end)."
+}

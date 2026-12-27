@@ -49,3 +49,16 @@ continuation?**
   - GLM answered "A" to 119 of 120 questions.
   - Kimi was 94% with its samples shown but 53% when asked about itself.
 - **Cost:** $1.686 committed ($1.663 billed) of a $5 cap. [Report](exp106/REPORT.md).
+
+**Track 1, experiment 107: Word Paths pilot, Stage A (awaiting review).**
+
+- **Design:** eight fixed menus (3 places, 9 things, 27 types). DeepSeek, GLM and Kimi each made 20 fresh choices per menu in five tasks:
+  place alone, thing alone, type alone, two levels, full path. Temperature 1, with rotating display orders.
+- **Result: no stable full paths.** S = D = F = 0 of 8 menus. The best Step 5 path recurred 9/20 against the 14/20 rule. Standalone
+  places were often stable, types never.
+  - Favorites shift strongly once embedded in a path (type 3→5 excess TV +0.29 in 24/24 units).
+  - Adding types barely moves the place (−0.02).
+  - 2/2,400 invalid replies; no position share ≥ 60%.
+- **Next:** the recommendation is to revise the target definition, for example temperature-0 targets, before any B/C or E. Nothing
+  further runs without Chris's decision.
+- **Cost:** $0.424 of a $16 ceiling. [Report](exp107/STAGE_A_REPORT.md).

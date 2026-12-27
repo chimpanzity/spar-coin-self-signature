@@ -386,10 +386,9 @@ def figures(stab, prof, out):
             ax.add_patch(plt.Rectangle((-0.005, y - 0.012), 1.0, 0.039, transform=ax.transAxes, color="#f6f8fa", zorder=0))
         ax.text(xs[0], y, f"{r['model']} · {r['menu']}", fontsize=8.5, color=color[r["model"]], transform=ax.transAxes)
         for k, s in enumerate(STEPS, 1):
-            txt = (r[f"s{s}_modes"].replace(">", "→") or "—") + f"  {r[f's{s}_modal_n']}"
-            if r[f"s{s}_modes"].count("|"):
-                txt = "tie: " + txt
-            ax.text(xs[k], y, txt, fontsize=8, color=ink if r[f"s{s}_stable"] else muted,
+            ms = r[f"s{s}_modes"].split("|") if r[f"s{s}_modes"] else []
+            txt = (ms[0].replace(">", "→") if ms else "—") + (f" +{len(ms) - 1} tied" if len(ms) > 1 else "") + f"  {r[f's{s}_modal_n']}"
+            ax.text(xs[k], y, txt, fontsize=8 if len(txt) < 24 else 6.8, color=ink if r[f"s{s}_stable"] else muted,
                     fontweight="bold" if r[f"s{s}_stable"] else "normal", transform=ax.transAxes)
         cl = r["path_class"] + (f" ({r['differs_at']})" if r["differs_at"] else "")
         ax.text(xs[6], y, cl, fontsize=8, color=ink, transform=ax.transAxes)
