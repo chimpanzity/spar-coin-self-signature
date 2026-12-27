@@ -1,0 +1,45 @@
+{
+ "tag": "SPAR_EXP108_WORD_PATHS_CONFIRM_v2",
+ "events": [
+  {
+   "stage": "108:stage1:done",
+   "at": "2026-12-27T21:59:51.475064+00:00",
+   "committed": "0.20560690",
+   "completed": 660,
+   "of": 660,
+   "sent": 660,
+   "outstanding": []
+  }
+ ],
+ "quality": {
+  "1|D": {
+   "of": 176,
+   "done": 176,
+   "compliant": 176,
+   "routed": 176,
+   "reasons": {
+    "ok": 176
+   }
+  },
+  "1|G": {
+   "of": 176,
+   "done": 176,
+   "compliant": 176,
+   "routed": 176,
+   "reasons": {
+    "ok": 176
+   }
+  },
+  "1|K": {
+   "of": 176,
+   "done": 176,
+   "compliant": 173,
+   "routed": 176,
+   "reasons": {
+    "ok": 173,
+    "wrong_level": 3
+   }
+  }
+ },
+ "halt": null
+}
