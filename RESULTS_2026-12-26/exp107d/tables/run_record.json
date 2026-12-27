@@ -1,0 +1,23 @@
+{
+ "tag": "SPAR_EXP107D_WORD_PATHS_HIDDEN_STEP_v2.1",
+ "status": "AWAITING_107D_REVIEW",
+ "head_at_analysis": "272201b",
+ "calls": 1920,
+ "retries": 8,
+ "failures": 0,
+ "timing": {
+  "first": "2026-12-27T20:39:17.672680+00:00",
+  "last": "2026-12-27T21:02:47.111289+00:00"
+ },
+ "cost_107d": "0.601836",
+ "cumulative_107": "1.855965",
+ "remaining_of_16": "14.144035",
+ "checks": "33/33",
+ "commands": [
+  "python -m spar_dynamic.word_paths_hidden_step verify-key",
+  "python -m spar_dynamic.word_paths_hidden_step freeze",
+  "python -m spar_dynamic.word_paths_hidden_step dryrun",
+  "python -m spar_dynamic.word_paths_hidden_step run",
+  "python -m spar_dynamic.word_paths_hidden_step analyse"
+ ]
+}

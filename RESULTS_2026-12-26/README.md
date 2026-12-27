@@ -91,3 +91,20 @@ continuation?**
   - 1/960 invalid replies; checks 33/33.
 - **Next:** end the self-forecasting line here, or test cued forecasts between T2 and W. Nothing further runs without Chris's decision.
 - **Cost:** $0.308 (107 total $1.230 of $16). [Report](exp107c/REPORT.md).
+
+**Track 1, experiment 107d: where does the path get lost? (awaiting review)**
+
+- **Design:** each model's 107c G path on the 80 displays is the answer key; eight conditions at temperature 0 (1,920 calls). Forecasts
+  of place, thing or type given none, the place, or the place and thing (P0, H0, T1, T0); direct type choice with the place, or place
+  and thing, fixed (S1, S0); direct thing-and-type choice with the place fixed (G1); a fresh repeat of G (G2).
+- **Two separate forecasts beat one forecast across the hidden thing.** Given the place, H0 (thing) and T0 (type, given the true
+  thing) both hit on 27.9% of rows; T1 (type, thing hidden) hits on 19.6%. D1 = +8.3 pp [+2.1, +13.3], seven of eight menus positive.
+  - Mostly GLM (+18.8 pp); DeepSeek +2.5 and Kimi +3.8 include zero.
+  - Position habits do not explain it (positional D1 +0.7 pp). On the rows where only the separate forecasts hit, T1 usually pointed to
+    the wrong thing (30 of 41).
+- **Forecasting falls behind direct choice only across the hidden step:** T0 − S0 −2.1 pp, T1 − S1 −17.1 pp [−24.6, −9.6] in all three
+  models; interaction +15.0 pp [+8.3, +22.1]. Writing the thing did not help direct choice (G1 − S1 −5.0 pp [−11.7, +1.2]).
+- G2 repeated G on 147/240 (GLM 72/80, DeepSeek 60/80, Kimi 15/80). 11/1,920 non-compliant; checks 33/33.
+- **Next:** a written two-step forecast ("thing, type" given the place) would show whether the T1 loss is about not stating the
+  intermediate step. Nothing further runs without Chris's decision.
+- **Cost:** $0.602 billed (107 total $1.856 committed of $16). [Report](exp107d/REPORT.md).
