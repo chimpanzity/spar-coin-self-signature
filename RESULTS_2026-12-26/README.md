@@ -124,3 +124,16 @@ continuation?**
 - 107d comparison (not pooled): H1 +15.0 there, +12.9 here.
 - **Next:** if pursued, separate which wording feature in F1/X1 removes the gap. Nothing further runs without Chris's decision.
 - **Cost:** $2.463 billed ($2.468 committed of $6). [Report](exp108/REPORT.md).
+
+**Track 1, experiment 110: the two-way Roll Gap, in words and dice (stopped at the gate)**
+
+- **Design:** real picks at temperature 1 from DeepSeek, GLM and Kimi: 2,880 walks on 24 small maps (start, stop, finish) and 1,800 dice
+  sequences on 30 openings (rolls 3 to 5). Stage 2 would have asked the models to predict one end from the other with the middle shown,
+  hidden or written.
+- **Stage 1 only; no Stage 2 call sent.** Validity passed (91–100%). The benchmark gap (how much seeing the middle helps an observer of the
+  model's other picks) fell short of the handoff's gate: walks +11.8 forward and +7.4 backward (needed 10), dice +4.9 and +5.0 (needed 5).
+- The models' picks are concentrated: the most common path takes 48–80% of 20 requests per map display or opening, and a typical model
+  uses 2 to 3 of the 4 stops. An observer already predicts the hidden-middle end 72–89% of the time.
+- **Next:** stop, waive the gate and run Stage 2 as frozen (about $2.9 more), or redesign for more spread. Nothing runs without Chris's
+  decision.
+- **Cost:** $1.151 billed ($1.172 committed of $8). [Report](exp110/REPORT.md).
