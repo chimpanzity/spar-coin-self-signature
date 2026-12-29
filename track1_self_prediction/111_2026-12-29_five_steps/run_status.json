@@ -1,0 +1,66 @@
+{
+ "tag": "SPAR_EXP111_FIVE_STEPS_v1",
+ "events": [
+  {
+   "stage": "111:stage1:done",
+   "at": "2026-12-29T20:51:41.031935+00:00",
+   "committed": "0.93041600",
+   "completed": 4320,
+   "of": 4320,
+   "sent": 4320,
+   "outstanding": []
+  }
+ ],
+ "quality": {
+  "1|dice|D": {
+   "of": 133,
+   "done": 133,
+   "compliant": 133,
+   "reasons": {
+    "ok": 133
+   }
+  },
+  "1|dice|G": {
+   "of": 136,
+   "done": 136,
+   "compliant": 136,
+   "reasons": {
+    "ok": 136
+   }
+  },
+  "1|dice|K": {
+   "of": 120,
+   "done": 120,
+   "compliant": 120,
+   "reasons": {
+    "ok": 120
+   }
+  },
+  "1|places|D": {
+   "of": 117,
+   "done": 117,
+   "compliant": 117,
+   "reasons": {
+    "ok": 117
+   }
+  },
+  "1|places|G": {
+   "of": 133,
+   "done": 133,
+   "compliant": 127,
+   "reasons": {
+    "ok": 127,
+    "invalid_count_6": 6
+   }
+  },
+  "1|places|K": {
+   "of": 129,
+   "done": 129,
+   "compliant": 129,
+   "reasons": {
+    "ok": 129
+   }
+  }
+ },
+ "halt": null
+}
