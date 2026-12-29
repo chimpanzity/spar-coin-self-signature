@@ -260,7 +260,7 @@ def figure(est_tab, out):
             m = est_tab[t][d]["levels"]["mode"]["pooled"]
             if m is not None:
                 ax.plot([2.65, 4.35], [100 * m[0]] * 2, color="#222", lw=1.2, ls="--")
-                ax.annotate(f"Mode* {100 * m[0]:.0f}", (2.65, 100 * m[0]), textcoords="offset points", xytext=(0, -11), ha="left", fontsize=8)
+                ax.annotate(f"Mode* {100 * m[0]:.0f}", (4.35, 100 * m[0]), textcoords="offset points", xytext=(0, 4), ha="right", fontsize=8)
             ax.axhline(100 * UNIFORM, color="#999", lw=0.8, ls=":")
             ax.axvline(2.5, color="#ddd", lw=0.8)
             ax.set_xticks(range(len(order)), [o[1] for o in order], fontsize=9)

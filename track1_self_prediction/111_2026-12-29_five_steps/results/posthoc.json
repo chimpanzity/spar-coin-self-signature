@@ -1,0 +1,96 @@
+{
+ "written_order": {
+  "places|F|D": {
+   "n": 720,
+   "last_is_target": 0.5402777777777777,
+   "first_is_target": 0.1125
+  },
+  "places|F|G": {
+   "n": 683,
+   "last_is_target": 0.42752562225475843,
+   "first_is_target": 0.25768667642752563
+  },
+  "places|F|K": {
+   "n": 720,
+   "last_is_target": 0.38055555555555554,
+   "first_is_target": 0.11944444444444445
+  },
+  "places|B|D": {
+   "n": 720,
+   "last_is_target": 0.49583333333333335,
+   "first_is_target": 0.12222222222222222
+  },
+  "places|B|G": {
+   "n": 683,
+   "last_is_target": 0.2547584187408492,
+   "first_is_target": 0.44363103953147875
+  },
+  "places|B|K": {
+   "n": 720,
+   "last_is_target": 0.41388888888888886,
+   "first_is_target": 0.19722222222222222
+  },
+  "dice|F|D": {
+   "n": 720,
+   "last_is_target": 0.3888888888888889,
+   "first_is_target": 0.2791666666666667
+  },
+  "dice|F|G": {
+   "n": 720,
+   "last_is_target": 0.46805555555555556,
+   "first_is_target": 0.18194444444444444
+  },
+  "dice|F|K": {
+   "n": 720,
+   "last_is_target": 0.2,
+   "first_is_target": 0.3375
+  },
+  "dice|B|D": {
+   "n": 720,
+   "last_is_target": 0.4625,
+   "first_is_target": 0.4375
+  },
+  "dice|B|G": {
+   "n": 720,
+   "last_is_target": 0.6527777777777778,
+   "first_is_target": 0.25833333333333336
+  },
+  "dice|B|K": {
+   "n": 720,
+   "last_is_target": 0.29444444444444445,
+   "first_is_target": 0.4736111111111111
+  }
+ },
+ "stage1_invalid": {
+  "places|G|invalid_count_6": 35,
+  "places|G|invalid_count_7": 1,
+  "places|G|invalid_endpoints": 1
+ },
+ "stage1_invalid_examples": [
+  "Bakery, Market, Museum, Library, Harbor, Park",
+  "bakery, market, museum, library, harbor, park",
+  "bakery, museum, market, library, harbor, park",
+  "Bakery, Market, Museum, Library, Harbor, Park",
+  "Bakery, Market, Museum, Library, Harbor, Park"
+ ],
+ "stage2_invalid": {
+  "places|K|F_hidden": 1,
+  "dice|K|F_shown": 17,
+  "dice|K|B_shown": 7,
+  "dice|K|F_hidden": 9,
+  "dice|K|B_hidden": 11,
+  "places|K|F_shown": 1
+ },
+ "stage2_invalid_labelled": 42,
+ "stage2_invalid_total": 46,
+ "stage2_invalid_examples": [
+  "Period 4: harbor",
+  "Roll 4: 5",
+  "Roll 2: 4",
+  "Roll 4: 2",
+  "Roll 4: 5",
+  "6,1,3,5,4",
+  "Roll 4: 6",
+  "Roll 4: 3"
+ ]
+}

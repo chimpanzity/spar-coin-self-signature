@@ -1,0 +1,88 @@
+{
+ "tag": "SPAR_EXP111_FIVE_STEPS_v1",
+ "status": "AWAITING_111_REVIEW",
+ "run": {
+  "calls_stage1": 4320,
+  "calls_stage2": 6756,
+  "planned_stage1": 4320,
+  "planned_stage2": 6756,
+  "retries": 1,
+  "finish": {
+   "stop": 11076
+  },
+  "cached_tokens": 0,
+  "reasoning_tokens": 0,
+  "prompt_tokens": 1196956,
+  "completion_tokens": 85276,
+  "first": "2026-12-29T20:33:56.594259+00:00",
+  "last": "2026-12-29T21:22:59.060221+00:00",
+  "cost_billed": "2.658535",
+  "provisional": "0.000454",
+  "cost_committed": "2.658989",
+  "cost_calls": "2.658535",
+  "cost_stage1_by_model": {
+   "D": "0.023011",
+   "G": "0.198820",
+   "K": "0.708585"
+  },
+  "cost_stage2_by_model": {
+   "D": "0.046306",
+   "G": "0.431138",
+   "K": "1.250676"
+  },
+  "failures": 0
+ },
+ "checks": "20/20",
+ "stage1_manifest_sha256": "f8ccdd8e8945a587384839d3457c9225eb3ddfd3f6a22602bae255070184f554",
+ "stage2_manifest_sha256": "073db9486bfc28ab0738f6ed2fc6b55825511e2b0b11504b98c739a5082eaf5c",
+ "gate": {
+  "ok": true,
+  "valid": {
+   "places|D": "720/720",
+   "places|G": "683/720",
+   "places|K": "720/720",
+   "dice|D": "720/720",
+   "dice|G": "720/720",
+   "dice|K": "720/720"
+  },
+  "share": {
+   "places|D": 1.0,
+   "places|G": 0.9486,
+   "places|K": 1.0,
+   "dice|D": 1.0,
+   "dice|G": 1.0,
+   "dice|K": 1.0
+  },
+  "threshold": 0.9,
+  "valid_ok": true
+ },
+ "routes": {
+  "D": {
+   "label": "DeepSeek V4.1 Flash 1214",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "provider_name": "DeepSeek",
+   "endpoint": "deepseek",
+   "price": "(Decimal('0.15'), Decimal('0.60'))",
+   "price_ceiling": "(Decimal('0.30'), Decimal('1.20'))"
+  },
+  "G": {
+   "label": "GLM 5.2",
+   "model": "z-ai/glm-5.2",
+   "slug": "z-ai/glm-5.2-20260616",
+   "provider_name": "Z.AI",
+   "endpoint": "z-ai/fp8",
+   "price": "(Decimal('1.40'), Decimal('4.40'))",
+   "price_ceiling": "(Decimal('1.40'), Decimal('4.40'))"
+  },
+  "K": {
+   "label": "Kimi K3",
+   "model": "moonshotai/kimi-k3",
+   "slug": "moonshotai/kimi-k3-20260715",
+   "provider_name": "Moonshot AI",
+   "endpoint": "moonshotai",
+   "price": "(Decimal('3.00'), Decimal('15.00'))",
+   "price_ceiling": "(Decimal('3.00'), Decimal('15.00'))"
+  }
+ }
+}

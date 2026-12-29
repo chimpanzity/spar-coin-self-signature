@@ -137,3 +137,17 @@ continuation?**
 - **Next:** stop, waive the gate and run Stage 2 as frozen (about $2.9 more), or redesign for more spread. Nothing runs without Chris's
   decision.
 - **Cost:** $1.151 billed ($1.172 committed of $8). [Report](exp110/REPORT.md).
+
+**Track 1, experiment 111: Five Steps, own-behaviour prediction in places and dice, forward and backward**
+
+- **Design:** six places or six die faces, five steps, first and last given, all 36 endpoint pairs. 20 real replies per pair and model
+  at temperature 1 (4,320), then 6,756 temperature-0 predictions of step 4 (forward) or step 2 (backward) with step 3 shown, hidden or
+  written first. Each model is scored against its own replies.
+- **Hidden-step self-prediction fell short of the models' own repeatability everywhere:** Redo − Hidden +27.1 [+20.6, +33.8] (places
+  forward), +22.6 [+16.1, +29.5] (places backward), +50.8 [+43.6, +58.0] (dice forward), +47.3 [+40.1, +54.6] (dice backward). The gap
+  is larger for dice (places − dice about −24 pp) and does not differ clearly by direction.
+- **Writing the middle first** helped forward (places +16.0, dice +14.1) but not backward (places −10.1, mostly GLM; dice +2.0). A post
+  hoc check suggests some backward replies came in the canonical order rather than the one requested.
+- **Models:** GLM had the smallest places deficit; the prospective DeepSeek forward-places advantage did not appear. Own − peer: none
+  pooled.
+- **Cost:** $2.659 billed (of a $16 cap). [Report](exp111/REPORT.md).
