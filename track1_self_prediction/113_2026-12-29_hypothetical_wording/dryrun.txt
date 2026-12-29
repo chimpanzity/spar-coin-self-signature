@@ -1,0 +1,29 @@
+interrupted after 500 calls
+analysis on a partial run: status INCOMPLETE (not complete)
+budget check (cap $0.01): refused: budget: committed 0.1240 + estimate 0.671 exceeds the $0.01 cap; stop for approv
+resume: 113:stage1:done 3084/3084, sent 2584
+complete resume: 113:stage1:complete (read-only; nothing sent), outgoing 0
+analysis on fake data: AWAITING_113_REVIEW, checks 22/22; places D F1 - T1 +5.1 [-2.6, +13.2]; figure True
+oracle = archived Hidden: every fresh - H contrast is 0: ok; DeepSeek places F1 vs Written jointly valid 91/157, 37/157 (expected 91/157, 37/157)
+oracle = own modal step 4 (in-sample): places pooled T1 71.7% vs Exp111 Hidden 28.8%, F1 - T1 0.0 pp (formats identical by construction)
+oracle T1 = step 3 of a path, others = step 4: places pooled A middle T1 73.0% vs F1 15.2%; F1 - T1 middle -57.7 [-65.1, -50.6]
+quality pause (every reply prose): 113:stage1:stop after 768 — quality check: stage 1 dice/D/F1: no valid reply among 27 {'invalid': 27}; stage 1 dice/D/
+resume after the pause refused: halted: {'stage': 1, 'reason': "quality check: stage 1 dice/
+route: 113:stage1:stop after 1 — e113|places|library-market|2=bakery|G|F1: returned z-ai/glm-5.2 / Elsewhere
+reject: 113:stage1:stop after 7 — e113|places|harbor-museum|2=park|K|X1: non-retryable rejection 402: {'code': 402, 'message
+reasoning: 113:stage1:stop after 1 — e113|places|library-market|2=bakery|G|F1: reasoning reported (4 tokens) with reasoning eff
+replay: 113:stage1:stop after 8 — e113|dice|2-1|2=3|D|T1: repeated provider response ID gen-replayed (possible replay)
+noprov: 113:stage1:stop after 6 — e113|places|harbor-museum|2=park|K|X1: missing provenance (model 'moonshotai/kimi-k3', pro
+technical omission (HTTP 500 x5): 113:stage1:incomplete 3083/3084, failures 1
+intermittent transport errors: 113:stage1:done 3084/3084, sent 3549, failures 0
+unknown bills: 113:stage1:done; 616 held at worst case, committed 2.119968
+cap $0.05: 113:stage1:stop after 125 — e113|places|harbor-museum|2=market|K|F1: committed 0.0271494 + in flight 0.02255
+resume after the cap stop refused: halted: {'stage': 1, 'reason': 'e113|places|harbor
+a cap above $6 is clamped: Store cap 6
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP113_HYPOTHETICAL_WORDING_v0' is n
+refused changed prompt before any request (0 sent): Outside the frozen 113 schedule or changed row
+refused changed temperature before any request (0 sent): Outside the frozen 113 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused foreign job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused foreign records (0 sent): raw/calls.jsonl holds 1 records outside the frozen manifests
