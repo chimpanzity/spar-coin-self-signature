@@ -1,0 +1,69 @@
+{
+ "tag": "SPAR_EXP112_OWN_TUNE_v1",
+ "events": [
+  {
+   "stage": "112:stage1:done",
+   "at": "2026-12-29T22:38:04.408939+00:00",
+   "committed": "0.25692480",
+   "completed": 1320,
+   "of": 1320,
+   "sent": 1320,
+   "outstanding": []
+  }
+ ],
+ "quality": {
+  "1|dice|D": {
+   "of": 129,
+   "done": 129,
+   "compliant": 129,
+   "reasons": {
+    "ok": 129
+   }
+  },
+  "1|dice|G": {
+   "of": 133,
+   "done": 133,
+   "compliant": 133,
+   "reasons": {
+    "ok": 133
+   }
+  },
+  "1|dice|K": {
+   "of": 129,
+   "done": 129,
+   "compliant": 129,
+   "reasons": {
+    "ok": 129
+   }
+  },
+  "1|places|D": {
+   "of": 122,
+   "done": 122,
+   "compliant": 77,
+   "reasons": {
+    "invalid_count": 38,
+    "ok": 77,
+    "invalid_option": 3,
+    "finish_length": 4
+   }
+  },
+  "1|places|G": {
+   "of": 128,
+   "done": 128,
+   "compliant": 70,
+   "reasons": {
+    "ok": 70,
+    "invalid_count": 58
+   }
+  },
+  "1|places|K": {
+   "of": 127,
+   "done": 127,
+   "compliant": 127,
+   "reasons": {
+    "ok": 127
+   }
+  }
+ },
+ "halt": null
+}

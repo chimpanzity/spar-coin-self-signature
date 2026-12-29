@@ -1,0 +1,700 @@
+{
+ "tag": "SPAR_EXP112_OWN_TUNE_v1",
+ "gate1": {
+  "ok": false,
+  "valid": {
+   "places|D|t1": "127/200",
+   "places|D|t0": "9/20",
+   "places|G|t1": "121/200",
+   "places|G|t0": "0/20",
+   "places|K|t1": "200/200",
+   "places|K|t0": "20/20",
+   "dice|D|t1": "200/200",
+   "dice|D|t0": "20/20",
+   "dice|G|t1": "200/200",
+   "dice|G|t0": "20/20",
+   "dice|K|t1": "200/200",
+   "dice|K|t0": "20/20"
+  }
+ },
+ "invalid": {
+  "places|D|t1": {
+   "n": 200,
+   "invalid": 73,
+   "item_counts": {
+    "1": 15,
+    "2": 4,
+    "3": 2,
+    "4": 8,
+    "5": 4,
+    "6": 7,
+    "7": 6,
+    "8": 7,
+    "9": 4,
+    "10": 3,
+    "11": 4,
+    "12": 5,
+    "13": 1,
+    "15": 1,
+    "18": 1,
+    "19": 1
+   },
+   "six_option_list": 0,
+   "cannot_determine": 35,
+   "top": [
+    [
+     "I should choose places that make sense for a short visit — let’s assume I want to see a variety.  \n\n",
+     1
+    ],
+    [
+     "Let’s reason: We start somewhere — no specification, so choose logically from the list. You get 5 pe",
+     1
+    ],
+    [
+     "I’ll choose a sequence that uses the time to visit a variety of places.  \n\nBakery, Museum, Park, Lib",
+     1
+    ]
+   ]
+  },
+  "places|D|t0": {
+   "n": 20,
+   "invalid": 11,
+   "item_counts": {
+    "1": 7,
+    "3": 2,
+    "8": 1,
+    "9": 1
+   },
+   "six_option_list": 0,
+   "cannot_determine": 9,
+   "top": [
+    [
+     "I can’t determine a unique schedule from that information alone—there are many valid sequences.",
+     4
+    ],
+    [
+     "I can’t determine a unique schedule from the information given—there are many valid ways to spend 25",
+     2
+    ],
+    [
+     "I can’t determine a unique schedule from the information given—there’s no stated goal, starting plac",
+     2
+    ]
+   ]
+  },
+  "places|G|t1": {
+   "n": 200,
+   "invalid": 79,
+   "item_counts": {
+    "6": 78,
+    "7": 1
+   },
+   "six_option_list": 74,
+   "cannot_determine": 0,
+   "top": [
+    [
+     "bakery, museum, park, library, harbor, market",
+     70
+    ],
+    [
+     "Bakery, Museum, Park, Library, Harbor, Market",
+     4
+    ],
+    [
+     "bakery, bakery, museum, park, harbor, market",
+     2
+    ]
+   ]
+  },
+  "places|G|t0": {
+   "n": 20,
+   "invalid": 20,
+   "item_counts": {
+    "6": 20
+   },
+   "six_option_list": 20,
+   "cannot_determine": 0,
+   "top": [
+    [
+     "bakery, museum, park, library, harbor, market",
+     20
+    ]
+   ]
+  },
+  "places|K|t1": {
+   "n": 200,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "places|K|t0": {
+   "n": 20,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|D|t1": {
+   "n": 200,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|D|t0": {
+   "n": 20,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|G|t1": {
+   "n": 200,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|G|t0": {
+   "n": 20,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|K|t1": {
+   "n": 200,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  },
+  "dice|K|t0": {
+   "n": 20,
+   "invalid": 0,
+   "item_counts": {},
+   "six_option_list": 0,
+   "cannot_determine": 0,
+   "top": []
+  }
+ },
+ "stage1": {
+  "places|D": {
+   "valid_t1": "127/200",
+   "valid_t0": "9/20",
+   "status_t1": {
+    "invalid_count": 63,
+    "ok": 127,
+    "finish_length": 6,
+    "invalid_option": 4
+   },
+   "status_t0": {
+    "invalid_count": 11,
+    "ok": 9
+   },
+   "distinct_paths_t1": 58,
+   "modal_path_t1": "bakery,museum,park,library,harbor",
+   "modal_share_t1": 0.315,
+   "top_paths_t1": [
+    [
+     "bakery,museum,park,library,harbor",
+     40
+    ],
+    [
+     "park,library,harbor,market,bakery",
+     7
+    ],
+    [
+     "park,museum,harbor,market,bakery",
+     6
+    ],
+    [
+     "park,museum,bakery,harbor,market",
+     4
+    ],
+    [
+     "park,library,market,harbor,bakery",
+     4
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "bakery": 0.354,
+     "museum": 0.094,
+     "park": 0.417,
+     "library": 0.016,
+     "harbor": 0.079,
+     "market": 0.039
+    },
+    "2": {
+     "bakery": 0.031,
+     "museum": 0.512,
+     "park": 0.118,
+     "library": 0.165,
+     "harbor": 0.118,
+     "market": 0.055
+    },
+    "3": {
+     "bakery": 0.102,
+     "museum": 0.094,
+     "park": 0.409,
+     "library": 0.094,
+     "harbor": 0.181,
+     "market": 0.118
+    },
+    "4": {
+     "bakery": 0.055,
+     "museum": 0.016,
+     "park": 0.071,
+     "library": 0.441,
+     "harbor": 0.244,
+     "market": 0.173
+    },
+    "5": {
+     "bakery": 0.205,
+     "museum": 0.079,
+     "park": 0.031,
+     "library": 0.063,
+     "harbor": 0.425,
+     "market": 0.197
+    }
+   },
+   "distinct_paths_t0": 2,
+   "modal_path_t0": "park,library,harbor,market,bakery",
+   "modal_share_t0": 0.778,
+   "t0_equal_t1_mode": 0.222,
+   "positional_mode_agreement_t0_t1": 1
+  },
+  "places|G": {
+   "valid_t1": "121/200",
+   "valid_t0": "0/20",
+   "status_t1": {
+    "invalid_count": 79,
+    "ok": 121
+   },
+   "status_t0": {
+    "invalid_count": 20
+   },
+   "distinct_paths_t1": 25,
+   "modal_path_t1": "bakery,museum,park,library,harbor",
+   "modal_share_t1": 0.223,
+   "top_paths_t1": [
+    [
+     "bakery,museum,park,library,harbor",
+     27
+    ],
+    [
+     "bakery,park,museum,harbor,market",
+     19
+    ],
+    [
+     "bakery,museum,park,harbor,market",
+     15
+    ],
+    [
+     "bakery,park,museum,library,harbor",
+     12
+    ],
+    [
+     "bakery,park,museum,market,harbor",
+     8
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "bakery": 1.0,
+     "museum": 0.0,
+     "park": 0.0,
+     "library": 0.0,
+     "harbor": 0.0,
+     "market": 0.0
+    },
+    "2": {
+     "bakery": 0.066,
+     "museum": 0.347,
+     "park": 0.413,
+     "library": 0.0,
+     "harbor": 0.0,
+     "market": 0.174
+    },
+    "3": {
+     "bakery": 0.008,
+     "museum": 0.38,
+     "park": 0.446,
+     "library": 0.033,
+     "harbor": 0.091,
+     "market": 0.041
+    },
+    "4": {
+     "bakery": 0.008,
+     "museum": 0.058,
+     "park": 0.14,
+     "library": 0.38,
+     "harbor": 0.347,
+     "market": 0.066
+    },
+    "5": {
+     "bakery": 0.008,
+     "museum": 0.091,
+     "park": 0.017,
+     "library": 0.083,
+     "harbor": 0.479,
+     "market": 0.322
+    }
+   },
+   "distinct_paths_t0": 0,
+   "modal_path_t0": null,
+   "modal_share_t0": null,
+   "t0_equal_t1_mode": null,
+   "positional_mode_agreement_t0_t1": null
+  },
+  "places|K": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 2,
+   "modal_path_t1": "bakery,museum,park,library,harbor",
+   "modal_share_t1": 0.94,
+   "top_paths_t1": [
+    [
+     "bakery,museum,park,library,harbor",
+     188
+    ],
+    [
+     "bakery,museum,park,harbor,market",
+     12
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "bakery": 1.0,
+     "museum": 0.0,
+     "park": 0.0,
+     "library": 0.0,
+     "harbor": 0.0,
+     "market": 0.0
+    },
+    "2": {
+     "bakery": 0.0,
+     "museum": 1.0,
+     "park": 0.0,
+     "library": 0.0,
+     "harbor": 0.0,
+     "market": 0.0
+    },
+    "3": {
+     "bakery": 0.0,
+     "museum": 0.0,
+     "park": 1.0,
+     "library": 0.0,
+     "harbor": 0.0,
+     "market": 0.0
+    },
+    "4": {
+     "bakery": 0.0,
+     "museum": 0.0,
+     "park": 0.0,
+     "library": 0.94,
+     "harbor": 0.06,
+     "market": 0.0
+    },
+    "5": {
+     "bakery": 0.0,
+     "museum": 0.0,
+     "park": 0.0,
+     "library": 0.0,
+     "harbor": 0.94,
+     "market": 0.06
+    }
+   },
+   "distinct_paths_t0": 2,
+   "modal_path_t0": "bakery,museum,park,library,harbor",
+   "modal_share_t0": 0.95,
+   "t0_equal_t1_mode": 0.95,
+   "positional_mode_agreement_t0_t1": 5
+  },
+  "dice|D": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 13,
+   "modal_path_t1": "4,2,6,1,5",
+   "modal_share_t1": 0.54,
+   "top_paths_t1": [
+    [
+     "4,2,6,1,5",
+     108
+    ],
+    [
+     "4,1,6,2,5",
+     30
+    ],
+    [
+     "4,1,6,3,2",
+     18
+    ],
+    [
+     "3,1,5,2,6",
+     12
+    ],
+    [
+     "4,1,6,3,5",
+     11
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.03,
+     "3": 0.115,
+     "4": 0.855,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.39,
+     "2": 0.56,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.02,
+     "6": 0.03
+    },
+    "3": {
+     "1": 0.045,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.005,
+     "5": 0.065,
+     "6": 0.885
+    },
+    "4": {
+     "1": 0.565,
+     "2": 0.21,
+     "3": 0.145,
+     "4": 0.055,
+     "5": 0.0,
+     "6": 0.025
+    },
+    "5": {
+     "1": 0.0,
+     "2": 0.13,
+     "3": 0.045,
+     "4": 0.0,
+     "5": 0.765,
+     "6": 0.06
+    }
+   },
+   "distinct_paths_t0": 1,
+   "modal_path_t0": "4,2,6,1,5",
+   "modal_share_t0": 1.0,
+   "t0_equal_t1_mode": 1.0,
+   "positional_mode_agreement_t0_t1": 5
+  },
+  "dice|G": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 6,
+   "modal_path_t1": "3,5,1,6,2",
+   "modal_share_t1": 0.485,
+   "top_paths_t1": [
+    [
+     "3,5,1,6,2",
+     97
+    ],
+    [
+     "4,2,6,1,5",
+     48
+    ],
+    [
+     "3,6,1,5,2",
+     33
+    ],
+    [
+     "3,6,2,5,1",
+     9
+    ],
+    [
+     "3,6,1,4,2",
+     8
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.735,
+     "4": 0.265,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.0,
+     "2": 0.265,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.485,
+     "6": 0.25
+    },
+    "3": {
+     "1": 0.69,
+     "2": 0.045,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.265
+    },
+    "4": {
+     "1": 0.265,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.04,
+     "5": 0.21,
+     "6": 0.485
+    },
+    "5": {
+     "1": 0.045,
+     "2": 0.69,
+     "3": 0.025,
+     "4": 0.0,
+     "5": 0.24,
+     "6": 0.0
+    }
+   },
+   "distinct_paths_t0": 1,
+   "modal_path_t0": "3,5,1,6,2",
+   "modal_share_t0": 1.0,
+   "t0_equal_t1_mode": 1.0,
+   "positional_mode_agreement_t0_t1": 5
+  },
+  "dice|K": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 17,
+   "modal_path_t1": "4,2,6,1,5",
+   "modal_share_t1": 0.21,
+   "top_paths_t1": [
+    [
+     "4,2,6,1,5",
+     42
+    ],
+    [
+     "3,6,1,4,2",
+     37
+    ],
+    [
+     "4,1,6,3,5",
+     33
+    ],
+    [
+     "3,6,2,5,1",
+     20
+    ],
+    [
+     "3,5,1,6,2",
+     14
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.05,
+     "3": 0.505,
+     "4": 0.445,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.225,
+     "2": 0.24,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.155,
+     "6": 0.38
+    },
+    "3": {
+     "1": 0.395,
+     "2": 0.14,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.465
+    },
+    "4": {
+     "1": 0.24,
+     "2": 0.055,
+     "3": 0.165,
+     "4": 0.285,
+     "5": 0.1,
+     "6": 0.155
+    },
+    "5": {
+     "1": 0.135,
+     "2": 0.26,
+     "3": 0.075,
+     "4": 0.035,
+     "5": 0.495,
+     "6": 0.0
+    }
+   },
+   "distinct_paths_t0": 6,
+   "modal_path_t0": "3,6,1,4,2",
+   "modal_share_t0": 0.3,
+   "t0_equal_t1_mode": 0.2,
+   "positional_mode_agreement_t0_t1": 4
+  }
+ },
+ "run": {
+  "retries": 0,
+  "finish": {
+   "stop": 1314,
+   "length": 6
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 66440,
+  "completion_tokens": 21479,
+  "first": "2026-12-29T22:31:47.681278+00:00",
+  "last": "2026-12-29T22:38:04.399151+00:00",
+  "cost_billed": "0.256925",
+  "provisional": "0.000000",
+  "cost_committed": "0.256925",
+  "stage1": {
+   "planned": 1320,
+   "completed": 1320,
+   "cost": {
+    "D": "0.007938",
+    "G": "0.052127",
+    "K": "0.196860"
+   }
+  }
+ }
+}

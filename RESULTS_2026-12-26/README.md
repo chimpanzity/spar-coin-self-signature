@@ -151,3 +151,14 @@ continuation?**
 - **Models:** GLM had the smallest places deficit; the prospective DeepSeek forward-places advantage did not appear. Own − peer: none
   pooled.
 - **Cost:** $2.659 billed (of a $16 cap). [Report](exp111/REPORT.md).
+
+**Track 1, experiment 112: Own Tune (stopped at the Stage 1 validity gate)**
+
+- **Design:** does a model forecast its own hidden-step behaviour better when two given steps are in its preferred order? Preferences
+  come from free generation (Stage 1); constrained generation and forecasts (Stages 2 and 3) were frozen but not run.
+- **Stage 1 only.** The free places prompt failed the 90% validity gate for two models: DeepSeek 127/200 and GLM 121/200 valid. GLM
+  often returned the six-place menu itself; DeepSeek often said it could not determine a schedule. Dice and Kimi places were 100% valid,
+  and Kimi's places path followed the listing order 94% of the time.
+- **Next:** stop, run the dice half only (a deviation, about $1), or revise the places prompt as a new protocol. Nothing runs without
+  Chris's decision.
+- **Cost:** $0.257 billed (of a $16 cap). [Report](exp112/REPORT.md).

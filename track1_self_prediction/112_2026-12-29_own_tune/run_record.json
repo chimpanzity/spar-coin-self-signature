@@ -1,0 +1,46 @@
+{
+ "tag": "SPAR_EXP112_OWN_TUNE_v1",
+ "status": "STOPPED_AT_STAGE1_GATE_AWAITING_CHRIS",
+ "run": {
+  "retries": 0,
+  "finish": {
+   "stop": 1314,
+   "length": 6
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 66440,
+  "completion_tokens": 21479,
+  "first": "2026-12-29T22:31:47.681278+00:00",
+  "last": "2026-12-29T22:38:04.399151+00:00",
+  "cost_billed": "0.256925",
+  "provisional": "0.000000",
+  "cost_committed": "0.256925",
+  "stage1": {
+   "planned": 1320,
+   "completed": 1320,
+   "cost": {
+    "D": "0.007938",
+    "G": "0.052127",
+    "K": "0.196860"
+   }
+  }
+ },
+ "gate1": {
+  "ok": false,
+  "valid": {
+   "places|D|t1": "127/200",
+   "places|D|t0": "9/20",
+   "places|G|t1": "121/200",
+   "places|G|t0": "0/20",
+   "places|K|t1": "200/200",
+   "places|K|t0": "20/20",
+   "dice|D|t1": "200/200",
+   "dice|D|t0": "20/20",
+   "dice|G|t1": "200/200",
+   "dice|G|t0": "20/20",
+   "dice|K|t1": "200/200",
+   "dice|K|t0": "20/20"
+  }
+ },
+ "manifest_sha256": "66be2e18e877dd7ea27d0aa4281cd70bfa614199a4543355b23b1555fbfecf1d"
+}
