@@ -1,0 +1,35 @@
+stage 1 interrupted after 700 completed calls
+partial Stage 1 refused at freeze2: Stage 1 incomplete: 3980 unresolved jobs (technical omissions are never invalid 
+unfrozen Stage 2 refused: Stage 2 is not frozen (no manifest_stage2.json)
+stage 1 resume: 110:stage1:done 4680/4680, sent 3980, duplicate IDs 0
+stage 1 complete resume: 110:stage1:complete (read-only; nothing sent), outgoing requests 0
+freeze2 on fake Stage 1: gate {"walk": [true, {"D": "914/960", "G": "921/960", "K": "917/960"}, {"F": 0.2541, "B": 0.2486}], "dice": [true, {"D": "569/600", "G": "566/600", "K": "573/600"}, {"F": 0.2195, "B": 0.2888}]}; 9414 Stage 2 jobs (walk 4896, dice 4518)
+stage 2 interrupted; 6680 records in the shared log
+stage 2 resume: 110:stage2:done 9414/9414, sent 7414
+stage 2 complete resume: 110:stage2:complete (read-only; nothing sent), outgoing requests 0
+analysis on fake data: AWAITING_110_REVIEW, checks 31/31; walk F excess -0.7, dice F excess +2.8 pp
+synthetic same: ok; walk F gap +25.7, F hidden own-peer +0.0, dice F gap +8.5 pp; checks 31/31
+synthetic mode: ok; walk F gap +23.3, F hidden own-peer +29.7, dice F gap +23.9 pp; checks 31/31
+about 80% valid DeepSeek dice: freeze2 refused, nothing frozen: gate failed: {"walk": {"ok": true, "valid": {"D": "919/960", "G": "913/960", "K": "918/960"}, "valid_ok": true, "benchmark_gap": {"F": 0.2699, "B": 0.
+stage 2 quality pause (every reply prose): 110:stage2:stop after 1440 — quality check: stage 2 walk/D/B_hidden: no valid reply among 23 {'invalid': 23}; stage 2 walk/D/B_sh
+resume after the pause refused: halted: {'stage': 2, 'reason': "quality check: stage 2 walk/D/B_hidden: no valid
+route: 110:stage1:stop after 1 — e110|s1|20|listed|G|02: returned z-ai/glm-5.2 / Elsewhere
+reject: 110:stage1:stop after 5 — e110|s1|19|reversed|G|13: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credit
+reasoning: 110:stage1:stop after 1 — e110|s1|20|listed|G|02: reasoning reported (4 tokens) with reasoning effort none
+replay: 110:stage1:stop after 8 — e110|s1|19|reversed|G|03: repeated provider response ID gen-replayed (possible replay)
+noprov: 110:stage1:stop after 6 — e110|s1|19|reversed|G|13: missing provenance (model 'z-ai/glm-5.2', provider None)
+technical omission (HTTP 500 x5): 110:stage1:incomplete 4660/4680, failures 20
+intermittent transport errors: 110:stage1:done 4680/4680, sent 4908, retried jobs 228, failures 0
+unknown bills: 110:stage1:done; 936 held at worst case, provisional $2.3009, committed 3.678080
+cap $0.05: 110:stage1:stop after 74 — e110|s1|02|reversed|K|12: committed 0.0246504 + in flight 0.0205872 + worst case 0.00492 e
+resume after the cap stop refused: halted: {'stage': 1, 'reason': 'e110|s1|02|reversed|K|12: co
+explicit clearance with the same cap: 110:stage1:stop after 109, sent 35
+a cap above $8 is clamped: Store cap 8
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP110_TWO_WAY_ROLL_GAP_v0' is not S
+refused changed prompt before any request (0 sent): Outside the frozen 110 schedule or changed row
+refused changed temperature before any request (0 sent): Outside the frozen 110 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused unknown ID before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused Stage 2 job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused mixed manifests (0 sent): raw/calls.jsonl holds 1 records outside the frozen manifests
