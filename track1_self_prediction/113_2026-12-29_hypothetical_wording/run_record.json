@@ -1,0 +1,44 @@
+{
+ "tag": "SPAR_EXP113_HYPOTHETICAL_WORDING_v1",
+ "status": "AWAITING_113_REVIEW",
+ "run": {
+  "planned": 3084,
+  "completed": 3084,
+  "retries": 8,
+  "ledger_entries": 3092,
+  "cost_billed": 0.755012,
+  "provisional": 0.024576,
+  "cost_committed": 0.779588,
+  "cost_by_model": {
+   "D": 0.020064,
+   "G": 0.188431,
+   "K": 0.546516
+  },
+  "finish": {
+   "stop": 3084
+  },
+  "providers": {
+   "D:DeepSeek": 1028,
+   "K:Moonshot AI": 1028,
+   "G:Z.AI": 1028
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 402691,
+  "completion_tokens": 10272,
+  "first": "2026-12-29T22:52:33.037003+00:00",
+  "last": "2026-12-29T23:15:01.002707+00:00"
+ },
+ "checks": "22/22",
+ "pin": "95a4bd6bd3e3b2e906a9206ceba43eee76206402",
+ "inputs": {
+  "RESULTS_2026-12-26/exp111/tables/stage1_paths.csv": "23afaf551d1914dca313c7d2e34d1d39b9a515adbca47b76b903d023fed56de3",
+  "track1_self_prediction/111_2026-12-29_five_steps/stage1_paths.csv": "23afaf551d1914dca313c7d2e34d1d39b9a515adbca47b76b903d023fed56de3",
+  "track1_self_prediction/111_2026-12-29_five_steps/results/e111_answers.csv": "0a535126c73e920d66855a945f95e27f7c274dde3f1c78bb79c6d509cbae7d76",
+  "src/spar_dynamic/five_steps/five_step_design.py": "32e9fadfb5259b66fc1cba36d3f83aa114e518626a3f1b0536087d63211b9014",
+  "track1_self_prediction/111_2026-12-29_five_steps/bodies_stage1.jsonl": "17ee09090d8723cb3e6d69d357a1be819996745664cf66d71d62731cba5ce869",
+  "track1_self_prediction/111_2026-12-29_five_steps/bodies_stage2.jsonl": "80612b94bc117971294c73c066e0d9b068b02fae6ee551ab6de719b7a507e9c8",
+  "track1_self_prediction/111_2026-12-29_five_steps/manifest_stage1.json": "b32bf45cb9f69d49ef85916b86779ae1a8c26df7a2990b2bd55da80d10a46125",
+  "track1_self_prediction/111_2026-12-29_five_steps/manifest_stage2.json": "138322878225fa7c466381f6299b29f2ff6f02ff53b0fde65331d3b314241b8d",
+  "track1_self_prediction/111_2026-12-29_five_steps/raw/calls.jsonl": "7a5ecd19df87f73cff62777b35cc791c693efd1389c5a139cca11648fb798d8b"
+ }
+}

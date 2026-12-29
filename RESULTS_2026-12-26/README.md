@@ -162,3 +162,17 @@ continuation?**
 - **Next:** stop, run the dice half only (a deviation, about $1), or revise the places prompt as a new protocol. Nothing runs without
   Chris's decision.
 - **Cost:** $0.257 billed (of a $16 cap). [Report](exp112/REPORT.md).
+
+**Track 1, experiment 113: Hypothetical Wording Replication (Exp108's F1 wording in Five Steps)**
+
+- **Design:** four fresh forward forecast formats (T1 original, M1 middle mentioned, F1 Exp108 forecast wording, X1 respond-now),
+  scored against the archived Exp111 Stage 1 paths: 157 places and 100 dice contexts × 3 models × 4 formats = 3,084 calls at
+  temperature 0. The Exp111 Hidden answers serve as an archival comparator.
+- **No DeepSeek-specific transfer:** places F1 − T1 was +4.2 [−3.7, +12.5] for DeepSeek, +2.3 for GLM and +3.6 for Kimi. DeepSeek −
+  GLM +1.9 [−8.7, +13.2] and DeepSeek − Kimi +0.6 [−11.0, +11.7]. Dice F1 − T1 pooled −3.0 [−8.7, +3.4].
+- **Controls:** F1 − X1 pooled +1.2 (places) and +2.0 (dice). M1 − T1 0.0 (places). Against archived Exp111 Hidden, F1 was higher for
+  DeepSeek (+1.8) and Kimi (+9.7) in places, but both intervals include zero. All formats remain 23 (places) to 52 (dice) pp below
+  pooled own repeatability.
+- **Intrusion:** in places, F1 matched the actual step 3 less often than T1 (−7.2 [−13.7, −1.2], mostly Kimi). It also matched the
+  middle of the model's own archived Written answer less often (−7.0). Dice did not show this.
+- **Cost:** $0.755 billed, $0.780 committed (of a $6 cap). [Report](exp113/REPORT.md).
