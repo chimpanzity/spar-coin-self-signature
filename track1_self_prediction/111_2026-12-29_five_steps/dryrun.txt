@@ -1,0 +1,37 @@
+stage 1 interrupted after 700 completed calls
+partial Stage 1 refused at freeze2: Stage 1 incomplete: 3620 unresolved jobs (technical omissions are never invalid 
+unfrozen Stage 2 refused: Stage 2 is not frozen (no manifest_stage2.json)
+stage 1 resume: 111:stage1:done 4320/4320, sent 3620, duplicate IDs 0
+stage 1 complete resume: 111:stage1:complete (read-only; nothing sent), outgoing requests 0
+budget check at freeze2 (cap $0.001): refused, nothing frozen: budget: committed 1.5909 + Stage 2 estimate 10.5536 exceeds the $0.001 cap; stop for approval
+freeze2 on fake Stage 1: validity {"places|D": "703/720", "places|G": "701/720", "places|K": "704/720", "dice|D": "701/720", "dice|G": "695/720", "dice|K": "701/720"}; 17448 Stage 2 jobs (places 8661, dice 8787), 5816 cue contexts; estimate $10.5536
+stage 2 interrupted; 6320 records in the shared log
+stage 2 resume: 111:stage2:done 17448/17448, sent 15448
+stage 2 complete resume: 111:stage2:complete (read-only; nothing sent), outgoing requests 0
+analysis on fake data: AWAITING_111_REVIEW, checks 20/20; places F redo-hidden +3.2 [+0.9, +5.4], dice B written-hidden +4.6 [+1.9, +7.3] pp; figure True
+synthetic same: ok; places F own-peer hidden +0.0 [+0.0, +0.0], written-hidden +0.0 [+0.0, +0.0]; checks 20/20
+synthetic mode: ok; places F own-peer hidden +33.4 [+31.5, +35.4], written-hidden +0.0 [+0.0, +0.0]; checks 20/20
+about 80% valid DeepSeek places: freeze2 refused, nothing frozen: validity gate failed: {"places|D": "561/720", "places|G": "700/720", "places|K": "706/720", "dice|D": "700/720", "dice|G": "700/720", "dice|K": "705/7
+stage 2 quality pause (every reply prose): 111:stage2:stop after 768 — quality check: stage 2 dice/D/B_hidden: no valid reply among 12 {'invalid': 12}; stage 2 dice/D/B_sh
+resume after the pause refused: halted: {'stage': 2, 'reason': "quality check: stage 2 dice/D/B_hidden: no valid
+stage 1 quality pause (every reply prose): 111:stage1:stop after 768 — quality check: stage 1 dice/D: no valid reply among 133 {'invalid_option': 133}; stage 1 dice/G: no 
+route: 111:stage1:stop after 1 — e111|s1|places|park-bakery|K|20: returned moonshotai/kimi-k3 / Elsewhere
+reject: 111:stage1:stop after 5 — e111|s1|places|museum-bakery|G|18: non-retryable rejection 402: {'code': 402, 'message': 'insufficie
+reasoning: 111:stage1:stop after 1 — e111|s1|places|park-bakery|K|20: reasoning reported (4 tokens) with reasoning effort none
+replay: 111:stage1:stop after 8 — e111|s1|dice|4-3|D|05: repeated provider response ID gen-replayed (possible replay)
+noprov: 111:stage1:stop after 8 — e111|s1|dice|3-3|G|12: missing provenance (model 'z-ai/glm-5.2', provider None)
+technical omission (HTTP 500 x5): 111:stage1:incomplete 4300/4320, failures 20
+intermittent transport errors: 111:stage1:done 4320/4320, sent 4525, retried jobs 205, failures 0
+unknown bills: 111:stage1:done; 864 held at worst case, provisional $2.1087, committed 3.381840
+cap $0.05: 111:stage1:stop after 80 — e111|s1|dice|1-4|K|18: committed 0.0296008 + in flight 0.0098400 + worst case 0.00492 exce
+resume after the cap stop refused: halted: {'stage': 1, 'reason': 'e111|s1|dice|1-4|K|18: commi
+explicit clearance with the same cap: 111:stage1:stop after 90, sent 10
+a cap above $16 is clamped: Store cap 16
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP111_FIVE_STEPS_v0' is not SPAR_EX
+refused changed prompt before any request (0 sent): Outside the frozen 111 schedule or changed row
+refused changed temperature before any request (0 sent): Outside the frozen 111 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused unknown ID before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused Stage 2 job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused mixed manifests (0 sent): raw/calls.jsonl holds 1 records outside the frozen manifests
