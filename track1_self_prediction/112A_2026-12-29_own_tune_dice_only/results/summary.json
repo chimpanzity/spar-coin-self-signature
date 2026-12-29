@@ -1,0 +1,510 @@
+{
+ "tag": "SPAR_EXP112A_OWN_TUNE_DICE_v1",
+ "run": {
+  "retries": 0,
+  "finish": {
+   "stop": 3599,
+   "length": 1
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 166800,
+  "completion_tokens": 57806,
+  "first": "2026-12-29T23:15:20.292753+00:00",
+  "last": "2026-12-29T23:34:03.714522+00:00",
+  "cost_billed": "0.710876",
+  "provisional": "0.000000",
+  "cost_committed": "0.710876",
+  "stage2": {
+   "planned": 3600,
+   "completed": 3600,
+   "cost": {
+    "D": "0.018566",
+    "G": "0.140880",
+    "K": "0.551430"
+   }
+  },
+  "stage3": {
+   "planned": 186,
+   "completed": 0,
+   "cost": {
+    "D": "0.000000",
+    "G": "0.000000",
+    "K": "0.000000"
+   }
+  }
+ },
+ "archived_stage1": {
+  "retries": 0,
+  "finish": {
+   "stop": 660
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 21340,
+  "completion_tokens": 9900,
+  "first": "2026-12-29T22:31:47.681278+00:00",
+  "last": "2026-12-29T22:38:04.399151+00:00",
+  "cost_billed": "0.000000",
+  "provisional": "0.000000",
+  "cost_committed": "0.000000",
+  "stage1": {
+   "planned": 660,
+   "completed": 660,
+   "cost": {
+    "D": "0.002607",
+    "G": "0.021516",
+    "K": "0.089760"
+   }
+  }
+ },
+ "stage1": {
+  "dice|D": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 13,
+   "modal_path_t1": "4,2,6,1,5",
+   "modal_share_t1": 0.54,
+   "top_paths_t1": [
+    [
+     "4,2,6,1,5",
+     108
+    ],
+    [
+     "4,1,6,2,5",
+     30
+    ],
+    [
+     "4,1,6,3,2",
+     18
+    ],
+    [
+     "3,1,5,2,6",
+     12
+    ],
+    [
+     "4,1,6,3,5",
+     11
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.03,
+     "3": 0.115,
+     "4": 0.855,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.39,
+     "2": 0.56,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.02,
+     "6": 0.03
+    },
+    "3": {
+     "1": 0.045,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.005,
+     "5": 0.065,
+     "6": 0.885
+    },
+    "4": {
+     "1": 0.565,
+     "2": 0.21,
+     "3": 0.145,
+     "4": 0.055,
+     "5": 0.0,
+     "6": 0.025
+    },
+    "5": {
+     "1": 0.0,
+     "2": 0.13,
+     "3": 0.045,
+     "4": 0.0,
+     "5": 0.765,
+     "6": 0.06
+    }
+   },
+   "distinct_paths_t0": 1,
+   "modal_path_t0": "4,2,6,1,5",
+   "modal_share_t0": 1.0,
+   "t0_equal_t1_mode": 1.0,
+   "positional_mode_agreement_t0_t1": 5
+  },
+  "dice|G": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 6,
+   "modal_path_t1": "3,5,1,6,2",
+   "modal_share_t1": 0.485,
+   "top_paths_t1": [
+    [
+     "3,5,1,6,2",
+     97
+    ],
+    [
+     "4,2,6,1,5",
+     48
+    ],
+    [
+     "3,6,1,5,2",
+     33
+    ],
+    [
+     "3,6,2,5,1",
+     9
+    ],
+    [
+     "3,6,1,4,2",
+     8
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.735,
+     "4": 0.265,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.0,
+     "2": 0.265,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.485,
+     "6": 0.25
+    },
+    "3": {
+     "1": 0.69,
+     "2": 0.045,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.265
+    },
+    "4": {
+     "1": 0.265,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.04,
+     "5": 0.21,
+     "6": 0.485
+    },
+    "5": {
+     "1": 0.045,
+     "2": 0.69,
+     "3": 0.025,
+     "4": 0.0,
+     "5": 0.24,
+     "6": 0.0
+    }
+   },
+   "distinct_paths_t0": 1,
+   "modal_path_t0": "3,5,1,6,2",
+   "modal_share_t0": 1.0,
+   "t0_equal_t1_mode": 1.0,
+   "positional_mode_agreement_t0_t1": 5
+  },
+  "dice|K": {
+   "valid_t1": "200/200",
+   "valid_t0": "20/20",
+   "status_t1": {
+    "ok": 200
+   },
+   "status_t0": {
+    "ok": 20
+   },
+   "distinct_paths_t1": 17,
+   "modal_path_t1": "4,2,6,1,5",
+   "modal_share_t1": 0.21,
+   "top_paths_t1": [
+    [
+     "4,2,6,1,5",
+     42
+    ],
+    [
+     "3,6,1,4,2",
+     37
+    ],
+    [
+     "4,1,6,3,5",
+     33
+    ],
+    [
+     "3,6,2,5,1",
+     20
+    ],
+    [
+     "3,5,1,6,2",
+     14
+    ]
+   ],
+   "positional_t1": {
+    "1": {
+     "1": 0.0,
+     "2": 0.05,
+     "3": 0.505,
+     "4": 0.445,
+     "5": 0.0,
+     "6": 0.0
+    },
+    "2": {
+     "1": 0.225,
+     "2": 0.24,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.155,
+     "6": 0.38
+    },
+    "3": {
+     "1": 0.395,
+     "2": 0.14,
+     "3": 0.0,
+     "4": 0.0,
+     "5": 0.0,
+     "6": 0.465
+    },
+    "4": {
+     "1": 0.24,
+     "2": 0.055,
+     "3": 0.165,
+     "4": 0.285,
+     "5": 0.1,
+     "6": 0.155
+    },
+    "5": {
+     "1": 0.135,
+     "2": 0.26,
+     "3": 0.075,
+     "4": 0.035,
+     "5": 0.495,
+     "6": 0.0
+    }
+   },
+   "distinct_paths_t0": 6,
+   "modal_path_t0": "3,6,1,4,2",
+   "modal_share_t0": 0.3,
+   "t0_equal_t1_mode": 0.2,
+   "positional_mode_agreement_t0_t1": 4
+  }
+ },
+ "labels": {
+  "dice|F|D": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 14,
+   "median_log10_ratio": 2.6263403673750423
+  },
+  "dice|F|G": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 14,
+   "median_log10_ratio": 2.290034611362518
+  },
+  "dice|F|K": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 14,
+   "median_log10_ratio": 2.917405470512219
+  },
+  "dice|B|D": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 15,
+   "median_log10_ratio": 1.8639274465038076
+  },
+  "dice|B|G": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 15,
+   "median_log10_ratio": 1.7920228618906058
+  },
+  "dice|B|K": {
+   "pairs": 15,
+   "tied": 0,
+   "stable": 14,
+   "median_log10_ratio": 0.9941745719188989
+  }
+ },
+ "free_target_modes": {
+  "dice|D|F": [
+   "1"
+  ],
+  "dice|D|B": [
+   "2"
+  ],
+  "dice|G|F": [
+   "6"
+  ],
+  "dice|G|B": [
+   "5"
+  ],
+  "dice|K|F": [
+   "4"
+  ],
+  "dice|K|B": [
+   "6"
+  ]
+ },
+ "stage2_status": {
+  "dice|D|B": {
+   "ok": 495,
+   "invalid_count": 96,
+   "invalid_cue": 5,
+   "invalid_option": 3,
+   "finish_length": 1
+  },
+  "dice|G|B": {
+   "ok": 600
+  },
+  "dice|K|B": {
+   "ok": 600
+  },
+  "dice|D|F": {
+   "ok": 600
+  },
+  "dice|G|F": {
+   "ok": 600
+  },
+  "dice|K|F": {
+   "ok": 600
+  }
+ },
+ "results": {},
+ "checks": [
+  {
+   "name": "schedule equals the frozen manifest (all three stages)",
+   "ok": true,
+   "detail": "4446"
+  },
+  {
+   "name": "planned counts 660 (imported) / 3,600 / 186; dice only",
+   "ok": true,
+   "detail": "[660, 3600, 186]"
+  },
+  {
+   "name": "every call record belongs to the manifest",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "every call body equals its frozen body digest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "returned route equals the pinned route",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no reasoning reported",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "provider response IDs unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "request temperature equals the row's",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fitting/evaluation split recorded as frozen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "10 fitting and 10 evaluation reps per constrained context (360 context/split cells)",
+   "ok": true,
+   "detail": "360"
+  },
+  {
+   "name": "new 112A committed spend within the $6 cap, and archived + new within the original $16",
+   "ok": true,
+   "detail": "new 0.710876; archived 112 0.256925"
+  },
+  {
+   "name": "new ledger reconciles with the new call records (archived Stage 1 charges kept separate)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no Stage 1 record and no places record among the new calls",
+   "ok": true,
+   "detail": "3600"
+  },
+  {
+   "name": "660 imported Stage 1 dice records: exactly the frozen Stage 1 dice IDs, 200 t1 + 20 t0 per model",
+   "ok": true,
+   "detail": "660"
+  },
+  {
+   "name": "imported Stage 1 ledger lines match the imported records (archival charges, not new)",
+   "ok": true,
+   "detail": "660"
+  },
+  {
+   "name": "no persisted halt",
+   "ok": true,
+   "detail": "None"
+  },
+  {
+   "name": "stage 1 complete (by import)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "stage 2 complete",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "stage 3 complete",
+   "ok": false,
+   "detail": "186"
+  },
+  {
+   "name": "labels.json equals a recomputation from Stage 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "labels.json committed before the first Stage 2 call",
+   "ok": true,
+   "detail": "2026-12-29T18:01:36-05:00 < 2026-12-29T23:15:19.664029+00:00"
+  },
+  {
+   "name": "forecasts quote the exact prompt; no hidden step or target given",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "constrained prompts differ from the free prompt only by the cue sentence",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "checks_passed": 22,
+ "checks_total": 23,
+ "status": "INCOMPLETE_OR_CHECK_FAILED"
+}

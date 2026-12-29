@@ -163,6 +163,16 @@ continuation?**
   Chris's decision.
 - **Cost:** $0.257 billed (of a $16 cap). [Report](exp112/REPORT.md).
 
+**Track 1, experiment 112A: Own Tune, dice-only continuation (stopped at the Stage 2 validity gate)**
+
+- **Design:** the frozen Exp112 dice rows only, a scope Chris chose after the places half failed. Stage 1 was imported from Exp112
+  (660/660 valid), and labels were frozen from it. Stage 2 constrained dice generation ran in full (3,600 calls).
+- **Gate:** DeepSeek backward (rolls 4 and 5 given) was 495/600 valid, 82.5% against 90%. It often replied that it could not determine
+  rolls 1–3. The other five model × direction cells were 600/600.
+- **Not run:** roster and Stage 3. There is no result on the congruence question. Options are to stop, exclude DeepSeek backward as a
+  further amendment, or revise the constrained prompt as a new protocol.
+- **Cost:** $0.711 new (of a $6 cap), $0.257 archived. [Report](exp112A/REPORT.md).
+
 **Track 1, experiment 113: Hypothetical Wording Replication (Exp108's F1 wording in Five Steps)**
 
 - **Design:** four fresh forward forecast formats (T1 original, M1 middle mentioned, F1 Exp108 forecast wording, X1 respond-now),
