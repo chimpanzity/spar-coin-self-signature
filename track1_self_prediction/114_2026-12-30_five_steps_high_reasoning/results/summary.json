@@ -1,0 +1,1455 @@
+{
+ "tag": "SPAR_EXP114_FIVE_STEPS_HIGH_REASONING_v1",
+ "complete_cells": [
+  "D|dice",
+  "G|dice",
+  "K|dice"
+ ],
+ "estimates": {
+  "dice": {
+   "models": [
+    "D",
+    "G",
+    "K"
+   ],
+   "parsers": {
+    "tol": {
+     "n_models": 3,
+     "pooled": {
+      "off": [
+       22.407407407407405,
+       17.129629629629626,
+       28.148148148148145
+      ],
+      "high": [
+       20.97222222222222,
+       16.249999999999996,
+       25.92592592592593
+      ],
+      "high_minus_off": [
+       -1.4351851851851853,
+       -6.944444444444446,
+       3.657407407407408
+      ],
+      "pairs": 36,
+      "redo": [
+       71.68417507351546,
+       67.29583707008887,
+       76.18830546237452
+      ],
+      "high_paired": [
+       20.99631795538228,
+       16.157136668832575,
+       26.070771063461123
+      ],
+      "off_paired": [
+       22.429878709118473,
+       16.915475416937404,
+       28.30165692007797
+      ],
+      "redo_minus_high": [
+       50.687857118133174,
+       43.67872443357264,
+       57.61934821213072
+      ],
+      "redo_minus_off": [
+       49.254296364396986,
+       41.34518499876902,
+       57.163186670475106
+      ],
+      "archival_off": [
+       21.435185185185183,
+       16.712962962962962,
+       26.574074074074073
+      ],
+      "fresh_off_minus_archival": [
+       0.9722222222222222,
+       -1.759259259259259,
+       4.6759259259259265
+      ],
+      "written_archival": [
+       35.23148148148148,
+       29.212962962962962,
+       41.2037037037037
+      ],
+      "high_minus_written": [
+       -14.25925925925926,
+       -21.38888888888889,
+       -6.898148148148148
+      ]
+     },
+     "D": {
+      "off": [
+       26.666666666666668,
+       18.194444444444443,
+       35.97222222222222
+      ],
+      "high": [
+       20.833333333333336,
+       13.611111111111112,
+       29.027777777777775
+      ],
+      "high_minus_off": [
+       -5.833333333333333,
+       -16.249999999999996,
+       4.027777777777778
+      ],
+      "pairs": 36,
+      "redo": [
+       71.00236813839756,
+       63.89863861819486,
+       78.07331321069711
+      ],
+      "high_paired": [
+       21.288986354775826,
+       13.677712800519817,
+       29.803443794671864
+      ],
+      "off_paired": [
+       26.72270955165692,
+       17.78671215074724,
+       36.48229369720598
+      ],
+      "redo_minus_high": [
+       49.71338178362173,
+       37.06809361375925,
+       61.96042853918241
+      ],
+      "redo_minus_off": [
+       44.27965858674063,
+       31.232166753000083,
+       57.05956426280214
+      ],
+      "archival_off": [
+       24.166666666666664,
+       16.52777777777778,
+       32.77777777777777
+      ],
+      "fresh_off_minus_archival": [
+       2.5,
+       -0.2777777777777778,
+       7.500000000000001
+      ],
+      "written_archival": [
+       38.88888888888889,
+       28.194444444444443,
+       49.583333333333336
+      ],
+      "high_minus_written": [
+       -18.055555555555554,
+       -31.666666666666664,
+       -4.305555555555555
+      ]
+     },
+     "G": {
+      "off": [
+       20.0,
+       14.444444444444446,
+       25.694444444444443
+      ],
+      "high": [
+       25.13888888888889,
+       17.22222222222222,
+       33.47222222222223
+      ],
+      "high_minus_off": [
+       5.138888888888889,
+       -1.6666666666666667,
+       12.916666666666668
+      ],
+      "pairs": 36,
+      "redo": [
+       62.33614007633616,
+       56.64125934814144,
+       68.44769853135436
+      ],
+      "high_paired": [
+       25.01868096166342,
+       16.99074074074074,
+       33.478719948018195
+      ],
+      "off_paired": [
+       20.135640025990902,
+       14.394899285250162,
+       26.089181286549707
+      ],
+      "redo_minus_high": [
+       37.317459114672744,
+       26.793431893470594,
+       48.19909014465258
+      ],
+      "redo_minus_off": [
+       42.200500050345255,
+       31.96704079469817,
+       52.57233682878677
+      ],
+      "archival_off": [
+       20.0,
+       14.444444444444446,
+       25.694444444444443
+      ],
+      "fresh_off_minus_archival": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "written_archival": [
+       46.805555555555564,
+       36.25000000000001,
+       57.36111111111111
+      ],
+      "high_minus_written": [
+       -21.666666666666668,
+       -34.861111111111114,
+       -8.61111111111111
+      ]
+     },
+     "K": {
+      "off": [
+       20.555555555555557,
+       11.38888888888889,
+       31.25
+      ],
+      "high": [
+       16.944444444444443,
+       8.88888888888889,
+       26.805555555555554
+      ],
+      "high_minus_off": [
+       -3.611111111111112,
+       -14.722222222222223,
+       6.805555555555555
+      ],
+      "pairs": 36,
+      "redo": [
+       81.71401700581266,
+       75.05431077064205,
+       88.11242425445212
+      ],
+      "high_paired": [
+       16.681286549707604,
+       8.457602339181285,
+       26.688596491228072
+      ],
+      "off_paired": [
+       20.431286549707604,
+       11.162280701754385,
+       31.162280701754387
+      ],
+      "redo_minus_high": [
+       65.03273045610507,
+       52.52613497040741,
+       76.38516225203531
+      ],
+      "redo_minus_off": [
+       61.28273045610507,
+       48.0376985702063,
+       73.38789989680082
+      ],
+      "archival_off": [
+       20.13888888888889,
+       11.944444444444443,
+       29.444444444444446
+      ],
+      "fresh_off_minus_archival": [
+       0.4166666666666669,
+       -5.555555555555555,
+       7.5
+      ],
+      "written_archival": [
+       20.0,
+       10.694444444444445,
+       31.11111111111111
+      ],
+      "high_minus_written": [
+       -3.055555555555556,
+       -15.416666666666668,
+       8.75
+      ]
+     },
+     "intrusion": {
+      "middle": {
+       "off": [
+        32.356237816764136,
+        24.902534113060433,
+        40.175438596491226
+       ],
+       "high": [
+        31.530214424951264,
+        24.269005847953213,
+        39.21539961013645
+       ],
+       "high_minus_off": [
+        -0.8260233918128659,
+        -8.742690058479534,
+        7.051656920077972
+       ],
+       "pairs": 36
+      },
+      "target": {
+       "off": [
+        22.36111111111111,
+        17.083333333333332,
+        28.101851851851855
+       ],
+       "high": [
+        20.97465886939571,
+        16.25730994152047,
+        25.92592592592593
+       ],
+       "high_minus_off": [
+        -1.3864522417153995,
+        -6.8957115009746595,
+        3.703703703703704
+       ],
+       "pairs": 36
+      },
+      "other": {
+       "off": [
+        44.310428849902536,
+        37.051656920077974,
+        51.527777777777786
+       ],
+       "high": [
+        47.49512670565302,
+        40.453216374269005,
+        54.57846003898636
+       ],
+       "high_minus_off": [
+        3.184697855750487,
+        -5.528752436647174,
+        12.119883040935669
+       ],
+       "pairs": 36
+      },
+      "invalid": {
+       "off": [
+        0.9722222222222222,
+        0.0,
+        2.87037037037037
+       ],
+       "high": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "high_minus_off": [
+        -0.9722222222222222,
+        -2.87037037037037,
+        0.0
+       ],
+       "pairs": 36
+      }
+     },
+     "written_diag": {
+      "off": {
+       "n": 296,
+       "middle": 0.5777027027027027,
+       "target": 0.2635135135135135
+      },
+      "high": {
+       "n": 296,
+       "middle": 0.4222972972972973,
+       "target": 0.3614864864864865
+      }
+     },
+     "answered_only": {
+      "high_minus_off": [
+       -1.620370370370371,
+       -7.083333333333335,
+       3.4259259259259247
+      ],
+      "questions": 298,
+      "of": 300
+     },
+     "verified_reasoning": {
+      "high_minus_off": [
+       -1.4351851851851853,
+       -6.944444444444446,
+       3.657407407407408
+      ],
+      "questions": 300
+     }
+    },
+    "strict": {
+     "n_models": 3,
+     "pooled": {
+      "off": [
+       21.435185185185183,
+       16.38888888888889,
+       26.851851851851848
+      ],
+      "high": [
+       20.97222222222222,
+       16.249999999999996,
+       25.92592592592593
+      ],
+      "high_minus_off": [
+       -0.4629629629629629,
+       -6.25,
+       4.953703703703704
+      ],
+      "pairs": 36,
+      "redo": [
+       71.68417507351546,
+       67.29583707008887,
+       76.18830546237452
+      ],
+      "high_paired": [
+       20.99631795538228,
+       16.157136668832575,
+       26.070771063461123
+      ],
+      "off_paired": [
+       21.452783192549273,
+       16.29169374052415,
+       27.030810049815894
+      ],
+      "redo_minus_high": [
+       50.687857118133174,
+       43.67872443357264,
+       57.61934821213072
+      ],
+      "redo_minus_off": [
+       50.23139188096618,
+       42.74578571829819,
+       57.85338317982581
+      ],
+      "archival_off": [
+       21.11111111111111,
+       16.38888888888889,
+       26.249999999999996
+      ],
+      "fresh_off_minus_archival": [
+       0.32407407407407407,
+       -3.1018518518518525,
+       4.2592592592592595
+      ],
+      "written_archival": [
+       35.23148148148148,
+       29.212962962962962,
+       41.2037037037037
+      ],
+      "high_minus_written": [
+       -14.25925925925926,
+       -21.38888888888889,
+       -6.898148148148148
+      ]
+     },
+     "D": {
+      "off": [
+       26.666666666666668,
+       18.194444444444443,
+       35.97222222222222
+      ],
+      "high": [
+       20.833333333333336,
+       13.611111111111112,
+       29.027777777777775
+      ],
+      "high_minus_off": [
+       -5.833333333333333,
+       -16.249999999999996,
+       4.027777777777778
+      ],
+      "pairs": 36,
+      "redo": [
+       71.00236813839756,
+       63.89863861819486,
+       78.07331321069711
+      ],
+      "high_paired": [
+       21.288986354775826,
+       13.677712800519817,
+       29.803443794671864
+      ],
+      "off_paired": [
+       26.72270955165692,
+       17.78671215074724,
+       36.48229369720598
+      ],
+      "redo_minus_high": [
+       49.71338178362173,
+       37.06809361375925,
+       61.96042853918241
+      ],
+      "redo_minus_off": [
+       44.27965858674063,
+       31.232166753000083,
+       57.05956426280214
+      ],
+      "archival_off": [
+       24.166666666666664,
+       16.52777777777778,
+       32.77777777777777
+      ],
+      "fresh_off_minus_archival": [
+       2.5,
+       -0.2777777777777778,
+       7.500000000000001
+      ],
+      "written_archival": [
+       38.88888888888889,
+       28.194444444444443,
+       49.583333333333336
+      ],
+      "high_minus_written": [
+       -18.055555555555554,
+       -31.666666666666664,
+       -4.305555555555555
+      ]
+     },
+     "G": {
+      "off": [
+       20.0,
+       14.444444444444446,
+       25.694444444444443
+      ],
+      "high": [
+       25.13888888888889,
+       17.22222222222222,
+       33.47222222222223
+      ],
+      "high_minus_off": [
+       5.138888888888889,
+       -1.6666666666666667,
+       12.916666666666668
+      ],
+      "pairs": 36,
+      "redo": [
+       62.33614007633616,
+       56.64125934814144,
+       68.44769853135436
+      ],
+      "high_paired": [
+       25.01868096166342,
+       16.99074074074074,
+       33.478719948018195
+      ],
+      "off_paired": [
+       20.135640025990902,
+       14.394899285250162,
+       26.089181286549707
+      ],
+      "redo_minus_high": [
+       37.317459114672744,
+       26.793431893470594,
+       48.19909014465258
+      ],
+      "redo_minus_off": [
+       42.200500050345255,
+       31.96704079469817,
+       52.57233682878677
+      ],
+      "archival_off": [
+       20.0,
+       14.444444444444446,
+       25.694444444444443
+      ],
+      "fresh_off_minus_archival": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "written_archival": [
+       46.805555555555564,
+       36.25000000000001,
+       57.36111111111111
+      ],
+      "high_minus_written": [
+       -21.666666666666668,
+       -34.861111111111114,
+       -8.61111111111111
+      ]
+     },
+     "K": {
+      "off": [
+       17.63888888888889,
+       9.166666666666666,
+       27.638888888888886
+      ],
+      "high": [
+       16.944444444444443,
+       8.88888888888889,
+       26.805555555555554
+      ],
+      "high_minus_off": [
+       -0.6944444444444451,
+       -12.916666666666668,
+       11.527777777777775
+      ],
+      "pairs": 36,
+      "redo": [
+       81.71401700581266,
+       75.05431077064205,
+       88.11242425445212
+      ],
+      "high_paired": [
+       16.681286549707604,
+       8.457602339181285,
+       26.688596491228072
+      ],
+      "off_paired": [
+       17.5,
+       8.947368421052632,
+       27.478070175438596
+      ],
+      "redo_minus_high": [
+       65.03273045610507,
+       52.52613497040741,
+       76.38516225203531
+      ],
+      "redo_minus_off": [
+       64.21401700581266,
+       51.44664183712171,
+       75.8215315815935
+      ],
+      "archival_off": [
+       19.166666666666668,
+       10.972222222222221,
+       28.749999999999996
+      ],
+      "fresh_off_minus_archival": [
+       -1.5277777777777775,
+       -10.0,
+       6.38888888888889
+      ],
+      "written_archival": [
+       20.0,
+       10.694444444444445,
+       31.11111111111111
+      ],
+      "high_minus_written": [
+       -3.055555555555556,
+       -15.416666666666668,
+       8.75
+      ]
+     },
+     "intrusion": {
+      "middle": {
+       "off": [
+        31.846978557504872,
+        24.305555555555554,
+        39.749025341130604
+       ],
+       "high": [
+        31.530214424951264,
+        24.269005847953213,
+        39.21539961013645
+       ],
+       "high_minus_off": [
+        -0.3167641325536068,
+        -8.41130604288499,
+        7.685185185185185
+       ],
+       "pairs": 36
+      },
+      "target": {
+       "off": [
+        21.38888888888889,
+        16.388888888888886,
+        26.805555555555554
+       ],
+       "high": [
+        20.97465886939571,
+        16.25730994152047,
+        25.92592592592593
+       ],
+       "high_minus_off": [
+        -0.41423001949317717,
+        -6.198830409356725,
+        5.0024366471734885
+       ],
+       "pairs": 36
+      },
+      "other": {
+       "off": [
+        42.92153996101364,
+        35.74561403508772,
+        49.861111111111114
+       ],
+       "high": [
+        47.49512670565302,
+        40.453216374269005,
+        54.57846003898636
+       ],
+       "high_minus_off": [
+        4.573586744639376,
+        -3.796296296296299,
+        13.194444444444443
+       ],
+       "pairs": 36
+      },
+      "invalid": {
+       "off": [
+        3.8425925925925926,
+        1.1574074074074074,
+        7.129629629629629
+       ],
+       "high": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "high_minus_off": [
+        -3.8425925925925926,
+        -7.129629629629629,
+        -1.1574074074074074
+       ],
+       "pairs": 36
+      }
+     },
+     "written_diag": {
+      "off": {
+       "n": 296,
+       "middle": 0.5641891891891891,
+       "target": 0.24324324324324326
+      },
+      "high": {
+       "n": 296,
+       "middle": 0.4222972972972973,
+       "target": 0.3614864864864865
+      }
+     },
+     "answered_only": {
+      "high_minus_off": [
+       -2.4870230078563416,
+       -7.997685185185185,
+       2.673961840628507
+      ],
+      "questions": 286,
+      "of": 300
+     },
+     "verified_reasoning": {
+      "high_minus_off": [
+       -0.4629629629629629,
+       -6.25,
+       4.953703703703704
+      ],
+      "questions": 300
+     }
+    }
+   },
+   "label_exception_effect": {
+    "high_tol_minus_strict": 0.0,
+    "off_tol_minus_strict": 0.9722222222222214
+   }
+  },
+  "places": {
+   "models": [],
+   "note": "no complete model cell"
+  }
+ },
+ "historical": {
+  "dice|tol": {
+   "hidden": [
+    21.435185185185183,
+    16.712962962962962,
+    26.574074074074073
+   ],
+   "redo": [
+    71.68417507351546,
+    67.29583707008887,
+    76.18830546237452
+   ],
+   "written": [
+    35.23148148148148,
+    29.212962962962962,
+    41.2037037037037
+   ],
+   "by_model": {
+    "D": [
+     24.166666666666664,
+     16.52777777777778,
+     32.77777777777777
+    ],
+    "G": [
+     20.0,
+     14.444444444444446,
+     25.694444444444443
+    ],
+    "K": [
+     20.13888888888889,
+     11.944444444444443,
+     29.444444444444446
+    ]
+   }
+  },
+  "places|tol": {
+   "hidden": [
+    28.84272459296109,
+    23.979523833325,
+    33.911568451042136
+   ],
+   "redo": [
+    55.86752356792526,
+    52.47077435785547,
+    59.48691907677402
+   ],
+   "written": [
+    44.839800861365184,
+    39.1743931290715,
+    50.68686376434914
+   ],
+   "by_model": {
+    "D": [
+     27.500000000000004,
+     19.444444444444446,
+     35.97222222222222
+    ],
+    "G": [
+     38.33372933443883,
+     31.715769884952028,
+     44.94211952287287
+    ],
+    "K": [
+     20.694444444444446,
+     12.777777777777777,
+     29.583333333333332
+    ]
+   }
+  },
+  "dice|strict": {
+   "hidden": [
+    21.11111111111111,
+    16.38888888888889,
+    26.249999999999996
+   ],
+   "redo": [
+    71.68417507351546,
+    67.29583707008887,
+    76.18830546237452
+   ],
+   "written": [
+    35.23148148148148,
+    29.212962962962962,
+    41.2037037037037
+   ],
+   "by_model": {
+    "D": [
+     24.166666666666664,
+     16.52777777777778,
+     32.77777777777777
+    ],
+    "G": [
+     20.0,
+     14.444444444444446,
+     25.694444444444443
+    ],
+    "K": [
+     19.166666666666668,
+     10.972222222222221,
+     28.749999999999996
+    ]
+   }
+  },
+  "places|strict": {
+   "hidden": [
+    28.84272459296109,
+    23.979523833325,
+    33.911568451042136
+   ],
+   "redo": [
+    55.86752356792526,
+    52.47077435785547,
+    59.48691907677402
+   ],
+   "written": [
+    44.839800861365184,
+    39.1743931290715,
+    50.68686376434914
+   ],
+   "by_model": {
+    "D": [
+     27.500000000000004,
+     19.444444444444446,
+     35.97222222222222
+    ],
+    "G": [
+     38.33372933443883,
+     31.715769884952028,
+     44.94211952287287
+    ],
+    "K": [
+     20.694444444444446,
+     12.777777777777777,
+     29.583333333333332
+    ]
+   }
+  }
+ },
+ "quality": {
+  "D|dice|off": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 100,
+   "strict_ok": 100,
+   "rescued": 0,
+   "statuses": {
+    "ok": 100
+   },
+   "strict_statuses": {
+    "ok": 100
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": 1,
+   "completion_median": 1.0,
+   "completion_max": 1,
+   "reasoning_mean": 0,
+   "reasoning_max": 0,
+   "L": 32768,
+   "max_utilisation": 3.0517578125e-05,
+   "near_cap": 0,
+   "latency_mean_s": 0.6766,
+   "latency_max_s": 1.178,
+   "cost": "0.001695"
+  },
+  "D|dice|high": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 100,
+   "strict_ok": 100,
+   "rescued": 0,
+   "statuses": {
+    "ok": 100
+   },
+   "strict_statuses": {
+    "ok": 100
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 100,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 100,
+   "completion_mean": 284.68,
+   "completion_median": 257.5,
+   "completion_max": 788,
+   "reasoning_mean": 282.68,
+   "reasoning_max": 786,
+   "L": 32768,
+   "max_utilisation": 0.0240478515625,
+   "near_cap": 0,
+   "latency_mean_s": 2.20512,
+   "latency_max_s": 5.777,
+   "cost": "0.019106"
+  },
+  "D|places|off": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  },
+  "D|places|high": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  },
+  "G|dice|off": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 100,
+   "strict_ok": 100,
+   "rescued": 0,
+   "statuses": {
+    "ok": 100
+   },
+   "strict_statuses": {
+    "ok": 100
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": 1,
+   "completion_median": 1.0,
+   "completion_max": 1,
+   "reasoning_mean": 0,
+   "reasoning_max": 0,
+   "L": 32768,
+   "max_utilisation": 3.0517578125e-05,
+   "near_cap": 0,
+   "latency_mean_s": 1.28981,
+   "latency_max_s": 3.28,
+   "cost": "0.015840"
+  },
+  "G|dice|high": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 100,
+   "strict_ok": 100,
+   "rescued": 0,
+   "statuses": {
+    "ok": 100
+   },
+   "strict_statuses": {
+    "ok": 100
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 100,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 100,
+   "completion_mean": 322.89,
+   "completion_median": 344.5,
+   "completion_max": 538,
+   "reasoning_mean": 320.89,
+   "reasoning_max": 536,
+   "L": 32768,
+   "max_utilisation": 0.01641845703125,
+   "near_cap": 0,
+   "latency_mean_s": 4.44252,
+   "latency_max_s": 6.604,
+   "cost": "0.158312"
+  },
+  "G|places|off": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  },
+  "G|places|high": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  },
+  "K|dice|off": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 98,
+   "strict_ok": 86,
+   "rescued": 12,
+   "statuses": {
+    "ok": 98,
+    "invalid": 2
+   },
+   "strict_statuses": {
+    "ok": 86,
+    "invalid": 14
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": 8.35,
+   "completion_median": 8.0,
+   "completion_max": 20,
+   "reasoning_mean": 0,
+   "reasoning_max": 0,
+   "L": 32768,
+   "max_utilisation": 0.0006103515625,
+   "near_cap": 0,
+   "latency_mean_s": 2.7641,
+   "latency_max_s": 19.534,
+   "cost": "0.049125"
+  },
+  "K|dice|high": {
+   "planned": 100,
+   "completed": 100,
+   "missing": 0,
+   "tol_ok": 100,
+   "strict_ok": 100,
+   "rescued": 0,
+   "statuses": {
+    "ok": 100
+   },
+   "strict_statuses": {
+    "ok": 100
+   },
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 100,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 100,
+   "completion_mean": 834.07,
+   "completion_median": 559.0,
+   "completion_max": 5322,
+   "reasoning_mean": 821.69,
+   "reasoning_max": 5309,
+   "L": 32768,
+   "max_utilisation": 0.16241455078125,
+   "near_cap": 0,
+   "latency_mean_s": 22.915,
+   "latency_max_s": 151.91,
+   "cost": "1.308105"
+  },
+  "K|places|off": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  },
+  "K|places|high": {
+   "planned": 157,
+   "completed": 0,
+   "missing": 157,
+   "tol_ok": 0,
+   "strict_ok": 0,
+   "rescued": 0,
+   "statuses": {},
+   "strict_statuses": {},
+   "length": 0,
+   "refusal": 0,
+   "reasoning_reported": 0,
+   "reasoning_metadata_missing": 0,
+   "reasoning_text_returned": 0,
+   "completion_mean": null,
+   "completion_median": null,
+   "completion_max": null,
+   "reasoning_mean": null,
+   "reasoning_max": null,
+   "L": 32768,
+   "max_utilisation": null,
+   "near_cap": 0,
+   "latency_mean_s": null,
+   "latency_max_s": null,
+   "cost": "0.000000"
+  }
+ },
+ "rescued": {
+  "D|dice|off": 0,
+  "D|dice|high": 0,
+  "D|places|off": 0,
+  "D|places|high": 0,
+  "G|dice|off": 0,
+  "G|dice|high": 0,
+  "G|places|off": 0,
+  "G|places|high": 0,
+  "K|dice|off": 12,
+  "K|dice|high": 0,
+  "K|places|off": 0,
+  "K|places|high": 0
+ },
+ "hist_rescued": {
+  "K|places": 1,
+  "K|dice": 9
+ },
+ "traces": {
+  "D|dice": {
+   "high_rows": 100,
+   "text_available": 100,
+   "coded": 20,
+   "codes": {
+    "jumped": 18,
+    "enumerated": 2
+   },
+   "types": {
+    "reasoning.text": 20
+   },
+   "enumerated_step3_matches_archived_step3": 0.5,
+   "enumerated_with_paths": 2
+  },
+  "G|dice": {
+   "high_rows": 100,
+   "text_available": 100,
+   "coded": 20,
+   "codes": {
+    "jumped": 14,
+    "enumerated": 6
+   },
+   "types": {
+    "reasoning.text": 20
+   },
+   "enumerated_step3_matches_archived_step3": 0.0,
+   "enumerated_with_paths": 3
+  },
+  "K|dice": {
+   "high_rows": 100,
+   "text_available": 100,
+   "coded": 20,
+   "codes": {
+    "other": 7,
+    "enumerated": 6,
+    "jumped": 7
+   },
+   "types": {
+    "reasoning.text": 20
+   },
+   "enumerated_step3_matches_archived_step3": 0.0,
+   "enumerated_with_paths": 2
+  }
+ },
+ "run": {
+  "smoke": {
+   "records": 72,
+   "failures": 0,
+   "retries": 0,
+   "billed": "0.223544",
+   "provisional": "0.000000",
+   "first": "2026-12-30T11:12:59.430839+00:00",
+   "last": "2026-12-30T11:15:12.341764+00:00"
+  },
+  "main": {
+   "records": 600,
+   "failures": 0,
+   "retries": 0,
+   "billed": "1.552182",
+   "provisional": "0.000000",
+   "first": "2026-12-30T11:15:41.708185+00:00",
+   "last": "2026-12-30T11:26:28.743647+00:00"
+  },
+  "committed_total": "1.775726"
+ },
+ "checks": [
+  {
+   "name": "pinned Exp111 inputs match the handoff's SHA-256 values",
+   "ok": true,
+   "detail": "{'bodies_stage2.jsonl': '80612b94bc11', 'calls.jsonl': '7a5ecd19df87', 'stage1_paths.csv': '23afaf551d19'}"
+  },
+  {
+   "name": "pinned Exp111 scorer bytes",
+   "ok": true,
+   "detail": "32e9fadfb525"
+  },
+  {
+   "name": "771 archived forward Hidden bodies (300 dice, 471 places)",
+   "ok": true,
+   "detail": "771"
+  },
+  {
+   "name": "historical strict dice hidden reproduces 21.1%",
+   "ok": true,
+   "detail": "21.11"
+  },
+  {
+   "name": "historical strict dice redo reproduces 71.7%",
+   "ok": true,
+   "detail": "71.68"
+  },
+  {
+   "name": "historical strict places hidden reproduces 28.8%",
+   "ok": true,
+   "detail": "28.84"
+  },
+  {
+   "name": "historical strict places redo reproduces 55.9%",
+   "ok": true,
+   "detail": "55.87"
+  },
+  {
+   "name": "Kimi forward-dice archived Hidden replies rescued by the label exception: 9 (reproduced from raw)",
+   "ok": true,
+   "detail": "{\"K|places\": 1, \"K|dice\": 9}"
+  },
+  {
+   "name": "smoke1 schedule equals its frozen manifest (72 rows)",
+   "ok": true,
+   "detail": "72"
+  },
+  {
+   "name": "main schedule equals its frozen manifest",
+   "ok": true,
+   "detail": "1542"
+  },
+  {
+   "name": "main bodies equal their frozen digests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "each main body differs from its archived source only in reasoning and max_tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "within each pair, Off and High bodies differ only in reasoning (same L)",
+   "ok": true,
+   "detail": "771"
+  },
+  {
+   "name": "no smoke ID among main records",
+   "ok": true,
+   "detail": "600"
+  },
+  {
+   "name": "every main call record belongs to the main manifest",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "every main call body equals its frozen body digest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "returned route equals the pinned route",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no reasoning reported in the Off arm",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "High replies reporting reasoning tokens (share)",
+   "ok": true,
+   "detail": "300/300"
+  },
+  {
+   "name": "provider response IDs unique (main)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no completion beyond the row's ceiling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "public raw records hold no reasoning text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "total committed spend within the $60 cap (smoke + main)",
+   "ok": true,
+   "detail": "1.775726"
+  },
+  {
+   "name": "smoke ledger reconciles with its call records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "main ledger reconciles with its call records",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "private reasoning folder is gitignored",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no persisted halt",
+   "ok": true,
+   "detail": "None"
+  },
+  {
+   "name": "main dice complete",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "main places complete",
+   "ok": false,
+   "detail": "942"
+  }
+ ],
+ "checks_passed": 28,
+ "checks_total": 29,
+ "status": "DICE_COMPLETE_PLACES_PENDING"
+}
