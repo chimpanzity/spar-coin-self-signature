@@ -1,0 +1,33 @@
+{
+ "tag": "SPAR_EXP116_WORD_PATHS_HIGH_REASONING_v1",
+ "status": "AWAITING_116_REVIEW",
+ "analysed_at_head": "aab1b1605b95f7ffc66e0507ea0376446091ab61",
+ "run": {
+  "main_rows": 2628,
+  "main_resolved": 2628,
+  "smoke_calls": 36,
+  "failures": 0,
+  "retries": 0,
+  "billed": "3.896536",
+  "provisional": "0.000000",
+  "committed": "3.896536",
+  "cap": "60",
+  "cost_by_model_arm": {
+   "D|off": 0.0130155,
+   "D|high": 0.0520833,
+   "G|off": 0.121138,
+   "G|high": 0.5839564,
+   "K|off": 0.317619,
+   "K|high": 2.761389
+  },
+  "first": "2026-12-30T15:51:20.317484+00:00",
+  "last": "2026-12-30T16:28:24.929310+00:00"
+ },
+ "decision": {
+  "kimi_hidden_gap_improvement": false,
+  "kimi_gap_specific_benefit": false,
+  "kimi_own_specific": false,
+  "strongest": false
+ },
+ "checks": "33/33"
+}

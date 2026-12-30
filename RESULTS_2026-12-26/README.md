@@ -209,3 +209,15 @@ continuation?**
   +2.8 and GLM −4.6. Kimi − DeepSeek was +27.5 and Kimi − GLM +34.9 (direct contrasts). In places, High also moved forecasts away from
   the hidden middle step.
 - **Cost:** $7.21 committed (of a $60 cap). [Report](exp114/REPORT.md).
+
+**Track 1, experiment 116: Word Paths with high reasoning (T1, T0)**
+
+- **Design:** the 657 archived Exp108 G keys. Each key's T1 request (place given, thing hidden) and T0 request (place and thing given) was
+  sent fresh with reasoning off and with reasoning high, paired and interleaved. Scored against the archived paths. An own-versus-peer test
+  used 101 Kimi pairs with byte-identical T1 prompts and different archived types.
+- **Execution:** 36 smoke and 2,628 main calls. Every row resolved, with no failures or length stops. Every High reply reported reasoning.
+- **Kimi (focal):** ΔT1 +4.4 pp [−0.6, +9.5] and ΔT0 +4.4 (gap-specific +0.0). On the pairs, high reasoning raised agreement with the
+  peer's key (+13.6) at least as much as with Kimi's own (+8.7); Δspecificity −4.8 [−18.3, +8.7]. None of the decision rules is met. The
+  Exp114 Places gain did not carry over.
+- **GLM:** ΔT1 +12.3 [+2.7, +20.9]; gap-specific +15.9 [+6.4, +24.5]. Pooled ΔT1 +7.2, gap-specific +8.3.
+- **Cost:** $3.90 committed (of a $60 cap). [Report](exp116/REPORT.md).
