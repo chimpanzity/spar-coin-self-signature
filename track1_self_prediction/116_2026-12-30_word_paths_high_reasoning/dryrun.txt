@@ -1,0 +1,36 @@
+smoke interrupted after 15 records
+smoke resume: 116:smoke:done 36/36, sent 21
+smoke complete resume: 116:smoke:complete (read-only; nothing sent), outgoing 0
+main before the smoke gate refused: refusing main: no settings.json (smoke gate)
+smoke gate on fake data: passed True; estimate $14.7107 (fits True)
+main interrupted after 700 records
+analysis on a partial run: status INCOMPLETE; Kimi ΔT1 —
+main resume: 116:main:done 2628/2628, sent 1928
+analysis complete: AWAITING_116_REVIEW, checks 32/33; failed on fake data: ['private reasoning folder is gitignored']
+fake Kimi ΔT1 -1.2 [-6.2, +3.4], gap -0.8 [-9.2, +7.7], Δspec -9.8 [-26.1, +7.2]; decision {"kimi_hidden_gap_improvement": false, "kimi_gap_specific_benefit": false, "kimi_own_specific": false, "strongest": false}
+fake rescued replies: 90; trace diagnostic (pooled): {"n": 657, "with_text": 657, "empty": 0, "any_thing": 657, "no_candidate": 0, "thing_before_type": 648, "multiple": 657, "any_selected": 657, "ambiguous_selected": 0, "unique_selected": 657, "unique_matches_key_thing": 222, "unique_matches_implied": 648, "key_thing_right_type_wrong": 146, "hit_when_unique_matches_key": 76}
+private reasoning file written: True; public calls carry no reasoning text: True
+route: 116:smoke:stop after 2 — e116|smoke-off|01|07|D|T0: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: 116:smoke:stop after 6 — e116|smoke-off|13|07|G|T0: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credi
+replay: 116:smoke:stop after 8 — e116|smoke-off|01|07|K|T0: repeated provider response ID gen-replayed (possible replay)
+noprov: 116:smoke:stop after 8 — e116|smoke-high|01|07|D|T1: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', provider 
+offreason: 116:smoke:stop after 1 — e116|smoke-off|01|07|D|T0: reasoning reported in the Off arm (5 tokens, text 78 chars): manipulation
+Kimi High hits the ceiling: 116:smoke:stop; alerts 6; gate passed False; failing cells ['K|T1|high', 'K|T0|high']
+every reply 'Type: x': gate passed True (labels are usable), strict ok 0/36, rescued 36
+GLM High reports no reasoning: failing cells ['G|T1|high', 'G|T0|high']
+DeepSeek empty finals: failing cells ['D|T1|off', 'D|T1|high', 'D|T0|off', 'D|T0|high']
+technical omission (HTTP 500 x5): 116:smoke:incomplete 35/36, failures 1
+intermittent transport errors: 116:smoke:done 36/36, sent 41
+unknown bills: 116:smoke:done; 7 held at worst case, committed 1.452937
+cap $1.00 (worst-case reservations at 32,768 tokens): 116:smoke:stop after 7 — e116|smoke-off|01|07|K|T0: committed 0.0075708 + in flight 0.6797208 + worst case 0.49452 
+resume after the cap stop refused: halted: {'stage': 'smoke', 'reason': 'e116|smoke-o
+a cap above $60 is clamped: Store cap 60
+main quality monitor (GLM prose): 116:main:stop after 288 — quality check: G/T0/high: 0/24 shape-valid, label-tolerant (< 75%); G/T0/off: 0/24 shape-valid, label-tolerant
+main High stops reporting reasoning (DeepSeek): 116:main:stop after 288 — quality check: D/T0/high: only 0/24 High replies report reasoning tokens; D/T1/high: only 0/24 High 
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP114_FIVE_STEPS_HIGH_REASONING_v1'
+refused changed L before any request (0 sent): Outside the frozen 116 schedule or changed row
+refused changed arm before any request (0 sent): Outside the frozen 116 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused smoke row in main before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused a smoke record among main records (0 sent): raw/main/calls.jsonl holds 1 records outside the frozen mani
