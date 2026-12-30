@@ -1,0 +1,43 @@
+{
+ "tag": "SPAR_EXP114_FIVE_STEPS_HIGH_REASONING_v1",
+ "L": {
+  "D": 32768,
+  "G": 32768,
+  "K": 32768
+ },
+ "eligible": [
+  "D|dice",
+  "D|places",
+  "G|dice",
+  "G|places",
+  "K|dice",
+  "K|places"
+ ],
+ "not_eligible": [],
+ "estimate": {
+  "per_call_from_smoke": {
+   "D|dice|off": "0.000017",
+   "D|dice|high": "0.000169",
+   "D|places|off": "0.000023",
+   "D|places|high": "0.000305",
+   "G|dice|off": "0.000158",
+   "G|dice|high": "0.001512",
+   "G|places|off": "0.000212",
+   "G|places|high": "0.001492",
+   "K|dice|off": "0.000496",
+   "K|dice|high": "0.010040",
+   "K|places|off": "0.000592",
+   "K|places|high": "0.022241"
+  },
+  "main_point": "5.1430",
+  "main_with_margin_1_5": "7.7145",
+  "spent_before_main": "0.223544",
+  "cap": "60",
+  "fits": true,
+  "worst_single_call": {
+   "D": "0.0396",
+   "G": "0.1456",
+   "K": "0.4945"
+  }
+ }
+}
