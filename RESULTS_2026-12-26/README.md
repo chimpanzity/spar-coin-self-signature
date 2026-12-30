@@ -221,3 +221,14 @@ continuation?**
   Exp114 Places gain did not carry over.
 - **GLM:** ΔT1 +12.3 [+2.7, +20.9]; gap-specific +15.9 [+6.4, +24.5]. Pooled ΔT1 +7.2, gap-specific +8.3.
 - **Cost:** $3.90 committed (of a $60 cap). [Report](exp116/REPORT.md).
+
+**Track 1, experiment 117: own or typical (Word Paths, 80 new menus)**
+
+- **Design:** DeepSeek, GLM and Kimi chose paths (G and G2) on 800 new displays. GLM and DeepSeek then forecast (T1, reasoning off and
+  high) the type they would pick under their own place. On the 214 displays (70 menus) where they chose the same place but different
+  types, the prompts are identical and each forecast is scored against both keys. Benchmarks: the other models' usual pick, a fresh direct
+  choice under the same place (S1 High), and a position-only rule.
+- **Result:** High A +10.4 pp [+2.7, +18.2] (p = .011), entirely on GLM's side (U +23.8 [+15.8, +32.0]; V −3.0 [−13.5, +7.3]); not
+  reciprocal; no advantage over the peers' usual pick (pooled High S +1.4 [−4.1, +7.0]). S1 direct choice A +17.0 [+8.8, +25.5]; High − Off
+  +4.5 [−5.6, +14.2]. GLM's choices repeat 99.5% of the time, DeepSeek's 69.5%.
+- **Cost:** $3.60 committed (of a $20 cap). [Report](exp117/REPORT.md).
