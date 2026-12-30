@@ -12,3 +12,9 @@
   starts; Chris waived waiting for a reply.
 - **Not approved:** publishing or pushing any reasoning text (it stays in the gitignored `private/` folder), any bounded-reasoning arm,
   a change of effort, model, provider or prompt, logprob calls, or spend above $60.
+- 2026-12-30, after the results were pushed, Chris (PI): "lets upload them. amend that experiment folder accordingly" (asked whether
+  the raw reasoning traces had been uploaded).
+  - **What this approves:** publishing all returned reasoning text. It is committed as `reasoning_traces/reasoning.jsonl`, a
+    byte-identical copy of `private/reasoning.jsonl` (807 rows). The "not approved" line above is superseded for reasoning text only.
+  - **What does not change:** the protocol, code, analysis and results. `private/` stays gitignored so that the frozen code and
+    check 'private reasoning folder is gitignored' still describe the run as it happened.

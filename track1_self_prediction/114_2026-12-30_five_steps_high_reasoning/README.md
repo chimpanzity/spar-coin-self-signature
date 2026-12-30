@@ -8,7 +8,8 @@
 [smoke report](results/smoke_report.md) · [dice report written before places](results/DICE_INTERIM.md) · [protocol](PROTOCOL.md) ·
 [approvals](APPROVALS.md) · [deviations](DEVIATIONS.md) · [prompts](prompts_frozen.md) · [dry run](dryrun.txt).
 
-Reasoning text returned by the providers is kept in the gitignored `private/` folder and is not published.
+All reasoning text returned by the providers (807 traces) is published in [reasoning_traces/](reasoning_traces/), with Chris's
+permission given after the results. The runner's original copy stays in the gitignored `private/` folder.
 
 **Commands** (with `PYTHONPATH="src;."`):
 

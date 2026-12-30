@@ -73,10 +73,10 @@ archived Written replies (descriptive, unweighted), High forecasts matched the W
 - dice 42.2% vs 57.8%;
 - places 36.5% vs 51.5%.
 
-## Reasoning traces (private; aggregate only)
+## Reasoning traces
 
-- **Availability:** reasoning text was returned for every High reply. All of it stays in the gitignored `private/` folder and is not
-  published.
+- **Availability:** reasoning text was returned for every High reply. During the run it was kept in the gitignored `private/`
+  folder. All 807 traces were published after the results, with Chris's permission, in [reasoning_traces/](reasoning_traces/).
 - **Coding:** the frozen rule-based coder classified 20 traces per model × task (seed-114 order, blind to correctness).
   - DeepSeek and GLM mostly "jumped": they discussed roll or period 3 without committing to a value.
   - Kimi had more "enumerated" and "other" traces (places: 6 enumerated, 10 other, 4 jumped).
