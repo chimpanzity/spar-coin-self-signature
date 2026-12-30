@@ -1,0 +1,39 @@
+smoke interrupted after 10 records
+smoke resume: 117:smoke:done 27/27, sent 17
+smoke complete resume: 117:smoke:complete (read-only; nothing sent), outgoing 0
+stage 1 before the smoke gate refused: refusing stage1: smoke gate passed None, estimate fits None
+smoke gate on fake data: passed True; estimate total $4.2707 (fits True)
+stage 1 interrupted after 900 records
+checkpoint on a partial stage 1: gate passed False
+stage 1 resume: 117:stage1:done 4800/4800, sent 3900
+stage 2 before the checkpoint refused: [Errno 2] No such file or directory: 'C:\\Users\\chris\\AppData\\Local
+checkpoint: gate True; valid G {'D': 800, 'G': 800, 'K': 800}; primary 241 on 79 menus; stage 2 rows 3682, estimate $2.4321 (fits True)
+stage 2 interrupted after 700 records
+stage 2 resume: 117:stage2:done 3682/3682, sent 2982
+analysis complete: AWAITING_117_REVIEW, checks 35/35; failed on fake data: []
+fake High A +0.0 [-4.4, +4.4] (p 0.9960), U -2.6 [-8.8, +3.2], V +2.7 [-3.1, +8.4]; pooled S -1.0 [-3.4, +1.5]; position benchmark A +2.8 [-3.8, +9.5]; sequence {"high_A": false, "reciprocity": false, "pooled_S": false}
+private reasoning file written: True; public calls carry no reasoning text: True
+route: 117:smoke:stop after 1 — e117|smoke|T1-off|13|06|D: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: 117:smoke:stop after 6 — e117|smoke|T1-off|03|04|D: non-retryable rejection 402: {'code': 402, 'message': 'insufficient credi
+replay: 117:smoke:stop after 8 — e117|smoke|T1-off|13|06|G: repeated provider response ID gen-replayed (possible replay)
+noprov: 117:smoke:stop after 5 — e117|smoke|G-off|13|06|D: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', provider No
+offreason: 117:smoke:stop after 1 — e117|smoke|T1-off|13|06|D: reasoning reported in an Off (effort none) call (5 tokens, text 61 chars)
+GLM High hits the ceiling: 117:smoke:stop; alerts 6; gate passed False; failing cells ['G|S1|high', 'G|T1|high']
+every T1/S1 reply 'Type: x': gate passed True, strict ok 9/27, rescued 18
+DeepSeek High reports no reasoning: failing cells ['D|S1|high', 'D|T1|high']
+Kimi empty replies: failing cells ['K|G|off']
+technical omission (HTTP 500 x5): 117:smoke:incomplete 26/27, failures 1
+intermittent transport errors: 117:smoke:done 27/27, sent 31
+unknown bills: 117:smoke:done; 5 held at worst case, committed 0.346113
+cap $0.50 (worst-case reservations at 32,768 tokens): 117:smoke:stop after 26 — e117|smoke|T1-high|03|04|G: committed 0.0113052 + in flight 0.4485408 + worst case 0.14557
+resume after the cap stop refused: halted: {'stage': 'smoke', 'reason': 'e117|smoke|T
+a cap above $20 is clamped: Store cap 20
+stage 2 quality monitor (GLM prose): 117:stage2:stop after 98 — quality check: G/T1/high: 0/21 shape-valid, label-tolerant (< 75%); G/T1/off: 0/21 shape-valid, label-tolerant
+stage 2 High stops reporting reasoning (DeepSeek): 117:stage2:stop after 98 — quality check: D/T1/high: only 0/22 High replies report reasoning tokens
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP116_WORD_PATHS_HIGH_REASONING_v1'
+refused changed L before any request (0 sent): Outside the frozen 117 schedule or changed row
+refused changed arm before any request (0 sent): Outside the frozen 117 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused smoke row in stage 1 before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused a smoke record among stage 1 records (0 sent): raw/stage1/calls.jsonl holds 1 records outside the frozen ma
