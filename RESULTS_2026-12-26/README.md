@@ -173,6 +173,16 @@ continuation?**
   further amendment, or revise the constrained prompt as a new protocol.
 - **Cost:** $0.711 new (of a $6 cap), $0.257 archived. [Report](exp112A/REPORT.md).
 
+**Track 1, experiment 112B: Own Tune, dice only, reworded constrained prompt**
+
+- **Design:** 112A with one clause added to the cue sentence ("; choose the other three rolls yourself"), chosen by Chris after 112A's
+  Stage 2 gate failed. Stage 1 is the archived Exp112 dice data, with the same labels. Stage 2 (3,600) and Stage 3 (186) ran fresh.
+- **Validity:** fixed. DeepSeek backward went from 495/600 to 598/600, and every other cell was 600/600.
+- **Result:** no detectable order effect. Pooled matched dH (preferred − reversed cue order) was +4.4 [−4.7, +13.2] forward and −1.7
+  [−13.3, +8.1] backward, and the supported-pair and regression analyses agree. Hidden forecasts matched the models' own held-out rolls
+  only 1–17% of the time, against 57–84% for their own fitting-split mode.
+- **Cost:** $0.804 (of a $3 cap). [Report](exp112B/REPORT.md).
+
 **Track 1, experiment 113: Hypothetical Wording Replication (Exp108's F1 wording in Five Steps)**
 
 - **Design:** four fresh forward forecast formats (T1 original, M1 middle mentioned, F1 Exp108 forecast wording, X1 respond-now),

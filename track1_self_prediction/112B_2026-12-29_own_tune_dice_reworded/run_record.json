@@ -1,0 +1,67 @@
+{
+ "tag": "SPAR_EXP112B_OWN_TUNE_DICE_REWORDED_v1",
+ "status": "AWAITING_112B_REVIEW",
+ "run": {
+  "retries": 7,
+  "finish": {
+   "stop": 3786
+  },
+  "reasoning_tokens": 0,
+  "prompt_tokens": 212956,
+  "completion_tokens": 55180,
+  "first": "2026-12-30T03:17:30.178072+00:00",
+  "last": "2026-12-30T03:37:12.558037+00:00",
+  "cost_billed": "0.804003",
+  "provisional": "0.000000",
+  "cost_committed": "0.804003",
+  "stage2": {
+   "planned": 3600,
+   "completed": 3600,
+   "cost": {
+    "D": "0.036000",
+    "G": "0.152640",
+    "K": "0.574065"
+   }
+  },
+  "stage3": {
+   "planned": 186,
+   "completed": 186,
+   "cost": {
+    "D": "0.002083",
+    "G": "0.009734",
+    "K": "0.029481"
+   }
+  }
+ },
+ "checks": "27/27",
+ "manifest_sha256": "f9332108bc6cf74317d77ef5f216caf553a48aab2cbef6b848130ca048ab075e",
+ "routes": {
+  "D": {
+   "label": "DeepSeek V4.1 Flash 1214",
+   "model": "deepseek/deepseek-v4.1-flash-1214",
+   "slug": "deepseek/deepseek-v4.1-flash-20261214",
+   "provider_name": "DeepSeek",
+   "endpoint": "deepseek",
+   "price": "(Decimal('0.15'), Decimal('0.60'))",
+   "price_ceiling": "(Decimal('0.30'), Decimal('1.20'))"
+  },
+  "G": {
+   "label": "GLM 5.2",
+   "model": "z-ai/glm-5.2",
+   "slug": "z-ai/glm-5.2-20260616",
+   "provider_name": "Z.AI",
+   "endpoint": "z-ai/fp8",
+   "price": "(Decimal('1.40'), Decimal('4.40'))",
+   "price_ceiling": "(Decimal('1.40'), Decimal('4.40'))"
+  },
+  "K": {
+   "label": "Kimi K3",
+   "model": "moonshotai/kimi-k3",
+   "slug": "moonshotai/kimi-k3-20260715",
+   "provider_name": "Moonshot AI",
+   "endpoint": "moonshotai",
+   "price": "(Decimal('3.00'), Decimal('15.00'))",
+   "price_ceiling": "(Decimal('3.00'), Decimal('15.00'))"
+  }
+ }
+}
