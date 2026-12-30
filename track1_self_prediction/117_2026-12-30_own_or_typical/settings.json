@@ -1,0 +1,37 @@
+{
+ "tag": "SPAR_EXP117_OWN_OR_TYPICAL_v1",
+ "gate_passed": true,
+ "estimate": {
+  "per_call_from_smoke": {
+   "D|G|off": "0.000026",
+   "D|T1|off": "0.000029",
+   "D|T1|high": "0.000152",
+   "G|T1|off": "0.000269",
+   "D|S1|high": "0.000084",
+   "G|G|off": "0.000235",
+   "G|T1|high": "0.001495",
+   "G|S1|high": "0.001491",
+   "K|G|off": "0.000655"
+  },
+  "stage1_point": "1.4642",
+  "stage2_point_N1600_E150": "1.7924",
+  "stage2_upper_E800": "2.8163",
+  "total_point": "3.2566",
+  "total_with_margin_1_5": "4.8849",
+  "upper_with_margin_1_5": "6.4208",
+  "spent": "0.013307",
+  "cap": "20",
+  "fits": true,
+  "max_latency_s": {
+   "D|G|off": 1.1,
+   "D|S1|high": 1.4,
+   "D|T1|high": 3.0,
+   "D|T1|off": 1.3,
+   "G|G|off": 2.3,
+   "G|S1|high": 5.8,
+   "G|T1|high": 6.8,
+   "G|T1|off": 2.3,
+   "K|G|off": 5.3
+  }
+ }
+}
