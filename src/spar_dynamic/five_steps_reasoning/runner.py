@@ -146,6 +146,8 @@ class Store:
                     status, err = e.code, (e.read().decode("utf-8", "replace")[:500] if e.fp else str(e))
                 except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
                     err = repr(e)[:300]
+                except ValueError as e:   # deviation 1 (2026-12-30): an unparseable response body (e.g. keep-alive whitespace, then a cut
+                    err = "invalid JSON body: " + repr(e)[:280]   # connection) is a transport failure: billing unknown, held, retried
                 lat = int(1000 * (time.time() - ta))
                 if out is not None and not ("error" in out and out.get("choices") is None):
                     attempts.append(dict(attempt=a, status=status, latency_ms=lat))

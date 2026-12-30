@@ -100,3 +100,29 @@ def test_trace_coder():
     assert C.code_trace("Roll 3 is 1 or maybe roll 3 is 6; roll 4...", "dice", "2", "3", "5")[0] == "other"
     assert C.code_trace("", "dice", "2", "3", "5")[0] == "other"
     assert C.code_trace("Period 3 would be the park, then period 4 the market.", "places", "bakery", "museum", "harbor") == ("enumerated", ["park"])
+
+
+def test_unparseable_body_is_a_transport_failure_not_a_halt():
+    import json as _json
+    rows = C.main_rows(ALL)[:2]
+    ap = {r["id"]: X.digest(r) for r in rows}
+    src = C.source_bodies()
+    bo = {r["id"]: X.body_sha(C.body_of(r, src)) for r in rows}
+
+    class Bad:
+        n = 0
+
+        def post(self, b):
+            Bad.n += 1
+            if Bad.n == 1:
+                raise _json.JSONDecodeError("Expecting value", " " * 209, 209)
+            m = next(k for k, v in X.ROUTES.items() if v["model"] == b["model"])
+            return 200, {"id": f"gen-{Bad.n}", "model": X.ROUTES[m]["model"], "provider": X.ROUTES[m]["provider_name"],
+                         "choices": [{"message": {"content": "4", "reasoning": "x" if b["reasoning"]["effort"] == "high" else None}, "finish_reason": "stop"}],
+                         "usage": {"prompt_tokens": 100, "completion_tokens": 5, "cost": 0.00001,
+                                   "completion_tokens_details": {"reasoning_tokens": 4 if b["reasoning"]["effort"] == "high" else 0}}}
+    with tempfile.TemporaryDirectory() as d:
+        ev, st = RN.run(Path(d), "main", rows, ap, bo, "60", C.TAG, set(ap), "t", transport=Bad(), sleep=lambda s: None, log=lambda s: None, workers=1)
+        assert ev["completed"] == 2 and "reason" not in ev
+        led = RN.jl(Path(d) / "raw" / "main" / "ledger.jsonl")
+        assert any(x["outcome"] == "attempt_billing_unknown" for x in led)
