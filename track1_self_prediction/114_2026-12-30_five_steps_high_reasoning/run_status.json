@@ -232,11 +232,29 @@
     "e114|main-off|places|park-library|K|2=library"
    ],
    "reason": "guard: Expecting value: line 39 column 1 (char 209)"
+  },
+  {
+   "stage": "114:main-places:halt cleared",
+   "at": "2026-12-30T11:34:56.578343+00:00",
+   "halt": {
+    "stage": "main-places",
+    "reason": "guard: Expecting value: line 39 column 1 (char 209)",
+    "at": "2026-12-30T11:33:02.677156+00:00"
+   },
+   "reason": "deviation 1 (DEVIATIONS.md, commit 2499769): an unparseable response body was misclassified as a guard refusal; runner fixed to treat it as a transport failure; unrecorded attempt held at worst case in the ledger"
+  },
+  {
+   "stage": "114:main-places:done",
+   "at": "2026-12-30T12:01:47.239938+00:00",
+   "committed": "7.21288230",
+   "completed": 942,
+   "of": 942,
+   "sent": 799,
+   "alerts": [
+    "length stop e114|main-high|places|bakery-harbor|G|2=library (completion 32768 of 32768)"
+   ],
+   "outstanding": []
   }
  ],
- "halt": {
-  "stage": "main-places",
-  "reason": "guard: Expecting value: line 39 column 1 (char 209)",
-  "at": "2026-12-30T11:33:02.677156+00:00"
- }
+ "halt": null
 }

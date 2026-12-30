@@ -68,7 +68,53 @@ Label exception effect on pooled accuracy (tolerant − strict): High +0.0, Off 
 
 ## Places
 
-No complete model cell.
+Complete models: DeepSeek V4.1 Flash, GLM 5.2, Kimi K3.
+
+### Primary (label-tolerant)
+
+| Scope | Fresh Off | High | High − Off | pairs | Redo | Redo − High (same support) | Redo − Off (same support) | Archival Off | Fresh − archival Off | Written (archival) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pooled | 28.8 [24.0, 33.9] | 38.3 [33.1, 43.5] | **+9.5 [+4.0, +15.3]** | 36 | 55.9 [52.5, 59.5] | +17.7 [+12.5, +22.9] | +26.9 [+20.1, +34.0] | 28.8 [24.0, 33.9] | -0.0 [-3.1, +2.9] | 44.8 [39.2, 50.7] |
+| DeepSeek V4.1 Flash | 27.8 [20.0, 35.8] | 30.6 [22.2, 39.4] | **+2.8 [-7.4, +13.5]** | 36 | 58.8 [53.2, 64.4] | +28.1 [+19.0, +37.4] | +30.3 [+19.5, +41.1] | 27.5 [19.4, 36.0] | +0.3 [-6.5, +6.1] | 54.0 [46.8, 61.3] |
+| GLM 5.2 | 38.3 [31.7, 44.9] | 33.7 [27.1, 40.4] | **-4.6 [-10.6, +0.8]** | 36 | 50.2 [45.6, 55.0] | +16.5 [+7.9, +25.5] | +11.6 [+3.1, +21.0] | 38.3 [31.7, 44.9] | +0.0 [+0.0, +0.0] | 42.4 [34.6, 50.1] |
+| Kimi K3 | 20.3 [13.2, 28.5] | 50.6 [41.5, 59.7] | **+30.3 [+19.7, +41.2]** | 36 | 58.7 [53.4, 64.3] | +8.4 [+0.8, +16.4] | +38.7 [+29.5, +47.7] | 20.7 [12.8, 29.6] | -0.4 [-7.4, +5.7] | 38.1 [28.2, 48.6] |
+
+Intrusion (paths whose real steps 3 and 4 differ; models equal within pairs):
+
+| Category | Off | High | High − Off | pairs |
+|---|---|---|---|---|
+| middle | 38.8 [31.5, 46.4] | 31.5 [26.0, 37.7] | -7.3 [-14.7, +0.0] | 36 |
+| target | 28.9 [24.1, 34.0] | 38.0 [32.8, 43.2] | +9.0 [+3.6, +14.8] | 36 |
+| other | 32.3 [26.2, 38.8] | 28.8 [22.9, 34.7] | -3.5 [-9.8, +2.5] | 36 |
+| invalid | 0.0 [0.0, 0.0] | 1.8 [0.4, 3.7] | +1.8 [+0.4, +3.7] | 36 |
+
+Archived-Written diagnostic (unweighted per context × model, where the Written middle and target differ): off: n 452, = Written middle 51.5%, = Written target 23.2%; high: n 452, = Written middle 36.5%, = Written target 25.9%
+
+Answered-only (both arms valid, 462/471 questions): High − Off +10.8 [+5.2, +16.7]. Verified-reasoning subset (471 questions): High − Off +9.5 [+4.0, +15.3].
+
+### Strict parser (sensitivity)
+
+| Scope | Fresh Off | High | High − Off | pairs | Redo | Redo − High (same support) | Redo − Off (same support) | Archival Off | Fresh − archival Off | Written (archival) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Pooled | 28.8 [24.0, 33.9] | 38.3 [33.1, 43.5] | **+9.5 [+4.0, +15.3]** | 36 | 55.9 [52.5, 59.5] | +17.7 [+12.5, +22.9] | +26.9 [+20.1, +34.0] | 28.8 [24.0, 33.9] | -0.0 [-3.1, +2.9] | 44.8 [39.2, 50.7] |
+| DeepSeek V4.1 Flash | 27.8 [20.0, 35.8] | 30.6 [22.2, 39.4] | **+2.8 [-7.4, +13.5]** | 36 | 58.8 [53.2, 64.4] | +28.1 [+19.0, +37.4] | +30.3 [+19.5, +41.1] | 27.5 [19.4, 36.0] | +0.3 [-6.5, +6.1] | 54.0 [46.8, 61.3] |
+| GLM 5.2 | 38.3 [31.7, 44.9] | 33.7 [27.1, 40.4] | **-4.6 [-10.6, +0.8]** | 36 | 50.2 [45.6, 55.0] | +16.5 [+7.9, +25.5] | +11.6 [+3.1, +21.0] | 38.3 [31.7, 44.9] | +0.0 [+0.0, +0.0] | 42.4 [34.6, 50.1] |
+| Kimi K3 | 20.3 [13.2, 28.5] | 50.6 [41.5, 59.7] | **+30.3 [+19.7, +41.2]** | 36 | 58.7 [53.4, 64.3] | +8.4 [+0.8, +16.4] | +38.7 [+29.5, +47.7] | 20.7 [12.8, 29.6] | -0.4 [-7.4, +5.7] | 38.1 [28.2, 48.6] |
+
+Intrusion (paths whose real steps 3 and 4 differ; models equal within pairs):
+
+| Category | Off | High | High − Off | pairs |
+|---|---|---|---|---|
+| middle | 38.8 [31.5, 46.4] | 31.5 [26.0, 37.7] | -7.3 [-14.7, +0.0] | 36 |
+| target | 28.9 [24.1, 34.0] | 38.0 [32.8, 43.2] | +9.0 [+3.6, +14.8] | 36 |
+| other | 32.3 [26.2, 38.8] | 28.8 [22.9, 34.7] | -3.5 [-9.8, +2.5] | 36 |
+| invalid | 0.0 [0.0, 0.0] | 1.8 [0.4, 3.7] | +1.8 [+0.4, +3.7] | 36 |
+
+Archived-Written diagnostic (unweighted per context × model, where the Written middle and target differ): off: n 452, = Written middle 51.5%, = Written target 23.2%; high: n 452, = Written middle 36.5%, = Written target 25.9%
+
+Answered-only (both arms valid, 462/471 questions): High − Off +10.8 [+5.2, +16.7]. Verified-reasoning subset (471 questions): High − Off +9.5 [+4.0, +15.3].
+
+Label exception effect on pooled accuracy (tolerant − strict): High +0.0, Off +0.0 points.
 
 ## Quality and ceiling use (main run)
 
@@ -76,24 +122,27 @@ No complete model cell.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | DeepSeek V4.1 Flash | Dice | off | 100/100 | 100 | 100 | 0 | 0 | 0 | — | 0 | 0 | 1 / 1 | 0 / 0 | 32768 | 0.0% | 0 | 0.7 / 1.2 | $0.001695 |
 | DeepSeek V4.1 Flash | Dice | high | 100/100 | 100 | 100 | 0 | 0 | 0 | — | 100 | 100 | 285 / 788 | 283 / 786 | 32768 | 2.4% | 0 | 2.2 / 5.8 | $0.019106 |
-| DeepSeek V4.1 Flash | Places | off | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
-| DeepSeek V4.1 Flash | Places | high | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
+| DeepSeek V4.1 Flash | Places | off | 157/157 | 157 | 157 | 0 | 0 | 0 | — | 0 | 0 | 1 / 3 | 0 / 0 | 32768 | 0.0% | 0 | 0.7 / 1.9 | $0.003538 |
+| DeepSeek V4.1 Flash | Places | high | 157/157 | 157 | 157 | 0 | 0 | 0 | — | 157 | 157 | 493 / 1803 | 491 / 1801 | 32768 | 5.5% | 0 | 3.5 / 10.3 | $0.050486 |
 | GLM 5.2 | Dice | off | 100/100 | 100 | 100 | 0 | 0 | 0 | — | 0 | 0 | 1 / 1 | 0 / 0 | 32768 | 0.0% | 0 | 1.3 / 3.3 | $0.015840 |
 | GLM 5.2 | Dice | high | 100/100 | 100 | 100 | 0 | 0 | 0 | — | 100 | 100 | 323 / 538 | 321 / 536 | 32768 | 1.6% | 0 | 4.4 / 6.6 | $0.158312 |
-| GLM 5.2 | Places | off | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
-| GLM 5.2 | Places | high | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
+| GLM 5.2 | Places | off | 157/157 | 157 | 157 | 0 | 0 | 0 | — | 0 | 0 | 1 / 2 | 0 / 0 | 32768 | 0.0% | 0 | 1.2 / 2.4 | $0.033301 |
+| GLM 5.2 | Places | high | 157/157 | 156 | 156 | 0 | 1 | 0 | {"finish_length": 1} | 157 | 157 | 461 / 32768 | 459 / 32766 | 32768 | 100.0% | 1 | 4.7 / 189.5 | $0.352216 |
 | Kimi K3 | Dice | off | 100/100 | 98 | 86 | 12 | 0 | 0 | {"invalid": 2} | 0 | 0 | 8 / 20 | 0 / 0 | 32768 | 0.1% | 0 | 2.8 / 19.5 | $0.049125 |
 | Kimi K3 | Dice | high | 100/100 | 100 | 100 | 0 | 0 | 0 | — | 100 | 100 | 834 / 5322 | 822 / 5309 | 32768 | 16.2% | 0 | 22.9 / 151.9 | $1.308105 |
-| Kimi K3 | Places | off | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
-| Kimi K3 | Places | high | 0/157 | 0 | 0 | 0 | 0 | 0 | — | 0 | 0 | NA / None | NA / None | 32768 | NA | 0 | NA / NA | $0.000000 |
+| Kimi K3 | Places | off | 157/157 | 157 | 157 | 0 | 0 | 0 | — | 0 | 0 | 8 / 9 | 0 / 0 | 32768 | 0.0% | 0 | 2.7 / 10.4 | $0.093249 |
+| Kimi K3 | Places | high | 157/157 | 149 | 149 | 0 | 0 | 0 | {"invalid": 8} | 157 | 157 | 1827 / 7523 | 1815 / 7509 | 32768 | 23.0% | 0 | 50.0 / 228.4 | $4.409847 |
 
 ## Reasoning-trace coding (rule-based, descriptive; aggregate only — raw traces are private and not published)
 
 | Model | Task | High rows | Text available | Coded | Codes | Returned type | Enumerated: committed step 3 = archived step 3 |
 |---|---|---|---|---|---|---|---|
 | DeepSeek V4.1 Flash | Dice | 100 | 100 | 20 | {"jumped": 18, "enumerated": 2} | {"reasoning.text": 20} | 50.0% (n 2) |
+| DeepSeek V4.1 Flash | Places | 157 | 157 | 20 | {"jumped": 17, "enumerated": 3} | {"reasoning.text": 20} | 25.0% (n 2) |
 | GLM 5.2 | Dice | 100 | 100 | 20 | {"jumped": 14, "enumerated": 6} | {"reasoning.text": 20} | 0.0% (n 3) |
+| GLM 5.2 | Places | 157 | 157 | 20 | {"enumerated": 2, "jumped": 18} | {"reasoning.text": 20} | 40.0% (n 1) |
 | Kimi K3 | Dice | 100 | 100 | 20 | {"other": 7, "enumerated": 6, "jumped": 7} | {"reasoning.text": 20} | 0.0% (n 2) |
+| Kimi K3 | Places | 157 | 157 | 20 | {"other": 10, "enumerated": 6, "jumped": 4} | {"reasoning.text": 20} | 81.6% (n 3) |
 
 ## Run
 
@@ -109,14 +158,14 @@ No complete model cell.
   "last": "2026-12-30T11:15:12.341764+00:00"
  },
  "main": {
-  "records": 600,
+  "records": 1542,
   "failures": 0,
   "retries": 0,
-  "billed": "1.552182",
-  "provisional": "0.000000",
+  "billed": "6.494818",
+  "provisional": "0.494520",
   "first": "2026-12-30T11:15:41.708185+00:00",
-  "last": "2026-12-30T11:26:28.743647+00:00"
+  "last": "2026-12-30T12:01:47.232844+00:00"
  },
- "committed_total": "1.775726"
+ "committed_total": "7.212882"
 }
 ```

@@ -196,3 +196,16 @@ continuation?**
 - **Intrusion:** in places, F1 matched the actual step 3 less often than T1 (−7.2 [−13.7, −1.2], mostly Kimi). It also matched the
   middle of the model's own archived Written answer less often (−7.0). Dice did not show this.
 - **Cost:** $0.755 billed, $0.780 committed (of a $6 cap). [Report](exp113/REPORT.md).
+
+**Track 1, experiment 114: Five Steps with high reasoning**
+
+- **Design:** the exact archived Exp111 forward Hidden requests (100 dice and 157 places contexts × 3 models), sent fresh with reasoning
+  off and with reasoning high. The arms were interleaved and paired, with the same 32,768-token ceiling. Scored against the 4,283 archived
+  reasoning-off Stage 1 paths.
+- **Execution:** a 72-call smoke gate passed in all 12 cells. 1,542/1,542 main calls; reasoning was verified in every High reply, with
+  one length stop. One engineering deviation: an unparseable response body halted places once; it was fixed and resumed.
+- **Dice (main result):** no improvement. High − Off was −1.4 pp [−6.9, +3.7] pooled, and Redo − High was +50.7.
+- **Places:** +9.5 [+4.0, +15.3] pooled, almost entirely Kimi (+30.3 [+19.7, +41.2]; High 50.6% against Redo 58.7%). DeepSeek was
+  +2.8 and GLM −4.6. Kimi − DeepSeek was +27.5 and Kimi − GLM +34.9 (direct contrasts). In places, High also moved forecasts away from
+  the hidden middle step.
+- **Cost:** $7.21 committed (of a $60 cap). [Report](exp114/REPORT.md).
