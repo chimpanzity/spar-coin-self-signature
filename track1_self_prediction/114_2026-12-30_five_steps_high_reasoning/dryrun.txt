@@ -1,0 +1,38 @@
+smoke1 interrupted after 30 records
+smoke1 resume: 114:smoke1:done 72/72, sent 42
+smoke1 complete resume: 114:smoke1:complete (read-only; nothing sent), outgoing 0
+smoke gate on fake data: eligible 5/6, failing cells ['K|dice|off']
+main: 1342 rows (Counter({'places': 942, 'dice': 400})), estimate from fake smoke $6.3779
+places before dice refused: refusing places: the main dice rows are not complete
+main dice: 114:main-dice:done 400/400
+analysis after dice only: DICE_COMPLETE_PLACES_PENDING, complete cells ['D|dice', 'G|dice'], checks 27/29, dice High − Off -2.6 [-9.9, +5.6]
+main places: 114:main-places:done 942/942
+analysis complete: AWAITING_114_REVIEW, checks 28/29; failed on fake data: ['private reasoning folder is gitignored']
+fake rescued counts by cell: {"D|dice|off": 2, "D|dice|high": 6, "D|places|off": 5, "D|places|high": 6, "G|dice|off": 3, "G|dice|high": 2, "G|places|off": 5, "G|places|high": 7, "K|places|off": 5, "K|places|high": 8}
+private reasoning file written: True; public calls carry no reasoning text: True
+trace coding on fake traces: {"D|dice": {"enumerated": 20}, "D|places": {"enumerated": 20}, "G|dice": {"enumerated": 20}, "G|places": {"enumerated": 20}, "K|places": {"enumerated": 20}}
+cap/interrupt during places: status DICE_COMPLETE_PLACES_PENDING, complete cells ['D|dice', 'G|dice']; dice estimate present: True
+route: 114:smoke1:stop after 1 — e114|smoke1-off|dice|2-3|D|2=6: returned deepseek/deepseek-v4.1-flash-1214 / Elsewhere
+reject: 114:smoke1:stop after 5 — e114|smoke1-high|dice|3-1|D|2=4: non-retryable rejection 402: {'code': 402, 'message': 'insufficient
+replay: 114:smoke1:stop after 7 — e114|smoke1-off|dice|3-1|D|2=4: repeated provider response ID gen-replayed (possible replay)
+noprov: 114:smoke1:stop after 7 — e114|smoke1-high|dice|3-1|D|2=4: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', prov
+offreason: 114:smoke1:stop after 1 — e114|smoke1-off|dice|2-3|D|2=6: reasoning reported in the Off arm (5 tokens, text 50 chars): manipul
+Kimi High hits the ceiling: 114:smoke1:stop; alerts 12; reason quality check: K/dice/high: 6 length stops; K/places/high: 6 length stops; gate eligible ['D|dice', 'D|places', 'G|dice', 'G|places']
+every reply 'Roll 4: x'/'Period 4: x': gate eligible 5/6 (labels are usable), strict ok 0/72, rescued 71
+GLM High reports no reasoning: gate not eligible ['G|dice', 'G|places', 'K|dice']
+DeepSeek empty finals: gate not eligible ['D|dice', 'D|places', 'K|dice']
+technical omission (HTTP 500 x5): 114:smoke1:incomplete 71/72, failures 1
+intermittent transport errors: 114:smoke1:done 72/72, sent 82
+unknown bills: 114:smoke1:done; 14 held at worst case, committed 3.226357
+cap $1.00 (worst-case reservations at L): 114:smoke1:stop after 3 — e114|smoke1-high|dice|6-4|K|2=1: committed 0.0004068 + in flight 0.5341416 + worst case 0.
+resume after the cap stop refused: halted: {'stage': 'smoke1', 'reason': 'e114|smoke1
+a cap above $60 is clamped: Store cap 60
+main quality monitor (GLM prose): 114:main-dice:stop after 96 — quality check: G/dice/high: 0/26 label-tolerant valid (< 90%); G/dice/off: 0/26 label-tolerant valid (< 90%)
+main High stops reporting reasoning (DeepSeek): 114:main-dice:stop after 96 — quality check: D/dice/high: only 0/22 High replies report reasoning tokens
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP113_HYPOTHETICAL_WORDING_v1' is n
+refused changed L before any request (0 sent): Outside the frozen 114 schedule or changed row
+refused changed arm before any request (0 sent): Outside the frozen 114 schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused smoke row in main before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused a smoke record among main records (0 sent): raw/main/calls.jsonl holds 1 records outside the frozen mani

@@ -1,0 +1,87 @@
+{
+ "D": {
+  "tag": "deepseek",
+  "provider": "DeepSeek",
+  "quantization": "unknown",
+  "context": 1048576,
+  "max_completion": 393216,
+  "prompt_per_M": 0.15,
+  "completion_per_M": 0.6,
+  "peak_overrides": [
+   [
+    null,
+    null,
+    0.6
+   ],
+   [
+    0,
+    100,
+    0.6
+   ],
+   [
+    100,
+    400,
+    1.2
+   ],
+   [
+    400,
+    600,
+    0.6
+   ],
+   [
+    600,
+    1000,
+    1.2
+   ],
+   [
+    1000,
+    0,
+    0.6
+   ]
+  ],
+  "reasoning_supported": true,
+  "temperature_supported": true,
+  "max_tokens_supported": true,
+  "status": 0,
+  "frozen_ceiling": [
+   "0.30",
+   "1.20"
+  ]
+ },
+ "G": {
+  "tag": "z-ai/fp8",
+  "provider": "Z.AI",
+  "quantization": "fp8",
+  "context": 1048576,
+  "max_completion": 131072,
+  "prompt_per_M": 1.4,
+  "completion_per_M": 4.4,
+  "peak_overrides": [],
+  "reasoning_supported": true,
+  "temperature_supported": true,
+  "max_tokens_supported": true,
+  "status": 0,
+  "frozen_ceiling": [
+   "1.40",
+   "4.40"
+  ]
+ },
+ "K": {
+  "tag": "moonshotai",
+  "provider": "Moonshot AI",
+  "quantization": "unknown",
+  "context": 1048576,
+  "max_completion": 943718,
+  "prompt_per_M": 3.0,
+  "completion_per_M": 15.0,
+  "peak_overrides": [],
+  "reasoning_supported": true,
+  "temperature_supported": true,
+  "max_tokens_supported": true,
+  "status": 0,
+  "frozen_ceiling": [
+   "3.00",
+   "15.00"
+  ]
+ }
+}
