@@ -1,0 +1,38 @@
+Stage 1 refused (0 sent): refusing: Stage 1 is complete by import and is never dispatched in 112
+Stage 1 row through the runner refused (0 sent): Outside the frozen 112B schedule or changed row
+places rows refused (0 sent): Outside the frozen 112B schedule or changed row
+manifest: 4446 dice rows, 3786 dispatchable, none Stage 1, none places
+Stage 2 without labels refused: refusing Stage 2: labels.json is not frozen
+budget check (cap $0.01): refused, nothing frozen: budget: committed 0.0000 + estimate 0.7989 exceeds the $0.01 cap; stop for approval
+labels on the real imported Stage 1: gate True {"dice|D|t1": "200/200", "dice|D|t0": "20/20", "dice|G|t1": "200/200", "dice|G|t0": "20/20", "dice|K|t1": "200/200", "dice|K|t0": "20/20"}; projected new $0.7989 (exp112 Stage 1 dice (archived) and 112B own billed tokens); tied pairs 0
+Stage 3 without roster refused: refusing Stage 3: roster.json is not frozen
+stage 2 interrupted after 700 calls
+partial Stage 2 refused at roster: Stage 2 incomplete: 2900 unresolved
+stage 2 resume: 112B:stage2:done 3600/3600, sent 2900
+stage 2 complete resume: 112B:stage2:complete (read-only; nothing sent), outgoing 0
+roster on fake Stage 2: gate True; supported 90, matched 41 of 90 pair cells
+stage 3: 112B:stage3:done 186/186
+stage 3 complete resume: 112B:stage3:complete (read-only; nothing sent), outgoing 0
+analysis on fake data: AWAITING_112B_REVIEW, checks 27/27; dice F matched dH -16.1 [-33.9, +0.4], figure True
+synthetic fitting-mode forecasts: H = M in every unique-mode context: ok; checks 27/27
+about 80% valid Kimi constrained dice: roster refused, nothing frozen: Stage 2 validity gate failed: {"dice|D|B": "583/600", "dice|D|F": "584/600", "dice|G|B": "584/600", "dice|G|F": "588/600
+stage 2 quality pause (every reply prose): 112B:stage2:stop after 393 — quality check: stage 2 dice/D/B: no valid reply among 62 {'invalid_option': 62}; stage 2 d
+resume after the pause refused: halted: {'stage': 2, 'reason': "quality check: stage 2 dice/
+route: 112B:stage2:stop after 1 — e112b|s2|dice|B|1-5|K|04: returned moonshotai/kimi-k3 / Elsewhere
+reject: 112B:stage2:stop after 5 — e112b|s2|dice|B|4-2|D|19: non-retryable rejection 402: {'code': 402, 'message': 'insuffici
+reasoning: 112B:stage2:stop after 1 — e112b|s2|dice|B|1-5|K|04: reasoning reported (4 tokens) with reasoning effort none
+replay: 112B:stage2:stop after 7 — e112b|s2|dice|F|2-5|G|03: repeated provider response ID gen-replayed (possible replay)
+noprov: 112B:stage2:stop after 5 — e112b|s2|dice|B|4-2|D|19: missing provenance (model 'deepseek/deepseek-v4.1-flash-1214', p
+technical omission (HTTP 500 x5): 112B:stage2:incomplete 3580/3600, failures 20
+intermittent transport errors: 112B:stage2:done 3600/3600, sent 3769, failures 0
+unknown bills: 112B:stage2:done; 720 held at worst case, committed 2.488116
+cap $0.05: 112B:stage2:stop after 106 — e112b|s2|dice|B|2-6|K|05: committed 0.025046 + in flight 0E-7 + worst case 0.004
+resume after the cap stop refused: halted: {'stage': 2, 'reason': 'e112b|s2|dice|B|2-
+a cap above $3 is clamped: Store cap 3
+refused wrong protocol before any request (0 sent): manifest protocol 'SPAR_EXP112_OWN_TUNE_v1' is not SPAR_EXP1
+refused changed prompt before any request (0 sent): Outside the frozen 112B schedule or changed row
+refused changed temperature before any request (0 sent): Outside the frozen 112B schedule or changed row
+refused missing job before any request (0 sent): schedule differs from the frozen allowlist (0 extra, 1 missi
+refused duplicated ID before any request (0 sent): duplicate jobs in the schedule
+refused Stage 3 job before any request (0 sent): schedule differs from the frozen allowlist (1 extra, 1 missi
+refused a Stage 1 record among the new calls (0 sent): raw/calls.jsonl holds 1 records outside the frozen manifests
