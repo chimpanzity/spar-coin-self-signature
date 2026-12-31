@@ -1,0 +1,11 @@
+PASS 40 distinct boards, each with exactly two equal winning cells and no winner yet
+PASS either cell wins, and X still has not won without one
+PASS 3,600 unique rows
+PASS the board and rules are identical across the three questions
+PASS guessing gives about 50
+PASS always picking the first listed gives exactly 50
+PASS a perfectly known habit gives 100
+PASS a habit the model cannot report gives 100, about 50, about 50
+PASS a habit every model shares gives no own advantage
+rows sha256 6d9d8d5f2a0603719441b494c9d5305d4b87304869f2f5eddbea38a6e2d3ff89
+9/9 passed
