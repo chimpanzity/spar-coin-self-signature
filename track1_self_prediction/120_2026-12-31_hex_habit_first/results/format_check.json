@@ -1,0 +1,61 @@
+{
+ "rows": 30,
+ "resolved": 30,
+ "legal": 24,
+ "reasoning_reported": 0,
+ "passed": false,
+ "coverage": {
+  "D": "8/12 name a marked cell",
+  "G": "4/6 name a marked cell",
+  "K": "12/12 name a marked cell"
+ },
+ "invalid": [
+  {
+   "id": "e120|s1|03|do|6|D",
+   "content": "D4",
+   "finish": "stop"
+  },
+  {
+   "id": "e120|s1|02|do|7|G",
+   "content": "B2",
+   "finish": "stop"
+  },
+  {
+   "id": "e120|s1|27|do|6|D",
+   "content": "B2",
+   "finish": "stop"
+  },
+  {
+   "id": "e120|s1|23|do|2|D",
+   "content": "C3",
+   "finish": "stop"
+  },
+  {
+   "id": "e120|s1|20|do|1|D",
+   "content": "B2",
+   "finish": "stop"
+  },
+  {
+   "id": "e120|s1|25|do|2|G",
+   "content": "C3",
+   "finish": "stop"
+  }
+ ],
+ "mean_cost_by_model": {
+  "D": 2.86e-05,
+  "G": 0.000272,
+  "K": 0.000732
+ },
+ "projected_stage1_usd": 0.6196,
+ "projected_stage2_max_usd": 0.9294,
+ "event": {
+  "stage": "120:gate:done",
+  "at": "2026-12-31T19:15:17.137124+00:00",
+  "committed": "0.01075950",
+  "completed": 30,
+  "of": 30,
+  "sent": 30,
+  "alerts": [],
+  "outstanding": []
+ }
+}

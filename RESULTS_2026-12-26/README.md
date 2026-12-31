@@ -250,3 +250,10 @@ continuation?**
   cell (82–92%). Before − After +1.9 [+0.1, +3.8] (DeepSeek) and +4.4 [+1.4, +7.5] (Kimi); GLM After own − others +2.7 [+1.1, +4.3]. Small and
   exploratory.
 - **Cost:** $1.23 (of a $4 cap). [Report](../track1_self_prediction/119_2026-12-31_hex_before_after/REPORT.md).
+
+**Track 1, experiment 120: Hex, habit first (stopped at the format check)**
+
+- **Design:** as Exp119 but no cell is named (the two winning cells are marked ?); Stage 1 finds habit boards, Stage 2 asks Before/After there.
+- **Result:** stopped by the handoff rule: 24 of 30 format-check replies named a marked cell (27 required); DeepSeek 8/12, GLM 4/6, Kimi 12/12.
+  The misses are well-formed cells one or two columns from a mark, consistent with misreading the staggered board into coordinates.
+- **Cost:** $0.011 (of a $4 cap). [Report](../track1_self_prediction/120_2026-12-31_hex_habit_first/REPORT.md).
