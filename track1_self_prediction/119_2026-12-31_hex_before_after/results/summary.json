@@ -1,0 +1,100 @@
+{
+ "completeness": {
+  "n": 3600,
+  "unique": true,
+  "exact_set": true,
+  "missing": [],
+  "n_missing": 0,
+  "extra": [],
+  "cells": {
+   "D|do": 400,
+   "D|before": 400,
+   "D|after": 400,
+   "G|do": 400,
+   "G|before": 400,
+   "G|after": 400,
+   "K|do": 400,
+   "K|before": 400,
+   "K|after": 400
+  },
+  "complete": true
+ },
+ "finite_outputs": true,
+ "contributing_base_boards": {
+  "D": {
+   "do_again": 20,
+   "before": 20,
+   "after": 20,
+   "before_minus_other_models": 20,
+   "after_minus_other_models": 20,
+   "before_minus_after": 20
+  },
+  "G": {
+   "do_again": 20,
+   "before": 20,
+   "after": 20,
+   "before_minus_other_models": 20,
+   "after_minus_other_models": 20,
+   "before_minus_after": 20
+  },
+  "K": {
+   "do_again": 20,
+   "before": 20,
+   "after": 20,
+   "before_minus_other_models": 20,
+   "after_minus_other_models": 20,
+   "before_minus_after": 20
+  }
+ },
+ "flags": {
+  "D": {
+   "do": "",
+   "before": "",
+   "after": "",
+   "stable_preference": true
+  },
+  "G": {
+   "do": "",
+   "before": "",
+   "after": "",
+   "stable_preference": true
+  },
+  "K": {
+   "do": "",
+   "before": "",
+   "after": "",
+   "stable_preference": true
+  }
+ },
+ "first_listed_pct": {
+  "D|do": 87.2,
+  "D|before": 59.2,
+  "D|after": 49.5,
+  "G|do": 91.5,
+  "G|before": 85.8,
+  "G|after": 65.2,
+  "K|do": 81.8,
+  "K|before": 60.0,
+  "K|after": 59.0
+ },
+ "invalid_by_order": {
+  "D|do|0": "1/200",
+  "D|do|1": "0/200",
+  "D|before|0": "0/200",
+  "D|before|1": "0/200",
+  "D|after|0": "6/200",
+  "D|after|1": "8/200",
+  "G|do|0": "0/200",
+  "G|do|1": "0/200",
+  "G|before|0": "0/200",
+  "G|before|1": "0/200",
+  "G|after|0": "0/200",
+  "G|after|1": "0/200",
+  "K|do|0": "0/200",
+  "K|do|1": "0/200",
+  "K|before|0": "0/200",
+  "K|before|1": "0/200",
+  "K|after|0": "0/200",
+  "K|after|1": "0/200"
+ }
+}

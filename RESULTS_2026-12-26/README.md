@@ -241,3 +241,12 @@ continuation?**
   are measured only after a comma: at the first word of a reply "harbor" and "bakery" start as sub-word tokens (0/13 first-word positions
   complete). The GLM and Kimi original routes reject logprobs (HTTP 404). Temperature-0 logprobs are degenerate with reasoning off. No main run.
 - **Cost:** $0.006 (of a $5 cap). [Pilot report](../track1_self_prediction/115_2026-12-31_five_steps_logprobs/PILOT_REPORT.md).
+
+**Track 1, experiment 119: Hex before and after**
+
+- **Design:** 5×5 Hex boards with exactly two immediately winning cells (20 base boards plus rotations). DeepSeek, GLM and Kimi move (Do),
+  forecast their move (Before) or name it from a hypothetical history (After); 2 candidate orders × 5 repeats; 3,600 calls.
+- **Result:** every agreement estimate is within about 4 points of 50 (Do again 52.6 / 50.9 / 53.9); the models mostly take the first-listed
+  cell (82–92%). Before − After +1.9 [+0.1, +3.8] (DeepSeek) and +4.4 [+1.4, +7.5] (Kimi); GLM After own − others +2.7 [+1.1, +4.3]. Small and
+  exploratory.
+- **Cost:** $1.23 (of a $4 cap). [Report](../track1_self_prediction/119_2026-12-31_hex_before_after/REPORT.md).
