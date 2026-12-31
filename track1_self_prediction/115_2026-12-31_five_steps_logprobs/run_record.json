@@ -1,0 +1,34 @@
+{
+ "tag": "SPAR_EXP115_FIVE_STEPS_LOGPROBS_PILOT_v1",
+ "freeze_commit": "59eaf0a",
+ "provider": "OpenRouter",
+ "routes_called": {
+  "D": "deepseek",
+  "G": "z-ai/fp8 (rejected)",
+  "K": "moonshotai (rejected)"
+ },
+ "billed_usd": 0.005912,
+ "committed_usd": "0.00591240",
+ "cap_usd": "5",
+ "rows": 54,
+ "outcomes": {
+  "completed": 52,
+  "rejected": 2
+ },
+ "retries": 0,
+ "started": "2026-12-31T17:22Z (approx.)",
+ "finished": "2026-12-31T17:24:07.159117+00:00",
+ "python": "3.14.5",
+ "gpu": null,
+ "file_sha256": {
+  "raw/pilot/calls.jsonl": "959480caff0402ab22ff3f7755263a3bba369e5cfb34040c20589934adb1735c",
+  "raw/pilot/ledger.jsonl": "e9464011d650d8a22809fd9e84ffca8f56e412a48c8b2f264e08178f9a330689",
+  "results/main_estimate.json": "34d1e3c7191f21a29c9fa91c2d65fe4cc38e4e21e41555e97a7154745ea7aff4",
+  "results/pilot_cells.csv": "56f758ead608836d384f7bede01eb9c568aa672accbc436dda9adbb9cfe41c06",
+  "results/pilot_items_long.csv": "6270c32540e690b9d0e369c732b5bcf8f6e44ad4ddcae9115c129d3fc7e6d0ee",
+  "results/pilot_positions.csv": "05c0c849c6533a92decdf1b233cf4e908585279fb3a96af0a56aba495837e63c",
+  "results/pilot_summary.json": "f2b2d7cca4f3435c18384372527ca3123869530c8773e32fdc6085c0704a819e",
+  "results/pilot_t0_with_without_logprobs.csv": "d5299ff8ffb6c4c87dcfdd4a22a64a715f8d0ac4a3b9bd07e81b6a6c1813cd15",
+  "results/pilot_tables.md": "c054a53c6209fbaf976bf88aff8f2935a26467a6f68600e636c4ae270e24c475"
+ }
+}

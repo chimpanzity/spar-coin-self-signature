@@ -1,0 +1,36 @@
+{
+ "tag": "SPAR_EXP115_FIVE_STEPS_LOGPROBS_PILOT_v1",
+ "requested": 54,
+ "records": 54,
+ "outcomes": {
+  "completed": 52,
+  "rejected": 2
+ },
+ "billed_usd": 0.005912,
+ "provisional_usd": 0.0,
+ "committed_usd": "0.00591240",
+ "cap_usd": "5",
+ "retries": 0,
+ "rejections": [
+  {
+   "id": "e115|pilot|Z|G|dice|5-1|F_hidden|off|t1|lp",
+   "code": 404,
+   "error": "{\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":21},{\"step\":\"Filter by Allowed Providers\",\"endpoint_count\":1,\"reason\":\"not in your request's provider.only preference\"}],\"failed_routing_step\":\"Filter by Parameters\"}}}"
+  },
+  {
+   "id": "e115|pilot|Z|K|dice|5-1|F_hidden|off|t1|lp",
+   "code": 404,
+   "error": "{\"error\":{\"message\":\"No endpoints found that can handle the requested parameters. To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection\",\"code\":404,\"metadata\":{\"routing_funnel\":[{\"step\":\"Initial Endpoints\",\"endpoint_count\":29},{\"step\":\"Filter by Allowed Providers\",\"endpoint_count\":1,\"reason\":\"not in your request's provider.only preference\"}],\"failed_routing_step\":\"Filter by Parameters\"}}}"
+  }
+ ],
+ "off_with_reasoning": [],
+ "high_without_reasoning": [],
+ "last_event": {
+  "at": "2026-12-31T17:24:07.159117+00:00",
+  "stop": null,
+  "sent": 54,
+  "committed": "0.00591240",
+  "completed": 54,
+  "of": 54
+ }
+}

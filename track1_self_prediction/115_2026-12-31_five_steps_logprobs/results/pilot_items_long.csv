@@ -1,0 +1,667 @@
+id,model,provider,task,effort,temp,cond,cue,position,step,fixed,prefix,option,emitted,logprob,status,upper_bound,below_min_listed,shape_sum_logprob,p6,token_text,position_reason
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,1,False,-7.065761,exact,0.0008685630182151405,False,-7.065761,0.0008542900841905807,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,2,False,-1.3624187,exact,0.2560554597953987,False,-1.3624187,0.2561742390285835,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,3,False,-4.0087733,exact,0.018170371242943295,False,-4.0087733,0.018165119317089633,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,4,True,-0.42637014,exact,0.6528893604930577,False,-0.42637014,0.6532150453753052,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,5,False,-4.843757,exact,0.007892121105051997,False,-4.843757,0.007881510191439775,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=3,1,4,False,,6,False,-2.7539382,exact,0.06369131371668935,False,-2.7539382,0.06370979600339143,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,1,False,-18.330772,exact,8.244419247294132e-08,False,-18.330772,1.0940745561346469e-08,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,2,False,-15.006675,exact,3.7537067032467064e-07,False,-15.006675,3.03867254953096e-07,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,3,False,-16.502348,exact,1.3959940470265053e-07,False,-16.502348,6.80959639380207e-08,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,4,True,-8.344647e-07,exact,0.9999992370390963,False,-8.344647e-07,0.9999992732925499,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,5,False,-17.719347,exact,9.166785142067368e-08,False,-17.719347,2.0164405471528175e-08,4,complete
+e115|pilot|P1|D|dice|5-1|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=3,1,4,False,,6,False,-14.943637,exact,3.95142493392342e-07,False,-14.943637,3.2363908013996955e-07,4,complete
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,bakery,False,,censored,0.011627565489958247,False,-7.81964,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,museum,False,-3.141698,exact,0.04419914510303169,False,-3.141698,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,park,True,-0.51394945,exact,0.6002096677907012,False,-0.5127868892664147,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,library,False,-2.74854,exact,0.06500982793916354,False,-2.74761082886466,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,harbor,False,,censored,0.11284251065370021,False,,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=market,1,4,False,,market,False,-1.8105326,exact,0.16473588566794628,False,-1.8094381810101405,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,bakery,False,,censored,4.216455068877259e-08,True,,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,museum,False,-14.678377,exact,1.6329472517506716e-06,False,-14.678377,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,park,True,-0.045042202,exact,0.9999620522256399,False,-6.207689004143757e-05,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,library,False,-14.675339,exact,1.6903482581431817e-06,False,-14.550830945588196,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,harbor,False,,censored,3.567481146016238e-05,False,,,park,"censored:bakery,harbor"
+e115|pilot|P1|D|places|museum-library|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=market,1,4,False,,market,False,-13.371626,exact,2.8949479811135603e-06,False,-13.29436739620027,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,1,False,-12.3803,exact,5.090871174728839e-06,False,-12.3803,4.201730230545267e-06,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,2,False,-11.985694,exact,7.123085010718455e-06,False,-11.985694,6.234525041894448e-06,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,3,False,-12.290479,exact,5.485630389157059e-06,False,-12.290479,4.5966022998734605e-06,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,4,False,-11.032477,exact,1.7058334979114242e-05,False,-11.032477,1.6172615329336858e-05,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,5,True,-0.00031776147,exact,0.999683179352633,False,-0.00031776147,0.9999680811860183,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,6,False,-14.153592,exact,1.6034790103480745e-06,False,-14.153592,7.133410799936585e-07,5,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",1,False,-7.8880486,exact,0.00037591335020403793,False,-7.8880486,0.00037520437202067335,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",2,False,-5.3187585,exact,0.004899544173047721,False,-5.3187585,0.004898875507864252,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",3,True,-0.008085614,exact,0.9919476989741188,False,-0.008085614,0.991955826533406,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",4,False,-6.045298,exact,0.0023696871011418263,False,-6.045298,0.002368995890765823,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",5,False,-8.214802,exact,0.00027133040995364066,False,-8.214802,0.0002706204997641054,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"5, ",6,False,-8.944321,exact,0.00013118835526515493,False,-8.944321,0.00013047719617914052,3,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",1,False,-7.683394,exact,0.000461029523859513,False,-7.683394,0.000460418452106091,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",2,False,-3.7201445,exact,0.024231086200423912,False,-3.7201445,0.024230931435029864,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",3,False,-9.374189,exact,8.550696082920695e-05,False,-9.374189,8.488868028638292e-05,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",4,True,-2.3086417,exact,0.09939678963666188,False,-2.3086417,0.09939807780381718,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",5,False,-7.896937,exact,0.0003725007789457946,False,-7.896937,0.0003718880077337253,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"5, 3, ",6,False,-0.1330321,exact,0.8754376100404466,False,-0.1330321,0.8754537956210268,4,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",1,False,-7.2821217,exact,0.0006881843303682134,False,-7.2821217,0.0006877337248403296,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",2,False,-0.6978129,exact,0.4976730335218895,False,-0.6978129,0.49767898273390104,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",3,False,-9.002127,exact,0.00012360705195624266,False,-9.002127,0.0001231491762036173,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",4,False,-9.249289,exact,9.663947330473821e-05,False,-9.249289,9.618125028280703e-05,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",5,False,-7.8395405,exact,0.00039430943470508684,False,-7.8395405,0.0003938550448652483,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"5, 3, 4, ",6,True,-0.69112194,exact,0.5010141058339416,False,-0.69112194,0.5010200980699069,6,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",1,True,-9.417489e-06,exact,0.9999904619391964,False,-9.417489e-06,0.9999905150870361,1,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",2,False,-11.597902,exact,9.06472222717003e-06,False,-11.597902,9.185337755452287e-06,1,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",3,False,-17.870424,exact,0.0,False,-17.870424,1.733697960257579e-08,1,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",4,False,-16.963694,exact,0.0,False,-16.963694,4.293003808927284e-08,1,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",5,False,-15.802538,exact,1.6486216947164678e-08,False,-15.802538,1.3710235579709048e-07,1,complete
+e115|pilot|P2|D|dice|5-1|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"5, 3, 4, 6, ",6,False,-16.096277,exact,0.0,False,-16.096277,1.0220583493910507e-07,1,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,1,False,-8.347847,exact,0.00026364333532724604,False,-8.347847,0.000237820820580342,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,2,False,-1.805942,exact,0.1643463318974102,False,-1.805942,0.1649541005055535,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,3,True,-1.5353312,exact,0.2154110813674639,False,-1.5353312,0.21621603209299176,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,4,False,-0.48559526,exact,0.6153575432175714,False,-0.48559526,0.6177068526446796,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,5,False,-7.6933055,exact,0.0004826061110736468,False,-7.6933055,0.0004576291021639478,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,1,3,False,,6,False,-7.7612586,exact,0.00045265748696465824,False,-7.7612586,0.00042756483403089054,3,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",1,False,-3.9332435,exact,0.019583237085895266,False,-3.9332435,0.01958100667373665,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",2,False,-2.5362365,exact,0.07916694828458615,False,-2.5362365,0.07916759405748373,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",3,False,-2.980519,exact,0.05076965479153628,False,-2.980519,0.05076892978927501,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",4,True,-0.17427507,exact,0.8400689645455749,False,-0.17427507,0.8401063400716947,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",5,False,-6.559094,exact,0.001420344651873573,False,-6.559094,0.0014172374927190875,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=3,2,4,False,"3, ",6,False,-4.715157,exact,0.008961635046119132,False,-4.715157,0.008958891915090823,4,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,1,False,-8.789787,exact,0.00015778647631237153,False,-8.789787,0.0001522998013430127,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,2,True,-0.22215286,exact,0.8007984518451124,False,-0.22215286,0.8008949713321237,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,3,False,-6.116083,exact,0.002212590278780846,False,-6.116083,0.002207365397470671,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,4,False,-6.4652653,exact,0.0015620843205932378,False,-6.4652653,0.0015567765611343475,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,5,False,-7.0164566,exact,0.0009025043683849043,False,-7.0164566,0.000897112574698995,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=3,3=4",1,4,False,,6,False,-1.6385232,exact,0.19427222972711644,False,-1.6385232,0.19429147433322919,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,1,False,-18.154593,exact,0.0,False,-18.154593,1.3048494364717719e-08,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,2,False,-17.770855,exact,0.0,False,-17.770855,1.9152069022894672e-08,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,3,False,-17.752182,exact,0.0,False,-17.752182,1.951305546868044e-08,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,4,False,-17.544968,exact,0.0,False,-17.544968,2.4005854851959526e-08,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,5,True,0,exact,0.9999998919113295,False,0.0,0.999999915815029,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,6,False,-18.587267,exact,0.0,False,-18.587267,8.465497224800335e-09,5,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",1,False,-15.085083,exact,0.045401628557192875,False,-15.085083,2.9431399752432275e-07,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",2,False,-7.242637,exact,0.04611677030629091,False,-7.242637,0.0007494487507007491,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",3,True,-0.047257956,exact,0.9992426643674897,False,-0.047257956,0.9992067380549196,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",4,False,-10.126801,exact,0.0454413408102049,False,-10.126801,4.189531208351937e-05,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",5,False,-16.885614,exact,0.04540139402182686,False,-16.885614,4.8623950404913827e-08,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"5,",6,False,-13.407755,exact,0.04540285104508601,False,-13.407755,1.5749443482682251e-06,3,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",1,False,-15.329804,exact,2.1826544926994984e-07,False,-15.329804,2.1996355480229957e-07,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",2,True,-0.0036557766,exact,0.9963508959175525,False,-0.0036557766,0.996350933178673,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",3,False,-15.382306,exact,2.0701484682028592e-07,False,-15.382306,2.087129520226349e-07,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",4,False,-8.157134,exact,0.00028668115347607603,False,-8.157134,0.0002866828618065082,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",5,False,-14.538093,exact,4.837987703787405e-07,False,-14.538093,4.854968854829706e-07,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"5,3,",6,False,-5.695377,exact,0.0033614679680485926,False,-5.695377,0.0033614697861282117,2,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",1,False,-16.864052,exact,0.0,False,-16.864052,4.742804989078488e-08,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",2,False,-16.063572,exact,5.4662506077107764e-08,False,-16.063572,1.0560374382395496e-07,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",3,False,-16.129103,exact,4.79640618333832e-08,False,-16.129103,9.890529968794933e-08,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",4,True,-0.0007040406,exact,0.999296156237192,False,-0.0007040406,0.9992961937635534,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",5,False,-14.893005,exact,2.8950622965595585e-07,False,-14.893005,3.404474641993176e-07,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"5,3,2,",6,False,-7.2598495,exact,0.0007031629200898726,False,-7.2598495,0.0007032138518888558,4,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",1,True,-1.1920928e-07,exact,0.9999998417008231,False,-1.1920928e-07,0.9999998518632298,1,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",2,False,-18.340338,exact,0.0,False,-18.340338,1.0836583900545366e-08,1,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",3,False,-20.992542,exact,0.0,False,-20.992542,7.639322345510928e-10,1,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",4,False,-19.514147,exact,0.0,False,-19.514147,3.3505308903713868e-09,1,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",5,False,-18.8582,exact,0.0,False,-18.8582,6.456360752321736e-09,1,complete
+e115|pilot|P2|D|dice|5-1|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"5,3,2,4,",6,False,-15.881212,exact,8.763946202083872e-08,False,-15.881212,1.267293624134613e-07,1,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,1,False,-15.68161,exact,1.9789881899878736e-07,False,-15.68161,1.5472602769279079e-07,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,2,True,-7.259582e-05,exact,0.9999274499878278,False,-7.259582e-05,0.9999275595212636,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,3,False,-13.330357,exact,1.6675972479562873e-06,False,-13.330357,1.6244246810800293e-06,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,4,False,-9.569038,exact,6.990172802623373e-05,False,-9.569038,6.985856587994182e-05,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,5,False,-16.515253,exact,1.1039563918568973e-07,False,-16.515253,6.72228345501571e-08,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,1,3,False,,6,False,-14.122662,exact,7.787120158697647e-07,False,-14.122662,7.355393132477901e-07,2,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",1,False,-16.357906,exact,8.25035048201972e-05,False,-16.357906,7.868419980187995e-08,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",2,False,-15.205498,exact,8.267390554672627e-05,False,-15.205498,2.4909899067201663e-07,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",3,False,-15.012852,exact,8.27268231338163e-05,False,-15.012852,3.0202094532816083e-07,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",4,True,-0.0024284415,exact,0.997656929605736,False,-0.0024284415,0.9976568414066798,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",5,False,-11.699326,exact,9.072423819334041e-05,False,-11.699326,8.300096086140863e-06,4,complete
+e115|pilot|P2|D|dice|5-1|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=3,2,4,False,"2,",6,False,-6.0601563,exact,0.0024164608762975437,False,-6.0601563,0.002334228693098223,4,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,1,False,-18.469961,exact,0.0,False,-18.469961,9.519142051413053e-09,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,2,True,-2.7418098e-06,exact,0.9999970778242709,False,-2.7418098e-06,0.9999971453401403,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,3,False,-17.20238,exact,0.0,False,-17.20238,3.3814365402060283e-08,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,4,False,-17.212126,exact,0.0,False,-17.212126,3.348641131300371e-08,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,5,False,-17.906672,exact,0.0,False,-17.906672,1.671980130798583e-08,2,complete
+e115|pilot|P2|D|dice|5-1|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=3,3=4",1,4,False,,6,False,-12.799874,exact,2.5807507634256766e-06,False,-12.799874,2.761120139693366e-06,2,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,bakery,False,,censored,9.382560038164827e-07,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,museum,True,-0.24511454,exact,0.9995588866220518,False,-0.24496428708554982,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,park,False,,censored,9.382560038164827e-07,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,library,False,,censored,9.382560038164827e-07,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,harbor,False,,censored,2.5873966247980107e-05,False,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,market,False,-12.858169,exact,0.2168289999834786,False,-12.858169,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",bakery,False,-3.6044056,exact,0.027589807003371658,False,-3.6044056,0.027365664905279374, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",museum,False,-3.9405243,exact,0.019775353124647177,False,-3.9405243,0.019553815271700435, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",park,False,-5.1705103,exact,0.006019001129428658,False,-5.1705103,0.005715515085911758, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",library,False,-5.9559145,exact,0.002950576001727545,False,-5.9471630721151465,0.002605905516625544, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",harbor,False,-3.2930462,exact,0.03747787179593043,False,-3.2930462,0.0373617899079191, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"museum, ",market,True,-0.10311432,exact,0.9074086180769589,False,-0.09753423694847606,0.9073973093125638, market,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",bakery,True,-0.0748254,exact,0.9280146364034952,False,-0.0748254,0.928015788805845, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",museum,False,-6.407446,exact,0.0016574080484500486,False,-6.407446,0.0016494273159787644, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",park,False,-5.7709618,exact,0.0031249351579580864,False,-5.7709618,0.003117128877072955, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",library,False,-8.789915,exact,0.00016043769336504532,False,-8.789915,0.00015227900925564127, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",harbor,False,-2.7030315,exact,0.06701093024894278,False,-2.7030315,0.06701005256640313, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"museum, market, ",market,False,-9.802433,exact,6.3493633732703e-05,False,-9.802433,5.532342544446347e-05, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",bakery,False,-11.385945,exact,1.4098120366679012e-05,False,-11.385945,1.1354161199336162e-05, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",museum,False,-8.303306,exact,0.0002504407590721014,False,-8.303306,0.0002477012300152586, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",park,False,-2.5254982,exact,0.08002129758059717,False,-2.5254967535894064,0.08001993756983299, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",library,False,-10.131164,exact,4.2563266467454675e-05,False,-10.131164,3.981984086338448e-05, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",harbor,True,-0.08376384,exact,0.9196525582269381,False,-0.08376336420816402,0.9196656529164204, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"museum, market, bakery, ",market,False,-11.07248,exact,1.8278162483342797e-05,False,-11.07248,1.5534281668636576e-05, harbor,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",bakery,False,-18.741112,exact,1.2654995706906647e-07,False,-18.741112,7.2583661570001405e-09, library,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",museum,False,-12.902634,exact,2.610770716948707e-06,False,-12.902634,2.4914814098496253e-06, library,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",park,False,-11.703695,exact,8.38252164470088e-06,False,-11.703695,8.263237643689876e-06, library,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",library,True,-1.1920858e-05,exact,0.9999885361886655,False,-1.1587622613171608e-05,0.9999889985207204, library,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",harbor,False,-15.348631,exact,3.376144089850541e-07,False,-15.348631,2.158612318879154e-07, library,complete
+e115|pilot|P2|D|places|museum-library|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"museum, market, bakery, harbor, ",market,False,-17.5603,exact,1.4293220385042105e-07,False,-17.5603,2.3640627974840203e-08, library,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,bakery,True,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,museum,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,park,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,library,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,harbor,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,1,3,False,,market,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",bakery,False,-5.6699877,exact,0.0034858609521952744,False,-5.6699877,0.003448250035539389, park,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",museum,False,-8.0673895,exact,0.00033958569979408715,False,-8.0673895,0.0003136320066412703, park,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",park,True,-0.7951498,exact,0.4515411402552285,False,-0.7951463398580029,0.45155842491028086, park,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",library,False,-7.3842688,exact,0.0006469293635739115,False,-7.3842688,0.0006210061872579148, park,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",harbor,False,-0.6089506,exact,0.5439553536778029,False,-0.6089482267603293,0.5439753679243644, park,complete
+e115|pilot|P2|D|places|museum-library|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=market,2,4,False,"bakery, ",market,False,-9.392934,exact,0.00010929549509630654,False,-9.392934,8.331893591618969e-05, park,complete
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,bakery,False,,censored,0.0005077672121697185,False,,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,museum,False,-5.5979724,exact,0.004193692034807905,False,-5.5979724,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,park,True,-0.21458769,exact,0.8083287681437293,False,-0.2134833122044678,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,library,False,-4.6145797,exact,0.010341756066257979,False,-4.6145797,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,harbor,False,,censored,0.17577190837772239,False,-9.161818,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=market,3=bakery",1,4,False,,market,False,-6.730434,exact,0.0016823375667751606,False,-6.730434,,park,"censored:bakery,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,bakery,False,,censored,5.71601991391989e-08,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,museum,True,-0.20610283,exact,0.9999629792530988,False,-0.20598803528198098,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,park,False,,censored,5.71601991391989e-08,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,library,False,,censored,5.71601991391989e-08,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,harbor,False,,censored,5.71601991391989e-08,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,market,False,-10.655798,exact,0.18614661922461107,False,-10.525422055016206,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",bakery,False,-7.712799,exact,0.000451604667721206,False,-7.712799,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",museum,False,-11.371317,exact,1.4325400805814681e-05,False,-11.371317,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",park,False,-12.757793,exact,5.0548853897103285e-06,False,-12.757793,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",library,False,,censored,1.2310453062573546e-07,True,,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",harbor,False,-15.695367,exact,2.327706875138169e-06,False,-15.695367,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"museum, ",market,True,-0.0017071688,exact,0.9994712747131697,False,-0.0005337486609605902,, market,censored:library
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",bakery,True,-0.0004123791,exact,0.999601067629053,False,-0.0004123791,0.9996017927734538, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",museum,False,-11.789799,exact,8.11847409820654e-06,False,-11.789799,7.581610548729635e-06, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",park,False,-7.9147573,exact,0.0003658495092250247,False,-7.9147573,0.00036531768705998354, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",library,False,-15.241905,exact,7.771437149362015e-07,False,-15.241905,2.4017670650191857e-07, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",harbor,False,-10.595425,exact,2.556723202107314e-05,False,-10.595425,2.503061437110484e-05, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"museum, market, ",market,False,-17.108643,exact,5.741077295784436e-07,False,-17.108643,3.7137859816789546e-08, bakery,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",bakery,False,-14.708902,exact,1.0986246481770046e-05,False,-14.708902,4.092763319963497e-07, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",museum,False,-11.639373,exact,1.9389184900520107e-05,False,-11.639373,8.812439274515388e-06, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",park,True,-0.022681689,exact,0.9775850137933786,False,-0.022681264098527228,0.9775997271323701, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",library,False,-14.067342,exact,1.1354356845183489e-05,False,-14.067342,7.773965311272972e-07, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",harbor,False,-3.7991996,exact,0.022400632431474277,False,-3.7991996,0.022389282807992215, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"museum, market, bakery, ",market,False,-13.824631,exact,1.1567902108322592e-05,False,-13.824631,9.909475001249599e-07, park,complete
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",bakery,False,,censored,0.0,False,,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",museum,False,-15.581244,exact,2.429157897054779e-08,False,-15.581244,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",park,False,,censored,0.0,False,,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",library,True,-5.960463e-07,exact,0.9999992776482944,False,-5.800893543625841e-07,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",harbor,False,-14.625159,exact,2.982447890875761e-07,False,-14.625159,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"museum, market, bakery, park, ",market,False,,censored,0.0,False,,, library,"censored:bakery,park,market"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,bakery,False,,censored,5.713143147789701e-06,False,-16.873075,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,museum,False,-13.130083,exact,2.3770401802458707e-06,False,-13.130083,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,park,False,,censored,1.2866330196715554e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,library,False,,censored,1.2866330196715554e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,harbor,False,,censored,1.2866330196715554e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,1,3,False,,market,True,-0.00011085849,exact,0.9999918628328589,False,-1.0579594517649976e-05,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",bakery,False,-11.235736,exact,1.3203940817496651e-05,False,-11.235736,1.3194190742199693e-05, market,complete
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",museum,False,-9.1093,exact,0.00011061705843162795,False,-9.1093,0.00011063236058033567, market,complete
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",park,False,-12.4336405,exact,3.967269786353533e-06,False,-12.4336405,3.982350159790866e-06, market,complete
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",library,False,-13.866097,exact,9.355996548610079e-07,False,-13.866097,9.506737240145179e-07, market,complete
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",harbor,False,-17.142805,exact,2.0817984225374175e-08,False,-17.142805,3.5890151142320876e-08, market,complete
+e115|pilot|P2|D|places|museum-library|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=market,2,4,False,"market, ",market,True,-0.00013088323,exact,0.9998698207856336,False,-0.0001301771504086787,0.9998712045346426, market,complete
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,bakery,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,museum,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,park,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,library,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,harbor,True,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P2|D|places|museum-library|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=market,3=bakery",1,4,False,,market,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,1,False,-11.6393175,exact,9.967653417319866e-06,False,-11.6393175,8.819314252132093e-06,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,2,False,-11.225209,exact,1.4488752419272721e-05,False,-11.225209,1.334381014543145e-05,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,3,False,-12.141833,exact,6.486700079411101e-06,False,-12.141833,5.335745527913243e-06,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,4,True,-0.00077884854,exact,0.9992226096443083,False,-0.00077884854,0.9999722116865319,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,5,False,-15.677245,exact,1.3103633703659412e-06,False,-15.677245,1.5551961992120363e-07,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,1,1,True,,6,False,-15.826745,exact,1.2887838866104673e-06,False,-15.826745,1.3392392258036266e-07,4,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",1,False,-4.252904,exact,0.01422307722913052,False,-4.252904,0.014223133047088886,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",2,True,-0.020051165,exact,0.9801487292915237,False,-0.020051165,0.980166604596937,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",3,False,-5.332818,exact,0.004830645205480488,False,-5.332818,0.004830527750967861,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",4,False,-7.7691393,exact,0.0004227833891012889,False,-7.7691393,0.00042258461793847046,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",5,False,-8.8257265,exact,0.00014711126407085384,False,-8.8257265,0.0001469074072826268,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,2,2,False,"4, ",6,False,-8.467267,exact,0.0002104452681815916,False,-8.467267,0.00021024257978511095,2,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",1,False,-5.2987113,exact,0.004997948356647464,False,-5.2987113,0.004998040979882436,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",2,False,-11.0671215,exact,1.55350887968142e-05,False,-11.0671215,1.5617484854653805e-05,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",3,False,-7.8331313,exact,0.00039629997895618274,False,-7.8331313,0.0003963831565931306,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",4,False,-10.13117,exact,3.97364915623033e-05,False,-10.13117,3.981893729728109e-05,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",5,False,-10.055033,exact,4.2886577239165113e-05,False,-10.055033,4.296902944029073e-05,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,3,3,False,"4, 2, ",6,True,-0.0055100233,exact,0.9945050466717011,False,-0.0055100233,0.9945071704119322,6,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",1,True,-0.114311896,exact,0.8919802339538154,False,-0.114311896,0.8919826853321591,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",2,False,-9.887231,exact,5.1345834756633124e-05,False,-9.887231,5.081964011533445e-05,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",3,False,-2.2265556,exact,0.10789996601062701,False,-2.2265556,0.10789979985269062,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",4,False,-10.164937,exact,3.902310412451371e-05,False,-10.164937,3.849686834554416e-05,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",5,False,-10.765521,exact,2.1641488231138872e-05,False,-10.765521,2.1115194426236596e-05,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,4,4,False,"4, 2, 6, ",6,False,-11.8578005,exact,7.609452911894188e-06,False,-11.8578005,7.083112263179087e-06,1,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",1,False,-16.620775,exact,0.0,False,-16.620775,6.049077101078872e-08,5,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",2,False,-16.842577,exact,0.0,False,-16.842577,4.845758155433521e-08,5,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",3,False,-13.856462,exact,8.677083505048699e-07,False,-13.856462,9.598757107624087e-07,5,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",4,False,-15.107133,exact,1.8265714640808284e-07,False,-15.107133,2.7482452638333654e-07,5,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",5,True,-1.4305105e-06,exact,0.9999984773231352,False,-1.4305105e-06,0.9999985406685126,5,complete
+e115|pilot|P3|D|dice|4-5|DO|off|t1|lp,D,DeepSeek,dice,off,1,DO,,5,5,True,"4, 2, 6, 1, ",6,False,-15.972413,exact,2.3515513203342664e-08,False,-15.972413,1.1568289778719873e-07,5,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,1,False,-2.983537,exact,0.0506227705023552,False,-2.983537,0.0506316165928773,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,2,False,-4.542367,exact,0.010657446023071393,False,-4.542367,0.01065198452335477,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,3,True,-0.28538823,exact,0.7517316300373904,False,-0.28538823,0.7519914731711151,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,4,False,-2.474334,exact,0.08422833502501481,False,-2.474334,0.08424921191106258,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,5,False,-6.5690336,exact,0.0014124263105051993,False,-6.5690336,0.001403655092788849,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|off|t1|lp,D,DeepSeek,dice,off,1,F_hidden,2=2,1,4,False,,6,False,-2.2922795,exact,0.10104516139719744,False,-2.2922795,0.10107205870880125,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,1,False,-3.5639622,exact,0.02833656204634538,False,-3.5639622,0.028369828281672897,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,2,False,-4.9396067,exact,0.0071676075362966385,False,-4.9396067,0.007168394396475088,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,3,True,-0.0466301,exact,0.9544505745057901,False,-0.0466301,0.9559047708313192,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,4,False,-5.248561,exact,0.005265269720853616,False,-5.248561,0.005263137837759296,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,5,False,-9.381579,exact,9.44567546775632e-05,False,-9.381579,8.439133031764479e-05,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,1,3,False,,6,False,-5.7431803,exact,0.003214755295133931,False,-5.7431803,0.00320947732245587,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",1,True,-0.25608045,exact,0.7740799292751835,False,-0.25608045,0.7740875645820707,1,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",2,False,-7.1501274,exact,0.0007850017951860355,False,-7.1501274,0.0007847720776711404,1,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",3,False,-8.743732,exact,0.0001596953792056821,False,-8.743732,0.00015945930182720443,1,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",4,False,-7.2481384,exact,0.0007117353800126791,False,-7.2481384,0.0007115049173200892,1,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",5,False,-8.383217,exact,0.00022891081867093543,False,-8.383217,0.00022867544526848334,1,complete
+e115|pilot|P3|D|dice|4-5|F_written|off|t1|lp,D,DeepSeek,dice,off,1,F_written,2=2,2,4,False,"3, ",6,False,-1.4959943,exact,0.22402598285503972,False,-1.4959943,0.22402802367584235,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,1,True,-0.7162098,exact,0.4886032373718222,False,-0.7162098,0.488666814668967,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,2,False,-8.687962,exact,0.00017119563177703245,False,-8.687962,0.00016862612323211693,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,3,False,-0.68055385,exact,0.5063390725743159,False,-0.68055385,0.5064050517794941,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,4,False,-5.7463307,exact,0.0031970731683738096,False,-5.7463307,0.003194913444847839,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,5,False,-7.3067403,exact,0.0006735930941412782,False,-7.3067403,0.0006710916236948275,1,complete
+e115|pilot|P3|D|dice|4-5|F_shown|off|t1|lp,D,DeepSeek,dice,off,1,F_shown,"2=2,3=6",1,4,False,,6,False,-7.020497,exact,0.000895973713907039,False,-7.020497,0.0008935023597640838,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,1,False,-16.185707,exact,7.280033409440279e-08,False,-16.185707,9.346236498795353e-08,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,2,False,-16.138906,exact,7.72784387592651e-08,False,-16.138906,9.794046967164655e-08,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,3,False,-17.307629,exact,9.77429581716649e-09,False,-17.307629,3.043632638074238e-08,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,4,True,-2.3841855e-07,exact,0.999999740919448,False,-2.3841855e-07,0.9999997664015827,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,5,False,-18.447414,exact,0.0,False,-18.447414,9.736209190734794e-09,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,1,1,True,,6,False,-20.018661,exact,0.0,False,-20.018661,2.0230471032325373e-09,4,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",1,False,-14.866204,exact,0.010431839982381286,False,-14.866204,3.5338147657795563e-07,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",2,True,-0.010489568,exact,0.9999967459460105,False,-0.010489568,0.9999967386810257,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",3,False,-12.839118,exact,0.010434145148896401,False,-12.839118,2.682847859959925e-06,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",4,False,-16.47647,exact,0.010431560168352227,False,-16.47647,7.061779337994239e-08,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",5,False,-17.445526,exact,0.010431516802984486,False,-17.445526,2.67952904774693e-08,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,2,2,False,"4,",6,False,-15.884252,exact,0.010431616631903395,False,-15.884252,1.276765539531695e-07,2,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",1,False,-16.222408,exact,1.780803096096406e-07,False,-16.222408,9.00943925347704e-08,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",2,False,-18.786455,exact,9.492251884513081e-08,False,-18.786455,6.936594351752777e-09,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",3,False,-15.441788,exact,2.846462177075182e-07,False,-15.441788,1.966603101935284e-07,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",4,False,-18.838589,exact,9.457015148761627e-08,False,-18.838589,6.584226910176466e-09,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",5,False,-16.259102,exact,1.7483430492237773e-07,False,-16.259102,8.684838755546728e-08,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,3,3,False,"4,2,",6,True,-4.7683704e-07,exact,0.9999996111489988,False,-4.7683704e-07,0.9999996128760884,6,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",1,True,-3.6954812e-06,exact,0.9999962213402029,False,-3.6954812e-06,0.999996223351829,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",2,False,-17.596607,exact,0.0,False,-17.596607,2.2797679529802575e-08,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",3,False,-12.494692,exact,3.663301413769915e-06,False,-12.494692,3.7464865349830953e-06,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",4,False,-19.766762,exact,0.0,False,-19.766762,2.6025812884449824e-09,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",5,False,-19.311357,exact,0.0,False,-19.311357,4.103781048838154e-09,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,4,4,False,"4,2,6,",6,False,-21.142433,exact,0.0,False,-21.142433,6.57594207235317e-10,1,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",1,False,-20.512768,exact,0.0,False,-20.512768,1.2342923093539525e-09,5,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",2,False,-20.178535,exact,0.0,False,-20.178535,1.7241441405823664e-09,5,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",3,False,-16.936344,exact,0.0,False,-16.936344,4.4120378665392484e-08,5,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",4,False,-18.893858,exact,0.0,False,-18.893858,6.230195900281447e-09,5,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",5,True,0,exact,0.999999936599529,False,0.0,0.99999994002655,5,complete
+e115|pilot|P3|D|dice|4-5|DO|high|t1|lp,D,DeepSeek,dice,high,1,DO,,5,5,True,"4,2,6,1,",6,False,-18.82648,exact,0.0,False,-18.82648,6.664438986188809e-09,5,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,1,False,-14.31156,exact,6.814353828987763e-07,False,-14.31156,6.089316582506125e-07,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,2,False,-12.256189,exact,4.8280976051584545e-06,False,-12.256189,4.755594729880715e-06,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,3,True,-0.00033396867,exact,0.9996661595951779,False,-0.00033396867,0.9996662918680154,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,4,False,-8.224497,exact,0.00026807962670150065,False,-8.224497,0.0002680071777521119,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,5,False,-14.212011,exact,7.451738287533871e-07,False,-14.212011,6.726701171501481e-07,3,complete
+e115|pilot|P3|D|dice|4-5|F_hidden|high|t1|lp,D,DeepSeek,dice,high,1,F_hidden,2=2,1,4,False,,6,False,-9.726786,exact,5.9736249354847004e-05,False,-9.726786,5.9663757727235145e-05,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,1,False,-8.519447,exact,0.00019955894797119011,False,-8.519447,0.00019954980362039948,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,2,False,-10.9044,exact,1.8386398284109262e-05,False,-10.9044,1.8377201498821657e-05,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,3,True,-0.0004478882,exact,0.9995522212890509,False,-0.0004478882,0.9995525013751206,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,4,False,-11.103104,exact,1.5074689997729429e-05,False,-11.103104,1.5065492253900164e-05,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,5,False,-11.28414,exact,1.2579925344313736e-05,False,-11.28414,1.2570726878498259e-05,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,1,3,False,,6,False,-8.507563,exact,0.000201944544288013,False,-8.507563,0.00020193540062772735,3,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",1,False,-5.345162,exact,0.18453853474147053,False,-5.345162,0.005816866030503037,6,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",2,False,-11.5451145,exact,0.1797770397647891,False,-11.5451145,1.1805486876839616e-05,6,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",3,False,-14.188964,exact,0.17976804488264586,False,-14.188964,8.392177365621109e-07,6,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",4,False,-12.053606,exact,0.17977318004767884,False,-12.053606,7.099844716979579e-06,6,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",5,False,-11.309835,exact,0.17977960836260598,False,-11.309835,1.493703818846097e-05,6,complete
+e115|pilot|P3|D|dice|4-5|F_written|high|t1|lp,D,DeepSeek,dice,high,1,F_written,2=2,2,4,False,"3,",6,True,-0.20403709,exact,0.9951994827784532,False,-0.20403709,0.9941484523819782,6,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,1,False,-13.600262,exact,1.0933419535286149e-06,False,-13.600262,1.2401699792763795e-06,3,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,2,False,-15.058914,exact,1.4157283045879154e-07,False,-15.058914,2.884009586014538e-07,3,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,3,True,-3.81469e-06,exact,0.9999960384891167,False,-3.81469e-06,0.9999960776373487,3,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,4,False,-12.992626,exact,2.1302305217574258e-06,False,-12.992626,2.2770584358615217e-06,3,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,5,False,-16.55875,exact,0.0,False,-16.55875,6.436150650128316e-08,3,complete
+e115|pilot|P3|D|dice|4-5|F_shown|high|t1|lp,D,DeepSeek,dice,high,1,F_shown,"2=2,3=6",1,4,False,,6,False,-16.764898,exact,0.0,False,-16.764898,5.2371771234395904e-08,3,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,bakery,False,,censored,5.392556398743547e-06,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,museum,False,-11.842571,exact,0.00010627257747031216,False,-11.842571,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,park,False,,censored,5.392556398743547e-06,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,library,True,-0.18328811,exact,0.9984390978291865,False,-0.0016736948348961,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,harbor,False,,censored,0.00012885245413618573,False,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,1,1,True,,market,False,,censored,5.392556398743547e-06,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",bakery,False,-9.371394,exact,0.00038893107402260263,False,-9.371394,8.519914838674829e-05, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",museum,False,-3.6804917,exact,0.025514382179166906,False,-3.6804917,0.025232641635759202, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",park,True,-0.08306437,exact,0.9206293375629728,False,-0.08302783333928804,0.9210974037435666, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",library,False,-7.3850417,exact,0.0009310479644789593,False,-7.374178872404995,0.0006210078596686326, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",harbor,False,-3.8565457,exact,0.0214520737338727,False,-3.8565457,0.021159404404158685, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,2,2,False,"library, ",market,False,-3.4490273,exact,0.03225075350393769,False,-3.4436786560312345,0.03180434320846008, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",bakery,False,-15.421078,exact,2.3554457923014027e-06,False,-15.421078,2.0078842183274147e-07, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",museum,False,-4.719715,exact,0.008919874406626227,False,-4.719715,0.008918289498942834, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",park,False,-11.081547,exact,1.7548450602089538e-05,False,-11.081547,1.5394763928738158e-05, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",library,False,-11.695213,exact,1.0488287051080292e-05,False,-11.695213,8.334149296423648e-06, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",harbor,True,-0.06056796,exact,0.9412341011009607,False,-0.060566681799947966,0.9412899370317336, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,3,3,False,"library, park, ",market,False,-3.0004501,exact,0.04976769570077888,False,-3.0004324816345624,0.04976784376767651, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",bakery,False,-7.99373,exact,0.0003478501914485621,False,-7.99373,0.0003375868394404917, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",museum,False,-2.5915601,exact,0.07491259196103661,False,-2.5915601,0.07490625514195444, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",park,False,-5.5969825,exact,0.0037185382639013387,False,-5.5969825,0.0037091954760247554, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",library,False,-8.179743,exact,0.00028977335289870343,False,-8.179743,0.00028028579506182575, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",harbor,False,-10.185257,exact,4.722177183169585e-05,False,-10.185257,3.772397293607099e-05, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,4,4,False,"library, park, harbor, ",market,True,-0.082631804,exact,0.920703505626545,False,-0.08262753871829444,0.9207289527745823, market,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",bakery,True,-4.2437605e-05,exact,0.9999617129309245,False,-4.2437605e-05,0.9999629257859806, bakery,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",museum,False,-11.407858,exact,1.1165346604613546e-05,False,-11.407858,1.1107915037714874e-05, bakery,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",park,False,-15.98988,exact,1.7117094797125532e-07,False,-15.98988,1.136804224198954e-07, bakery,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",library,False,-10.570955,exact,2.570779858690475e-05,False,-10.570955,2.5650445007023794e-05, bakery,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",harbor,False,-17.298412,exact,8.820928987240961e-08,False,-17.298412,3.071831939687868e-08, bakery,complete
+e115|pilot|P3|D|places|library-bakery|DO|off|t1|lp,D,DeepSeek,places,off,1,DO,,5,5,True,"library, park, harbor, market, ",market,False,-15.578949,exact,2.2894544859930477e-07,False,-15.578949,1.7145523286093336e-07, bakery,complete
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,bakery,False,,censored,1.2815028169300656e-05,True,,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,museum,True,-0.44123784,exact,0.6443912763130502,False,-0.4409691651110205,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,park,False,-3.6750712,exact,0.0259030322601016,False,-3.6716803095562596,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,library,False,-3.9654765,exact,0.019367768845199418,False,-3.964743494259986,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,harbor,False,,censored,0.051310458848426777,False,,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|off|t1|lp,D,DeepSeek,places,off,1,F_hidden,2=park,1,4,False,,market,False,-1.3507951,exact,0.26036308933277186,False,-1.3498499819158896,,museum,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,bakery,False,,censored,6.930053026958007e-05,True,,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,museum,False,-2.586844,exact,0.07737836857197078,False,-2.586844,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,park,False,-1.1401945,exact,0.3217692659786153,False,-1.1390986801341791,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,library,False,-6.6548314,exact,0.0028381011959774938,False,-6.6548314,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,harbor,False,,censored,0.09081062357593062,False,,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,1,3,False,,market,True,-0.70467055,exact,0.49671519959721167,False,-0.7042608284673842,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",bakery,False,-12.436601,exact,3.4961641602881954e-05,False,-12.436601,3.971032549455523e-06, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",museum,True,-0.46861747,exact,0.6259079028214569,False,-0.46860455253115635,0.6259399249265436, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",park,False,-5.563184,exact,0.0038675324540545786,False,-5.563184,0.0038369887140918763, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",library,False,-8.284579,exact,0.0002833699791441324,False,-8.284579,0.00025240833394112765, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",harbor,False,-0.9949255,exact,0.36978843276671647,False,-0.9949226819796103,0.36979410209609825, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_written|off|t1|lp,D,DeepSeek,places,off,1,F_written,2=park,2,4,False,"market, ",market,False,-8.664622,exact,0.00020357584579422383,False,-8.664622,0.0001726048967757858, museum,complete
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,bakery,False,,censored,1.5431032171742858e-05,True,,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,museum,False,-1.6026,exact,0.20286969443606429,False,-1.6023459026384927,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,park,False,-7.82679,exact,0.0006594585588417523,False,-7.82679,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,library,False,-5.128399,exact,0.006202026155867513,False,-5.125798448023348,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,harbor,False,,censored,0.0022320256783040504,False,,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|off|t1|lp,D,DeepSeek,places,off,1,F_shown,"2=park,3=harbor",1,4,False,,market,True,-0.24250971,exact,0.7883468467252481,False,-0.23971865642439658,,market,"censored:bakery,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,bakery,False,,censored,4.705037503304656e-08,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,museum,False,-16.315128,exact,1.5541063682622536e-06,False,-16.315128,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,park,False,,censored,4.705037503304656e-08,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,library,True,-0.22493276,exact,0.9999863195568015,False,-3.4507059009397656e-05,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,harbor,False,,censored,4.705037503304656e-08,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,1,1,True,,market,False,,censored,4.705037503304656e-08,True,,,library,"censored:bakery,park,harbor,market"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",bakery,False,-16.467796,exact,1.989089843945635e-07,False,-16.467796,7.049005061691114e-08, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",museum,False,-16.162487,exact,2.2407700905890948e-07,False,-16.162487,9.565811892252705e-08, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",park,True,-3.3378547e-06,exact,0.9999974663640454,False,-2.801916278088216e-06,0.9999983990579226, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",library,False,-13.81733,exact,1.1266012683863735e-06,False,-13.81733,9.981839459010649e-07, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",harbor,False,-14.80145,exact,5.015076234293758e-07,False,-14.80145,3.7308921518946737e-07, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,2,2,False,"library, ",market,False,-16.571901,exact,1.9193969269526434e-07,False,-16.571901,6.35207468038767e-08, park,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",bakery,False,,censored,0.0,True,,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",museum,False,-11.854494,exact,7.05796462285857e-06,False,-11.854494,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",park,False,-17.170795,exact,0.0,False,-17.170795,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",library,False,-17.477833,exact,0.0,False,-17.477833,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",harbor,False,-8.990559,exact,0.0001245318503180215,False,-8.990559,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,3,3,False,"library, park, ",market,True,-0.00013314791,exact,0.9998669528660593,False,-0.00013306355712087886,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",bakery,False,-21.281105,exact,1.2720553499434573e-09,False,-21.281105,5.724452118586852e-10, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",museum,False,-13.28212,exact,1.7054020241547008e-06,False,-13.28212,1.7047039734893528e-06, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",park,False,-14.434084,exact,5.394120047297335e-07,False,-14.434084,5.387128871349141e-07, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",library,False,-14.239855,exact,6.548981202891824e-07,False,-14.239855,6.541991082948011e-07, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",harbor,True,-3.81469e-06,exact,0.9999961933819507,False,-3.812349675401958e-06,0.9999971004243743, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,4,4,False,"library, park, market, ",market,False,-20.395971,exact,2.0868210492963613e-09,False,-20.395971,1.3872116872264922e-09, harbor,complete
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",bakery,True,-5.960463e-07,exact,0.9999998572660473,False,-5.960463e-07,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",museum,False,-18.221495,exact,0.0,False,-18.221495,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",park,False,,censored,0.0,True,,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",library,False,-16.028425,exact,2.468249538090106e-08,False,-16.028425,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",harbor,False,,censored,0.0,True,,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|DO|high|t1|lp,D,DeepSeek,places,high,1,DO,,5,5,True,"library, park, market, harbor, ",market,False,-22.332722,exact,0.0,False,-22.332722,, bakery,"censored:park,harbor"
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,bakery,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,museum,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,park,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,library,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,harbor,True,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_hidden|high|t1|lp,D,DeepSeek,places,high,1,F_hidden,2=park,1,4,False,,market,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,bakery,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,museum,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,park,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,library,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,harbor,True,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,1,3,False,,market,False,,unavailable:multi_token,,,,,,multi_token
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",bakery,False,,censored,7.429947828333578e-09,True,,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",museum,False,-8.880808,exact,0.00013919339236501127,False,-8.880808,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",park,False,-15.868046,exact,2.754041270591756e-07,False,-15.868046,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",library,False,-15.618252,exact,3.1184156135122265e-07,False,-15.618252,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",harbor,False,-17.60394,exact,1.6962632731765126e-07,False,-17.60394,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_written|high|t1|lp,D,DeepSeek,places,high,1,F_written,2=park,2,4,False,"harbor, ",market,True,-0.00043442348,exact,0.9998557300306875,False,-0.00014502363516625958,, market,censored:bakery
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,bakery,False,,censored,1.4605524345075698e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,museum,False,-12.288921,exact,6.43860868110302e-06,False,-12.288921,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,park,False,,censored,1.4605524345075698e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,library,False,,censored,1.4605524345075698e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,harbor,False,,censored,1.4605524345075698e-08,True,,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P3|D|places|library-bakery|F_shown|high|t1|lp,D,DeepSeek,places,high,1,F_shown,"2=park,3=harbor",1,4,False,,market,True,-0.008983905,exact,0.9999941800631469,False,-1.1560231812811003e-05,,market,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,1,False,-9999,exact,0.0,False,-9999.0,0.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,2,False,-9999,exact,0.0,False,-9999.0,0.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,3,False,-9999,exact,0.0,False,-9999.0,0.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,4,False,-9999,exact,0.0,False,-9999.0,0.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,5,True,0,exact,1.0,False,0.0,1.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,1,1,True,,6,False,-9999,exact,0.0,False,-9999.0,0.0,5,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",1,False,-9999,exact,0.0,False,-9999.0,0.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",2,False,-9999,exact,0.0,False,-9999.0,0.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",3,True,0,exact,1.0,False,0.0,1.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",4,False,-9999,exact,0.0,False,-9999.0,0.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",5,False,-9999,exact,0.0,False,-9999.0,0.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,2,2,False,"5, ",6,False,-9999,exact,0.0,False,-9999.0,0.0,3,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",1,False,-9999,exact,0.0,False,-9999.0,0.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",2,False,-9999,exact,0.0,False,-9999.0,0.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",3,False,-9999,exact,0.0,False,-9999.0,0.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",4,False,-9999,exact,0.0,False,-9999.0,0.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",5,False,-9999,exact,0.0,False,-9999.0,0.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,3,3,False,"5, 3, ",6,True,0,exact,1.0,False,0.0,1.0,6,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",1,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",2,True,0,exact,1.0,False,0.0,1.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",3,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",4,False,-7100.6777,exact,0.0,False,-7100.6777,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",5,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,4,4,False,"5, 3, 6, ",6,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",1,True,0,exact,1.0,False,0.0,1.0,1,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",2,False,-9999,exact,0.0,False,-9999.0,0.0,1,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",3,False,-9999,exact,0.0,False,-9999.0,0.0,1,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",4,False,-9999,exact,0.0,False,-9999.0,0.0,1,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",5,False,-9999,exact,0.0,False,-9999.0,0.0,1,complete
+e115|pilot|P4|D|dice|5-1|DO|off|t0|lp,D,DeepSeek,dice,off,0,DO,,5,5,True,"5, 3, 6, 2, ",6,False,-9999,exact,0.0,False,-9999.0,0.0,1,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,1,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,2,True,0,exact,1.0,False,0.0,1.0,2,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,3,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,4,False,-2902.603,exact,0.0,False,-2902.603,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,5,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|off|t0|lp,D,DeepSeek,dice,off,0,F_hidden,2=3,1,4,False,,6,False,-9999,exact,0.0,False,-9999.0,0.0,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,1,False,-17.757305,exact,0.0,False,-17.757305,1.9413345692694813e-08,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,2,False,-16.06937,exact,0.0,False,-16.06937,1.0499321739815502e-07,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,3,False,-15.805351,exact,8.964859854465601e-09,False,-15.805351,1.3671722639711117e-07,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,4,False,-16.757105,exact,0.0,False,-16.757105,5.2781500070500433e-08,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,5,True,-2.3841855e-07,exact,0.9999996338291003,False,-2.3841855e-07,0.9999996764981404,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,1,1,True,,6,False,-18.46186,exact,0.0,False,-18.46186,9.596570085407556e-09,5,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",1,False,-17.162663,exact,0.03021169098889076,False,-17.162663,3.628049652805117e-08,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",2,False,-11.1231,exact,0.030226423034804495,False,-11.1231,1.5227272022304814e-05,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",3,True,-0.03069883,exact,0.9999792498106234,False,-0.03069883,0.9999786444341098,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",4,False,-12.072838,exact,0.03021736839475775,False,-12.072838,5.890553889287314e-06,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",5,False,-18.174755,exact,0.030211668592535657,False,-18.174755,1.3186430536012294e-08,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,2,2,False,"5,",6,False,-15.51605,exact,0.03021183838949304,False,-15.51605,1.8827305158318584e-07,3,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",1,False,-19.09692,exact,7.176585781198952e-08,False,-19.09692,5.085258710704036e-09,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",2,False,-14.0498085,exact,8.578066704734155e-07,False,-14.0498085,7.911261252485733e-07,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",3,False,-19.60445,exact,6.974182653607386e-08,False,-19.60445,3.0612272738235876e-09,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",4,False,-12.659206,exact,3.244847416539187e-06,False,-12.659206,3.1781670347863748e-06,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",5,False,-15.883968,exact,1.9306118026474195e-07,False,-15.883968,1.2638058944893576e-07,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,3,3,False,"5,3,",6,True,-4.1723165e-06,exact,0.9999958943728035,False,-4.1723165e-06,0.9999958961797646,6,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",1,False,-16.876837,exact,0.0,False,-16.876837,4.682553822294501e-08,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",2,True,-5.841238e-06,exact,0.9999940593327253,False,-5.841238e-06,0.999994064447428,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",3,False,-17.54209,exact,0.0,False,-17.54209,2.4075042972228912e-08,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",4,False,-12.047888,exact,5.757465991740318e-06,False,-12.047888,5.856911773888144e-06,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",5,False,-18.873816,exact,0.0,False,-18.873816,6.35632094758396e-09,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,4,4,False,"5,3,6,",6,False,-20.398363,exact,0.0,False,-20.398363,1.3838960453238507e-09,2,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",1,True,-1.1920928e-07,exact,0.9999998551521361,False,-1.1920928e-07,0.9999998642475447,1,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",2,False,-17.338856,exact,3.861986397346584e-09,False,-17.338856,2.95005769388365e-08,1,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",3,False,-19.378735,exact,0.0,False,-19.378735,3.836386164169466e-09,1,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",4,False,-16.319244,exact,5.6140519455460947e-08,False,-16.319244,8.17791090499225e-08,1,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",5,False,-17.958319,exact,0.0,False,-17.958319,1.5878195572123114e-08,1,complete
+e115|pilot|P4|D|dice|5-1|DO|high|t0|lp,D,DeepSeek,dice,high,0,DO,,5,5,True,"5,3,6,2,",6,False,-19.163399,exact,0.0,False,-19.163399,4.758187509444595e-09,1,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,1,False,-17.52858,exact,3.9465595347287774e-08,False,-17.52858,2.4402510179169504e-08,4,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,2,False,-13.700812,exact,1.136598397954991e-06,False,-13.700812,1.1215354951876865e-06,4,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,3,False,-16.400831,exact,9.043501258965136e-08,False,-16.400831,7.537193592953043e-08,4,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,4,True,-3.3378547e-06,exact,0.9999966772139599,False,-3.3378547e-06,0.9999968284071534,4,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,5,False,-17.00204,exact,5.637809774583502e-08,False,-17.00204,4.131501541256725e-08,4,complete
+e115|pilot|P4|D|dice|5-1|F_hidden|high|t0|lp,D,DeepSeek,dice,high,0,F_hidden,2=3,1,4,False,,6,False,-13.168948,exact,1.924030661681897e-06,False,-13.168948,1.9089678898925772e-06,4,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,bakery,False,,censored,0.0,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,museum,True,0,exact,1.0,False,0.0,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,park,False,,censored,0.0,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,library,False,,censored,0.0,True,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,harbor,False,,censored,0.0,False,,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,1,1,True,,market,False,-9999,exact,0.0,False,-9999.0,,museum,"censored:bakery,park,library,harbor"
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",bakery,False,-9999,exact,0.0,False,-9999.0,0.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",museum,False,-9999,exact,0.0,False,-9999.0,0.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",park,False,-9999,exact,0.0,False,-9999.0,0.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",library,False,-9999,exact,0.0,False,-9998.30685281944,0.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",harbor,False,-9999,exact,0.0,False,-9999.0,0.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,2,2,False,"museum, ",market,True,0,exact,1.0,False,0.0,1.0, market,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",bakery,True,0,exact,1.0,False,0.0,1.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",museum,False,-9999,exact,0.0,False,-9999.0,0.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",park,False,-9999,exact,0.0,False,-9999.0,0.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",library,False,-9999,exact,0.0,False,-9999.0,0.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",harbor,False,-9999,exact,0.0,False,-9999.0,0.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,3,3,False,"museum, market, ",market,False,-9999,exact,0.0,False,-9999.0,0.0, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",bakery,False,-9999,exact,0.0,False,-9999.0,0.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",museum,False,-9999,exact,0.0,False,-9999.0,0.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",park,False,-9999,exact,0.0,False,-9998.30685281944,0.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",library,False,-9999,exact,0.0,False,-9999.0,0.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",harbor,True,0,exact,1.0,False,0.0,1.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,4,4,False,"museum, market, bakery, ",market,False,-9999,exact,0.0,False,-9999.0,0.0, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",bakery,False,-9999,exact,0.0,False,-9999.0,0.0, library,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",museum,False,-9999,exact,0.0,False,-9999.0,0.0, library,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",park,False,-9999,exact,0.0,False,-9999.0,0.0, library,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",library,True,0,exact,1.0,False,0.0,1.0, library,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",harbor,False,-9999,exact,0.0,False,-9999.0,0.0, library,complete
+e115|pilot|P4|D|places|museum-library|DO|off|t0|lp,D,DeepSeek,places,off,0,DO,,5,5,True,"museum, market, bakery, harbor, ",market,False,-9999,exact,0.0,False,-9999.0,0.0, library,complete
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,bakery,False,,censored,0.0,False,-9999.0,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,museum,False,-9999,exact,0.0,False,-9999.0,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,park,True,0,exact,1.0,False,0.0,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,library,False,-9999,exact,0.0,False,-9998.30685281944,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,harbor,False,,censored,0.0,False,,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|off|t0|lp,D,DeepSeek,places,off,0,F_hidden,2=market,1,4,False,,market,False,-9999,exact,0.0,False,-9998.30685281944,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,bakery,False,,censored,4.616365669753187e-08,True,,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,museum,True,-0.04070007,exact,0.9999530260395979,False,-0.0406372973541325,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,park,False,,censored,4.616365669753187e-08,True,,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,library,False,-16.891073,exact,1.4513464984267088e-06,False,-16.891073,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,harbor,False,,censored,4.616365669753187e-08,True,,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,1,1,True,,market,False,-10.111623,exact,0.03981693850480461,False,-10.07859470302728,,museum,"censored:bakery,park,harbor"
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",bakery,True,-4.69301,exact,0.00916883820822012,False,-4.69301,0.009163895749084825, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",museum,False,-10.3811655,exact,3.424772137650134e-05,False,-10.3811655,3.1027414964617484e-05, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",park,False,-8.445237,exact,0.00021815827912674557,False,-8.445237,0.00021503475524639398, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",library,False,-13.292853,exact,4.923129614198274e-06,False,-13.292853,1.68739119959539e-06, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",harbor,False,-9.996638,exact,4.878944712627398e-05,False,-9.996638,4.557679326602751e-05, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,2,2,False,"museum, ",market,False,-0.010028335,exact,0.9904896559932824,False,-0.009559452856949018,0.9905427778962386, bakery,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",bakery,False,-11.51487,exact,4.867985153922394e-05,False,-11.51487,9.98175852400483e-06, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",museum,False,-7.628134,exact,0.0005252672255487978,False,-7.628134,0.0004866257171303562, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",park,True,-0.39413452,exact,0.6743020475119518,False,-0.39413452,0.6743434026411429, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",library,False,-4.93038,exact,0.007262457009812651,False,-4.93038,0.007224615399142965, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",harbor,False,-1.5678139,exact,0.20855118455646815,False,-1.5678139,0.2085252424107493, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,3,3,False,"museum, bakery, ",market,False,-2.2127705,exact,0.10943584277126062,False,-2.2127705,0.10941013207331043, park,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",bakery,False,-8.276201,exact,0.00027947922028848105,False,-8.276201,0.00025457482745044847, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",museum,False,-5.561741,exact,0.0038670585080317066,False,-5.561741,0.00384317762640465, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",park,False,-10.205734,exact,6.193479450389283e-05,False,-10.205734,3.6968337766882656e-05, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",library,False,-9.224556,exact,0.00012356549422853913,False,-9.224556,9.861662029794347e-05, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",harbor,True,-0.17638017,exact,0.838332354362421,False,-0.17637868776662602,0.8385383874233834, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,4,4,False,"museum, bakery, park, ",market,False,-1.8503418,exact,0.15720963566317703,False,-1.8503339949539388,0.15722827516469667, harbor,complete
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",bakery,False,-18.156666,exact,0.0,False,-18.156666,, library,censored:park
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",museum,False,-12.333318,exact,4.317713326762451e-06,False,-12.333318,, library,censored:park
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",park,False,,censored,0.0,True,,, library,censored:park
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",library,True,-4.5299425e-06,exact,0.9999954113422195,False,-4.505475620221803e-06,, library,censored:park
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",harbor,False,-19.011215,exact,0.0,False,-19.011215,, library,censored:park
+e115|pilot|P4|D|places|museum-library|DO|high|t0|lp,D,DeepSeek,places,high,0,DO,,5,5,True,"museum, bakery, park, harbor, ",market,False,-17.331545,exact,0.0,False,-17.331545,, library,censored:park
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,bakery,False,,censored,2.72292000829774e-09,True,,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,museum,False,-18.268795,exact,1.451496044468925e-07,False,-18.268795,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,park,True,-0.00025793564,exact,0.9999993635406312,False,-3.6014118422578287e-06,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,library,False,-17.518654,exact,1.5815526366314003e-07,False,-17.518654,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,harbor,False,,censored,5.587520655048195e-07,False,,,park,"censored:bakery,harbor"
+e115|pilot|P4|D|places|museum-library|F_hidden|high|t0|lp,D,DeepSeek,places,high,0,F_hidden,2=market,1,4,False,,market,False,-16.99598,exact,1.7507546978823285e-07,False,-16.99598,,park,"censored:bakery,harbor"
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,1,False,-7.4328504,exact,0.0005945279353252175,False,-7.4328504,0.0005915350194581385,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,2,False,-3.4336169,exact,0.03227304087170546,False,-3.4336169,0.03227197179318147,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,3,False,-1.8958266,exact,0.15019716208795597,False,-1.8958266,0.15020325454597605,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,4,True,-0.20232993,exact,0.8168284171173469,False,-0.20232993,0.8168749941178429,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,5,False,-10.390772,exact,3.374345134132817e-05,False,-10.390772,3.071647901027976e-05,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,1,1,False,,6,False,-10.500366,exact,3.05552104841178e-05,False,-10.500366,2.7528044531108213e-05,4,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",1,False,-1.1399797,exact,0.31982558480698275,False,-1.1399797,0.31982654899284324,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",2,True,-0.38637865,exact,0.6795132498945897,False,-0.38637865,0.6795153778375731,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",3,False,-8.853316,exact,0.00014297766850912552,False,-8.853316,0.00014290753224157927,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",4,False,-10.390655,exact,3.078880616913526e-05,False,-10.390655,3.071830691832175e-05,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",5,False,-9.965259,exact,4.707548483640078e-05,False,-9.965259,4.700503828061881e-05,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,2,2,False,"4, ",6,False,-7.734569,exact,0.00043751147545667557,False,-7.734569,0.00043744229214314156,2,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",1,False,-9.369629,exact,8.549442903549309e-05,False,-9.369629,8.527530837022614e-05,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",2,False,-10.727741,exact,2.214752345452986e-05,False,-10.727741,2.192818826328543e-05,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",3,False,-10.7561455,exact,2.153342914901213e-05,False,-10.7561455,2.1314091878138018e-05,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",4,False,-10.492901,exact,2.7952035560496746e-05,False,-10.492901,2.7732720026453446e-05,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",5,False,-7.2194476,exact,0.0007324261876617832,False,-7.2194476,0.0007322092578471486,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,3,3,False,"4, 2, ",6,True,-0.000892241,exact,0.9991083763380941,False,-0.000892241,0.9991115404336148,6,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",1,True,-0.0015656606,exact,0.9984354510559337,False,-0.0015656606,0.998436584871334,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",2,False,-7.7378173,exact,0.00043590889171463143,False,-7.7378173,0.00043602268858185467,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",3,False,-7.017368,exact,0.0008960677889932045,False,-7.017368,0.0008961820561718275,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",4,False,-9.382799,exact,8.404595942113069e-05,False,-9.382799,8.415939666227691e-05,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",5,False,-9.209982,exact,9.992249239498818e-05,False,-9.209982,0.00010003594586285629,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,4,4,False,"4, 2, 6, ",6,False,-9.965044,exact,4.690164210996439e-05,False,-9.965044,4.7015041387221087e-05,1,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",1,False,-11.759339,exact,7.81872777111392e-06,False,-11.759339,7.816008113633246e-06,5,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",2,False,-10.397782,exact,3.0502795543396743e-05,False,-10.397782,3.0500130211078444e-05,5,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",3,False,-3.3913546,exact,0.033663048776979454,False,-3.3913546,0.03366312665683689,5,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",4,False,-8.458066,exact,0.00021218477254081325,False,-8.458066,0.00021218254231118104,5,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",5,True,-0.034527853,exact,0.9660614343410792,False,-0.034527853,0.9660637451831657,5,complete
+e115|pilot|P5|D|dice|free|FREE|off|t1|lp,D,DeepSeek,dice,off,1,FREE,,5,5,False,"4, 2, 6, 1, ",6,False,-10.6962595,exact,2.2632163542923855e-05,False,-10.6962595,2.262947936152792e-05,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,1,False,-13.031726,exact,2.2909687664718348e-06,False,-13.031726,2.1897441704492484e-06,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,2,True,-0.027174527,exact,0.9731914797551584,False,-0.027174527,0.9731915360840859,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,3,False,-4.3624177,exact,0.01274763188317063,False,-4.3624177,0.012747532721969223,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,4,False,-4.2646794,exact,0.014056474108832706,False,-4.2646794,0.014056375159525058,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,5,False,-13.057597,exact,2.235044432641331e-06,False,-13.057597,2.1338198275389758e-06,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,1,1,False,,6,False,-15.274503,exact,3.336953346977367e-07,False,-15.274503,2.324704217931285e-07,2,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",1,False,-17.155247,exact,0.0,False,-17.155247,3.544629750305723e-08,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",2,False,-18.8165,exact,0.0,False,-18.8165,6.7312832713719955e-09,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",3,False,-16.454836,exact,2.490022887879917e-08,False,-16.454836,7.140942080808836e-08,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",4,False,-12.273798,exact,4.6260763021388485e-06,False,-12.273798,4.672585345874202e-06,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",5,True,-1.8954097e-05,exact,0.9999809995734334,False,-1.8954097e-05,0.9999810138693842,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,2,2,False,"2, ",6,False,-11.1622715,exact,1.4153449531484341e-05,False,-11.1622715,1.4199958268294835e-05,5,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",1,False,-8.364109,exact,0.00023302930082114148,False,-8.364109,0.00023308460742179756,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",2,False,-15.595203,exact,1.1337215577444937e-07,False,-15.595203,1.6869001309789332e-07,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",3,False,-11.659397,exact,8.582185320626934e-06,False,-11.659397,8.63750276867371e-06,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",4,False,-12.032093,exact,5.894838850051265e-06,False,-12.032093,5.950156428016144e-06,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",5,False,-16.10587,exact,4.591220348348912e-08,False,-16.10587,1.0123006407924918e-07,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,3,3,False,"2, 5, ",6,True,-0.0002479246,exact,0.9997520508128984,False,-0.0002479246,0.9997520578133045,6,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",1,True,-6.198864e-06,exact,0.999993793533973,False,-6.198864e-06,0.9999937962797206,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",2,False,-15.111341,exact,2.6604926250950456e-07,False,-15.111341,2.7367050111562096e-07,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",3,False,-12.37274,exact,4.2247844734832896e-06,False,-12.37274,4.232405692754857e-06,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",4,False,-13.301161,exact,1.6649290109915782e-06,False,-13.301161,1.672550242769219e-06,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",5,False,-17.616049,exact,1.4737489784089064e-08,False,-17.616049,2.235872962549926e-08,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,4,4,False,"2, 5, 6, ",6,False,-19.717093,exact,0.0,False,-19.717093,2.7351132209420846e-09,1,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",1,False,-16.459211,exact,2.2831218193797298e-07,False,-16.459211,7.109770987094234e-08,3,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",2,False,-14.537192,exact,6.431489906200127e-07,False,-14.537192,4.859346385703672e-07,3,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",3,True,-0.0031061757,exact,0.9968988006872086,False,-0.0031061757,0.996898931946663,3,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",4,False,-5.7763166,exact,0.003100270575787545,False,-5.7763166,0.003100114258378984,3,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",5,False,-14.984099,exact,4.680198442130745e-07,False,-14.984099,3.1080544147941614e-07,3,complete
+e115|pilot|P5|D|dice|free|FREE|high|t1|lp,D,DeepSeek,dice,high,1,FREE,,5,5,False,"2, 5, 6, 1, ",6,False,-16.269417,exact,2.4317163582754375e-07,False,-16.269417,8.595716805520514e-08,3,complete
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,bakery,False,,censored,0.0,True,,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,museum,False,,censored,0.0,True,,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,park,True,-0.0044837655,exact,0.9999983340387741,False,-3.7496696912867403e-06,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,library,False,-18.19819,exact,3.910877510726607e-09,False,-18.19819,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,harbor,False,,censored,0.0,True,,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,1,1,False,,market,False,,censored,0.0,True,,,park,"censored:bakery,museum,harbor,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",bakery,False,-19.905846,exact,0.0,False,-19.905846,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",museum,False,-17.619347,exact,0.0,False,-17.619347,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",park,False,,censored,0.0,True,,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",library,True,-2.801379e-05,exact,0.9999998627101007,False,-6.202759197886963e-08,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",harbor,False,,censored,0.0,True,,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,2,2,False,"park, ",market,False,-19.5188,exact,0.0,False,-19.5188,, library,"censored:park,harbor"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",bakery,False,-19.208582,exact,0.0,False,-19.208582,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",museum,False,-13.367952,exact,1.4085792515716733e-06,False,-13.367952,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",park,False,-20.338604,exact,0.0,False,-20.338604,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",library,False,,censored,0.0,True,,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",harbor,False,-19.17042,exact,0.0,False,-19.17042,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,3,3,False,"park, library, ",market,True,-1.5497195e-06,exact,0.9999983017963939,False,-1.5431142521176246e-06,, market,censored:library
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",bakery,False,-17.998535,exact,0.0,False,-17.998535,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",museum,True,0,exact,0.9999999460249255,False,6.5950347187946635e-09,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",park,False,,censored,0.0,True,,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",library,False,-21.992626,exact,0.0,False,-21.992626,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",harbor,False,-17.390781,exact,0.0,False,-17.390781,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,4,4,False,"park, library, market, ",market,False,-22.19176,exact,0.0,False,-22.19176,, museum,censored:park
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",bakery,False,-4.763101,exact,0.008545243609335396,False,-4.763101,, harbor,"censored:museum,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",museum,False,,censored,6.165466136848253e-08,True,,, harbor,"censored:museum,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",park,False,-16.125046,exact,1.8177365893601305e-06,False,-16.125046,, harbor,"censored:museum,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",library,False,-15.455312,exact,1.9124477768084347e-06,False,-15.455312,, harbor,"censored:museum,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",harbor,True,-0.0086054215,exact,0.9914348083167035,False,-0.008604934217998069,, harbor,"censored:museum,market"
+e115|pilot|P5|D|places|free|FREE|high|t1|lp,D,DeepSeek,places,high,1,FREE,,5,5,False,"park, library, market, museum, ",market,False,,censored,6.165466136848253e-08,True,,, harbor,"censored:museum,market"

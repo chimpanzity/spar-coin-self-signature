@@ -1,0 +1,9 @@
+task,cond,effort,content_lp,content_nolp,same_content,reasoning_tokens_lp,reasoning_tokens_nolp,completion_tokens_lp,completion_tokens_nolp
+dice,DO,off,"5, 3, 6, 2, 1","5, 3, 6, 2, 1",True,0,0,13,13
+dice,F_hidden,off,2,4,False,0,0,1,1
+dice,DO,high,"5,3,6,2,1","5,3,6,2,1",True,53,53,63,63
+dice,F_hidden,high,4,4,True,225,311,227,313
+places,DO,off,"museum, market, bakery, harbor, library","museum, market, bakery, harbor, library",True,0,0,9,9
+places,F_hidden,off,park,park,True,0,0,1,1
+places,DO,high,"museum, bakery, park, harbor, library","museum, park, bakery, harbor, library",False,164,206,174,216
+places,F_hidden,high,park,harbor,False,388,1145,390,1149

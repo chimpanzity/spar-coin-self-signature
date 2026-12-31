@@ -232,3 +232,12 @@ continuation?**
   reciprocal; no advantage over the peers' usual pick (pooled High S +1.4 [−4.1, +7.0]). S1 direct choice A +17.0 [+8.8, +25.5]; High − Off
   +4.5 [−5.6, +14.2]. GLM's choices repeat 99.5% of the time, DeepSeek's 69.5%.
 - **Cost:** $3.60 committed (of a $20 cap). [Report](exp117/REPORT.md).
+
+**Track 1, experiment 115: Five Steps logprob profiles (feasibility pilot)**
+
+- **Design:** 54 serial rows. DeepSeek V4.1 Flash on its original route (`deepseek`): DO, Hidden, Shown, Written and free DO; reasoning off
+  and high; temperature 1, plus temperature 0 with and without logprobs. One compatibility probe each on GLM `z-ai/fp8` and Kimi `moonshotai`.
+- **Result:** DeepSeek returns logprobs on the final content in both efforts. All six dice faces are measured at every position (58/58). Places
+  are measured only after a comma: at the first word of a reply "harbor" and "bakery" start as sub-word tokens (0/13 first-word positions
+  complete). The GLM and Kimi original routes reject logprobs (HTTP 404). Temperature-0 logprobs are degenerate with reasoning off. No main run.
+- **Cost:** $0.006 (of a $5 cap). [Pilot report](../track1_self_prediction/115_2026-12-31_five_steps_logprobs/PILOT_REPORT.md).

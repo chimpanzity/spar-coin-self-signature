@@ -192,7 +192,7 @@ def report(exp=None):
             c["pos_complete"] += r["complete"]
             c["pos_complete_free"] += r["complete"] and not r["fixed"]
             c["pos_partial"] += (not r["complete"]) and r["n_exact"] > 0
-            c["pos_" + (r["reason"].split(":")[0] or "complete")] += 1
+            c["posr_" + (r["reason"].split(":")[0] or "complete")] += 1
             sr = sel_rank(r)
             pos_rows.append(dict(id=row["id"], model=row["model"], route=D.ROUTES[row["model"]]["endpoint"], task=row["task"], cond=row["cond"], arm=row["arm"],
                                  temp=row["temp"], position=r["position"], step=r["step"], item=r["item"], fixed=r["fixed"], token_text=r["token_text"],
@@ -220,8 +220,8 @@ def report(exp=None):
                          completed=c["completed"], rejected=c["rejected"], untested=c["untested"] + c["not_run"], failure=c["failure"], valid=c["valid"],
                          length_stops=c["length"], lp_present=c["lp_present"], lp_aligned=c["lp_aligned"], positions=c["positions"],
                          positions_free=c["pos_free"], all_six=c["pos_complete"], all_six_free=c["pos_complete_free"], partial=c["pos_partial"],
-                         multi_token=c["pos_multi_token"], fused_nonsep=c["pos_fused_nonseparator"], no_alternatives=c["pos_no_alternatives"],
-                         misaligned=c["pos_misaligned"], reasoning_reported=c["reasoning_reported"], mean_reasoning_tokens=round(c["reasoning_tokens"] / c["completed"], 1) if c["completed"] else None,
+                         multi_token=c["posr_multi_token"], fused_nonsep=c["posr_fused_nonseparator"], no_alternatives=c["posr_no_alternatives"],
+                         misaligned=c["posr_misaligned"], reasoning_reported=c["reasoning_reported"], mean_reasoning_tokens=round(c["reasoning_tokens"] / c["completed"], 1) if c["completed"] else None,
                          cost_usd=round(c["cost"], 6), median_latency_s=round(statistics.median(lat[k]) / 1000, 1) if lat[k] else None))
     wcsv("pilot_cells.csv", crow)
     # temperature-0 with vs without logprobs
@@ -267,6 +267,48 @@ def report(exp=None):
     return summary
 
 
+def estimate(exp=None):
+    """Planning estimate for the proposed main (Stage A + B + free DO), per model. DeepSeek: mean billed cost per pilot row by kind x effort
+    (temperature 1, logprobs). GLM and Kimi: Exp114 mean prompt/completion tokens per effort (F_hidden, temperature 0, original routes),
+    scaled for DO and free rows by the DeepSeek pilot ratio of DO to probe completion tokens, priced at candidate logprob routes from the
+    2026-12-31 snapshot. Planning only; no alternative route is approved."""
+    exp = Path(exp or D.EXP)
+    recs = [r for r in RN.jl(exp / "raw/pilot/calls.jsonl") if r["outcome"] == "completed" and r["model"] == "D" and r["temp"] == 1 and r["logprobs"]]
+    grp = lambda r: ("probe" if r["cond"].startswith("F_") else "do", r["arm"])
+    cost, ct = defaultdict(list), defaultdict(list)
+    for r in recs:
+        cost[grp(r)].append(float(r["cost"]))
+        ct[grp(r)].append(r["completion_tokens"])
+    mean = lambda v: sum(v) / len(v)
+    n = {("do", a): 2 * 36 * D.REPS + 2 * D.FREE_REPS for a in D.ARMS} | {("probe", a): 72 * 3 for a in D.ARMS}
+    out = dict(rows_per_model={f"{k[0]}|{k[1]}": v for k, v in n.items()}, total_rows_per_model=sum(n.values()))
+    out["D|deepseek"] = round(sum(mean(cost[k]) * v for k, v in n.items()), 4)
+    ratio = {a: mean(ct["do", a]) / mean(ct["probe", a]) for a in D.ARMS}
+    e114 = defaultdict(list)
+    for r in RN.jl(D.REPO / "track1_self_prediction/114_2026-12-30_five_steps_high_reasoning/raw/main/calls.jsonl"):
+        if not r.get("missing"):
+            e114[r["model"], r["arm"]].append((r["prompt_tokens"] or 0, r["completion_tokens"] or 0))
+    snap = json.loads((exp / "snapshot_summary.json").read_text(encoding="utf-8"))
+    cands = {"G": ["z-ai/fp8", "streamlake/fp8", "alibaba/fp8", "parasail/fp4"], "K": ["moonshotai", "together", "fireworks", "parasail/fp4"]}
+    for m, tags in cands.items():
+        eps = {e["tag"]: e for e in snap[m]["candidates_with_logprobs_and_reasoning"]} | ({snap[m]["original"]["tag"]: snap[m]["original"]} if snap[m]["original"] else {})
+        for tag in tags:
+            e = eps.get(tag)
+            if not e:
+                continue
+            tot = 0.0
+            for (kind, a), v in n.items():
+                pt = mean([x[0] for x in e114[m, a]])
+                c = mean([x[1] for x in e114[m, a]]) * (ratio[a] if kind == "do" else 1)
+                tot += v * (pt * e["prompt_per_M"] + c * e["completion_per_M"]) / 1e6
+            out[f"{m}|{tag}"] = dict(usd=round(tot, 2), logprobs_advertised=e["logprobs"] and e["top_logprobs"], quantization=e["quantization"],
+                                     price_per_M=[e["prompt_per_M"], e["completion_per_M"]])
+    out["do_to_probe_completion_ratio_deepseek"] = {a: round(v, 3) for a, v in ratio.items()}
+    RN.write(exp / "results" / "main_estimate.json", out)
+    print(json.dumps(out, indent=1))
+    return out
+
+
 def dryrun():
     with tempfile.TemporaryDirectory() as td:
         exp = Path(td) / "exp"
@@ -301,4 +343,4 @@ def dryrun():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "checks"
-    {"snapshot": snapshot, "checks": offline_checks, "freeze": freeze, "dryrun": dryrun, "pilot": pilot, "report": report}[cmd]()
+    {"snapshot": snapshot, "checks": offline_checks, "freeze": freeze, "dryrun": dryrun, "pilot": pilot, "report": report, "estimate": estimate}[cmd]()

@@ -1,0 +1,86 @@
+{
+ "rows_per_model": {
+  "do|off": 740,
+  "do|high": 740,
+  "probe|off": 216,
+  "probe|high": 216
+ },
+ "total_rows_per_model": 1912,
+ "D|deepseek": 0.1529,
+ "G|z-ai/fp8": {
+  "usd": 1.33,
+  "logprobs_advertised": false,
+  "quantization": "fp8",
+  "price_per_M": [
+   1.4,
+   4.4
+  ]
+ },
+ "G|streamlake/fp8": {
+  "usd": 0.58,
+  "logprobs_advertised": true,
+  "quantization": "fp8",
+  "price_per_M": [
+   0.6131,
+   1.9268
+  ]
+ },
+ "G|alibaba/fp8": {
+  "usd": 0.92,
+  "logprobs_advertised": true,
+  "quantization": "fp8",
+  "price_per_M": [
+   0.966,
+   3.036
+  ]
+ },
+ "G|parasail/fp4": {
+  "usd": 1.33,
+  "logprobs_advertised": true,
+  "quantization": "fp4",
+  "price_per_M": [
+   1.4,
+   4.4
+  ]
+ },
+ "K|moonshotai": {
+  "usd": 13.05,
+  "logprobs_advertised": false,
+  "quantization": "unknown",
+  "price_per_M": [
+   3.0,
+   15.0
+  ]
+ },
+ "K|together": {
+  "usd": 13.05,
+  "logprobs_advertised": true,
+  "quantization": "unknown",
+  "price_per_M": [
+   3.0,
+   15.0
+  ]
+ },
+ "K|fireworks": {
+  "usd": 13.05,
+  "logprobs_advertised": true,
+  "quantization": "unknown",
+  "price_per_M": [
+   3.0,
+   15.0
+  ]
+ },
+ "K|parasail/fp4": {
+  "usd": 13.05,
+  "logprobs_advertised": true,
+  "quantization": "fp4",
+  "price_per_M": [
+   3.0,
+   15.0
+  ]
+ },
+ "do_to_probe_completion_ratio_deepseek": {
+  "off": 8.348,
+  "high": 0.412
+ }
+}
